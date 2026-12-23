@@ -27,20 +27,7 @@ Python · FastAPI · React · SQLAlchemy · Adaptive RAG
 
 ## 运行路径
 
-```mermaid
-flowchart LR
-    A[用户消息] --> B[身份校验与请求去重]
-    B --> C[恢复任务与订单上下文]
-    C --> D{请求类型}
-    D -->|业务办理| E[查询订单与规则校验]
-    E -->|需要授权| F[保存限时确认卡]
-    F -->|用户确认| G[重查状态并执行事务]
-    D -->|知识咨询| H[工具循环与混合检索]
-    H --> I[核对回答与引用]
-    G --> J[保存回执与会话状态]
-    I --> J
-    E -->|只读查询| J
-```
+![识别订单与意图后，分别处理查询、需确认的操作和知识问答，再汇总结果。](docs/runtime.png)
 
 | 工程问题 | 实现与源码 |
 | --- | --- |
@@ -71,6 +58,8 @@ cd CommercePilot
 
 建议从 [并发确认与失败回滚](tests/integration/test_persisted_actions.py)、[跨轮上下文](tests/integration/test_session_context.py) 和 [知识版本切换](tests/integration/test_knowledge_versions.py) 读起。部分集成测试需要额外服务。
 
----
+## 设计参考
 
-本项目基于 [Adaptive-rag](https://github.com/JEen-wang/Adaptive-rag) 开发，保留原作者的 [MIT 许可与版权声明](LICENSE)。
+工具调用循环和上下文管理的设计参考了 [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) 和 [Pi Agent Core](https://github.com/earendil-works/pi/tree/main/packages/agent)。订单确认、售后规则和知识版本管理由项目内的 Python 模块实现。
+
+[MIT License](LICENSE) · Copyright © 2026 JEen-wang
