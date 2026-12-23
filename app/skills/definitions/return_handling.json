@@ -1,0 +1,38 @@
+{
+  "name": "return_handling",
+  "description": "签收后按商品与事由核验退货",
+  "triggers": [
+    "退货",
+    "换货",
+    "7天无理由"
+  ],
+  "steps": [
+    "核对归属、商品和签收日期",
+    "确认退货原因与凭证",
+    "审核通过才能提出申请"
+  ],
+  "tools": [
+    "get_order",
+    "get_order_items",
+    "search_knowledge",
+    "create_return_request"
+  ],
+  "action": "create_return_request",
+  "receipt": "return_id",
+  "required": [
+    "order_id",
+    "reason"
+  ],
+  "policy_check": "return",
+  "read_tools": [
+    "get_order",
+    "get_order_items",
+    "search_knowledge"
+  ],
+  "stages": [
+    "checking",
+    "needs_information",
+    "pending",
+    "submitted"
+  ]
+}

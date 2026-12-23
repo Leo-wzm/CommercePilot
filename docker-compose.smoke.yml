@@ -1,0 +1,12 @@
+# Isolated CI/demo verification without paid API calls or model downloads.
+# Use with a fresh Compose project, e.g. docker compose -p native-smoke ...
+services:
+  init:
+    environment: &smoke_environment
+      DEEPSEEK_API_KEY: ""
+      EMBEDDING_API_KEY: ""
+      LOCAL_EMBEDDING_ENABLED: "false"
+      CROSS_ENCODER_ENABLED: "false"
+      UNSTRUCTURED_ENABLED: "false"
+  api:
+    environment: *smoke_environment

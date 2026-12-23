@@ -1,0 +1,33 @@
+{
+  "name": "refund",
+  "description": "核实未发货整单可申请金额",
+  "triggers": [
+    "申请退款"
+  ],
+  "steps": [
+    "核对付款及已占用金额",
+    "确认后提交退款审核"
+  ],
+  "tools": [
+    "get_order",
+    "get_refund_status",
+    "create_refund_request"
+  ],
+  "action": "create_refund_request",
+  "receipt": "refund_id",
+  "required": [
+    "order_id",
+    "reason"
+  ],
+  "policy_check": "refund",
+  "read_tools": [
+    "get_order",
+    "get_refund_status"
+  ],
+  "stages": [
+    "checking",
+    "needs_information",
+    "pending",
+    "submitted"
+  ]
+}

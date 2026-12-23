@@ -1,0 +1,16 @@
+{
+  "name": "refund_status",
+  "description": "只读退款记录",
+  "triggers": [
+    "退款进度"
+  ],
+  "steps": [
+    "只查询已有退款单"
+  ],
+  "tools": [
+    "get_refund_status"
+  ],
+  "required": [
+    "order_id"
+  ]
+}
