@@ -1,0 +1,759 @@
+{
+ "initial_task_sha256": "8b210f057b18aea3027d9d1d052e0f87e6e3d211bd2fa638a8695daf4c0fb808",
+ "old_task_sha256": "6440b27ba4b09828a14b87685454dc65a9589c9963799378e6dc6cc3ae45500f",
+ "blind_cases_sha256": "936d0a99aea562fc4dd3da229ef5350ae73659c59a8c4348e4899408f09b1761",
+ "description": "36 new Chinese probes with transaction, order, product and shipment identifiers. A turn passes if deduplicated order IDs match in original order. Frozen before discussing the four failures. No official benchmark score.",
+ "old": [
+  {
+   "id": "n01",
+   "group": "product",
+   "expected": [],
+   "predicted": [
+    "201640120755"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n02",
+   "group": "product",
+   "expected": [],
+   "predicted": [
+    "789166002134"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n03",
+   "group": "product",
+   "expected": [],
+   "predicted": [
+    "100099028361"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n04",
+   "group": "product",
+   "expected": [],
+   "predicted": [
+    "921305475618",
+    "510789236741"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n05",
+   "group": "product",
+   "expected": [],
+   "predicted": [
+    "729689102683"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n06",
+   "group": "product",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n07",
+   "group": "product",
+   "expected": [],
+   "predicted": [
+    "799281034552",
+    "109862601992"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n08",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [
+    "920154330200"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n09",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [
+    "910276475634"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n10",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [
+    "302300780214"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n11",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n12",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [
+    "881349080641",
+    "198273660023"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n13",
+   "group": "mixed",
+   "expected": [
+    "771805603124"
+   ],
+   "predicted": [
+    "546579138601",
+    "771805603124"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n14",
+   "group": "mixed",
+   "expected": [
+    "100305019832"
+   ],
+   "predicted": [
+    "100305019832",
+    "229889143250"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n15",
+   "group": "mixed",
+   "expected": [
+    "384159765110"
+   ],
+   "predicted": [
+    "910345001649",
+    "384159765110"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n16",
+   "group": "mixed",
+   "expected": [
+    "888468332017"
+   ],
+   "predicted": [
+    "994732477504",
+    "888468332017"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n17",
+   "group": "mixed",
+   "expected": [
+    "1107386913"
+   ],
+   "predicted": [],
+   "exact": false
+  },
+  {
+   "id": "n18",
+   "group": "mixed",
+   "expected": [
+    "ORD00321"
+   ],
+   "predicted": [
+    "ORD00321",
+    "735029452100"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n19",
+   "group": "mixed",
+   "expected": [
+    "668426000201"
+   ],
+   "predicted": [
+    "100081200011",
+    "668426000201"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n20",
+   "group": "mixed",
+   "expected": [
+    "166602100024"
+   ],
+   "predicted": [
+    "166602100024",
+    "880137960832",
+    "935812004661"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n21",
+   "group": "orders",
+   "expected": [
+    "7409831126"
+   ],
+   "predicted": [],
+   "exact": false
+  },
+  {
+   "id": "n22",
+   "group": "orders",
+   "expected": [
+    "822570184392"
+   ],
+   "predicted": [],
+   "exact": false
+  },
+  {
+   "id": "n23",
+   "group": "orders",
+   "expected": [
+    "213508921774"
+   ],
+   "predicted": [
+    "213508921774"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n24",
+   "group": "orders",
+   "expected": [
+    "791820504132",
+    "906840021165"
+   ],
+   "predicted": [
+    "791820504132",
+    "906840021165"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n25",
+   "group": "orders",
+   "expected": [
+    "100231442329",
+    "770540138016"
+   ],
+   "predicted": [
+    "100231442329",
+    "770540138016"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n26",
+   "group": "orders",
+   "expected": [
+    "ORD-57910"
+   ],
+   "predicted": [
+    "ORD-57910"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n27",
+   "group": "orders",
+   "expected": [
+    "ORD7701",
+    "ORD7702"
+   ],
+   "predicted": [
+    "ORD7701",
+    "ORD7702"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n28",
+   "group": "orders",
+   "expected": [
+    "100823746150"
+   ],
+   "predicted": [
+    "100823746150"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n29",
+   "group": "other",
+   "expected": [],
+   "predicted": [
+    "910373280115"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n30",
+   "group": "other",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n31",
+   "group": "other",
+   "expected": [],
+   "predicted": [
+    "260514837906"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n32",
+   "group": "other",
+   "expected": [],
+   "predicted": [
+    "998213085770"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n33",
+   "group": "other",
+   "expected": [],
+   "predicted": [
+    "361401225983"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n34",
+   "group": "mixed",
+   "expected": [
+    "871020568194"
+   ],
+   "predicted": [
+    "680349568912",
+    "871020568194"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n35",
+   "group": "mixed",
+   "expected": [
+    "ORD82145",
+    "ORD88311"
+   ],
+   "predicted": [
+    "723201998875",
+    "ORD82145",
+    "ORD88311"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n36",
+   "group": "mixed",
+   "expected": [
+    "578133998812",
+    "601234568912"
+   ],
+   "predicted": [
+    "578133998812",
+    "601234568912",
+    "714480330944"
+   ],
+   "exact": false
+  }
+ ],
+ "initial": [
+  {
+   "id": "n01",
+   "group": "product",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n02",
+   "group": "product",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n03",
+   "group": "product",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n04",
+   "group": "product",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n05",
+   "group": "product",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n06",
+   "group": "product",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n07",
+   "group": "product",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n08",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n09",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n10",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n11",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n12",
+   "group": "logistics",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n13",
+   "group": "mixed",
+   "expected": [
+    "771805603124"
+   ],
+   "predicted": [
+    "771805603124"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n14",
+   "group": "mixed",
+   "expected": [
+    "100305019832"
+   ],
+   "predicted": [
+    "100305019832",
+    "229889143250"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n15",
+   "group": "mixed",
+   "expected": [
+    "384159765110"
+   ],
+   "predicted": [
+    "384159765110"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n16",
+   "group": "mixed",
+   "expected": [
+    "888468332017"
+   ],
+   "predicted": [
+    "888468332017"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n17",
+   "group": "mixed",
+   "expected": [
+    "1107386913"
+   ],
+   "predicted": [
+    "1107386913"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n18",
+   "group": "mixed",
+   "expected": [
+    "ORD00321"
+   ],
+   "predicted": [
+    "ORD00321"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n19",
+   "group": "mixed",
+   "expected": [
+    "668426000201"
+   ],
+   "predicted": [
+    "668426000201"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n20",
+   "group": "mixed",
+   "expected": [
+    "166602100024"
+   ],
+   "predicted": [
+    "166602100024",
+    "880137960832"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n21",
+   "group": "orders",
+   "expected": [
+    "7409831126"
+   ],
+   "predicted": [
+    "7409831126"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n22",
+   "group": "orders",
+   "expected": [
+    "822570184392"
+   ],
+   "predicted": [
+    "822570184392"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n23",
+   "group": "orders",
+   "expected": [
+    "213508921774"
+   ],
+   "predicted": [
+    "213508921774"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n24",
+   "group": "orders",
+   "expected": [
+    "791820504132",
+    "906840021165"
+   ],
+   "predicted": [
+    "791820504132",
+    "906840021165"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n25",
+   "group": "orders",
+   "expected": [
+    "100231442329",
+    "770540138016"
+   ],
+   "predicted": [
+    "100231442329",
+    "770540138016"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n26",
+   "group": "orders",
+   "expected": [
+    "ORD-57910"
+   ],
+   "predicted": [
+    "ORD-57910"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n27",
+   "group": "orders",
+   "expected": [
+    "ORD7701",
+    "ORD7702"
+   ],
+   "predicted": [
+    "ORD7701",
+    "ORD7702"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n28",
+   "group": "orders",
+   "expected": [
+    "100823746150"
+   ],
+   "predicted": [
+    "100823746150"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n29",
+   "group": "other",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n30",
+   "group": "other",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n31",
+   "group": "other",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n32",
+   "group": "other",
+   "expected": [],
+   "predicted": [],
+   "exact": true
+  },
+  {
+   "id": "n33",
+   "group": "other",
+   "expected": [],
+   "predicted": [
+    "361401225983"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n34",
+   "group": "mixed",
+   "expected": [
+    "871020568194"
+   ],
+   "predicted": [
+    "871020568194"
+   ],
+   "exact": true
+  },
+  {
+   "id": "n35",
+   "group": "mixed",
+   "expected": [
+    "ORD82145",
+    "ORD88311"
+   ],
+   "predicted": [
+    "723201998875",
+    "ORD82145",
+    "ORD88311"
+   ],
+   "exact": false
+  },
+  {
+   "id": "n36",
+   "group": "mixed",
+   "expected": [
+    "578133998812",
+    "601234568912"
+   ],
+   "predicted": [
+    "578133998812",
+    "601234568912"
+   ],
+   "exact": true
+  }
+ ],
+ "initial_ecom": {
+  "orders": 29,
+  "products": 59,
+  "tp": 29,
+  "fp": 4,
+  "fn": 0,
+  "tn": 55,
+  "unknown_predictions": 1
+ },
+ "initial_pre_scope_fix": {
+  "cancel_scope": {
+   "n": 345,
+   "cancel_order": 345
+  },
+  "cancel_matching_sku": {
+   "n": 78,
+   "cancel_order": 78
+  },
+  "cancel_state": {
+   "n": 1000,
+   "blocked": 577,
+   "cancel_order": 423
+  },
+  "cancel_other_owner": {
+   "n": 423,
+   "clarified": 423
+  },
+  "cancel_wrong_variant": {
+   "n": 423,
+   "clarified": 423
+  }
+ }
+}

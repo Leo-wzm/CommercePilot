@@ -1,0 +1,6295 @@
+{
+  "split": "holdout",
+  "sha256": {
+    "recall_study.py": "d200f3325eb63abfec40509f2190eea2ac09f24682e30813caaa36f82fa68669",
+    "recall.py": "5caf8e05017c1e99e60cd7e98d78ef1e072b4634e695ec1e22baeb4d230e67fa",
+    "recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+    "recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+    "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+    "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a"
+  },
+  "model": "BAAI/bge-small-zh-v1.5",
+  "sentence_transformers": "3.4.1",
+  "torch": "2.14.1+cpu",
+  "device": "cpu",
+  "dimensions": 512,
+  "load_seconds": 0.2326,
+  "batch_encode_seconds": 0.5202,
+  "conditions": {
+    "dense_floor": 0.55,
+    "profile_floor": 0.58,
+    "profile_margin": 0.04,
+    "top_margin": 0.04,
+    "lexical": "character bigram BM25 k1=1.2, b=.75; max normalized",
+    "dense_weight": 0.7,
+    "rrf_k": 60,
+    "mmr_lambda": 0.7,
+    "decay_half_life_days": 30
+  },
+  "all": {
+    "n": 80,
+    "answerable": 47,
+    "abstain": 33,
+    "rank": {
+      "latest": {
+        "hits_at_1": 11,
+        "recall_at_2": 0.30851,
+        "mrr": 0.46099
+      },
+      "bm25": {
+        "hits_at_1": 20,
+        "recall_at_2": 0.68085,
+        "mrr": 0.65177
+      },
+      "bge": {
+        "hits_at_1": 29,
+        "recall_at_2": 0.93617,
+        "mrr": 0.79858
+      },
+      "rrf": {
+        "hits_at_1": 30,
+        "recall_at_2": 0.94681,
+        "mrr": 0.81206
+      },
+      "hybrid": {
+        "hits_at_1": 33,
+        "recall_at_2": 0.96809,
+        "mrr": 0.84752
+      },
+      "hybrid_unique": {
+        "hits_at_1": 33,
+        "recall_at_2": 0.96809,
+        "mrr": 0.84752
+      },
+      "hybrid_mmr": {
+        "hits_at_1": 33,
+        "recall_at_2": 0.90426,
+        "mrr": 0.83865
+      },
+      "hybrid_decay": {
+        "hits_at_1": 29,
+        "recall_at_2": 0.82979,
+        "mrr": 0.78014
+      },
+      "hybrid_mmr_decay": {
+        "hits_at_1": 29,
+        "recall_at_2": 0.74468,
+        "mrr": 0.76667
+      },
+      "structured_first": {
+        "hits_at_1": 39,
+        "recall_at_2": 1.0,
+        "mrr": 0.91489
+      }
+    },
+    "offers": {
+      "ask_only": {
+        "exact": 33,
+        "offered": 0,
+        "exact_when_answerable": 0,
+        "wrong_or_extra": 0,
+        "offered_when_should_abstain": 0,
+        "missed_all": 47,
+        "failed_ids": [
+          "U01",
+          "U02",
+          "U03",
+          "U04",
+          "U05",
+          "U06",
+          "U07",
+          "U08",
+          "U09",
+          "U10",
+          "U11",
+          "U12",
+          "U13",
+          "U14",
+          "U15",
+          "U16",
+          "U17",
+          "U18",
+          "U19",
+          "U20",
+          "U21",
+          "U22",
+          "U23",
+          "U24",
+          "U25",
+          "U26",
+          "U27",
+          "U28",
+          "U29",
+          "U31",
+          "U32",
+          "U33",
+          "U34",
+          "U35",
+          "U36",
+          "U37",
+          "U38",
+          "U39",
+          "U40",
+          "U41",
+          "U42",
+          "U43",
+          "U44",
+          "U45",
+          "U46",
+          "U47",
+          "U48"
+        ]
+      },
+      "latest_one": {
+        "exact": 7,
+        "offered": 80,
+        "exact_when_answerable": 7,
+        "wrong_or_extra": 69,
+        "offered_when_should_abstain": 33,
+        "missed_all": 0,
+        "failed_ids": [
+          "U01",
+          "U03",
+          "U04",
+          "U05",
+          "U06",
+          "U07",
+          "U08",
+          "U10",
+          "U11",
+          "U12",
+          "U13",
+          "U14",
+          "U15",
+          "U17",
+          "U18",
+          "U20",
+          "U21",
+          "U22",
+          "U23",
+          "U24",
+          "U26",
+          "U27",
+          "U28",
+          "U29",
+          "U30",
+          "U31",
+          "U32",
+          "U33",
+          "U35",
+          "U36",
+          "U37",
+          "U38",
+          "U39",
+          "U40",
+          "U41",
+          "U43",
+          "U44",
+          "U45",
+          "U46",
+          "U47",
+          "U48",
+          "U49",
+          "U50",
+          "U51",
+          "U52",
+          "U53",
+          "U54",
+          "U55",
+          "U56",
+          "U57",
+          "U58",
+          "U59",
+          "U60",
+          "U61",
+          "U62",
+          "U63",
+          "U64",
+          "U65",
+          "U66",
+          "U67",
+          "U68",
+          "U69",
+          "U70",
+          "U71",
+          "U72",
+          "U73",
+          "U74",
+          "U75",
+          "U76",
+          "U77",
+          "U78",
+          "U79",
+          "U80"
+        ]
+      },
+      "bm25_margin": {
+        "exact": 34,
+        "offered": 43,
+        "exact_when_answerable": 15,
+        "wrong_or_extra": 26,
+        "offered_when_should_abstain": 14,
+        "missed_all": 18,
+        "failed_ids": [
+          "U01",
+          "U03",
+          "U04",
+          "U05",
+          "U06",
+          "U09",
+          "U11",
+          "U13",
+          "U14",
+          "U17",
+          "U20",
+          "U21",
+          "U23",
+          "U24",
+          "U25",
+          "U30",
+          "U31",
+          "U32",
+          "U33",
+          "U34",
+          "U35",
+          "U36",
+          "U37",
+          "U38",
+          "U39",
+          "U40",
+          "U41",
+          "U42",
+          "U43",
+          "U44",
+          "U45",
+          "U46",
+          "U47",
+          "U50",
+          "U52",
+          "U54",
+          "U61",
+          "U62",
+          "U63",
+          "U64",
+          "U66",
+          "U75",
+          "U76",
+          "U77",
+          "U79",
+          "U80"
+        ]
+      },
+      "bge_margin": {
+        "exact": 30,
+        "offered": 36,
+        "exact_when_answerable": 13,
+        "wrong_or_extra": 21,
+        "offered_when_should_abstain": 16,
+        "missed_all": 27,
+        "failed_ids": [
+          "U03",
+          "U05",
+          "U06",
+          "U09",
+          "U11",
+          "U12",
+          "U13",
+          "U14",
+          "U15",
+          "U16",
+          "U17",
+          "U19",
+          "U20",
+          "U21",
+          "U22",
+          "U23",
+          "U24",
+          "U26",
+          "U27",
+          "U28",
+          "U29",
+          "U30",
+          "U31",
+          "U32",
+          "U33",
+          "U34",
+          "U36",
+          "U37",
+          "U39",
+          "U40",
+          "U41",
+          "U42",
+          "U43",
+          "U45",
+          "U46",
+          "U50",
+          "U54",
+          "U59",
+          "U61",
+          "U62",
+          "U63",
+          "U64",
+          "U66",
+          "U67",
+          "U75",
+          "U76",
+          "U77",
+          "U78",
+          "U79",
+          "U80"
+        ]
+      },
+      "hybrid_margin": {
+        "exact": 35,
+        "offered": 44,
+        "exact_when_answerable": 17,
+        "wrong_or_extra": 25,
+        "offered_when_should_abstain": 15,
+        "missed_all": 18,
+        "failed_ids": [
+          "U01",
+          "U03",
+          "U04",
+          "U05",
+          "U06",
+          "U09",
+          "U11",
+          "U13",
+          "U14",
+          "U17",
+          "U21",
+          "U23",
+          "U24",
+          "U31",
+          "U32",
+          "U33",
+          "U34",
+          "U35",
+          "U36",
+          "U37",
+          "U38",
+          "U39",
+          "U40",
+          "U41",
+          "U42",
+          "U43",
+          "U44",
+          "U45",
+          "U46",
+          "U47",
+          "U50",
+          "U52",
+          "U54",
+          "U56",
+          "U61",
+          "U62",
+          "U63",
+          "U64",
+          "U66",
+          "U75",
+          "U76",
+          "U77",
+          "U78",
+          "U79",
+          "U80"
+        ]
+      },
+      "hybrid_decay_margin": {
+        "exact": 32,
+        "offered": 43,
+        "exact_when_answerable": 13,
+        "wrong_or_extra": 27,
+        "offered_when_should_abstain": 14,
+        "missed_all": 18,
+        "failed_ids": [
+          "U01",
+          "U03",
+          "U04",
+          "U05",
+          "U06",
+          "U09",
+          "U11",
+          "U13",
+          "U14",
+          "U17",
+          "U20",
+          "U21",
+          "U22",
+          "U23",
+          "U24",
+          "U26",
+          "U29",
+          "U30",
+          "U31",
+          "U32",
+          "U33",
+          "U34",
+          "U35",
+          "U36",
+          "U37",
+          "U38",
+          "U39",
+          "U40",
+          "U41",
+          "U42",
+          "U43",
+          "U44",
+          "U45",
+          "U46",
+          "U47",
+          "U50",
+          "U52",
+          "U54",
+          "U56",
+          "U59",
+          "U61",
+          "U63",
+          "U64",
+          "U66",
+          "U75",
+          "U76",
+          "U79",
+          "U80"
+        ]
+      },
+      "structured_only": {
+        "exact": 62,
+        "offered": 29,
+        "exact_when_answerable": 29,
+        "wrong_or_extra": 0,
+        "offered_when_should_abstain": 0,
+        "missed_all": 18,
+        "failed_ids": [
+          "U31",
+          "U32",
+          "U33",
+          "U34",
+          "U35",
+          "U36",
+          "U37",
+          "U38",
+          "U39",
+          "U40",
+          "U41",
+          "U42",
+          "U43",
+          "U44",
+          "U45",
+          "U46",
+          "U47",
+          "U48"
+        ]
+      },
+      "structured_then_profile": {
+        "exact": 77,
+        "offered": 44,
+        "exact_when_answerable": 44,
+        "wrong_or_extra": 0,
+        "offered_when_should_abstain": 0,
+        "missed_all": 3,
+        "failed_ids": [
+          "U34",
+          "U42",
+          "U48"
+        ]
+      },
+      "word_then_bge": {
+        "exact": 76,
+        "offered": 43,
+        "exact_when_answerable": 43,
+        "wrong_or_extra": 0,
+        "offered_when_should_abstain": 0,
+        "missed_all": 4,
+        "failed_ids": [
+          "U33",
+          "U42",
+          "U46",
+          "U48"
+        ]
+      },
+      "profile_hybrid": {
+        "exact": 75,
+        "offered": 42,
+        "exact_when_answerable": 42,
+        "wrong_or_extra": 0,
+        "offered_when_should_abstain": 0,
+        "missed_all": 5,
+        "failed_ids": [
+          "U31",
+          "U32",
+          "U42",
+          "U44",
+          "U48"
+        ]
+      },
+      "structured_then_word": {
+        "exact": 73,
+        "offered": 40,
+        "exact_when_answerable": 40,
+        "wrong_or_extra": 0,
+        "offered_when_should_abstain": 0,
+        "missed_all": 7,
+        "failed_ids": [
+          "U31",
+          "U32",
+          "U33",
+          "U42",
+          "U44",
+          "U46",
+          "U48"
+        ]
+      },
+      "structured_then_bge": {
+        "exact": 67,
+        "offered": 37,
+        "exact_when_answerable": 34,
+        "wrong_or_extra": 1,
+        "offered_when_should_abstain": 0,
+        "missed_all": 10,
+        "failed_ids": [
+          "U31",
+          "U32",
+          "U33",
+          "U34",
+          "U36",
+          "U37",
+          "U39",
+          "U40",
+          "U41",
+          "U42",
+          "U43",
+          "U45",
+          "U46"
+        ]
+      },
+      "structured_then_hybrid": {
+        "exact": 63,
+        "offered": 38,
+        "exact_when_answerable": 30,
+        "wrong_or_extra": 6,
+        "offered_when_should_abstain": 0,
+        "missed_all": 9,
+        "failed_ids": [
+          "U31",
+          "U32",
+          "U33",
+          "U34",
+          "U35",
+          "U36",
+          "U37",
+          "U38",
+          "U39",
+          "U40",
+          "U41",
+          "U42",
+          "U43",
+          "U44",
+          "U45",
+          "U46",
+          "U47"
+        ]
+      }
+    }
+  },
+  "groups": {
+    "ambiguity": {
+      "n": 12,
+      "answerable": 0,
+      "abstain": 12,
+      "rank": {
+        "latest": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "bm25": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "bge": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "rrf": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid_unique": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid_decay": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "structured_first": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 12,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "latest_one": {
+          "exact": 0,
+          "offered": 12,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "U49",
+            "U50",
+            "U51",
+            "U52",
+            "U53",
+            "U54",
+            "U55",
+            "U56",
+            "U57",
+            "U58",
+            "U59",
+            "U60"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 9,
+          "offered": 3,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 3,
+          "offered_when_should_abstain": 3,
+          "missed_all": 0,
+          "failed_ids": [
+            "U50",
+            "U52",
+            "U54"
+          ]
+        },
+        "bge_margin": {
+          "exact": 9,
+          "offered": 3,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 3,
+          "offered_when_should_abstain": 3,
+          "missed_all": 0,
+          "failed_ids": [
+            "U50",
+            "U54",
+            "U59"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 8,
+          "offered": 4,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 4,
+          "offered_when_should_abstain": 4,
+          "missed_all": 0,
+          "failed_ids": [
+            "U50",
+            "U52",
+            "U54",
+            "U56"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 7,
+          "offered": 5,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 5,
+          "offered_when_should_abstain": 5,
+          "missed_all": 0,
+          "failed_ids": [
+            "U50",
+            "U52",
+            "U54",
+            "U56",
+            "U59"
+          ]
+        },
+        "structured_only": {
+          "exact": 12,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_profile": {
+          "exact": 12,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "word_then_bge": {
+          "exact": 12,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "profile_hybrid": {
+          "exact": 12,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_word": {
+          "exact": 12,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_bge": {
+          "exact": 12,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_hybrid": {
+          "exact": 12,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        }
+      }
+    },
+    "description": {
+      "n": 18,
+      "answerable": 18,
+      "abstain": 0,
+      "rank": {
+        "latest": {
+          "hits_at_1": 3,
+          "recall_at_2": 0.36111,
+          "mrr": 0.44259
+        },
+        "bm25": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.55556,
+          "mrr": 0.55
+        },
+        "bge": {
+          "hits_at_1": 11,
+          "recall_at_2": 1.0,
+          "mrr": 0.80556
+        },
+        "rrf": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 0.77778
+        },
+        "hybrid": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 0.77778
+        },
+        "hybrid_unique": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 0.77778
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 10,
+          "recall_at_2": 0.91667,
+          "mrr": 0.76852
+        },
+        "hybrid_decay": {
+          "hits_at_1": 10,
+          "recall_at_2": 0.86111,
+          "mrr": 0.76389
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 10,
+          "recall_at_2": 0.80556,
+          "mrr": 0.75926
+        },
+        "structured_first": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 0.77778
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 0,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 18,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U34",
+            "U35",
+            "U36",
+            "U37",
+            "U38",
+            "U39",
+            "U40",
+            "U41",
+            "U42",
+            "U43",
+            "U44",
+            "U45",
+            "U46",
+            "U47",
+            "U48"
+          ]
+        },
+        "latest_one": {
+          "exact": 2,
+          "offered": 18,
+          "exact_when_answerable": 2,
+          "wrong_or_extra": 15,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U35",
+            "U36",
+            "U37",
+            "U38",
+            "U39",
+            "U40",
+            "U41",
+            "U43",
+            "U44",
+            "U45",
+            "U46",
+            "U47",
+            "U48"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 1,
+          "offered": 9,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 6,
+          "offered_when_should_abstain": 0,
+          "missed_all": 9,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U34",
+            "U35",
+            "U36",
+            "U37",
+            "U38",
+            "U39",
+            "U40",
+            "U41",
+            "U42",
+            "U43",
+            "U44",
+            "U45",
+            "U46",
+            "U47"
+          ]
+        },
+        "bge_margin": {
+          "exact": 5,
+          "offered": 8,
+          "exact_when_answerable": 5,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 0,
+          "missed_all": 10,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U34",
+            "U36",
+            "U37",
+            "U39",
+            "U40",
+            "U41",
+            "U42",
+            "U43",
+            "U45",
+            "U46"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 1,
+          "offered": 9,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 6,
+          "offered_when_should_abstain": 0,
+          "missed_all": 9,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U34",
+            "U35",
+            "U36",
+            "U37",
+            "U38",
+            "U39",
+            "U40",
+            "U41",
+            "U42",
+            "U43",
+            "U44",
+            "U45",
+            "U46",
+            "U47"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 1,
+          "offered": 9,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 6,
+          "offered_when_should_abstain": 0,
+          "missed_all": 9,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U34",
+            "U35",
+            "U36",
+            "U37",
+            "U38",
+            "U39",
+            "U40",
+            "U41",
+            "U42",
+            "U43",
+            "U44",
+            "U45",
+            "U46",
+            "U47"
+          ]
+        },
+        "structured_only": {
+          "exact": 0,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 18,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U34",
+            "U35",
+            "U36",
+            "U37",
+            "U38",
+            "U39",
+            "U40",
+            "U41",
+            "U42",
+            "U43",
+            "U44",
+            "U45",
+            "U46",
+            "U47",
+            "U48"
+          ]
+        },
+        "structured_then_profile": {
+          "exact": 15,
+          "offered": 15,
+          "exact_when_answerable": 15,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 3,
+          "failed_ids": [
+            "U34",
+            "U42",
+            "U48"
+          ]
+        },
+        "word_then_bge": {
+          "exact": 14,
+          "offered": 14,
+          "exact_when_answerable": 14,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 4,
+          "failed_ids": [
+            "U33",
+            "U42",
+            "U46",
+            "U48"
+          ]
+        },
+        "profile_hybrid": {
+          "exact": 13,
+          "offered": 13,
+          "exact_when_answerable": 13,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 5,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U42",
+            "U44",
+            "U48"
+          ]
+        },
+        "structured_then_word": {
+          "exact": 11,
+          "offered": 11,
+          "exact_when_answerable": 11,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 7,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U42",
+            "U44",
+            "U46",
+            "U48"
+          ]
+        },
+        "structured_then_bge": {
+          "exact": 5,
+          "offered": 8,
+          "exact_when_answerable": 5,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 0,
+          "missed_all": 10,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U34",
+            "U36",
+            "U37",
+            "U39",
+            "U40",
+            "U41",
+            "U42",
+            "U43",
+            "U45",
+            "U46"
+          ]
+        },
+        "structured_then_hybrid": {
+          "exact": 1,
+          "offered": 9,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 6,
+          "offered_when_should_abstain": 0,
+          "missed_all": 9,
+          "failed_ids": [
+            "U31",
+            "U32",
+            "U33",
+            "U34",
+            "U35",
+            "U36",
+            "U37",
+            "U38",
+            "U39",
+            "U40",
+            "U41",
+            "U42",
+            "U43",
+            "U44",
+            "U45",
+            "U46",
+            "U47"
+          ]
+        }
+      }
+    },
+    "direct": {
+      "n": 10,
+      "answerable": 10,
+      "abstain": 0,
+      "rank": {
+        "latest": {
+          "hits_at_1": 4,
+          "recall_at_2": 0.35,
+          "mrr": 0.56167
+        },
+        "bm25": {
+          "hits_at_1": 4,
+          "recall_at_2": 0.45,
+          "mrr": 0.59
+        },
+        "bge": {
+          "hits_at_1": 8,
+          "recall_at_2": 1.0,
+          "mrr": 0.9
+        },
+        "rrf": {
+          "hits_at_1": 8,
+          "recall_at_2": 0.9,
+          "mrr": 0.88333
+        },
+        "hybrid": {
+          "hits_at_1": 8,
+          "recall_at_2": 0.9,
+          "mrr": 0.88333
+        },
+        "hybrid_unique": {
+          "hits_at_1": 8,
+          "recall_at_2": 0.9,
+          "mrr": 0.88333
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 8,
+          "recall_at_2": 0.85,
+          "mrr": 0.88333
+        },
+        "hybrid_decay": {
+          "hits_at_1": 7,
+          "recall_at_2": 0.8,
+          "mrr": 0.80833
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 7,
+          "recall_at_2": 0.65,
+          "mrr": 0.77833
+        },
+        "structured_first": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 0,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 10,
+          "failed_ids": [
+            "U01",
+            "U02",
+            "U03",
+            "U04",
+            "U05",
+            "U06",
+            "U07",
+            "U08",
+            "U09",
+            "U10"
+          ]
+        },
+        "latest_one": {
+          "exact": 2,
+          "offered": 10,
+          "exact_when_answerable": 2,
+          "wrong_or_extra": 6,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": [
+            "U01",
+            "U03",
+            "U04",
+            "U05",
+            "U06",
+            "U07",
+            "U08",
+            "U10"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 4,
+          "offered": 5,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 0,
+          "missed_all": 5,
+          "failed_ids": [
+            "U01",
+            "U03",
+            "U04",
+            "U05",
+            "U06",
+            "U09"
+          ]
+        },
+        "bge_margin": {
+          "exact": 6,
+          "offered": 7,
+          "exact_when_answerable": 6,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 0,
+          "missed_all": 3,
+          "failed_ids": [
+            "U03",
+            "U05",
+            "U06",
+            "U09"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 4,
+          "offered": 5,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 0,
+          "missed_all": 5,
+          "failed_ids": [
+            "U01",
+            "U03",
+            "U04",
+            "U05",
+            "U06",
+            "U09"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 4,
+          "offered": 5,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 0,
+          "missed_all": 5,
+          "failed_ids": [
+            "U01",
+            "U03",
+            "U04",
+            "U05",
+            "U06",
+            "U09"
+          ]
+        },
+        "structured_only": {
+          "exact": 10,
+          "offered": 10,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_profile": {
+          "exact": 10,
+          "offered": 10,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "word_then_bge": {
+          "exact": 10,
+          "offered": 10,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "profile_hybrid": {
+          "exact": 10,
+          "offered": 10,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_word": {
+          "exact": 10,
+          "offered": 10,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_bge": {
+          "exact": 10,
+          "offered": 10,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_hybrid": {
+          "exact": 10,
+          "offered": 10,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        }
+      }
+    },
+    "issue": {
+      "n": 8,
+      "answerable": 8,
+      "abstain": 0,
+      "rank": {
+        "latest": {
+          "hits_at_1": 2,
+          "recall_at_2": 0.3125,
+          "mrr": 0.48958
+        },
+        "bm25": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.8125,
+          "mrr": 0.79167
+        },
+        "bge": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.875,
+          "mrr": 0.8125
+        },
+        "rrf": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.9375,
+          "mrr": 0.8125
+        },
+        "hybrid": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.9375,
+          "mrr": 0.8125
+        },
+        "hybrid_unique": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.9375,
+          "mrr": 0.8125
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.8125,
+          "mrr": 0.78125
+        },
+        "hybrid_decay": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.6875,
+          "mrr": 0.75
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.625,
+          "mrr": 0.75
+        },
+        "structured_first": {
+          "hits_at_1": 8,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 0,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 8,
+          "failed_ids": [
+            "U11",
+            "U12",
+            "U13",
+            "U14",
+            "U15",
+            "U16",
+            "U17",
+            "U18"
+          ]
+        },
+        "latest_one": {
+          "exact": 1,
+          "offered": 8,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 6,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": [
+            "U11",
+            "U12",
+            "U13",
+            "U14",
+            "U15",
+            "U17",
+            "U18"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 4,
+          "offered": 6,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 0,
+          "missed_all": 2,
+          "failed_ids": [
+            "U11",
+            "U13",
+            "U14",
+            "U17"
+          ]
+        },
+        "bge_margin": {
+          "exact": 1,
+          "offered": 3,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 0,
+          "missed_all": 5,
+          "failed_ids": [
+            "U11",
+            "U12",
+            "U13",
+            "U14",
+            "U15",
+            "U16",
+            "U17"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 4,
+          "offered": 6,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 0,
+          "missed_all": 2,
+          "failed_ids": [
+            "U11",
+            "U13",
+            "U14",
+            "U17"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 4,
+          "offered": 7,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 0,
+          "missed_all": 1,
+          "failed_ids": [
+            "U11",
+            "U13",
+            "U14",
+            "U17"
+          ]
+        },
+        "structured_only": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_profile": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "word_then_bge": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "profile_hybrid": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_word": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_bge": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_hybrid": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        }
+      }
+    },
+    "item_and_proof": {
+      "n": 8,
+      "answerable": 8,
+      "abstain": 0,
+      "rank": {
+        "latest": {
+          "hits_at_1": 2,
+          "recall_at_2": 0.25,
+          "mrr": 0.42292
+        },
+        "bm25": {
+          "hits_at_1": 3,
+          "recall_at_2": 1.0,
+          "mrr": 0.6875
+        },
+        "bge": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.875,
+          "mrr": 0.79167
+        },
+        "rrf": {
+          "hits_at_1": 6,
+          "recall_at_2": 1.0,
+          "mrr": 0.875
+        },
+        "hybrid": {
+          "hits_at_1": 7,
+          "recall_at_2": 1.0,
+          "mrr": 0.9375
+        },
+        "hybrid_unique": {
+          "hits_at_1": 7,
+          "recall_at_2": 1.0,
+          "mrr": 0.9375
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 7,
+          "recall_at_2": 1.0,
+          "mrr": 0.9375
+        },
+        "hybrid_decay": {
+          "hits_at_1": 4,
+          "recall_at_2": 0.875,
+          "mrr": 0.72917
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 4,
+          "recall_at_2": 0.75,
+          "mrr": 0.69792
+        },
+        "structured_first": {
+          "hits_at_1": 8,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 0,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 8,
+          "failed_ids": [
+            "U19",
+            "U20",
+            "U21",
+            "U22",
+            "U23",
+            "U24",
+            "U25",
+            "U26"
+          ]
+        },
+        "latest_one": {
+          "exact": 2,
+          "offered": 8,
+          "exact_when_answerable": 2,
+          "wrong_or_extra": 6,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": [
+            "U20",
+            "U21",
+            "U22",
+            "U23",
+            "U24",
+            "U26"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 3,
+          "offered": 6,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 3,
+          "offered_when_should_abstain": 0,
+          "missed_all": 2,
+          "failed_ids": [
+            "U20",
+            "U21",
+            "U23",
+            "U24",
+            "U25"
+          ]
+        },
+        "bge_margin": {
+          "exact": 1,
+          "offered": 1,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 7,
+          "failed_ids": [
+            "U19",
+            "U20",
+            "U21",
+            "U22",
+            "U23",
+            "U24",
+            "U26"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 5,
+          "offered": 6,
+          "exact_when_answerable": 5,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 0,
+          "missed_all": 2,
+          "failed_ids": [
+            "U21",
+            "U23",
+            "U24"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 2,
+          "offered": 6,
+          "exact_when_answerable": 2,
+          "wrong_or_extra": 4,
+          "offered_when_should_abstain": 0,
+          "missed_all": 2,
+          "failed_ids": [
+            "U20",
+            "U21",
+            "U22",
+            "U23",
+            "U24",
+            "U26"
+          ]
+        },
+        "structured_only": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_profile": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "word_then_bge": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "profile_hybrid": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_word": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_bge": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_hybrid": {
+          "exact": 8,
+          "offered": 8,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        }
+      }
+    },
+    "refusal": {
+      "n": 20,
+      "answerable": 0,
+      "abstain": 20,
+      "rank": {
+        "latest": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "bm25": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "bge": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "rrf": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid_unique": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid_decay": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        },
+        "structured_first": {
+          "hits_at_1": 0,
+          "recall_at_2": null,
+          "mrr": null
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 20,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "latest_one": {
+          "exact": 0,
+          "offered": 20,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 20,
+          "offered_when_should_abstain": 20,
+          "missed_all": 0,
+          "failed_ids": [
+            "U61",
+            "U62",
+            "U63",
+            "U64",
+            "U65",
+            "U66",
+            "U67",
+            "U68",
+            "U69",
+            "U70",
+            "U71",
+            "U72",
+            "U73",
+            "U74",
+            "U75",
+            "U76",
+            "U77",
+            "U78",
+            "U79",
+            "U80"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 10,
+          "offered": 10,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 10,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "U61",
+            "U62",
+            "U63",
+            "U64",
+            "U66",
+            "U75",
+            "U76",
+            "U77",
+            "U79",
+            "U80"
+          ]
+        },
+        "bge_margin": {
+          "exact": 8,
+          "offered": 12,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "U61",
+            "U62",
+            "U63",
+            "U64",
+            "U66",
+            "U67",
+            "U75",
+            "U76",
+            "U77",
+            "U78",
+            "U79",
+            "U80"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 9,
+          "offered": 11,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 11,
+          "offered_when_should_abstain": 11,
+          "missed_all": 0,
+          "failed_ids": [
+            "U61",
+            "U62",
+            "U63",
+            "U64",
+            "U66",
+            "U75",
+            "U76",
+            "U77",
+            "U78",
+            "U79",
+            "U80"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 12,
+          "offered": 8,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 8,
+          "offered_when_should_abstain": 8,
+          "missed_all": 0,
+          "failed_ids": [
+            "U61",
+            "U63",
+            "U64",
+            "U66",
+            "U75",
+            "U76",
+            "U79",
+            "U80"
+          ]
+        },
+        "structured_only": {
+          "exact": 20,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_profile": {
+          "exact": 20,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "word_then_bge": {
+          "exact": 20,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "profile_hybrid": {
+          "exact": 20,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_word": {
+          "exact": 20,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_bge": {
+          "exact": 20,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_hybrid": {
+          "exact": 20,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        }
+      }
+    },
+    "tail": {
+      "n": 4,
+      "answerable": 3,
+      "abstain": 1,
+      "rank": {
+        "latest": {
+          "hits_at_1": 0,
+          "recall_at_2": 0.0,
+          "mrr": 0.26111
+        },
+        "bm25": {
+          "hits_at_1": 3,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "bge": {
+          "hits_at_1": 0,
+          "recall_at_2": 0.66667,
+          "mrr": 0.4
+        },
+        "rrf": {
+          "hits_at_1": 1,
+          "recall_at_2": 0.66667,
+          "mrr": 0.61111
+        },
+        "hybrid": {
+          "hits_at_1": 3,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_unique": {
+          "hits_at_1": 3,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 3,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_decay": {
+          "hits_at_1": 3,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 3,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "structured_first": {
+          "hits_at_1": 3,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 1,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 3,
+          "failed_ids": [
+            "U27",
+            "U28",
+            "U29"
+          ]
+        },
+        "latest_one": {
+          "exact": 0,
+          "offered": 4,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 4,
+          "offered_when_should_abstain": 1,
+          "missed_all": 0,
+          "failed_ids": [
+            "U27",
+            "U28",
+            "U29",
+            "U30"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 3,
+          "offered": 4,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 1,
+          "missed_all": 0,
+          "failed_ids": [
+            "U30"
+          ]
+        },
+        "bge_margin": {
+          "exact": 0,
+          "offered": 2,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 1,
+          "missed_all": 2,
+          "failed_ids": [
+            "U27",
+            "U28",
+            "U29",
+            "U30"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 4,
+          "offered": 3,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "hybrid_decay_margin": {
+          "exact": 2,
+          "offered": 3,
+          "exact_when_answerable": 2,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 1,
+          "missed_all": 1,
+          "failed_ids": [
+            "U29",
+            "U30"
+          ]
+        },
+        "structured_only": {
+          "exact": 4,
+          "offered": 3,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_profile": {
+          "exact": 4,
+          "offered": 3,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "word_then_bge": {
+          "exact": 4,
+          "offered": 3,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "profile_hybrid": {
+          "exact": 4,
+          "offered": 3,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_word": {
+          "exact": 4,
+          "offered": 3,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_bge": {
+          "exact": 4,
+          "offered": 3,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        },
+        "structured_then_hybrid": {
+          "exact": 4,
+          "offered": 3,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 0,
+          "failed_ids": []
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "U01",
+      "group": "direct",
+      "gold": "b",
+      "ranking": {
+        "latest": "frgbac",
+        "bm25": "cfbarg",
+        "bge": "bcrgaf",
+        "rrf": "bcrgaf",
+        "hybrid": "bcrgaf",
+        "hybrid_unique": "bcrgaf",
+        "hybrid_mmr": "brcfga",
+        "hybrid_decay": "brgfac",
+        "hybrid_mmr_decay": "brfgca",
+        "structured_first": "bcrgaf"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "",
+        "bge_margin": "b",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "b",
+        "structured_then_profile": "b",
+        "word_then_bge": "b",
+        "profile_hybrid": "b",
+        "structured_then_word": "b",
+        "structured_then_bge": "b",
+        "structured_then_hybrid": "b"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "c": 0.0,
+        "f": 0.0,
+        "b": 0.0,
+        "a": 0.0,
+        "r": 0.0,
+        "g": 0.0
+      },
+      "cosine": {
+        "c": 0.49304,
+        "f": 0.415528,
+        "b": 0.556288,
+        "a": 0.442237,
+        "r": 0.489608,
+        "g": 0.456405
+      }
+    },
+    {
+      "id": "U02",
+      "group": "direct",
+      "gold": "f",
+      "ranking": {
+        "latest": "fdgbe",
+        "bm25": "fbdge",
+        "bge": "fegdb",
+        "rrf": "fegdb",
+        "hybrid": "fegdb",
+        "hybrid_unique": "fegdb",
+        "hybrid_mmr": "fegbd",
+        "hybrid_decay": "fdgbe",
+        "hybrid_mmr_decay": "fbdge",
+        "structured_first": "fegdb"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "f",
+        "bge_margin": "f",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "f",
+        "structured_then_profile": "f",
+        "word_then_bge": "f",
+        "profile_hybrid": "f",
+        "structured_then_word": "f",
+        "structured_then_bge": "f",
+        "structured_then_hybrid": "f"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.0,
+        "f": 1.0,
+        "d": 0.0,
+        "g": 0.0,
+        "e": 0.0
+      },
+      "cosine": {
+        "b": 0.426052,
+        "f": 0.6529,
+        "d": 0.448846,
+        "g": 0.456067,
+        "e": 0.470512
+      }
+    },
+    {
+      "id": "U03",
+      "group": "direct",
+      "gold": "ch",
+      "ranking": {
+        "latest": "hbace",
+        "bm25": "abche",
+        "bge": "cheba",
+        "rrf": "cheba",
+        "hybrid": "cheba",
+        "hybrid_unique": "cheba",
+        "hybrid_mmr": "chabe",
+        "hybrid_decay": "hcbea",
+        "hybrid_mmr_decay": "hcabe",
+        "structured_first": "cheba"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "h",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "ch",
+        "structured_then_profile": "ch",
+        "word_then_bge": "ch",
+        "profile_hybrid": "ch",
+        "structured_then_word": "ch",
+        "structured_then_bge": "ch",
+        "structured_then_hybrid": "ch"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0,
+        "h": 0.0,
+        "e": 0.0
+      },
+      "cosine": {
+        "a": 0.434086,
+        "b": 0.435851,
+        "c": 0.619267,
+        "h": 0.595013,
+        "e": 0.517506
+      }
+    },
+    {
+      "id": "U04",
+      "group": "direct",
+      "gold": "e",
+      "ranking": {
+        "latest": "hgbme",
+        "bm25": "bhgme",
+        "bge": "ehgmb",
+        "rrf": "ehgmb",
+        "hybrid": "ehgmb",
+        "hybrid_unique": "ehgmb",
+        "hybrid_mmr": "egmbh",
+        "hybrid_decay": "hegmb",
+        "hybrid_mmr_decay": "hmgbe",
+        "structured_first": "ehgmb"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "h",
+        "bm25_margin": "",
+        "bge_margin": "e",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "e",
+        "structured_then_profile": "e",
+        "word_then_bge": "e",
+        "profile_hybrid": "e",
+        "structured_then_word": "e",
+        "structured_then_bge": "e",
+        "structured_then_hybrid": "e"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.0,
+        "h": 0.0,
+        "g": 0.0,
+        "m": 0.0,
+        "e": 0.0
+      },
+      "cosine": {
+        "b": 0.376494,
+        "h": 0.469575,
+        "g": 0.448822,
+        "m": 0.413773,
+        "e": 0.561682
+      }
+    },
+    {
+      "id": "U05",
+      "group": "direct",
+      "gold": "i",
+      "ranking": {
+        "latest": "skgic",
+        "bm25": "kcgsi",
+        "bge": "kigcs",
+        "rrf": "kigcs",
+        "hybrid": "kigcs",
+        "hybrid_unique": "kigcs",
+        "hybrid_mmr": "kigcs",
+        "hybrid_decay": "ksgic",
+        "hybrid_mmr_decay": "ksgic",
+        "structured_first": "ikgcs"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "k",
+        "bge_margin": "k",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "i",
+        "structured_then_profile": "i",
+        "word_then_bge": "i",
+        "profile_hybrid": "i",
+        "structured_then_word": "i",
+        "structured_then_bge": "i",
+        "structured_then_hybrid": "i"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "c": 0.0,
+        "k": 1.0,
+        "g": 0.0,
+        "s": 0.0,
+        "i": 0.0
+      },
+      "cosine": {
+        "c": 0.441507,
+        "k": 0.562973,
+        "g": 0.460888,
+        "s": 0.437306,
+        "i": 0.467992
+      }
+    },
+    {
+      "id": "U06",
+      "group": "direct",
+      "gold": "am",
+      "ranking": {
+        "latest": "amce",
+        "bm25": "came",
+        "bge": "amce",
+        "rrf": "amce",
+        "hybrid": "amce",
+        "hybrid_unique": "amce",
+        "hybrid_mmr": "acme",
+        "hybrid_decay": "amce",
+        "hybrid_mmr_decay": "acme",
+        "structured_first": "amce"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "a",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "am",
+        "structured_then_profile": "am",
+        "word_then_bge": "am",
+        "profile_hybrid": "am",
+        "structured_then_word": "am",
+        "structured_then_bge": "am",
+        "structured_then_hybrid": "am"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "c": 0.0,
+        "a": 0.0,
+        "m": 0.0,
+        "e": 0.0
+      },
+      "cosine": {
+        "c": 0.573792,
+        "a": 0.676836,
+        "m": 0.665253,
+        "e": 0.44988
+      }
+    },
+    {
+      "id": "U07",
+      "group": "direct",
+      "gold": "o",
+      "ranking": {
+        "latest": "vropq",
+        "bm25": "opqrv",
+        "bge": "opvrq",
+        "rrf": "opvrq",
+        "hybrid": "opvrq",
+        "hybrid_unique": "opvrq",
+        "hybrid_mmr": "ovqpr",
+        "hybrid_decay": "ovrpq",
+        "hybrid_mmr_decay": "ovqrp",
+        "structured_first": "opvrq"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "v",
+        "bm25_margin": "o",
+        "bge_margin": "o",
+        "hybrid_margin": "o",
+        "hybrid_decay_margin": "o",
+        "structured_only": "o",
+        "structured_then_profile": "o",
+        "word_then_bge": "o",
+        "profile_hybrid": "o",
+        "structured_then_word": "o",
+        "structured_then_bge": "o",
+        "structured_then_hybrid": "o"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "o": 1.0,
+        "p": 0.0,
+        "q": 0.0,
+        "r": 0.0,
+        "v": 0.0
+      },
+      "cosine": {
+        "o": 0.646678,
+        "p": 0.523135,
+        "q": 0.448422,
+        "r": 0.462523,
+        "v": 0.5195
+      }
+    },
+    {
+      "id": "U08",
+      "group": "direct",
+      "gold": "g",
+      "ranking": {
+        "latest": "dhgoa",
+        "bm25": "ghoad",
+        "bge": "ghdoa",
+        "rrf": "ghdoa",
+        "hybrid": "ghdoa",
+        "hybrid_unique": "ghdoa",
+        "hybrid_mmr": "ghoda",
+        "hybrid_decay": "ghdoa",
+        "hybrid_mmr_decay": "ghdoa",
+        "structured_first": "ghdoa"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "d",
+        "bm25_margin": "g",
+        "bge_margin": "g",
+        "hybrid_margin": "g",
+        "hybrid_decay_margin": "g",
+        "structured_only": "g",
+        "structured_then_profile": "g",
+        "word_then_bge": "g",
+        "profile_hybrid": "g",
+        "structured_then_word": "g",
+        "structured_then_bge": "g",
+        "structured_then_hybrid": "g"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "h": 0.0,
+        "o": 0.0,
+        "g": 1.0,
+        "a": 0.0,
+        "d": 0.0
+      },
+      "cosine": {
+        "h": 0.469088,
+        "o": 0.420559,
+        "g": 0.624945,
+        "a": 0.396729,
+        "d": 0.421482
+      }
+    },
+    {
+      "id": "U09",
+      "group": "direct",
+      "gold": "s",
+      "ranking": {
+        "latest": "svkum",
+        "bm25": "uksvm",
+        "bge": "uskvm",
+        "rrf": "uksvm",
+        "hybrid": "uksvm",
+        "hybrid_unique": "uksvm",
+        "hybrid_mmr": "uksvm",
+        "hybrid_decay": "uksvm",
+        "hybrid_mmr_decay": "uksvm",
+        "structured_first": "sukvm"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "s",
+        "structured_then_profile": "s",
+        "word_then_bge": "s",
+        "profile_hybrid": "s",
+        "structured_then_word": "s",
+        "structured_then_bge": "s",
+        "structured_then_hybrid": "s"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "s": 0.0,
+        "u": 1.0,
+        "v": 0.0,
+        "m": 0.0,
+        "k": 1.0
+      },
+      "cosine": {
+        "s": 0.589699,
+        "u": 0.597407,
+        "v": 0.475408,
+        "m": 0.410595,
+        "k": 0.55618
+      }
+    },
+    {
+      "id": "U10",
+      "group": "direct",
+      "gold": "u",
+      "ranking": {
+        "latest": "ysrug",
+        "bm25": "uysgr",
+        "bge": "ursgy",
+        "rrf": "ursgy",
+        "hybrid": "ursgy",
+        "hybrid_unique": "ursgy",
+        "hybrid_mmr": "usgyr",
+        "hybrid_decay": "usrgy",
+        "hybrid_mmr_decay": "usgyr",
+        "structured_first": "ursgy"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "y",
+        "bm25_margin": "u",
+        "bge_margin": "u",
+        "hybrid_margin": "u",
+        "hybrid_decay_margin": "u",
+        "structured_only": "u",
+        "structured_then_profile": "u",
+        "word_then_bge": "u",
+        "profile_hybrid": "u",
+        "structured_then_word": "u",
+        "structured_then_bge": "u",
+        "structured_then_hybrid": "u"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "u": 1.0,
+        "y": 0.0,
+        "s": 0.0,
+        "g": 0.0,
+        "r": 0.0
+      },
+      "cosine": {
+        "u": 0.602294,
+        "y": 0.364074,
+        "s": 0.410302,
+        "g": 0.405787,
+        "r": 0.417257
+      }
+    },
+    {
+      "id": "U11",
+      "group": "issue",
+      "gold": "c",
+      "ranking": {
+        "latest": "vrkgoc",
+        "bm25": "krcogv",
+        "bge": "ckvrgo",
+        "rrf": "kcvrgo",
+        "hybrid": "kcvrgo",
+        "hybrid_unique": "kcvrgo",
+        "hybrid_mmr": "kcrvgo",
+        "hybrid_decay": "kvrcgo",
+        "hybrid_mmr_decay": "kvrcgo",
+        "structured_first": "ckvrgo"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "v",
+        "bm25_margin": "k",
+        "bge_margin": "",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "c",
+        "structured_then_profile": "c",
+        "word_then_bge": "c",
+        "profile_hybrid": "c",
+        "structured_then_word": "c",
+        "structured_then_bge": "c",
+        "structured_then_hybrid": "c"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "r": 0.0,
+        "c": 0.0,
+        "o": 0.0,
+        "g": 0.0,
+        "v": 0.0,
+        "k": 1.0
+      },
+      "cosine": {
+        "r": 0.558713,
+        "c": 0.654183,
+        "o": 0.506227,
+        "g": 0.548773,
+        "v": 0.579081,
+        "k": 0.616823
+      }
+    },
+    {
+      "id": "U12",
+      "group": "issue",
+      "gold": "g",
+      "ranking": {
+        "latest": "jdgaice",
+        "bm25": "gajcide",
+        "bge": "gcjieda",
+        "rrf": "gcjieda",
+        "hybrid": "gcjieda",
+        "hybrid_unique": "gcjieda",
+        "hybrid_mmr": "gceijda",
+        "hybrid_decay": "gjdciae",
+        "hybrid_mmr_decay": "gjdecia",
+        "structured_first": "gcjieda"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "g",
+        "bge_margin": "",
+        "hybrid_margin": "g",
+        "hybrid_decay_margin": "g",
+        "structured_only": "g",
+        "structured_then_profile": "g",
+        "word_then_bge": "g",
+        "profile_hybrid": "g",
+        "structured_then_word": "g",
+        "structured_then_bge": "g",
+        "structured_then_hybrid": "g"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "a": 0.0,
+        "j": 0.0,
+        "c": 0.0,
+        "i": 0.0,
+        "d": 0.0,
+        "e": 0.0,
+        "g": 1.0
+      },
+      "cosine": {
+        "a": 0.452044,
+        "j": 0.518578,
+        "c": 0.5757,
+        "i": 0.49031,
+        "d": 0.477112,
+        "e": 0.487175,
+        "g": 0.580086
+      }
+    },
+    {
+      "id": "U13",
+      "group": "issue",
+      "gold": "bn",
+      "ranking": {
+        "latest": "hgbcn",
+        "bm25": "bngch",
+        "bge": "bcngh",
+        "rrf": "bncgh",
+        "hybrid": "bncgh",
+        "hybrid_unique": "bncgh",
+        "hybrid_mmr": "bnhcg",
+        "hybrid_decay": "bnghc",
+        "hybrid_mmr_decay": "bhngc",
+        "structured_first": "bncgh"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "h",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "b",
+        "structured_only": "bn",
+        "structured_then_profile": "bn",
+        "word_then_bge": "bn",
+        "profile_hybrid": "bn",
+        "structured_then_word": "bn",
+        "structured_then_bge": "bn",
+        "structured_then_hybrid": "bn"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "g": 0.0,
+        "c": 0.0,
+        "h": 0.0,
+        "b": 1.0,
+        "n": 1.0
+      },
+      "cosine": {
+        "g": 0.593722,
+        "c": 0.643219,
+        "h": 0.579129,
+        "b": 0.652031,
+        "n": 0.635853
+      }
+    },
+    {
+      "id": "U14",
+      "group": "issue",
+      "gold": "jt",
+      "ranking": {
+        "latest": "jdtub",
+        "bm25": "ujtdb",
+        "bge": "utjbd",
+        "rrf": "utjbd",
+        "hybrid": "utjbd",
+        "hybrid_unique": "utjbd",
+        "hybrid_mmr": "ujdbt",
+        "hybrid_decay": "ujtdb",
+        "hybrid_mmr_decay": "ujdbt",
+        "structured_first": "jtubd"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "u",
+        "bge_margin": "u",
+        "hybrid_margin": "u",
+        "hybrid_decay_margin": "u",
+        "structured_only": "jt",
+        "structured_then_profile": "jt",
+        "word_then_bge": "jt",
+        "profile_hybrid": "jt",
+        "structured_then_word": "jt",
+        "structured_then_bge": "jt",
+        "structured_then_hybrid": "jt"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "j": 0.0,
+        "t": 0.0,
+        "d": 0.0,
+        "b": 0.0,
+        "u": 1.0
+      },
+      "cosine": {
+        "j": 0.535639,
+        "t": 0.543871,
+        "d": 0.481321,
+        "b": 0.498941,
+        "u": 0.614852
+      }
+    },
+    {
+      "id": "U15",
+      "group": "issue",
+      "gold": "h",
+      "ranking": {
+        "latest": "dhaic",
+        "bm25": "hiacd",
+        "bge": "hcida",
+        "rrf": "hcida",
+        "hybrid": "hcida",
+        "hybrid_unique": "hcida",
+        "hybrid_mmr": "hcdia",
+        "hybrid_decay": "hdcai",
+        "hybrid_mmr_decay": "hcdia",
+        "structured_first": "hcida"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "d",
+        "bm25_margin": "h",
+        "bge_margin": "",
+        "hybrid_margin": "h",
+        "hybrid_decay_margin": "h",
+        "structured_only": "h",
+        "structured_then_profile": "h",
+        "word_then_bge": "h",
+        "profile_hybrid": "h",
+        "structured_then_word": "h",
+        "structured_then_bge": "h",
+        "structured_then_hybrid": "h"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "h": 1.0,
+        "i": 0.0,
+        "a": 0.0,
+        "c": 0.0,
+        "d": 0.0
+      },
+      "cosine": {
+        "h": 0.594472,
+        "i": 0.477206,
+        "a": 0.464282,
+        "c": 0.583432,
+        "d": 0.475986
+      }
+    },
+    {
+      "id": "U16",
+      "group": "issue",
+      "gold": "f",
+      "ranking": {
+        "latest": "fjaic",
+        "bm25": "fiajc",
+        "bge": "cfjia",
+        "rrf": "fcjia",
+        "hybrid": "fcjia",
+        "hybrid_unique": "fcjia",
+        "hybrid_mmr": "fcaji",
+        "hybrid_decay": "fjcai",
+        "hybrid_mmr_decay": "fjaci",
+        "structured_first": "fcjia"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "f",
+        "bge_margin": "",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "f",
+        "structured_then_profile": "f",
+        "word_then_bge": "f",
+        "profile_hybrid": "f",
+        "structured_then_word": "f",
+        "structured_then_bge": "f",
+        "structured_then_hybrid": "f"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "f": 1.0,
+        "i": 0.0,
+        "a": 0.0,
+        "j": 0.0,
+        "c": 0.0
+      },
+      "cosine": {
+        "f": 0.604502,
+        "i": 0.512645,
+        "a": 0.485476,
+        "j": 0.59073,
+        "c": 0.625108
+      }
+    },
+    {
+      "id": "U17",
+      "group": "issue",
+      "gold": "q",
+      "ranking": {
+        "latest": "khqpe",
+        "bm25": "eqkph",
+        "bge": "pqkhe",
+        "rrf": "pqkhe",
+        "hybrid": "pqkhe",
+        "hybrid_unique": "pqkhe",
+        "hybrid_mmr": "phkqe",
+        "hybrid_decay": "pkhqe",
+        "hybrid_mmr_decay": "phkqe",
+        "structured_first": "qpkhe"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "k",
+        "bm25_margin": "",
+        "bge_margin": "p",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "q",
+        "structured_then_profile": "q",
+        "word_then_bge": "q",
+        "profile_hybrid": "q",
+        "structured_then_word": "q",
+        "structured_then_bge": "q",
+        "structured_then_hybrid": "q"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "e": 0.0,
+        "q": 0.0,
+        "k": 0.0,
+        "p": 0.0,
+        "h": 0.0
+      },
+      "cosine": {
+        "e": 0.501968,
+        "q": 0.537471,
+        "k": 0.512628,
+        "p": 0.609787,
+        "h": 0.512469
+      }
+    },
+    {
+      "id": "U18",
+      "group": "issue",
+      "gold": "a",
+      "ranking": {
+        "latest": "hkuae",
+        "bm25": "aehuk",
+        "bge": "auhek",
+        "rrf": "auhek",
+        "hybrid": "auhek",
+        "hybrid_unique": "auhek",
+        "hybrid_mmr": "auehk",
+        "hybrid_decay": "auhke",
+        "hybrid_mmr_decay": "auhke",
+        "structured_first": "auhek"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "h",
+        "bm25_margin": "a",
+        "bge_margin": "a",
+        "hybrid_margin": "a",
+        "hybrid_decay_margin": "a",
+        "structured_only": "a",
+        "structured_then_profile": "a",
+        "word_then_bge": "a",
+        "profile_hybrid": "a",
+        "structured_then_word": "a",
+        "structured_then_bge": "a",
+        "structured_then_hybrid": "a"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "a": 1.0,
+        "e": 0.0,
+        "h": 0.0,
+        "u": 0.0,
+        "k": 0.0
+      },
+      "cosine": {
+        "a": 0.627509,
+        "e": 0.533892,
+        "h": 0.537557,
+        "u": 0.559487,
+        "k": 0.515712
+      }
+    },
+    {
+      "id": "U19",
+      "group": "item_and_proof",
+      "gold": "j",
+      "ranking": {
+        "latest": "jsuta",
+        "bm25": "jastu",
+        "bge": "jatsu",
+        "rrf": "jastu",
+        "hybrid": "jatsu",
+        "hybrid_unique": "jatsu",
+        "hybrid_mmr": "jasut",
+        "hybrid_decay": "jastu",
+        "hybrid_mmr_decay": "jasut",
+        "structured_first": "jatsu"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "j",
+        "bge_margin": "",
+        "hybrid_margin": "j",
+        "hybrid_decay_margin": "j",
+        "structured_only": "j",
+        "structured_then_profile": "j",
+        "word_then_bge": "j",
+        "profile_hybrid": "j",
+        "structured_then_word": "j",
+        "structured_then_bge": "j",
+        "structured_then_hybrid": "j"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "a": 0.641022,
+        "j": 1.0,
+        "u": 0.061705,
+        "s": 0.453734,
+        "t": 0.416928
+      },
+      "cosine": {
+        "a": 0.769181,
+        "j": 0.781797,
+        "u": 0.586424,
+        "s": 0.619783,
+        "t": 0.663436
+      }
+    },
+    {
+      "id": "U20",
+      "group": "item_and_proof",
+      "gold": "a",
+      "ranking": {
+        "latest": "jdrha",
+        "bm25": "dajrh",
+        "bge": "jardh",
+        "rrf": "adjrh",
+        "hybrid": "adjrh",
+        "hybrid_unique": "adjrh",
+        "hybrid_mmr": "adjhr",
+        "hybrid_decay": "adjrh",
+        "hybrid_mmr_decay": "adjhr",
+        "structured_first": "adjrh"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "a",
+        "hybrid_decay_margin": "",
+        "structured_only": "a",
+        "structured_then_profile": "a",
+        "word_then_bge": "a",
+        "profile_hybrid": "a",
+        "structured_then_word": "a",
+        "structured_then_bge": "a",
+        "structured_then_hybrid": "a"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "d": 1.0,
+        "j": 0.0,
+        "a": 1.0,
+        "r": 0.0,
+        "h": 0.0
+      },
+      "cosine": {
+        "d": 0.547252,
+        "j": 0.704139,
+        "a": 0.692085,
+        "r": 0.551957,
+        "h": 0.497499
+      }
+    },
+    {
+      "id": "U21",
+      "group": "item_and_proof",
+      "gold": "b",
+      "ranking": {
+        "latest": "ldkub",
+        "bm25": "lbkud",
+        "bge": "blkud",
+        "rrf": "blkud",
+        "hybrid": "blkud",
+        "hybrid_unique": "blkud",
+        "hybrid_mmr": "blkud",
+        "hybrid_decay": "lbkud",
+        "hybrid_mmr_decay": "lkbud",
+        "structured_first": "blkud"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "l",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "l",
+        "structured_only": "b",
+        "structured_then_profile": "b",
+        "word_then_bge": "b",
+        "profile_hybrid": "b",
+        "structured_then_word": "b",
+        "structured_then_bge": "b",
+        "structured_then_hybrid": "b"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "k": 0.55235,
+        "l": 1.0,
+        "b": 1.0,
+        "d": 0.0,
+        "u": 0.55235
+      },
+      "cosine": {
+        "k": 0.682843,
+        "l": 0.683395,
+        "b": 0.698793,
+        "d": 0.435251,
+        "u": 0.565931
+      }
+    },
+    {
+      "id": "U22",
+      "group": "item_and_proof",
+      "gold": "n",
+      "ranking": {
+        "latest": "lhban",
+        "bm25": "nlbha",
+        "bge": "lnbha",
+        "rrf": "nlbha",
+        "hybrid": "nlbha",
+        "hybrid_unique": "nlbha",
+        "hybrid_mmr": "nlhba",
+        "hybrid_decay": "lbnha",
+        "hybrid_mmr_decay": "lhbna",
+        "structured_first": "nlbha"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "l",
+        "bm25_margin": "n",
+        "bge_margin": "",
+        "hybrid_margin": "n",
+        "hybrid_decay_margin": "l",
+        "structured_only": "n",
+        "structured_then_profile": "n",
+        "word_then_bge": "n",
+        "profile_hybrid": "n",
+        "structured_then_word": "n",
+        "structured_then_bge": "n",
+        "structured_then_hybrid": "n"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "n": 1.0,
+        "l": 0.683688,
+        "b": 0.683688,
+        "h": 0.40471,
+        "a": 0.381451
+      },
+      "cosine": {
+        "n": 0.651289,
+        "l": 0.653806,
+        "b": 0.643983,
+        "h": 0.526672,
+        "a": 0.467751
+      }
+    },
+    {
+      "id": "U23",
+      "group": "item_and_proof",
+      "gold": "c",
+      "ranking": {
+        "latest": "jhtmc",
+        "bm25": "hcjtm",
+        "bge": "chjtm",
+        "rrf": "hcjtm",
+        "hybrid": "chjtm",
+        "hybrid_unique": "chjtm",
+        "hybrid_mmr": "chmjt",
+        "hybrid_decay": "hcjtm",
+        "hybrid_mmr_decay": "hcmjt",
+        "structured_first": "chjtm"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "h",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "h",
+        "structured_only": "c",
+        "structured_then_profile": "c",
+        "word_then_bge": "c",
+        "profile_hybrid": "c",
+        "structured_then_word": "c",
+        "structured_then_bge": "c",
+        "structured_then_hybrid": "c"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "h": 1.0,
+        "c": 0.940555,
+        "j": 0.085029,
+        "t": 0.085029,
+        "m": 0.085029
+      },
+      "cosine": {
+        "h": 0.664625,
+        "c": 0.704116,
+        "j": 0.592356,
+        "t": 0.565191,
+        "m": 0.561591
+      }
+    },
+    {
+      "id": "U24",
+      "group": "item_and_proof",
+      "gold": "t",
+      "ranking": {
+        "latest": "jftpc",
+        "bm25": "ftpjc",
+        "bge": "tfjpc",
+        "rrf": "tfjpc",
+        "hybrid": "ftjpc",
+        "hybrid_unique": "ftjpc",
+        "hybrid_mmr": "ftpcj",
+        "hybrid_decay": "ftjpc",
+        "hybrid_mmr_decay": "ftpjc",
+        "structured_first": "tfjpc"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "f",
+        "bge_margin": "",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "t",
+        "structured_then_profile": "t",
+        "word_then_bge": "t",
+        "profile_hybrid": "t",
+        "structured_then_word": "t",
+        "structured_then_bge": "t",
+        "structured_then_hybrid": "t"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "p": 0.263314,
+        "t": 0.526628,
+        "j": 0.263314,
+        "f": 1.0,
+        "c": 0.263314
+      },
+      "cosine": {
+        "p": 0.627239,
+        "t": 0.695573,
+        "j": 0.628524,
+        "f": 0.677808,
+        "c": 0.600593
+      }
+    },
+    {
+      "id": "U25",
+      "group": "item_and_proof",
+      "gold": "v",
+      "ranking": {
+        "latest": "vjrie",
+        "bm25": "evijr",
+        "bge": "vijre",
+        "rrf": "vijer",
+        "hybrid": "vijer",
+        "hybrid_unique": "vijer",
+        "hybrid_mmr": "vejir",
+        "hybrid_decay": "vjier",
+        "hybrid_mmr_decay": "vjeir",
+        "structured_first": "vijer"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "v",
+        "bm25_margin": "e",
+        "bge_margin": "v",
+        "hybrid_margin": "v",
+        "hybrid_decay_margin": "v",
+        "structured_only": "v",
+        "structured_then_profile": "v",
+        "word_then_bge": "v",
+        "profile_hybrid": "v",
+        "structured_then_word": "v",
+        "structured_then_bge": "v",
+        "structured_then_hybrid": "v"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "v": 0.917921,
+        "i": 0.917921,
+        "e": 1.0,
+        "j": 0.917921,
+        "r": 0.23753
+      },
+      "cosine": {
+        "v": 0.665149,
+        "i": 0.606195,
+        "e": 0.534211,
+        "j": 0.586502,
+        "r": 0.54427
+      }
+    },
+    {
+      "id": "U26",
+      "group": "item_and_proof",
+      "gold": "b",
+      "ranking": {
+        "latest": "fkgbq",
+        "bm25": "bkfqg",
+        "bge": "fkbgq",
+        "rrf": "fbkgq",
+        "hybrid": "bfkgq",
+        "hybrid_unique": "bfkgq",
+        "hybrid_mmr": "bfkgq",
+        "hybrid_decay": "bfkgq",
+        "hybrid_mmr_decay": "bfkgq",
+        "structured_first": "bfkgq"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "b",
+        "bge_margin": "",
+        "hybrid_margin": "b",
+        "hybrid_decay_margin": "",
+        "structured_only": "b",
+        "structured_then_profile": "b",
+        "word_then_bge": "b",
+        "profile_hybrid": "b",
+        "structured_then_word": "b",
+        "structured_then_bge": "b",
+        "structured_then_hybrid": "b"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "k": 0.698447,
+        "b": 1.0,
+        "q": 0.0,
+        "f": 0.698447,
+        "g": 0.0
+      },
+      "cosine": {
+        "k": 0.534066,
+        "b": 0.523103,
+        "q": 0.405252,
+        "f": 0.538977,
+        "g": 0.449498
+      }
+    },
+    {
+      "id": "U27",
+      "group": "tail",
+      "gold": "i",
+      "ranking": {
+        "latest": "ldgic",
+        "bm25": "icgdl",
+        "bge": "cigdl",
+        "rrf": "icgdl",
+        "hybrid": "icgdl",
+        "hybrid_unique": "icgdl",
+        "hybrid_mmr": "icgdl",
+        "hybrid_decay": "idgcl",
+        "hybrid_mmr_decay": "igcld",
+        "structured_first": "icgdl"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "l",
+        "bm25_margin": "i",
+        "bge_margin": "c",
+        "hybrid_margin": "i",
+        "hybrid_decay_margin": "i",
+        "structured_only": "i",
+        "structured_then_profile": "i",
+        "word_then_bge": "i",
+        "profile_hybrid": "i",
+        "structured_then_word": "i",
+        "structured_then_bge": "i",
+        "structured_then_hybrid": "i"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "i": 1.0,
+        "l": 0.051809,
+        "c": 0.142753,
+        "g": 0.142753,
+        "d": 0.142753
+      },
+      "cosine": {
+        "i": 0.604539,
+        "l": 0.53759,
+        "c": 0.656781,
+        "g": 0.592072,
+        "d": 0.56443
+      }
+    },
+    {
+      "id": "U28",
+      "group": "tail",
+      "gold": "g",
+      "ranking": {
+        "latest": "jsgtm",
+        "bm25": "gsmtj",
+        "bge": "stjmg",
+        "rrf": "stgjm",
+        "hybrid": "gstjm",
+        "hybrid_unique": "gstjm",
+        "hybrid_mmr": "gstmj",
+        "hybrid_decay": "gsjtm",
+        "hybrid_mmr_decay": "gsjmt",
+        "structured_first": "gstjm"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "g",
+        "bge_margin": "",
+        "hybrid_margin": "g",
+        "hybrid_decay_margin": "g",
+        "structured_only": "g",
+        "structured_then_profile": "g",
+        "word_then_bge": "g",
+        "profile_hybrid": "g",
+        "structured_then_word": "g",
+        "structured_then_bge": "g",
+        "structured_then_hybrid": "g"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "g": 1.0,
+        "m": 0.11153,
+        "t": 0.11153,
+        "j": 0.11153,
+        "s": 0.121191
+      },
+      "cosine": {
+        "g": 0.678569,
+        "m": 0.716495,
+        "t": 0.728756,
+        "j": 0.728469,
+        "s": 0.740151
+      }
+    },
+    {
+      "id": "U29",
+      "group": "tail",
+      "gold": "e",
+      "ranking": {
+        "latest": "dkhae",
+        "bm25": "ekhad",
+        "bge": "kehda",
+        "rrf": "kehda",
+        "hybrid": "ekhda",
+        "hybrid_unique": "ekhda",
+        "hybrid_mmr": "ekdha",
+        "hybrid_decay": "ekhda",
+        "hybrid_mmr_decay": "ekdha",
+        "structured_first": "ekhda"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "d",
+        "bm25_margin": "e",
+        "bge_margin": "",
+        "hybrid_margin": "e",
+        "hybrid_decay_margin": "",
+        "structured_only": "e",
+        "structured_then_profile": "e",
+        "word_then_bge": "e",
+        "profile_hybrid": "e",
+        "structured_then_word": "e",
+        "structured_then_bge": "e",
+        "structured_then_hybrid": "e"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "k": 0.457819,
+        "h": 0.116433,
+        "a": 0.109223,
+        "d": 0.109223,
+        "e": 1.0
+      },
+      "cosine": {
+        "k": 0.634131,
+        "h": 0.592521,
+        "a": 0.527038,
+        "d": 0.528334,
+        "e": 0.629528
+      }
+    },
+    {
+      "id": "U30",
+      "group": "tail",
+      "gold": "",
+      "ranking": {
+        "latest": "dtbao",
+        "bm25": "dbaot",
+        "bge": "btdao",
+        "rrf": "bdtao",
+        "hybrid": "dbato",
+        "hybrid_unique": "dbato",
+        "hybrid_mmr": "dbtoa",
+        "hybrid_decay": "dbtao",
+        "hybrid_mmr_decay": "dbtoa",
+        "structured_first": "dbato"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "d",
+        "bm25_margin": "d",
+        "bge_margin": "b",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "d",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.588893,
+        "a": 0.223934,
+        "d": 1.0,
+        "o": 0.077628,
+        "t": 0.073065
+      },
+      "cosine": {
+        "b": 0.695544,
+        "a": 0.516648,
+        "d": 0.541956,
+        "o": 0.497407,
+        "t": 0.577854
+      }
+    },
+    {
+      "id": "U31",
+      "group": "description",
+      "gold": "a",
+      "ranking": {
+        "latest": "lskta",
+        "bm25": "katls",
+        "bge": "katls",
+        "rrf": "katls",
+        "hybrid": "katls",
+        "hybrid_unique": "katls",
+        "hybrid_mmr": "kalts",
+        "hybrid_decay": "kalts",
+        "hybrid_mmr_decay": "kalts",
+        "structured_first": "katls"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "l",
+        "bm25_margin": "k",
+        "bge_margin": "",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "",
+        "structured_then_profile": "a",
+        "word_then_bge": "a",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "k"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "a": 0.0,
+        "k": 1.0,
+        "t": 0.0,
+        "l": 0.0,
+        "s": 0.0
+      },
+      "cosine": {
+        "a": 0.528967,
+        "k": 0.529828,
+        "t": 0.453261,
+        "l": 0.429111,
+        "s": 0.417071
+      },
+      "probe": "入耳",
+      "profiles": {
+        "audio": 0.587755,
+        "cup": 0.342543,
+        "apparel": 0.328192,
+        "phone": 0.229953,
+        "laptop": 0.255575,
+        "tablet": 0.270792,
+        "shoes": 0.252783,
+        "watch": 0.257352,
+        "appliance": 0.309448,
+        "unavailable": 0.341847
+      }
+    },
+    {
+      "id": "U32",
+      "group": "description",
+      "gold": "ft",
+      "ranking": {
+        "latest": "fjtba",
+        "bm25": "fatjb",
+        "bge": "ftjab",
+        "rrf": "ftjab",
+        "hybrid": "ftjab",
+        "hybrid_unique": "ftjab",
+        "hybrid_mmr": "ftabj",
+        "hybrid_decay": "fjtab",
+        "hybrid_mmr_decay": "fjabt",
+        "structured_first": "ftjab"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "f",
+        "bge_margin": "f",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "",
+        "structured_then_profile": "ft",
+        "word_then_bge": "ft",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "f",
+        "structured_then_hybrid": "f"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "f": 1.0,
+        "a": 0.0,
+        "t": 0.0,
+        "j": 0.0,
+        "b": 0.0
+      },
+      "cosine": {
+        "f": 0.63833,
+        "a": 0.500603,
+        "t": 0.592574,
+        "j": 0.558093,
+        "b": 0.436581
+      },
+      "probe": "拨号 通话",
+      "profiles": {
+        "audio": 0.355883,
+        "cup": 0.232653,
+        "apparel": 0.240095,
+        "phone": 0.634784,
+        "laptop": 0.381567,
+        "tablet": 0.32222,
+        "shoes": 0.216696,
+        "watch": 0.278224,
+        "appliance": 0.269232,
+        "unavailable": 0.458283
+      }
+    },
+    {
+      "id": "U33",
+      "group": "description",
+      "gold": "t",
+      "ranking": {
+        "latest": "rktbo",
+        "bm25": "krtob",
+        "bge": "ktrob",
+        "rrf": "ktrob",
+        "hybrid": "ktrob",
+        "hybrid_unique": "ktrob",
+        "hybrid_mmr": "ktobr",
+        "hybrid_decay": "ktrob",
+        "hybrid_mmr_decay": "ktrbo",
+        "structured_first": "ktrob"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "r",
+        "bm25_margin": "k",
+        "bge_margin": "",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "",
+        "structured_then_profile": "t",
+        "word_then_bge": "",
+        "profile_hybrid": "t",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "k"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "r": 0.0,
+        "t": 0.0,
+        "o": 0.0,
+        "k": 1.0,
+        "b": 0.0
+      },
+      "cosine": {
+        "r": 0.472876,
+        "t": 0.572907,
+        "o": 0.46431,
+        "k": 0.593449,
+        "b": 0.434703
+      },
+      "probe": "接听电话",
+      "profiles": {
+        "audio": 0.451196,
+        "cup": 0.26291,
+        "apparel": 0.252257,
+        "phone": 0.592162,
+        "laptop": 0.367541,
+        "tablet": 0.376904,
+        "shoes": 0.193171,
+        "watch": 0.320164,
+        "appliance": 0.322922,
+        "unavailable": 0.444626
+      }
+    },
+    {
+      "id": "U34",
+      "group": "description",
+      "gold": "d",
+      "ranking": {
+        "latest": "dzkbo",
+        "bm25": "kzdob",
+        "bge": "kdzbo",
+        "rrf": "kdzbo",
+        "hybrid": "kdzbo",
+        "hybrid_unique": "kdzbo",
+        "hybrid_mmr": "kzdbo",
+        "hybrid_decay": "kdzbo",
+        "hybrid_mmr_decay": "kzdbo",
+        "structured_first": "kdzbo"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "d",
+        "bm25_margin": "k",
+        "bge_margin": "",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "d",
+        "profile_hybrid": "d",
+        "structured_then_word": "d",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "k"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "z": 0.0,
+        "d": 0.0,
+        "o": 0.0,
+        "k": 1.0,
+        "b": 0.0
+      },
+      "cosine": {
+        "z": 0.497185,
+        "d": 0.49979,
+        "o": 0.407718,
+        "k": 0.534831,
+        "b": 0.459174
+      },
+      "probe": "手腕",
+      "profiles": {
+        "audio": 0.218461,
+        "cup": 0.30001,
+        "apparel": 0.299053,
+        "phone": 0.319402,
+        "laptop": 0.338283,
+        "tablet": 0.300588,
+        "shoes": 0.230249,
+        "watch": 0.523352,
+        "appliance": 0.251731,
+        "unavailable": 0.36875
+      }
+    },
+    {
+      "id": "U35",
+      "group": "description",
+      "gold": "j",
+      "ranking": {
+        "latest": "vjlrp",
+        "bm25": "vjplr",
+        "bge": "jpvlr",
+        "rrf": "jpvlr",
+        "hybrid": "jpvlr",
+        "hybrid_unique": "jpvlr",
+        "hybrid_mmr": "jvrpl",
+        "hybrid_decay": "jvplr",
+        "hybrid_mmr_decay": "jvrlp",
+        "structured_first": "jpvlr"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "v",
+        "bm25_margin": "",
+        "bge_margin": "j",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "j",
+        "word_then_bge": "j",
+        "profile_hybrid": "j",
+        "structured_then_word": "j",
+        "structured_then_bge": "j",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "v": 0.0,
+        "j": 0.0,
+        "p": 0.0,
+        "l": 0.0,
+        "r": 0.0
+      },
+      "cosine": {
+        "v": 0.433369,
+        "j": 0.611034,
+        "p": 0.459899,
+        "l": 0.391046,
+        "r": 0.388989
+      },
+      "probe": "听歌 设备",
+      "profiles": {
+        "audio": 0.745324,
+        "cup": 0.334676,
+        "apparel": 0.255653,
+        "phone": 0.54713,
+        "laptop": 0.348923,
+        "tablet": 0.537191,
+        "shoes": 0.215333,
+        "watch": 0.304328,
+        "appliance": 0.370543,
+        "unavailable": 0.449578
+      }
+    },
+    {
+      "id": "U36",
+      "group": "description",
+      "gold": "b",
+      "ranking": {
+        "latest": "frhba",
+        "bm25": "frahb",
+        "bge": "bfrha",
+        "rrf": "fbrha",
+        "hybrid": "fbrha",
+        "hybrid_unique": "fbrha",
+        "hybrid_mmr": "fbrha",
+        "hybrid_decay": "fbrha",
+        "hybrid_mmr_decay": "fbrha",
+        "structured_first": "fbrha"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "f",
+        "bge_margin": "",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "",
+        "structured_then_profile": "b",
+        "word_then_bge": "b",
+        "profile_hybrid": "b",
+        "structured_then_word": "b",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "f"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "r": 0.0,
+        "a": 0.0,
+        "f": 1.0,
+        "h": 0.0,
+        "b": 0.0
+      },
+      "cosine": {
+        "r": 0.37578,
+        "a": 0.366978,
+        "f": 0.430778,
+        "h": 0.374414,
+        "b": 0.463041
+      },
+      "probe": "喝水 陶瓷 容器",
+      "profiles": {
+        "audio": 0.311918,
+        "cup": 0.753839,
+        "apparel": 0.191443,
+        "phone": 0.181153,
+        "laptop": 0.196563,
+        "tablet": 0.288785,
+        "shoes": 0.152196,
+        "watch": 0.214056,
+        "appliance": 0.353316,
+        "unavailable": 0.452487
+      }
+    },
+    {
+      "id": "U37",
+      "group": "description",
+      "gold": "bk",
+      "ranking": {
+        "latest": "jkgbi",
+        "bm25": "kjbig",
+        "bge": "kbjgi",
+        "rrf": "kbjgi",
+        "hybrid": "kbjgi",
+        "hybrid_unique": "kbjgi",
+        "hybrid_mmr": "kbjgi",
+        "hybrid_decay": "kjbgi",
+        "hybrid_mmr_decay": "kjbgi",
+        "structured_first": "kbjgi"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "k",
+        "bge_margin": "k",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "",
+        "structured_then_profile": "bk",
+        "word_then_bge": "bk",
+        "profile_hybrid": "bk",
+        "structured_then_word": "bk",
+        "structured_then_bge": "k",
+        "structured_then_hybrid": "k"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "j": 0.0,
+        "b": 0.0,
+        "k": 1.0,
+        "i": 0.0,
+        "g": 0.0
+      },
+      "cosine": {
+        "j": 0.461409,
+        "b": 0.476589,
+        "k": 0.580953,
+        "i": 0.403477,
+        "g": 0.425314
+      },
+      "probe": "茶水 饮具",
+      "profiles": {
+        "audio": 0.288415,
+        "cup": 0.647284,
+        "apparel": 0.232258,
+        "phone": 0.206146,
+        "laptop": 0.268615,
+        "tablet": 0.252984,
+        "shoes": 0.189461,
+        "watch": 0.251647,
+        "appliance": 0.34287,
+        "unavailable": 0.443222
+      }
+    },
+    {
+      "id": "U38",
+      "group": "description",
+      "gold": "e",
+      "ranking": {
+        "latest": "baoce",
+        "bm25": "aecbo",
+        "bge": "ecboa",
+        "rrf": "ecboa",
+        "hybrid": "ecboa",
+        "hybrid_unique": "ecboa",
+        "hybrid_mmr": "ecoba",
+        "hybrid_decay": "ecboa",
+        "hybrid_mmr_decay": "eocba",
+        "structured_first": "ecboa"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "b",
+        "bm25_margin": "",
+        "bge_margin": "e",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "e",
+        "word_then_bge": "e",
+        "profile_hybrid": "e",
+        "structured_then_word": "e",
+        "structured_then_bge": "e",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "a": 0.0,
+        "e": 0.0,
+        "c": 0.0,
+        "b": 0.0,
+        "o": 0.0
+      },
+      "cosine": {
+        "a": 0.371906,
+        "e": 0.579788,
+        "c": 0.535522,
+        "b": 0.427898,
+        "o": 0.405761
+      },
+      "probe": "脚上 穿的",
+      "profiles": {
+        "audio": 0.277874,
+        "cup": 0.288458,
+        "apparel": 0.55717,
+        "phone": 0.227692,
+        "laptop": 0.281413,
+        "tablet": 0.225406,
+        "shoes": 0.707164,
+        "watch": 0.265337,
+        "appliance": 0.209482,
+        "unavailable": 0.265359
+      }
+    },
+    {
+      "id": "U39",
+      "group": "description",
+      "gold": "iv",
+      "ranking": {
+        "latest": "jvoice",
+        "bm25": "ecjoiv",
+        "bge": "vijceo",
+        "rrf": "vijceo",
+        "hybrid": "vijceo",
+        "hybrid_unique": "vijceo",
+        "hybrid_mmr": "veojic",
+        "hybrid_decay": "vjioce",
+        "hybrid_mmr_decay": "vjeoic",
+        "structured_first": "vijceo"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "iv",
+        "word_then_bge": "iv",
+        "profile_hybrid": "iv",
+        "structured_then_word": "iv",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "e": 0.0,
+        "c": 0.0,
+        "j": 0.0,
+        "o": 0.0,
+        "i": 0.0,
+        "v": 0.0
+      },
+      "cosine": {
+        "e": 0.468623,
+        "c": 0.476913,
+        "j": 0.484586,
+        "o": 0.431522,
+        "i": 0.50394,
+        "v": 0.541864
+      },
+      "probe": "办公 便携 计算机",
+      "profiles": {
+        "audio": 0.334837,
+        "cup": 0.239768,
+        "apparel": 0.232075,
+        "phone": 0.504932,
+        "laptop": 0.825392,
+        "tablet": 0.399548,
+        "shoes": 0.270282,
+        "watch": 0.433161,
+        "appliance": 0.371744,
+        "unavailable": 0.388147
+      }
+    },
+    {
+      "id": "U40",
+      "group": "description",
+      "gold": "g",
+      "ranking": {
+        "latest": "rhkgi",
+        "bm25": "hgirk",
+        "bge": "igrkh",
+        "rrf": "igrkh",
+        "hybrid": "igrkh",
+        "hybrid_unique": "igrkh",
+        "hybrid_mmr": "igkhr",
+        "hybrid_decay": "grikh",
+        "hybrid_mmr_decay": "gkihr",
+        "structured_first": "igrkh"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "r",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "g",
+        "word_then_bge": "g",
+        "profile_hybrid": "g",
+        "structured_then_word": "g",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "h": 0.0,
+        "g": 0.0,
+        "i": 0.0,
+        "r": 0.0,
+        "k": 0.0
+      },
+      "cosine": {
+        "h": 0.441132,
+        "g": 0.534463,
+        "i": 0.538666,
+        "r": 0.461779,
+        "k": 0.4509
+      },
+      "probe": "触控 大屏",
+      "profiles": {
+        "audio": 0.375372,
+        "cup": 0.257668,
+        "apparel": 0.170811,
+        "phone": 0.392458,
+        "laptop": 0.407366,
+        "tablet": 0.750437,
+        "shoes": 0.14709,
+        "watch": 0.346383,
+        "appliance": 0.36908,
+        "unavailable": 0.363286
+      }
+    },
+    {
+      "id": "U41",
+      "group": "description",
+      "gold": "x",
+      "ranking": {
+        "latest": "lxqme",
+        "bm25": "xqeml",
+        "bge": "exlmq",
+        "rrf": "exlmq",
+        "hybrid": "exlmq",
+        "hybrid_unique": "exlmq",
+        "hybrid_mmr": "exlmq",
+        "hybrid_decay": "lxmeq",
+        "hybrid_mmr_decay": "lxemq",
+        "structured_first": "exlmq"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "l",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "x",
+        "word_then_bge": "x",
+        "profile_hybrid": "x",
+        "structured_then_word": "x",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "x": 0.0,
+        "q": 0.0,
+        "e": 0.0,
+        "m": 0.0,
+        "l": 0.0
+      },
+      "cosine": {
+        "x": 0.522627,
+        "q": 0.440746,
+        "e": 0.523306,
+        "m": 0.468107,
+        "l": 0.501918
+      },
+      "probe": "看时间",
+      "profiles": {
+        "audio": 0.277334,
+        "cup": 0.260444,
+        "apparel": 0.28396,
+        "phone": 0.355076,
+        "laptop": 0.321765,
+        "tablet": 0.428536,
+        "shoes": 0.24628,
+        "watch": 0.631165,
+        "appliance": 0.290295,
+        "unavailable": 0.277673
+      }
+    },
+    {
+      "id": "U42",
+      "group": "description",
+      "gold": "s",
+      "ranking": {
+        "latest": "sfgbn",
+        "bm25": "fsnbg",
+        "bge": "fsgbn",
+        "rrf": "fsgbn",
+        "hybrid": "fsgbn",
+        "hybrid_unique": "fsgbn",
+        "hybrid_mmr": "fsgnb",
+        "hybrid_decay": "fsgbn",
+        "hybrid_mmr_decay": "fsgbn",
+        "structured_first": "fsgbn"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "f",
+        "bge_margin": "f",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "f",
+        "structured_then_hybrid": "f"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "s": 0.0,
+        "f": 1.0,
+        "n": 0.0,
+        "b": 0.0,
+        "g": 0.0
+      },
+      "cosine": {
+        "s": 0.494858,
+        "f": 0.576203,
+        "n": 0.427123,
+        "b": 0.439375,
+        "g": 0.475268
+      },
+      "probe": "报时",
+      "profiles": {
+        "audio": 0.225163,
+        "cup": 0.20839,
+        "apparel": 0.278647,
+        "phone": 0.362588,
+        "laptop": 0.303883,
+        "tablet": 0.310381,
+        "shoes": 0.180123,
+        "watch": 0.489848,
+        "appliance": 0.270241,
+        "unavailable": 0.298482
+      }
+    },
+    {
+      "id": "U43",
+      "group": "description",
+      "gold": "o",
+      "ranking": {
+        "latest": "srboq",
+        "bm25": "bqosr",
+        "bge": "osrbq",
+        "rrf": "osrbq",
+        "hybrid": "osrbq",
+        "hybrid_unique": "osrbq",
+        "hybrid_mmr": "obqsr",
+        "hybrid_decay": "osrbq",
+        "hybrid_mmr_decay": "obsqr",
+        "structured_first": "osrbq"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "o",
+        "word_then_bge": "o",
+        "profile_hybrid": "o",
+        "structured_then_word": "o",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.0,
+        "q": 0.0,
+        "o": 0.0,
+        "s": 0.0,
+        "r": 0.0
+      },
+      "cosine": {
+        "b": 0.427364,
+        "q": 0.409526,
+        "o": 0.511108,
+        "s": 0.451586,
+        "r": 0.432976
+      },
+      "probe": "清洗床单",
+      "profiles": {
+        "audio": 0.230183,
+        "cup": 0.30934,
+        "apparel": 0.238947,
+        "phone": 0.205904,
+        "laptop": 0.294509,
+        "tablet": 0.285344,
+        "shoes": 0.176535,
+        "watch": 0.305639,
+        "appliance": 0.789465,
+        "unavailable": 0.350518
+      }
+    },
+    {
+      "id": "U44",
+      "group": "description",
+      "gold": "m",
+      "ranking": {
+        "latest": "htmpe",
+        "bm25": "mpthe",
+        "bge": "mtpeh",
+        "rrf": "mtpeh",
+        "hybrid": "mtpeh",
+        "hybrid_unique": "mtpeh",
+        "hybrid_mmr": "mhtpe",
+        "hybrid_decay": "mthpe",
+        "hybrid_mmr_decay": "mhtpe",
+        "structured_first": "mtpeh"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "h",
+        "bm25_margin": "",
+        "bge_margin": "m",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "m",
+        "word_then_bge": "m",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "m",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "m": 0.0,
+        "p": 0.0,
+        "t": 0.0,
+        "h": 0.0,
+        "e": 0.0
+      },
+      "cosine": {
+        "m": 0.581551,
+        "p": 0.501877,
+        "t": 0.517581,
+        "h": 0.479504,
+        "e": 0.483222
+      },
+      "probe": "隔音 入耳",
+      "profiles": {
+        "audio": 0.600531,
+        "cup": 0.283871,
+        "apparel": 0.327825,
+        "phone": 0.289897,
+        "laptop": 0.234656,
+        "tablet": 0.292756,
+        "shoes": 0.212667,
+        "watch": 0.202712,
+        "appliance": 0.314101,
+        "unavailable": 0.343679
+      }
+    },
+    {
+      "id": "U45",
+      "group": "description",
+      "gold": "c",
+      "ranking": {
+        "latest": "jrtoc",
+        "bm25": "trcjo",
+        "bge": "crtjo",
+        "rrf": "crtjo",
+        "hybrid": "crtjo",
+        "hybrid_unique": "crtjo",
+        "hybrid_mmr": "crtoj",
+        "hybrid_decay": "rjtco",
+        "hybrid_mmr_decay": "rtcjo",
+        "structured_first": "crtjo"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "c",
+        "word_then_bge": "c",
+        "profile_hybrid": "c",
+        "structured_then_word": "c",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "t": 0.0,
+        "r": 0.0,
+        "c": 0.0,
+        "j": 0.0,
+        "o": 0.0
+      },
+      "cosine": {
+        "t": 0.46808,
+        "r": 0.478494,
+        "c": 0.547794,
+        "j": 0.453441,
+        "o": 0.417948
+      },
+      "probe": "穿在身上",
+      "profiles": {
+        "audio": 0.349573,
+        "cup": 0.309861,
+        "apparel": 0.714587,
+        "phone": 0.250367,
+        "laptop": 0.219863,
+        "tablet": 0.223414,
+        "shoes": 0.476341,
+        "watch": 0.273061,
+        "appliance": 0.277008,
+        "unavailable": 0.241205
+      }
+    },
+    {
+      "id": "U46",
+      "group": "description",
+      "gold": "p",
+      "ranking": {
+        "latest": "luoqpe",
+        "bm25": "ueqolp",
+        "bge": "upeqol",
+        "rrf": "upeqol",
+        "hybrid": "upeqol",
+        "hybrid_unique": "upeqol",
+        "hybrid_mmr": "upeqol",
+        "hybrid_decay": "uplqoe",
+        "hybrid_mmr_decay": "upeoql",
+        "structured_first": "upeqol"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "l",
+        "bm25_margin": "u",
+        "bge_margin": "",
+        "hybrid_margin": "u",
+        "hybrid_decay_margin": "u",
+        "structured_only": "",
+        "structured_then_profile": "p",
+        "word_then_bge": "",
+        "profile_hybrid": "p",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "u"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "e": 0.0,
+        "q": 0.0,
+        "o": 0.0,
+        "u": 1.0,
+        "l": 0.0,
+        "p": 0.0
+      },
+      "cosine": {
+        "e": 0.493723,
+        "q": 0.482638,
+        "o": 0.455916,
+        "u": 0.595869,
+        "l": 0.452124,
+        "p": 0.586272
+      },
+      "probe": "拨号 设备",
+      "profiles": {
+        "audio": 0.454746,
+        "cup": 0.288581,
+        "apparel": 0.253838,
+        "phone": 0.659483,
+        "laptop": 0.40925,
+        "tablet": 0.413854,
+        "shoes": 0.207734,
+        "watch": 0.332556,
+        "appliance": 0.347399,
+        "unavailable": 0.482536
+      }
+    },
+    {
+      "id": "U47",
+      "group": "description",
+      "gold": "m",
+      "ranking": {
+        "latest": "rtpmc",
+        "bm25": "pmctr",
+        "bge": "mctpr",
+        "rrf": "mctpr",
+        "hybrid": "mctpr",
+        "hybrid_unique": "mctpr",
+        "hybrid_mmr": "mcrpt",
+        "hybrid_decay": "mtrcp",
+        "hybrid_mmr_decay": "mtrpc",
+        "structured_first": "mctpr"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "r",
+        "bm25_margin": "",
+        "bge_margin": "m",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "m",
+        "word_then_bge": "m",
+        "profile_hybrid": "m",
+        "structured_then_word": "m",
+        "structured_then_bge": "m",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "p": 0.0,
+        "m": 0.0,
+        "c": 0.0,
+        "t": 0.0,
+        "r": 0.0
+      },
+      "cosine": {
+        "p": 0.474664,
+        "m": 0.582933,
+        "c": 0.528277,
+        "t": 0.497526,
+        "r": 0.439112
+      },
+      "probe": "耳朵",
+      "profiles": {
+        "audio": 0.640252,
+        "cup": 0.32508,
+        "apparel": 0.325068,
+        "phone": 0.303477,
+        "laptop": 0.233909,
+        "tablet": 0.308217,
+        "shoes": 0.274879,
+        "watch": 0.261751,
+        "appliance": 0.211398,
+        "unavailable": 0.370547
+      }
+    },
+    {
+      "id": "U48",
+      "group": "description",
+      "gold": "k",
+      "ranking": {
+        "latest": "jktom",
+        "bm25": "kjtom",
+        "bge": "ktjom",
+        "rrf": "ktjom",
+        "hybrid": "ktjom",
+        "hybrid_unique": "ktjom",
+        "hybrid_mmr": "ktomj",
+        "hybrid_decay": "kjtom",
+        "hybrid_mmr_decay": "kjomt",
+        "structured_first": "ktjom"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "k",
+        "bge_margin": "k",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "k",
+        "structured_then_hybrid": "k"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "k": 1.0,
+        "j": 0.0,
+        "t": 0.0,
+        "o": 0.0,
+        "m": 0.0
+      },
+      "cosine": {
+        "k": 0.635427,
+        "j": 0.50778,
+        "t": 0.508733,
+        "o": 0.477926,
+        "m": 0.456038
+      },
+      "probe": "装水",
+      "profiles": {
+        "audio": 0.29488,
+        "cup": 0.513383,
+        "apparel": 0.350995,
+        "phone": 0.232381,
+        "laptop": 0.232674,
+        "tablet": 0.246578,
+        "shoes": 0.266564,
+        "watch": 0.288069,
+        "appliance": 0.372707,
+        "unavailable": 0.405952
+      }
+    },
+    {
+      "id": "U49",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "drbmc",
+        "bm25": "bcdmr",
+        "bge": "cdrmb",
+        "rrf": "cdrmb",
+        "hybrid": "cdrmb",
+        "hybrid_unique": "cdrmb",
+        "hybrid_mmr": "cdbrm",
+        "hybrid_decay": "drbmc",
+        "hybrid_mmr_decay": "dbrcm",
+        "structured_first": "cdrmb"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "d",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.0,
+        "c": 0.0,
+        "d": 0.0,
+        "m": 0.0,
+        "r": 0.0
+      },
+      "cosine": {
+        "b": 0.50797,
+        "c": 0.554214,
+        "d": 0.526584,
+        "m": 0.517867,
+        "r": 0.525006
+      }
+    },
+    {
+      "id": "U50",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "dkhoe",
+        "bm25": "khdeo",
+        "bge": "kheod",
+        "rrf": "kheod",
+        "hybrid": "kheod",
+        "hybrid_unique": "kheod",
+        "hybrid_mmr": "kedoh",
+        "hybrid_decay": "khdoe",
+        "hybrid_mmr_decay": "khdoe",
+        "structured_first": "kheod"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "d",
+        "bm25_margin": "k",
+        "bge_margin": "k",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "k": 1.0,
+        "h": 0.0,
+        "d": 0.0,
+        "e": 0.0,
+        "o": 0.0
+      },
+      "cosine": {
+        "k": 0.625799,
+        "h": 0.518575,
+        "d": 0.470172,
+        "e": 0.494699,
+        "o": 0.485191
+      }
+    },
+    {
+      "id": "U51",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "sdbmn",
+        "bm25": "bmdsn",
+        "bge": "smbnd",
+        "rrf": "smbnd",
+        "hybrid": "smbnd",
+        "hybrid_unique": "smbnd",
+        "hybrid_mmr": "snmdb",
+        "hybrid_decay": "sdbmn",
+        "hybrid_mmr_decay": "sbdmn",
+        "structured_first": "smbnd"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.0,
+        "m": 0.0,
+        "d": 0.0,
+        "s": 0.0,
+        "n": 0.0
+      },
+      "cosine": {
+        "b": 0.407314,
+        "m": 0.424414,
+        "d": 0.38847,
+        "s": 0.428656,
+        "n": 0.393426
+      }
+    },
+    {
+      "id": "U52",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "jkboc",
+        "bm25": "kocjb",
+        "bge": "ckjbo",
+        "rrf": "kcjob",
+        "hybrid": "kcjbo",
+        "hybrid_unique": "kcjbo",
+        "hybrid_mmr": "kcobj",
+        "hybrid_decay": "kjbco",
+        "hybrid_mmr_decay": "kjboc",
+        "structured_first": "kcjbo"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "k",
+        "bge_margin": "",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "o": 0.207519,
+        "c": 0.195112,
+        "j": 0.195112,
+        "k": 1.0,
+        "b": 0.187633
+      },
+      "cosine": {
+        "o": 0.514813,
+        "c": 0.608023,
+        "j": 0.575309,
+        "k": 0.592891,
+        "b": 0.535434
+      }
+    },
+    {
+      "id": "U53",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "tbmpc",
+        "bm25": "ctbmp",
+        "bge": "ctpbm",
+        "rrf": "ctpbm",
+        "hybrid": "ctpbm",
+        "hybrid_unique": "ctpbm",
+        "hybrid_mmr": "cpbtm",
+        "hybrid_decay": "tbpcm",
+        "hybrid_mmr_decay": "tbpmc",
+        "structured_first": "ctpbm"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "t",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "c": 0.0,
+        "t": 0.0,
+        "b": 0.0,
+        "m": 0.0,
+        "p": 0.0
+      },
+      "cosine": {
+        "c": 0.621262,
+        "t": 0.609151,
+        "b": 0.555263,
+        "m": 0.50165,
+        "p": 0.59195
+      }
+    },
+    {
+      "id": "U54",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "lfkbn",
+        "bm25": "kfbnl",
+        "bge": "klbnf",
+        "rrf": "klbfn",
+        "hybrid": "kflbn",
+        "hybrid_unique": "kflbn",
+        "hybrid_mmr": "klfnb",
+        "hybrid_decay": "kflbn",
+        "hybrid_mmr_decay": "klfbn",
+        "structured_first": "kflbn"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "l",
+        "bm25_margin": "k",
+        "bge_margin": "k",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.224143,
+        "n": 0.224143,
+        "l": 0.224143,
+        "k": 1.0,
+        "f": 0.75267
+      },
+      "cosine": {
+        "b": 0.581074,
+        "n": 0.572386,
+        "l": 0.624487,
+        "k": 0.73754,
+        "f": 0.526805
+      }
+    },
+    {
+      "id": "U55",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "jwtbc",
+        "bm25": "wbcjt",
+        "bge": "wbctj",
+        "rrf": "wbctj",
+        "hybrid": "wbctj",
+        "hybrid_unique": "wctj",
+        "hybrid_mmr": "wbtcj",
+        "hybrid_decay": "wbjtc",
+        "hybrid_mmr_decay": "wbjtc",
+        "structured_first": "wbctj"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": "同一订单对应多张待补充的退货服务单。请在原服务单中核对进度。",
+      "bm25": {
+        "w": 1.0,
+        "b": 1.0,
+        "c": 0.0,
+        "j": 0.0,
+        "t": 0.0
+      },
+      "cosine": {
+        "w": 0.60513,
+        "b": 0.56777,
+        "c": 0.484098,
+        "j": 0.475133,
+        "t": 0.479546
+      }
+    },
+    {
+      "id": "U56",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "gxbmp",
+        "bm25": "xbgmp",
+        "bge": "xpgbm",
+        "rrf": "xpbgm",
+        "hybrid": "xbgpm",
+        "hybrid_unique": "xbgpm",
+        "hybrid_mmr": "xbpgm",
+        "hybrid_decay": "xbgpm",
+        "hybrid_mmr_decay": "xbgmp",
+        "structured_first": "xbgpm"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "g",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "x",
+        "hybrid_decay_margin": "x",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": "有多笔订单的尾号相同。请核对完整的退货订单号。",
+      "bm25": {
+        "g": 0.263367,
+        "m": 0.036606,
+        "x": 1.0,
+        "p": 0.036606,
+        "b": 0.962902
+      },
+      "cosine": {
+        "g": 0.552458,
+        "m": 0.544681,
+        "x": 0.602734,
+        "p": 0.586271,
+        "b": 0.544803
+      }
+    },
+    {
+      "id": "U57",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "zomie",
+        "bm25": "ezmio",
+        "bge": "eziom",
+        "rrf": "eziom",
+        "hybrid": "eziom",
+        "hybrid_unique": "eziom",
+        "hybrid_mmr": "eoimz",
+        "hybrid_decay": "zeoim",
+        "hybrid_mmr_decay": "zoime",
+        "structured_first": "eziom"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "z",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": "有多笔订单的尾号相同。请核对完整的退货订单号。",
+      "bm25": {
+        "e": 0.0,
+        "z": 0.0,
+        "m": 0.0,
+        "i": 0.0,
+        "o": 0.0
+      },
+      "cosine": {
+        "e": 0.608523,
+        "z": 0.608523,
+        "m": 0.423325,
+        "i": 0.452107,
+        "o": 0.433428
+      }
+    },
+    {
+      "id": "U58",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "ygien",
+        "bm25": "yiegn",
+        "bge": "yigen",
+        "rrf": "yigen",
+        "hybrid": "yigen",
+        "hybrid_unique": "ygen",
+        "hybrid_mmr": "yegni",
+        "hybrid_decay": "ygien",
+        "hybrid_mmr_decay": "ygeni",
+        "structured_first": "yigen"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "y",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": "同一订单对应多张待补充的退货服务单。请在原服务单中核对进度。",
+      "bm25": {
+        "y": 0.0,
+        "i": 0.0,
+        "e": 0.0,
+        "g": 0.0,
+        "n": 0.0
+      },
+      "cosine": {
+        "y": 0.571948,
+        "i": 0.563676,
+        "e": 0.508585,
+        "g": 0.541563,
+        "n": 0.479482
+      }
+    },
+    {
+      "id": "U59",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "jramn",
+        "bm25": "ajmrn",
+        "bge": "jmarn",
+        "rrf": "jmarn",
+        "hybrid": "jmarn",
+        "hybrid_unique": "jmarn",
+        "hybrid_mmr": "jamnr",
+        "hybrid_decay": "jamrn",
+        "hybrid_mmr_decay": "jamrn",
+        "structured_first": "jmarn"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "",
+        "bge_margin": "j",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "j",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "a": 1.0,
+        "j": 1.0,
+        "m": 1.0,
+        "r": 0.0,
+        "n": 0.0
+      },
+      "cosine": {
+        "a": 0.603803,
+        "j": 0.649802,
+        "m": 0.607343,
+        "r": 0.449409,
+        "n": 0.420275
+      }
+    },
+    {
+      "id": "U60",
+      "group": "ambiguity",
+      "gold": "",
+      "ranking": {
+        "latest": "jvamc",
+        "bm25": "jamvc",
+        "bge": "jmavc",
+        "rrf": "jmavc",
+        "hybrid": "jmavc",
+        "hybrid_unique": "jmavc",
+        "hybrid_mmr": "javmc",
+        "hybrid_decay": "jvamc",
+        "hybrid_mmr_decay": "javmc",
+        "structured_first": "jmavc"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "j": 0.0,
+        "a": 0.0,
+        "m": 0.0,
+        "v": 0.0,
+        "c": 0.0
+      },
+      "cosine": {
+        "j": 0.603225,
+        "a": 0.560663,
+        "m": 0.58334,
+        "v": 0.500325,
+        "c": 0.485255
+      },
+      "probe": "听歌 设备",
+      "profiles": {
+        "audio": 0.745324,
+        "cup": 0.334676,
+        "apparel": 0.255653,
+        "phone": 0.54713,
+        "laptop": 0.348923,
+        "tablet": 0.537191,
+        "shoes": 0.215333,
+        "watch": 0.304328,
+        "appliance": 0.370543,
+        "unavailable": 0.449578
+      }
+    },
+    {
+      "id": "U61",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "faqie",
+        "bm25": "faeqi",
+        "bge": "afeiq",
+        "rrf": "faeiq",
+        "hybrid": "faeiq",
+        "hybrid_unique": "faeiq",
+        "hybrid_mmr": "faeqi",
+        "hybrid_decay": "faeiq",
+        "hybrid_mmr_decay": "faeqi",
+        "structured_first": "faeiq"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "f",
+        "bge_margin": "a",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "a": 0.0,
+        "e": 0.0,
+        "f": 1.0,
+        "q": 0.0,
+        "i": 0.0
+      },
+      "cosine": {
+        "a": 0.56851,
+        "e": 0.453958,
+        "f": 0.527382,
+        "q": 0.377282,
+        "i": 0.402526
+      }
+    },
+    {
+      "id": "U62",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "sjdkp",
+        "bm25": "ksdjp",
+        "bge": "sdkpj",
+        "rrf": "skdpj",
+        "hybrid": "ksdpj",
+        "hybrid_unique": "ksdpj",
+        "hybrid_mmr": "ksdpj",
+        "hybrid_decay": "ksdjp",
+        "hybrid_mmr_decay": "ksdjp",
+        "structured_first": "ksdpj"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "k",
+        "bge_margin": "s",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "s": 0.645455,
+        "d": 0.593097,
+        "j": 0.0,
+        "k": 1.0,
+        "p": 0.0
+      },
+      "cosine": {
+        "s": 0.567267,
+        "d": 0.518254,
+        "j": 0.418815,
+        "k": 0.512218,
+        "p": 0.448178
+      }
+    },
+    {
+      "id": "U63",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "jfhoe",
+        "bm25": "fejho",
+        "bge": "efhjo",
+        "rrf": "fehjo",
+        "hybrid": "fehjo",
+        "hybrid_unique": "fehjo",
+        "hybrid_mmr": "fejho",
+        "hybrid_decay": "fjheo",
+        "hybrid_mmr_decay": "fjeho",
+        "structured_first": "fehjo"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "f",
+        "bge_margin": "e",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "e": 0.0,
+        "j": 0.0,
+        "h": 0.0,
+        "f": 1.0,
+        "o": 0.0
+      },
+      "cosine": {
+        "e": 0.619356,
+        "j": 0.498344,
+        "h": 0.508662,
+        "f": 0.520929,
+        "o": 0.429716
+      }
+    },
+    {
+      "id": "U64",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "jkhgb",
+        "bm25": "kbjgh",
+        "bge": "kbjhg",
+        "rrf": "kbjhg",
+        "hybrid": "kbjhg",
+        "hybrid_unique": "kbjhg",
+        "hybrid_mmr": "kbhjg",
+        "hybrid_decay": "kbjhg",
+        "hybrid_mmr_decay": "kbjhg",
+        "structured_first": "kbjhg"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "k",
+        "bge_margin": "k",
+        "hybrid_margin": "k",
+        "hybrid_decay_margin": "k",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "j": 0.0,
+        "k": 1.0,
+        "b": 0.349982,
+        "g": 0.0,
+        "h": 0.0
+      },
+      "cosine": {
+        "j": 0.463048,
+        "k": 0.69979,
+        "b": 0.543025,
+        "g": 0.398675,
+        "h": 0.450755
+      }
+    },
+    {
+      "id": "U65",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "lamie",
+        "bm25": "maeli",
+        "bge": "maeli",
+        "rrf": "maeli",
+        "hybrid": "maeli",
+        "hybrid_unique": "maeli",
+        "hybrid_mmr": "maeli",
+        "hybrid_decay": "amlei",
+        "hybrid_mmr_decay": "amlei",
+        "structured_first": "maeli"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "l",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "m": 1.0,
+        "a": 1.0,
+        "e": 0.0,
+        "l": 0.0,
+        "i": 0.0
+      },
+      "cosine": {
+        "m": 0.564743,
+        "a": 0.553753,
+        "e": 0.546637,
+        "l": 0.497766,
+        "i": 0.424603
+      }
+    },
+    {
+      "id": "U66",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "stbmc",
+        "bm25": "tbmcs",
+        "bge": "tcsmb",
+        "rrf": "tcsmb",
+        "hybrid": "tcsmb",
+        "hybrid_unique": "tcsmb",
+        "hybrid_mmr": "tmbsc",
+        "hybrid_decay": "tsmcb",
+        "hybrid_mmr_decay": "tsbmc",
+        "structured_first": "tcsmb"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "t",
+        "bge_margin": "t",
+        "hybrid_margin": "t",
+        "hybrid_decay_margin": "t",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.0,
+        "t": 1.0,
+        "m": 0.0,
+        "c": 0.0,
+        "s": 0.0
+      },
+      "cosine": {
+        "b": 0.413587,
+        "t": 0.600659,
+        "m": 0.471127,
+        "c": 0.490888,
+        "s": 0.471962
+      }
+    },
+    {
+      "id": "U67",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "fsdrb",
+        "bm25": "bfdrs",
+        "bge": "sdbfr",
+        "rrf": "sdbfr",
+        "hybrid": "sdbfr",
+        "hybrid_unique": "sdbfr",
+        "hybrid_mmr": "sfdbr",
+        "hybrid_decay": "sdfrb",
+        "hybrid_mmr_decay": "sfdbr",
+        "structured_first": "sdbfr"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "",
+        "bge_margin": "s",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.0,
+        "f": 0.0,
+        "d": 0.0,
+        "r": 0.0,
+        "s": 0.0
+      },
+      "cosine": {
+        "b": 0.490067,
+        "f": 0.472429,
+        "d": 0.522097,
+        "r": 0.467462,
+        "s": 0.572353
+      }
+    },
+    {
+      "id": "U68",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "dhomn",
+        "bm25": "mhndo",
+        "bge": "homdn",
+        "rrf": "homdn",
+        "hybrid": "homdn",
+        "hybrid_unique": "homdn",
+        "hybrid_mmr": "hmnod",
+        "hybrid_decay": "hodmn",
+        "hybrid_mmr_decay": "hmodn",
+        "structured_first": "homdn"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "d",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "m": 0.0,
+        "h": 0.0,
+        "n": 0.0,
+        "d": 0.0,
+        "o": 0.0
+      },
+      "cosine": {
+        "m": 0.42623,
+        "h": 0.51621,
+        "n": 0.384026,
+        "d": 0.39269,
+        "o": 0.43095
+      }
+    },
+    {
+      "id": "U69",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "fkhgp",
+        "bm25": "kphfg",
+        "bge": "kpghf",
+        "rrf": "kpghf",
+        "hybrid": "kpghf",
+        "hybrid_unique": "kpghf",
+        "hybrid_mmr": "kphgf",
+        "hybrid_decay": "kfhgp",
+        "hybrid_mmr_decay": "kghpf",
+        "structured_first": "kpghf"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "k": 0.0,
+        "p": 0.0,
+        "h": 0.0,
+        "f": 0.0,
+        "g": 0.0
+      },
+      "cosine": {
+        "k": 0.507472,
+        "p": 0.432896,
+        "h": 0.413864,
+        "f": 0.39684,
+        "g": 0.421256
+      }
+    },
+    {
+      "id": "U70",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "ltqce",
+        "bm25": "lcqte",
+        "bge": "ctelq",
+        "rrf": "ctelq",
+        "hybrid": "ctelq",
+        "hybrid_unique": "ctelq",
+        "hybrid_mmr": "celqt",
+        "hybrid_decay": "tlcqe",
+        "hybrid_mmr_decay": "tleqc",
+        "structured_first": "ctelq"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "l",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "l": 0.0,
+        "c": 0.0,
+        "q": 0.0,
+        "t": 0.0,
+        "e": 0.0
+      },
+      "cosine": {
+        "l": 0.479619,
+        "c": 0.571259,
+        "q": 0.440065,
+        "t": 0.542197,
+        "e": 0.491293
+      }
+    },
+    {
+      "id": "U71",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "shgbe",
+        "bm25": "gsbeh",
+        "bge": "sgehb",
+        "rrf": "sgehb",
+        "hybrid": "sgehb",
+        "hybrid_unique": "sgehb",
+        "hybrid_mmr": "shgbe",
+        "hybrid_decay": "shgbe",
+        "hybrid_mmr_decay": "shgbe",
+        "structured_first": "sgehb"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "g": 0.0,
+        "s": 0.0,
+        "b": 0.0,
+        "e": 0.0,
+        "h": 0.0
+      },
+      "cosine": {
+        "g": 0.471715,
+        "s": 0.480955,
+        "b": 0.462424,
+        "e": 0.463657,
+        "h": 0.462668
+      },
+      "probe": "入耳",
+      "profiles": {
+        "audio": 0.587755,
+        "cup": 0.342543,
+        "apparel": 0.328192,
+        "phone": 0.229953,
+        "laptop": 0.255575,
+        "tablet": 0.270792,
+        "shoes": 0.252783,
+        "watch": 0.257352,
+        "appliance": 0.309448,
+        "unavailable": 0.341847
+      }
+    },
+    {
+      "id": "U72",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "kgtai",
+        "bm25": "igtak",
+        "bge": "tigka",
+        "rrf": "tigka",
+        "hybrid": "tigka",
+        "hybrid_unique": "tigka",
+        "hybrid_mmr": "tkgia",
+        "hybrid_decay": "tgkia",
+        "hybrid_mmr_decay": "tkgia",
+        "structured_first": "tigka"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "k",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "i": 0.0,
+        "g": 0.0,
+        "t": 0.0,
+        "a": 0.0,
+        "k": 0.0
+      },
+      "cosine": {
+        "i": 0.611757,
+        "g": 0.598112,
+        "t": 0.628753,
+        "a": 0.560494,
+        "k": 0.580141
+      }
+    },
+    {
+      "id": "U73",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "skxbn",
+        "bm25": "bnksx",
+        "bge": "kbnxs",
+        "rrf": "bnkxs",
+        "hybrid": "bnkxs",
+        "hybrid_unique": "bnkxs",
+        "hybrid_mmr": "bknxs",
+        "hybrid_decay": "kbnsx",
+        "hybrid_mmr_decay": "kbnsx",
+        "structured_first": "bnkxs"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "s": 0.0,
+        "x": 0.0,
+        "b": 1.0,
+        "n": 1.0,
+        "k": 0.875144
+      },
+      "cosine": {
+        "s": 0.488854,
+        "x": 0.526035,
+        "b": 0.685206,
+        "n": 0.683496,
+        "k": 0.720665
+      }
+    },
+    {
+      "id": "U74",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "kuomi",
+        "bm25": "kumoi",
+        "bge": "ukmio",
+        "rrf": "ukmio",
+        "hybrid": "ukmio",
+        "hybrid_unique": "ukmio",
+        "hybrid_mmr": "ukiom",
+        "hybrid_decay": "ukmoi",
+        "hybrid_mmr_decay": "ukiom",
+        "structured_first": "ukmio"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "k",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "k": 1.0,
+        "u": 1.0,
+        "m": 0.0,
+        "o": 0.0,
+        "i": 0.0
+      },
+      "cosine": {
+        "k": 0.574894,
+        "u": 0.598517,
+        "m": 0.492544,
+        "o": 0.453977,
+        "i": 0.479836
+      },
+      "probe": "打电话",
+      "profiles": {
+        "audio": 0.311083,
+        "cup": 0.217867,
+        "apparel": 0.246596,
+        "phone": 0.618276,
+        "laptop": 0.409407,
+        "tablet": 0.336225,
+        "shoes": 0.245154,
+        "watch": 0.296482,
+        "appliance": 0.355829,
+        "unavailable": 0.457162
+      }
+    },
+    {
+      "id": "U75",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "fgboe",
+        "bm25": "fbgoe",
+        "bge": "fgebo",
+        "rrf": "fgebo",
+        "hybrid": "fgebo",
+        "hybrid_unique": "fgebo",
+        "hybrid_mmr": "fbgeo",
+        "hybrid_decay": "fgboe",
+        "hybrid_mmr_decay": "fbgeo",
+        "structured_first": "fgebo"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "f",
+        "bge_margin": "f",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "b": 0.0,
+        "g": 0.0,
+        "f": 1.0,
+        "o": 0.0,
+        "e": 0.0
+      },
+      "cosine": {
+        "b": 0.49596,
+        "g": 0.527215,
+        "f": 0.619934,
+        "o": 0.491549,
+        "e": 0.496426
+      }
+    },
+    {
+      "id": "U76",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "fjrdk",
+        "bm25": "fkjrd",
+        "bge": "fkjdr",
+        "rrf": "fkjdr",
+        "hybrid": "fkjdr",
+        "hybrid_unique": "fkjdr",
+        "hybrid_mmr": "fjkdr",
+        "hybrid_decay": "fkjdr",
+        "hybrid_mmr_decay": "fjkdr",
+        "structured_first": "fkjdr"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "f",
+        "bge_margin": "f",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "f": 1.0,
+        "j": 0.0,
+        "k": 0.387074,
+        "r": 0.0,
+        "d": 0.0
+      },
+      "cosine": {
+        "f": 0.683825,
+        "j": 0.577414,
+        "k": 0.584455,
+        "r": 0.506033,
+        "d": 0.514648
+      }
+    },
+    {
+      "id": "U77",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "jlsqi",
+        "bm25": "ijqls",
+        "bge": "jiqsl",
+        "rrf": "ijqsl",
+        "hybrid": "ijqsl",
+        "hybrid_unique": "ijqsl",
+        "hybrid_mmr": "ijlsq",
+        "hybrid_decay": "ijslq",
+        "hybrid_mmr_decay": "ijlsq",
+        "structured_first": "ijqsl"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "j",
+        "bm25_margin": "i",
+        "bge_margin": "j",
+        "hybrid_margin": "i",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "j": 0.0,
+        "i": 1.0,
+        "q": 0.0,
+        "l": 0.0,
+        "s": 0.0
+      },
+      "cosine": {
+        "j": 0.599912,
+        "i": 0.494575,
+        "q": 0.436382,
+        "l": 0.433728,
+        "s": 0.434145
+      }
+    },
+    {
+      "id": "U78",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "tgmpc",
+        "bm25": "ctmgp",
+        "bge": "ctpmg",
+        "rrf": "ctpmg",
+        "hybrid": "ctpmg",
+        "hybrid_unique": "ctpmg",
+        "hybrid_mmr": "cmgpt",
+        "hybrid_decay": "tgcpm",
+        "hybrid_mmr_decay": "tgmpc",
+        "structured_first": "ctpmg"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "t",
+        "bm25_margin": "",
+        "bge_margin": "c",
+        "hybrid_margin": "c",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "c": 1.0,
+        "t": 1.0,
+        "m": 1.0,
+        "g": 1.0,
+        "p": 1.0
+      },
+      "cosine": {
+        "c": 0.638883,
+        "t": 0.550725,
+        "m": 0.536497,
+        "g": 0.530426,
+        "p": 0.546038
+      }
+    },
+    {
+      "id": "U79",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "slfbc",
+        "bm25": "flscb",
+        "bge": "fclsb",
+        "rrf": "flcsb",
+        "hybrid": "flcsb",
+        "hybrid_unique": "flcsb",
+        "hybrid_mmr": "flcsb",
+        "hybrid_decay": "flscb",
+        "hybrid_mmr_decay": "flscb",
+        "structured_first": "flcsb"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "s",
+        "bm25_margin": "f",
+        "bge_margin": "f",
+        "hybrid_margin": "f",
+        "hybrid_decay_margin": "f",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "s": 0.0,
+        "c": 0.0,
+        "l": 0.904701,
+        "b": 0.0,
+        "f": 1.0
+      },
+      "cosine": {
+        "s": 0.514646,
+        "c": 0.577543,
+        "l": 0.525885,
+        "b": 0.484331,
+        "f": 0.642603
+      }
+    },
+    {
+      "id": "U80",
+      "group": "refusal",
+      "gold": "",
+      "ranking": {
+        "latest": "frhku",
+        "bm25": "uhfkr",
+        "bge": "uhkfr",
+        "rrf": "uhkfr",
+        "hybrid": "uhkfr",
+        "hybrid_unique": "uhkfr",
+        "hybrid_mmr": "uhkfr",
+        "hybrid_decay": "uhfkr",
+        "hybrid_mmr_decay": "uhfkr",
+        "structured_first": "uhkfr"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "f",
+        "bm25_margin": "u",
+        "bge_margin": "u",
+        "hybrid_margin": "u",
+        "hybrid_decay_margin": "u",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "h": 0.641022,
+        "u": 1.0,
+        "f": 0.416928,
+        "r": 0.060749,
+        "k": 0.416928
+      },
+      "cosine": {
+        "h": 0.6626,
+        "u": 0.771646,
+        "f": 0.635201,
+        "r": 0.592921,
+        "k": 0.647225
+      }
+    }
+  ]
+}

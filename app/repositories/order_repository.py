@@ -121,6 +121,11 @@ class OrderRepository:
         )
         if existing:
             return existing
+        from app.core.return_scope import from_case
+
+        selected = from_case(order, case.item_id if case else None, case.quantity if case else None)
+        if not selected:
+            raise InvalidRequestError("退货商品或数量发生变化。")
         return_id = new_id("rt_")[:16]
         try:
             self._session.add(
@@ -131,15 +136,22 @@ class OrderRepository:
                     reason=reason,
                     action_id=action_id,
                     case_id=case.case_id if case else None,
-                    item_id=order.items[0].item_id,
-                    quantity=order.items[0].quantity,
+                    item_id=selected.item_id,
+                    quantity=selected.quantity,
                 )
             )
             await self.write_audit(trace_id, "create_return", order.order_id)
             await self._session.flush()
         except Exception as exc:
             raise DatabaseError("failed to create return") from exc
-        return {"return_id": return_id, "order_id": order.order_id, "status": "requested"}
+        return {
+            "return_id": return_id,
+            "order_id": order.order_id,
+            "status": "requested",
+            "item_id": selected.item_id,
+            "quantity": selected.quantity,
+            "sku": selected.sku,
+        }
 
     async def cancel_order(
         self, order_id: str, *, trace_id: str, action_id: str | None = None
@@ -176,6 +188,13 @@ class OrderRepository:
             description=row.description,
         )
 
+    async def recommend_products(
+        self, *, category: str | None = None, query: str = ""
+    ) -> tuple[list[Product], str | None]:
+        from app.repositories.product_recommendation import recommend
+
+        return await recommend(self._session, category, query)
+
     async def search_products(self, query: str, *, limit: int = 5) -> list[Product]:
         pattern = f"%{escape_like(query)}%"
         result = await self._session.execute(
@@ -204,7 +223,9 @@ class OrderRepository:
 
     async def get_refunds(self, order_id: str) -> list[RefundRow]:
         result = await self._session.execute(
-            select(RefundRow).where(RefundRow.order_id == order_id)
+            select(RefundRow)
+            .where(RefundRow.order_id == order_id)
+            .order_by(RefundRow.created_at, RefundRow.refund_id)
         )
         return list(result.scalars().all())
 

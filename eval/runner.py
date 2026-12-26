@@ -1,6 +1,7 @@
-"""Offline eval harness for resume-quantifiable metrics.
+"""Evaluation CLI. Network model calls require explicit opt-in.
 
-python -m eval.runner --task all --llm
+python -m eval.runner --task all
+python -m eval.runner --task retrieval --local-models
 python -m eval.runner --task intent --llm
 python -m eval.runner --task retrieval
 python -m eval.runner --task generation --llm
@@ -17,6 +18,9 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
+from pydantic import SecretStr
+
+from eval.fixture_store import report_folder
 from eval.metrics import (
     accuracy,
     classification_report,
@@ -31,7 +35,41 @@ ROOT = Path(__file__).resolve().parents[1]
 INTENT_PATH = ROOT / "eval/dataset/intent_100.jsonl"
 RAG_PATH = ROOT / "eval/dataset/rag_eval.jsonl"
 E2E_PATH = ROOT / "eval/dataset/e2e_eval.jsonl"
-REPORT_DIR = ROOT / "eval/reports"
+
+
+def _evaluation_settings(*, llm: bool = False, local_models: bool = False):
+    """Evaluate only synthetic orders in disposable storage, never the running app."""
+    from app.config.settings import get_settings
+
+    # Preserve model names and the explicitly requested LLM configuration.
+    # All other connections and storage locations are overridden before use.
+    source = get_settings()
+    updates = {
+        "app_env": "testing",
+        "database_url": "sqlite+aiosqlite:///:memory:",
+        "redis_url": "",
+        "qdrant_url": "",
+        "admin_api_token": SecretStr(""),
+        "customer_tokens": {},
+        "demo_customer": True,
+        "knowledge_dir": str(ROOT / "knowledge"),
+        "knowledge_publication_mode": "screened",
+        "knowledge_auto_bootstrap": True,
+        "mcp_remote_url": "",
+        "embedding_api_key": SecretStr(""),
+        "embedding_base_url": "",
+        "unstructured_enabled": False,
+        "local_embedding_enabled": local_models,
+        "local_embedding_force": local_models,
+        "cross_encoder_enabled": local_models,
+        "cross_encoder_force": local_models,
+        "rate_limit_per_minute": 1000,
+    }
+    if not llm:
+        updates["deepseek_api_key"] = SecretStr("")
+    elif not source.llm_configured:
+        raise SystemExit("DEEPSEEK_API_KEY missing")
+    return source.model_copy(update=updates)
 
 
 def load_jsonl(path: Path) -> list[dict]:
@@ -89,21 +127,19 @@ def eval_intent_rules() -> dict:
 
 async def eval_intent_llm(*, version: str, overlay: bool) -> dict:
     from app.agents.nodes.intent import IntentClassifier
-    from app.config.settings import get_settings
     from app.prompts.intent import INTENT_SYSTEM, INTENT_SYSTEM_V1, INTENT_SYSTEM_V2
     from app.providers.deepseek import DeepSeekProvider
 
-    settings = get_settings()
-    if not settings.llm_configured:
-        raise SystemExit("DEEPSEEK_API_KEY missing")
+    settings = _evaluation_settings(llm=True)
     if version == "intent_v1":
         system = INTENT_SYSTEM_V1
     elif version == "intent_v2":
         system = INTENT_SYSTEM_V2
     else:
         system = INTENT_SYSTEM
+    llm = DeepSeekProvider(settings)
     classifier = IntentClassifier(
-        DeepSeekProvider(settings),
+        llm,
         system_prompt=system,
         prompt_version=version,
         apply_overlay=overlay,
@@ -122,7 +158,10 @@ async def eval_intent_llm(*, version: str, overlay: bool) -> dict:
                 errors += 1
                 return row["intent"], "ERROR"
 
-    pairs = list(await asyncio.gather(*[_one(row) for row in rows]))
+    try:
+        pairs = list(await asyncio.gather(*[_one(row) for row in rows]))
+    finally:
+        await llm.aclose()
     mismatches = [
         {"query": rows[i]["query"], "gold": gold, "pred": pred}
         for i, (gold, pred) in enumerate(pairs)
@@ -163,8 +202,7 @@ def eval_intent_overlay() -> dict:
     }
 
 
-async def eval_retrieval() -> dict:
-    from app.config.settings import get_settings
+async def eval_retrieval(*, local_models: bool = False) -> dict:
     from app.providers.embeddings import build_embedding_provider
     from app.providers.reranker import CrossEncoderRerankProvider, LexicalRerankProvider
     from app.retrieval.hybrid import HybridRetriever
@@ -172,12 +210,12 @@ async def eval_retrieval() -> dict:
     from app.retrieval.reranker import DocumentReranker
     from app.retrieval.vector import VectorRetriever
 
-    settings = get_settings()
+    settings = _evaluation_settings(local_models=local_models)
     embedder = build_embedding_provider(settings)
     dense_backend = getattr(embedder, "backend", "vector")
     vector_label = "hash-vector" if dense_backend == "hash" else dense_backend
     hybrid_label = f"bm25+{vector_label}+rrf"
-    bm25, store, _ = await ingest_to_memory("knowledge", embedder)
+    bm25, store, _ = await ingest_to_memory(settings.knowledge_dir, embedder, settings=settings)
     vector = VectorRetriever(store, embedder)
     hybrid = HybridRetriever(bm25, vector, rrf_k=60)
     rows = load_jsonl(RAG_PATH)
@@ -284,8 +322,7 @@ async def _generate_answer(llm, query: str, evidence: str) -> str:
     return parse_model(response.content, AnswerPayload).answer
 
 
-async def eval_generation() -> dict:
-    from app.config.settings import get_settings
+async def eval_generation(*, local_models: bool = False) -> dict:
     from app.guardrails.hallucination import FaithfulnessChecker
     from app.providers.deepseek import DeepSeekProvider
     from app.providers.embeddings import build_embedding_provider
@@ -293,15 +330,13 @@ async def eval_generation() -> dict:
     from app.retrieval.ingest import ingest_to_memory
     from app.retrieval.vector import VectorRetriever
 
-    settings = get_settings()
-    if not settings.llm_configured:
-        raise SystemExit("DEEPSEEK_API_KEY missing")
-    llm = DeepSeekProvider(settings)
-    checker = FaithfulnessChecker(llm)
+    settings = _evaluation_settings(llm=True, local_models=local_models)
     embedder = build_embedding_provider(settings)
-    bm25, store, _ = await ingest_to_memory("knowledge", embedder)
+    bm25, store, _ = await ingest_to_memory(settings.knowledge_dir, embedder, settings=settings)
     retriever = HybridRetriever(bm25, VectorRetriever(store, embedder), rrf_k=60)
     rows = load_jsonl(RAG_PATH)
+    llm = DeepSeekProvider(settings)
+    checker = FaithfulnessChecker(llm)
     semaphore = asyncio.Semaphore(3)
 
     naive_supported = 0
@@ -365,7 +400,12 @@ async def eval_generation() -> dict:
             if _keyword_hit(checked, keywords):
                 checked_keyword += 1
 
-    await asyncio.gather(*[_one(row) for row in rows])
+    try:
+        async with asyncio.TaskGroup() as workers:
+            for row in rows:
+                workers.create_task(_one(row))
+    finally:
+        await llm.aclose()
     n = len(rows)
     naive_h = naive_hallucinated / n
     checked_h = checked_hallucinated / n
@@ -393,20 +433,13 @@ async def eval_generation() -> dict:
     }
 
 
-async def eval_e2e() -> dict:
-    import os
-
-    os.environ["RATE_LIMIT_PER_MINUTE"] = "1000"
-    from app.config.settings import clear_settings_cache, get_settings
+async def eval_e2e(*, llm: bool = False, local_models: bool = False) -> dict:
     from app.schemas.chat import ChatRequest
     from app.services.container import build_container
 
-    clear_settings_cache()
-    settings = get_settings()
-    if not settings.llm_configured:
-        raise SystemExit("DEEPSEEK_API_KEY missing")
-    container = await build_container(settings, seed=True)
+    settings = _evaluation_settings(llm=llm, local_models=local_models)
     rows = load_jsonl(E2E_PATH)
+    container = await build_container(settings, seed=True)
     latencies: list[float] = []
     intent_ms: list[float] = []
     retrieval_ms: list[float] = []
@@ -430,9 +463,9 @@ async def eval_e2e() -> dict:
             retrieval_ms.append(response.latency.retrieval_ms)
             llm_ms.append(response.latency.llm_ms)
             tool_ms.append(response.latency.tool_ms)
-            if row.get("expect_refused"):
+            if isinstance(row.get("expect_refused"), bool):
                 refuse_n += 1
-                if response.refused:
+                if response.refused == row["expect_refused"]:
                     refuse_ok += 1
             keywords = row.get("expect_keywords") or []
             if keywords:
@@ -456,6 +489,8 @@ async def eval_e2e() -> dict:
         await container.aclose()
     return {
         "n": len(rows),
+        "mode": "llm" if llm else "offline",
+        "refusal_labels": refuse_n,
         "refuse_accuracy": round(refuse_ok / refuse_n, 4) if refuse_n else None,
         "keyword_hit": round(keyword_ok / keyword_n, 4) if keyword_n else None,
         "tool_path_hit": round(toolish_ok / toolish_n, 4) if toolish_n else None,
@@ -472,7 +507,7 @@ async def eval_e2e() -> dict:
     }
 
 
-def _resume_bullets(report: dict) -> list[str]:
+def _summary_lines(report: dict) -> list[str]:
     bullets = []
     intent_rules = report.get("intent_rules")
     intent_v1 = report.get("intent_v1")
@@ -544,20 +579,20 @@ def _resume_bullets(report: dict) -> list[str]:
     return bullets
 
 
-async def run_all(*, llm: bool) -> dict:
+async def run_all(*, llm: bool, local_models: bool = False) -> dict:
     report: dict = {
         "generated_at": datetime.now(UTC).isoformat(),
         "intent_rules": eval_intent_rules(),
         "intent_overlay": eval_intent_overlay(),
-        "retrieval": await eval_retrieval(),
+        "retrieval": await eval_retrieval(local_models=local_models),
     }
     if llm:
         report["intent_v1"] = await eval_intent_llm(version="intent_v1", overlay=False)
         report["intent_v2"] = await eval_intent_llm(version="intent_v2", overlay=False)
         report["intent_v3"] = await eval_intent_llm(version="intent_v3", overlay=True)
-        report["generation"] = await eval_generation()
-        report["e2e"] = await eval_e2e()
-    report["resume_bullets"] = _resume_bullets(report)
+        report["generation"] = await eval_generation(local_models=local_models)
+    report["e2e"] = await eval_e2e(llm=llm, local_models=local_models)
+    report["summary"] = _summary_lines(report)
     return report
 
 
@@ -569,11 +604,21 @@ def main() -> None:
         default="all",
     )
     parser.add_argument("--llm", action="store_true")
+    parser.add_argument(
+        "--local-models",
+        action="store_true",
+        help="Enable configured local BGE models (may download weights).",
+    )
     args = parser.parse_args()
+    if args.task == "generation" and not args.llm:
+        parser.error("generation requires --llm to authorize external calls")
+    if args.llm and args.task != "retrieval":
+        _evaluation_settings(llm=True)
+    local_models = args.local_models
 
     async def _go() -> dict:
         if args.task == "all":
-            return await run_all(llm=args.llm)
+            return await run_all(llm=args.llm, local_models=local_models)
         if args.task == "intent":
             result: dict[str, Any] = {
                 "intent_rules": eval_intent_rules(),
@@ -583,19 +628,21 @@ def main() -> None:
                 result["intent_v1"] = await eval_intent_llm(version="intent_v1", overlay=False)
                 result["intent_v2"] = await eval_intent_llm(version="intent_v2", overlay=False)
                 result["intent_v3"] = await eval_intent_llm(version="intent_v3", overlay=True)
-            result["resume_bullets"] = _resume_bullets(result)
+            result["summary"] = _summary_lines(result)
             return result
         if args.task == "retrieval":
-            return {"retrieval": await eval_retrieval()}
+            return {"retrieval": await eval_retrieval(local_models=local_models)}
         if args.task == "generation":
-            return {"generation": await eval_generation()}
-        return {"e2e": await eval_e2e()}
+            return {"generation": await eval_generation(local_models=local_models)}
+        return {"e2e": await eval_e2e(llm=args.llm, local_models=local_models)}
 
     report = asyncio.run(_go())
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+    output = report_folder(ROOT)
     stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
-    path = REPORT_DIR / f"{args.task}_{stamp}.json"
-    latest = REPORT_DIR / "latest.json"
+    path = output / f"{args.task}_{stamp}.json"
+    latest = output / "latest.json"
+    if path.resolve() != path or latest.resolve() != latest:
+        parser.error("Unexpected report link")
     text = json.dumps(report, ensure_ascii=False, indent=2)
     path.write_text(text, encoding="utf-8")
     latest.write_text(text, encoding="utf-8")

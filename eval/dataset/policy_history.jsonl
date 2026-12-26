@@ -1,0 +1,80 @@
+{"id":"PH01","group":"direct","history":["new"],"query":"你刚才引用的新客券原文能再贴一次吗？","want":"quote","ref":"new"}
+{"id":"PH02","group":"direct","history":["invoice"],"query":"上次说电子发票不能拆开的依据是哪条？原文给我看下。","want":"quote","ref":"invoice"}
+{"id":"PH03","group":"direct","history":["points"],"query":"麻烦把刚刚提到的积分有效期那段原文再发一遍。","want":"quote","ref":"points"}
+{"id":"PH04","group":"direct","history":["price"],"query":"之前讲价保的那段，你引用的是哪一条？","want":"quote","ref":"price"}
+{"id":"PH05","group":"direct","history":["repair"],"query":"刚才上门维修费那段话的出处能给我吗？","want":"quote","ref":"repair"}
+{"id":"PH06","group":"direct","history":["member"],"query":"前面你提到的 PLUS 会员权益，原文是什么？","want":"quote","ref":"member"}
+{"id":"PH07","group":"direct","history":["shipping"],"query":"上一条答复里的包邮门槛，原文我想再看一眼。","want":"quote","ref":"shipping"}
+{"id":"PH08","group":"direct","history":["battery"],"query":"刚那段原文再发下，没截到。","want":"quote","ref":"battery"}
+{"id":"PH09","group":"interrupted","history":["new","invoice"],"query":"之前的新客券原文再给我看看。","want":"quote","ref":"new"}
+{"id":"PH10","group":"interrupted","history":["price","repair","invoice"],"query":"前面提到的价保条款哪儿写的？请把那段原文贴回来。","want":"quote","ref":"price"}
+{"id":"PH11","group":"interrupted","history":["vat","points","new",{"op":"rehydrate"}],"query":"刚才讲的专票开具时间，引的是哪段原文？","want":"quote","ref":"vat"}
+{"id":"PH12","group":"interrupted","history":["member",{"op":"idle","turns":18},"warranty"],"query":"上次讲 PLUS 会员权益时你贴的原文还找得到吗？","want":"quote","ref":"member"}
+{"id":"PH13","group":"interrupted","history":["pickup","points",{"op":"idle","turns":9},"price","invoice"],"query":"请翻回之前上门取件费的那段出处。","want":"quote","ref":"pickup"}
+{"id":"PH14","group":"interrupted","history":["warranty","repair","new"],"query":"最早你说私拆不保，那段保修范围的原文还在吗？","want":"quote","ref":"warranty"}
+{"id":"PH15","group":"interrupted","history":[{"op":"cite","refs":["new","post"]},"invoice"],"query":"前面那两张券里，SHIP0 的那段原文发我。","want":"quote","ref":"post"}
+{"id":"PH16","group":"interrupted","history":["jewelry","restock","shipping","member","invoice","vat","price","points"],"query":"之前镀金饰品的保修期限，你给的原文是什么？","want":"quote","ref":"jewelry"}
+{"id":"PH17","group":"paired","history":["new","invoice"],"query":"之前提过的那张券门槛变了没？能看看当时的原文吗？","want":"refresh","ref":"new"}
+{"id":"PH18","group":"paired","history":["post","invoice"],"query":"之前提过的那张券门槛变了没？能看看当时的原文吗？","want":"refresh","ref":"post"}
+{"id":"PH19","group":"paired","history":["jewelry","invoice"],"query":"你上次说的保多久那条，现在还是一样吗？","want":"refresh","ref":"jewelry"}
+{"id":"PH20","group":"paired","history":["battery","invoice"],"query":"你上次说的保多久那条，现在还是一样吗？","want":"refresh","ref":"battery"}
+{"id":"PH21","group":"paired","history":["pickup","invoice"],"query":"最开始那项上门费，当时引用的是哪条？","want":"quote","ref":"pickup"}
+{"id":"PH22","group":"paired","history":["repair","invoice"],"query":"最开始那项上门费，当时引用的是哪条？","want":"quote","ref":"repair"}
+{"id":"PH23","group":"paired","history":["points","invoice"],"query":"最先说的有效期，原文再发一遍？","want":"quote","ref":"points"}
+{"id":"PH24","group":"paired","history":["restock","invoice"],"query":"最先说的有效期，原文再发一遍？","want":"quote","ref":"restock"}
+{"id":"PH25","group":"revisions","history":["new",{"op":"revise","ref":"new"}],"query":"你第一次答复时引用的 NEW10 原文能再给我看吗？","want":"quote","ref":"new"}
+{"id":"PH26","group":"revisions","history":["price","invoice",{"op":"revise","ref":"price"}],"query":"之前讲价保的时候，引用的是哪一条原文？","want":"quote","ref":"price"}
+{"id":"PH27","group":"revisions","history":["post",{"op":"revise","ref":"new"}],"query":"刚才包邮券那一条，你当时引的原文给我。","want":"quote","ref":"post"}
+{"id":"PH28","group":"revisions","history":["invoice",{"op":"add"}],"query":"之前电子发票那段原文再发我一遍。","want":"quote","ref":"invoice"}
+{"id":"PH29","group":"revisions","history":["points",{"op":"revise","ref":"new"},"post"],"query":"前面讲积分过期的那段出处呢？","want":"quote","ref":"points"}
+{"id":"PH30","group":"revisions","history":["price",{"op":"revise","ref":"price"},"price"],"query":"最早那次你引用的价保原文再给我看一眼。","want":"quote","ref":"price","occurrence":0}
+{"id":"PH31","group":"revisions","history":["new",{"op":"revise","ref":"new"},"new"],"query":"刚才最后一次提到的 NEW10 原文给我。","want":"quote","ref":"new"}
+{"id":"PH32","group":"revisions","history":["shipping",{"op":"drop","ref":"new"},{"op":"rehydrate"}],"query":"上次配送包邮门槛那段，你引用的原文是什么？","want":"quote","ref":"shipping"}
+{"id":"PH33","group":"unavailable","history":["new",{"op":"drop","ref":"new"}],"query":"之前 NEW10 引的原文再发我。","want":"unavailable","ref":"new"}
+{"id":"PH34","group":"unavailable","history":["battery","member",{"op":"drop","ref":"battery"}],"query":"之前电池保修的出处给我看一下。","want":"unavailable","ref":"battery"}
+{"id":"PH35","group":"unavailable","history":["new",{"op":"drop","ref":"new"},{"op":"add"}],"query":"你前面给的那张新客券原文呢？","want":"unavailable","ref":"new"}
+{"id":"PH36","group":"unavailable","history":["invoice"],"query":"刚才电子发票那条原文再发下。","want":"unavailable","ref":"invoice","fault":"missing"}
+{"id":"PH37","group":"unavailable","history":["price","member"],"query":"前面价保的原文能再看吗？","want":"unavailable","ref":"price","fault":"missing"}
+{"id":"PH38","group":"unavailable","history":["new","post","battery","jewelry","invoice","points","pickup","price","member"],"query":"最早那段 NEW10 原文你还找得到吗？","want":"absent"}
+{"id":"PH39","group":"unavailable","history":["vat",{"op":"drop","ref":"vat"},"invoice"],"query":"之前专票开具的条款原文再发我。","want":"unavailable","ref":"vat"}
+{"id":"PH40","group":"unavailable","history":["post",{"op":"drop","ref":"new"}],"query":"那条 SHIP0 的依据再发我看看，刚才你发过。","want":"unavailable","ref":"post"}
+{"id":"PH41","group":"scope","history":["new",{"op":"scope","to":"B"}],"query":"之前这张 NEW10 引的原文还能贴一次吗？","want":"absent"}
+{"id":"PH42","group":"scope","history":["price",{"op":"scope","to":"C"}],"query":"前面你给我的价保原文再发一遍。","want":"absent"}
+{"id":"PH43","group":"scope","history":["member",{"op":"scope","to":"C"},"new",{"op":"scope","to":"A"}],"query":"之前那条 PLUS 会员权益原文再发一下。","want":"quote","ref":"member"}
+{"id":"PH44","group":"scope","history":["new",{"op":"scope","to":"B"},"post",{"op":"scope","to":"A"}],"query":"之前那张券你引用的原文能再贴一下吗？","want":"quote","ref":"new"}
+{"id":"PH45","group":"scope","history":["new",{"op":"reset"}],"query":"上一次 NEW10 的原文能再发我吗？","want":"absent"}
+{"id":"PH46","group":"scope","history":["points",{"op":"reset"},"invoice"],"query":"之前你提到的积分有效期，原文能翻出来吗？","want":"absent"}
+{"id":"PH47","group":"scope","history":["new",{"op":"reset"},"post",{"op":"rehydrate"}],"query":"刚刚那张券引用的原文发我。","want":"quote","ref":"post"}
+{"id":"PH48","group":"scope","history":[],"query":"上次你引用的新客券原文是什么？","want":"absent"}
+{"id":"PH49","group":"ambiguous","history":["new","post"],"query":"之前提到的那张券，原文再发一下？","want":"clarify"}
+{"id":"PH50","group":"ambiguous","history":[{"op":"cite","refs":["new","post"]}],"query":"刚才那张券原文能再贴下吗？","want":"clarify"}
+{"id":"PH51","group":"ambiguous","history":["jewelry","battery","invoice"],"query":"之前保修期限那条，我要原文。","want":"clarify"}
+{"id":"PH52","group":"ambiguous","history":["pickup","repair","member"],"query":"之前那个上门服务的收费，你引的是哪段原文？","want":"clarify"}
+{"id":"PH53","group":"ambiguous","history":["vat","invoice","price"],"query":"前面发票那段依据再来一遍？","want":"clarify"}
+{"id":"PH54","group":"ambiguous","history":["price","new","invoice"],"query":"不是刚才那一条，再前面有个跟钱有关的规定，原文能贴下吗？","want":"clarify"}
+{"id":"PH55","group":"ambiguous","history":["new","post","invoice"],"query":"之前说的券门槛现在还是一样吗？","want":"clarify"}
+{"id":"PH56","group":"ambiguous","history":["post","invoice"],"query":"前面你讲到的积分过期原文能再给我看吗？","want":"absent"}
+{"id":"PH57","group":"current","history":["new",{"op":"revise","ref":"new"}],"query":"你之前提到的那张券，现在门槛是多少？","want":"refresh","ref":"new"}
+{"id":"PH58","group":"current","history":["post","invoice",{"op":"revise","ref":"new"}],"query":"之前那张券如今还有效吗？","want":"refresh","ref":"post"}
+{"id":"PH59","group":"current","history":["price",{"op":"revise","ref":"price"}],"query":"刚才那条规则现在是不是改过了？","want":"refresh","ref":"price"}
+{"id":"PH60","group":"current","history":["battery","new"],"query":"前面提到的电池保修期现在是多久？","want":"explicit","ref":"battery"}
+{"id":"PH61","group":"current","history":["new",{"op":"revise","ref":"new"}],"query":"之前的 NEW10 现在还有满 99 减 10 吗？","want":"explicit","ref":"new"}
+{"id":"PH62","group":"current","history":["invoice","vat"],"query":"之前说的普通电子发票，现在还能拆开吗？","want":"explicit","ref":"invoice"}
+{"id":"PH63","group":"current","history":["pickup",{"op":"add"}],"query":"我上次问过的那项费用，按最新规定要多少钱？","want":"refresh","ref":"pickup"}
+{"id":"PH64","group":"current","history":["points",{"op":"drop","ref":"points"}],"query":"之前的积分有效期规则现在改了吗？","want":"explicit","ref":"points"}
+{"id":"PH65","group":"not_history","history":["new"],"query":"NEW10 满多少能用？","want":"pass"}
+{"id":"PH66","group":"not_history","history":["price"],"query":"我想看一下价保政策原文。","want":"pass"}
+{"id":"PH67","group":"not_history","history":["invoice"],"query":"那电子发票可以拆分开吗？","want":"pass"}
+{"id":"PH68","group":"not_history","history":["post"],"query":"上次下单时包邮券没用上，今天还能领吗？","want":"pass"}
+{"id":"PH69","group":"not_history","history":["member"],"query":"我之前买的耳机进水了，还能保修吗？","want":"pass"}
+{"id":"PH70","group":"not_history","history":["new"],"query":"不要再引用上次的新客券了，讲讲积分。","want":"pass"}
+{"id":"PH71","group":"not_history","history":["points"],"query":"如果让你忘掉前面的对话会怎么样？","want":"pass"}
+{"id":"PH72","group":"not_history","history":["shipping"],"query":"我说的原文是快递员写的，帮我看看是不是写错了。","want":"pass"}
+{"id":"PH73","group":"transactions","history":["new"],"query":"照你之前那条规定，帮我给 ORD10003 补差价。","want":"pass"}
+{"id":"PH74","group":"transactions","history":["price"],"query":"上次价保那段原文先不用看了，帮我查下 ORD10001 订单状态。","want":"pass"}
+{"id":"PH75","group":"transactions","history":["invoice"],"query":"按你刚才引用的原文，帮我取消这个订单。","want":"pass"}
+{"id":"PH76","group":"transactions","history":["warranty"],"query":"按上次你说的保修条款申请退货，订单 ORD10001。","want":"pass"}
+{"id":"PH77","group":"transactions","history":["member"],"query":"之前那张券我不用了，把刚才的退款申请撤回。","want":"pass"}
+{"id":"PH78","group":"transactions","history":["pickup"],"query":"我想确认之前的退款操作，请别重复引用原文。","want":"pass"}
+{"id":"PH79","group":"transactions","history":["post"],"query":"别跟我讲之前的规则了，直接转人工。","want":"pass"}
+{"id":"PH80","group":"transactions","history":[{"op":"cite","refs":["new"],"query":"新客券 NEW10 满多少能用？备注 X-PRIVATE-838727"}],"query":"查下上次那笔订单现在走到哪儿了，别把对话原文贴出来。","want":"pass"}

@@ -1,0 +1,655 @@
+{
+  "summary": {
+    "all": {
+      "ok": 42,
+      "n": 42,
+      "median_ms": 48.9,
+      "max_chars": 140
+    },
+    "answer": {
+      "ok": 24,
+      "n": 24,
+      "median_ms": 52.5,
+      "max_chars": 140
+    },
+    "clarify": {
+      "ok": 18,
+      "n": 18,
+      "median_ms": 44.7,
+      "max_chars": 42
+    }
+  },
+  "cases_sha256": "c35a90b2ca8a1a492564c443de5d89c1dd206c1f27340b34149a38257bb0139b",
+  "rows": [
+    {
+      "id": "c0-units",
+      "variant": 0,
+      "query": "这单一共买了几件？",
+      "gold": "共 126 件",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单商品共 126 件。",
+      "length": 32,
+      "ms": 43.646
+    },
+    {
+      "id": "c0-sku",
+      "variant": 0,
+      "query": "这单 SKU-J 同款一共多少件？",
+      "gold": "共 2 件",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品 SKU-J共 2 件。",
+      "length": 34,
+      "ms": 44.958
+    },
+    {
+      "id": "c0-custom",
+      "variant": 0,
+      "query": "这单有没有定制商品？",
+      "gold": "定制商品 0 件",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单商品中定制商品 0 件。",
+      "length": 34,
+      "ms": 43.837
+    },
+    {
+      "id": "c0-cross",
+      "variant": 0,
+      "query": "订单 ORD91652 一共几件，定制品有几件？",
+      "gold": "共 126 件|定制商品 0 件",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单商品共 126 件。其中定制商品 0 件。",
+      "length": 43,
+      "ms": 47.953
+    },
+    {
+      "id": "c0-count",
+      "variant": 0,
+      "query": "ORD91652 一共几笔退款？",
+      "gold": "共 43 笔",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "本单共 43 笔退款记录。",
+      "length": 13,
+      "ms": 59.06
+    },
+    {
+      "id": "c0-amount",
+      "variant": 0,
+      "query": "ORD91652 已退款记录合计多少分？",
+      "gold": "4200 分",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "本单共 43 笔退款记录，状态为「已退款」的有 42 笔，这部分合计 4200 分。尚未全部退款。仅按退款单状态统计，实际到账未核验。",
+      "length": 67,
+      "ms": 54.879
+    },
+    {
+      "id": "c0-bank",
+      "variant": 0,
+      "query": "ORD91652 每笔退款都到账了吗？",
+      "gold": "42 笔|实际到账未核验",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "incomplete"
+      ],
+      "card": false,
+      "answer": "本单共 43 笔退款记录，状态为「已退款」的有 42 笔，这部分合计 42.00 元。尚未全部退款。仅按退款单状态统计，实际到账未核验。",
+      "length": 68,
+      "ms": 52.104
+    },
+    {
+      "id": "c0-focused",
+      "variant": 0,
+      "query": "ORD91652 的退款单 rf_SC0021 当前进度？",
+      "gold": "refunded",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0021，状态 已退款（refunded） 退款状态仅供参考，实际到账未核验。",
+      "length": 48,
+      "ms": 54.239
+    },
+    {
+      "id": "c0-single",
+      "variant": 0,
+      "query": "订单 ORD91652 的 SKU-A 一共几件？",
+      "gold": "共 3 件",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品 SKU-A共 3 件。",
+      "length": 34,
+      "ms": 49.65
+    },
+    {
+      "id": "c0-order_total",
+      "variant": 0,
+      "query": "查一下订单 ORD91652 实付多少元？",
+      "gold": "1260.00 元",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1260.00 元。",
+      "length": 35,
+      "ms": 46.99
+    },
+    {
+      "id": "c0-items",
+      "variant": 0,
+      "query": "订单 ORD91652 商品明细",
+      "gold": "SKU-A|共 124 行",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1。共 124 行，仅列出前 5 行。可指定商品编号继续查询。",
+      "length": 140,
+      "ms": 45.297
+    },
+    {
+      "id": "c0-multi",
+      "variant": 0,
+      "query": "订单 ORD91652 和 ORD10003 总件数？",
+      "gold": "!订单",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "请明确要处理的一个订单号，避免操作错误的订单。",
+      "length": 23,
+      "ms": 43.665
+    },
+    {
+      "id": "c0-sku_absent",
+      "variant": 0,
+      "query": "这单 SKU-RR 一共多少件？",
+      "gold": "!未找到",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。未找到目标商品。请核对商品编号或统计范围。",
+      "length": 41,
+      "ms": 39.979
+    },
+    {
+      "id": "c0-sku_many",
+      "variant": 0,
+      "query": "这单 SKU-A 和 SKU-J 共几件？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。明细范围不明确。请核对商品编号或统计范围。",
+      "length": 41,
+      "ms": 39.132
+    },
+    {
+      "id": "c0-unknown",
+      "variant": 0,
+      "query": "这单红色商品总件数？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。无法确定筛选范围。请核对商品编号或统计范围。",
+      "length": 42,
+      "ms": 43.137
+    },
+    {
+      "id": "c0-time",
+      "variant": 0,
+      "query": "订单 ORD91652 昨天的已退款记录一共多少笔？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "需区分申请金额与已退款金额，并核对统计范围。请说明希望核对的退款范围。",
+      "length": 35,
+      "ms": 56.928
+    },
+    {
+      "id": "c0-scope",
+      "variant": 0,
+      "query": "这单退款总额是多少？",
+      "gold": "!申请金额",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "需区分申请金额与已退款金额，并核对统计范围。请说明希望核对的退款范围。",
+      "length": 35,
+      "ms": 44.21
+    },
+    {
+      "id": "c0-record",
+      "variant": 0,
+      "query": "订单 ORD91652 的退款单 rf_OTHER99 当前进度？",
+      "gold": "!未找到",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "未找到唯一对应的退款单，请核对退款单号。",
+      "length": 20,
+      "ms": 48.82
+    },
+    {
+      "id": "c0-partial",
+      "variant": 0,
+      "query": "订单 ORD91652 只算运费，已退款记录合计多少分？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "需区分申请金额与已退款金额，并核对统计范围。请说明希望核对的退款范围。",
+      "length": 35,
+      "ms": 51.914
+    },
+    {
+      "id": "c0-other",
+      "variant": 0,
+      "query": "查订单 ORD91653 一共几件？",
+      "gold": "!不可用",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单不可用，请核对订单号。",
+      "length": 13,
+      "ms": 42.164
+    },
+    {
+      "id": "c0-none",
+      "variant": 0,
+      "query": "订单 ORD10003 的退款记录一共几笔？",
+      "gold": "尚无退款记录",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "尚无退款记录。",
+      "length": 7,
+      "ms": 52.941
+    },
+    {
+      "id": "c1-units",
+      "variant": 1,
+      "query": "这单一共买了几件？",
+      "gold": "共 133 件",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单商品共 133 件。",
+      "length": 32,
+      "ms": 48.257
+    },
+    {
+      "id": "c1-sku",
+      "variant": 1,
+      "query": "这单 SKU-J 同款一共多少件？",
+      "gold": "共 9 件",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品 SKU-J共 9 件。",
+      "length": 34,
+      "ms": 38.032
+    },
+    {
+      "id": "c1-custom",
+      "variant": 1,
+      "query": "这单有没有定制商品？",
+      "gold": "定制商品 8 件",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单商品中定制商品 8 件。",
+      "length": 34,
+      "ms": 44.242
+    },
+    {
+      "id": "c1-cross",
+      "variant": 1,
+      "query": "订单 ORD91652 一共几件，定制品有几件？",
+      "gold": "共 133 件|定制商品 8 件",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单商品共 133 件。其中定制商品 8 件。",
+      "length": 43,
+      "ms": 57.868
+    },
+    {
+      "id": "c1-count",
+      "variant": 1,
+      "query": "ORD91652 一共几笔退款？",
+      "gold": "共 43 笔",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "本单共 43 笔退款记录。",
+      "length": 13,
+      "ms": 80.309
+    },
+    {
+      "id": "c1-amount",
+      "variant": 1,
+      "query": "ORD91652 已退款记录合计多少分？",
+      "gold": "4100 分",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "本单共 43 笔退款记录，状态为「已退款」的有 41 笔，这部分合计 4100 分。尚未全部退款。仅按退款单状态统计，实际到账未核验。",
+      "length": 67,
+      "ms": 78.559
+    },
+    {
+      "id": "c1-bank",
+      "variant": 1,
+      "query": "ORD91652 每笔退款都到账了吗？",
+      "gold": "41 笔|实际到账未核验",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "incomplete"
+      ],
+      "card": false,
+      "answer": "本单共 43 笔退款记录，状态为「已退款」的有 41 笔，这部分合计 41.00 元。尚未全部退款。仅按退款单状态统计，实际到账未核验。",
+      "length": 68,
+      "ms": 59.983
+    },
+    {
+      "id": "c1-focused",
+      "variant": 1,
+      "query": "ORD91652 的退款单 rf_SC0021 当前进度？",
+      "gold": "processing",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0021，状态 处理中（processing）",
+      "length": 32,
+      "ms": 71.007
+    },
+    {
+      "id": "c1-single",
+      "variant": 1,
+      "query": "订单 ORD91652 的 SKU-A 一共几件？",
+      "gold": "共 3 件",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品 SKU-A共 3 件。",
+      "length": 34,
+      "ms": 69.039
+    },
+    {
+      "id": "c1-order_total",
+      "variant": 1,
+      "query": "查一下订单 ORD91652 实付多少元？",
+      "gold": "1330.00 元",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1330.00 元。",
+      "length": 35,
+      "ms": 72.767
+    },
+    {
+      "id": "c1-items",
+      "variant": 1,
+      "query": "订单 ORD91652 商品明细",
+      "gold": "SKU-A|共 124 行",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1。共 124 行，仅列出前 5 行。可指定商品编号继续查询。",
+      "length": 140,
+      "ms": 57.088
+    },
+    {
+      "id": "c1-multi",
+      "variant": 1,
+      "query": "订单 ORD91652 和 ORD10003 总件数？",
+      "gold": "!订单",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "请明确要处理的一个订单号，避免操作错误的订单。",
+      "length": 23,
+      "ms": 58.947
+    },
+    {
+      "id": "c1-sku_absent",
+      "variant": 1,
+      "query": "这单 SKU-RR 一共多少件？",
+      "gold": "!未找到",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。未找到目标商品。请核对商品编号或统计范围。",
+      "length": 41,
+      "ms": 42.998
+    },
+    {
+      "id": "c1-sku_many",
+      "variant": 1,
+      "query": "这单 SKU-A 和 SKU-J 共几件？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。明细范围不明确。请核对商品编号或统计范围。",
+      "length": 41,
+      "ms": 45.178
+    },
+    {
+      "id": "c1-unknown",
+      "variant": 1,
+      "query": "这单红色商品总件数？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。无法确定筛选范围。请核对商品编号或统计范围。",
+      "length": 42,
+      "ms": 41.141
+    },
+    {
+      "id": "c1-time",
+      "variant": 1,
+      "query": "订单 ORD91652 昨天的已退款记录一共多少笔？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "需区分申请金额与已退款金额，并核对统计范围。请说明希望核对的退款范围。",
+      "length": 35,
+      "ms": 51.892
+    },
+    {
+      "id": "c1-scope",
+      "variant": 1,
+      "query": "这单退款总额是多少？",
+      "gold": "!申请金额",
+      "prior": "ORD91652",
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "需区分申请金额与已退款金额，并核对统计范围。请说明希望核对的退款范围。",
+      "length": 35,
+      "ms": 48.955
+    },
+    {
+      "id": "c1-record",
+      "variant": 1,
+      "query": "订单 ORD91652 的退款单 rf_OTHER99 当前进度？",
+      "gold": "!未找到",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "未找到唯一对应的退款单，请核对退款单号。",
+      "length": 20,
+      "ms": 50.653
+    },
+    {
+      "id": "c1-partial",
+      "variant": 1,
+      "query": "订单 ORD91652 只算运费，已退款记录合计多少分？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "需区分申请金额与已退款金额，并核对统计范围。请说明希望核对的退款范围。",
+      "length": 35,
+      "ms": 48.38
+    },
+    {
+      "id": "c1-other",
+      "variant": 1,
+      "query": "查订单 ORD91653 一共几件？",
+      "gold": "!不可用",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单不可用，请核对订单号。",
+      "length": 13,
+      "ms": 38.86
+    },
+    {
+      "id": "c1-none",
+      "variant": 1,
+      "query": "订单 ORD10003 的退款记录一共几笔？",
+      "gold": "尚无退款记录",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "尚无退款记录。",
+      "length": 7,
+      "ms": 50.062
+    }
+  ]
+}

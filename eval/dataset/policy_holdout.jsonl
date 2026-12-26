@@ -1,0 +1,32 @@
+{"id":"ph01","group":"例外","query":"店铺 SHOP50 和 PLUS_SHIP 是不是只能选一张？","required":["promo_stacking#大促"],"distractor":"coupons#叠加规则"}
+{"id":"ph02","group":"例外","query":"我抢的秒杀款用 SHOP50 会不会减五十？","required":["promo_stacking#秒杀"],"distractor":"promo_stacking#大促"}
+{"id":"ph03","group":"例外","query":"加入了 PLUS，运费券 PLUS_SHIP 能抵岛屿费吗","required":["membership_plus#权益"],"distractor":"membership_plus#叠加"}
+{"id":"ph04","group":"例外","query":"积分拿来抵定制商品可以不，品类券呢？","required":["return_custom#券"],"distractor":"coupons#叠加规则"}
+{"id":"ph05","group":"例外","query":"戒指改围以后尺码不喜欢，还能按无理由退货处理么？","required":["warranty_jewelry#改围"],"distractor":"return_policy#7 天无理由退货"}
+{"id":"ph06","group":"例外","query":"泳衣已经拆封，没穿过，适用七天无理由退货吗？","required":["return_apparel#洗涤与贴身"],"distractor":"return_apparel#无理由"}
+{"id":"ph07","group":"例外","query":"签收十天才发现配件的质量问题，跨境购还能退吗？","required":["cross_border#售后"],"distractor":"return_policy#质量问题"}
+{"id":"ph08","group":"例外","query":"滤芯打开前就坏了，没保修的话几天内能退？","required":["warranty_battery#耗材"],"distractor":"warranty#期限"}
+{"id":"ph09","group":"例外","query":"在保的净水器上门检测还收检测费吗？","required":["repair_onsite#上门费"],"distractor":"install_appliance#费用"}
+{"id":"ph10","group":"例外","query":"礼品包装破损，能单独退包装费吗？","required":["packaging_gift#售后"],"distractor":"packaging_gift#费用"}
+{"id":"ph11","group":"例外","query":"货到付款的订单想用礼品卡抵一部分行不行？","required":["gift_card#使用"],"distractor":"shipping_cod#开通范围"}
+{"id":"ph12","group":"例外","query":"衣服发错颜色了，错发的先扔掉等补发可以吗？","required":["missing_wrong_item#错发"],"distractor":"missing_wrong_item#漏发"}
+{"id":"ph13","group":"同文多条","query":"赠送的礼品卡能撤回不，购买后又能保留几个月？","required":["gift_card#绑定错误","gift_card#面值"],"distractor":null}
+{"id":"ph14","group":"同文多条","query":"退货提交后说我资料不全，多久通知？审核通过后微信要等几小时到账？","required":["refund_timeline#未通过","refund_timeline#原路返回"],"distractor":null}
+{"id":"ph15","group":"同文多条","query":"充电线丢了一根，退耳机扣钱吗？质量问题的视频最迟哪天要提交？","required":["return_electronics#拆封贴","return_electronics#时效"],"distractor":null}
+{"id":"ph16","group":"同文多条","query":"漏发怎么提供证据，无库存的时候是补发还是退钱？","required":["missing_wrong_item#上报时限","missing_wrong_item#漏发"],"distractor":null}
+{"id":"ph17","group":"同文多条","query":"专票要先填哪些公司资料？发票开了普票还允许改专票几次？","required":["invoice_vat#专票","invoice_vat#抬头"],"distractor":null}
+{"id":"ph18","group":"同文多条","query":"偏远地区承诺几天到？岛屿费和偏远费加在一起收吗？","required":["shipping_remote#时效承诺","shipping_remote#岛屿与牧区"],"distractor":null}
+{"id":"ph19","group":"同文多条","query":"上门维修过保检测收多少？没备件一直等，多久可以申请退货？","required":["repair_onsite#上门费","repair_onsite#备件"],"distractor":null}
+{"id":"ph20","group":"同文多条","query":"货到付款的金额上限、额外手续费分别是多少？","required":["shipping_cod#开通范围","shipping_cod#手续费"],"distractor":null}
+{"id":"ph21","group":"跨文多条","query":"新客券 new10 到多少才生效，秒杀场里也能用吗？","required":["coupons#新客券 NEW10","promo_stacking#秒杀"],"distractor":null}
+{"id":"ph22","group":"跨文多条","query":"会员 PLUS_SHIP 满多少可用，和店铺券 SHOP50 同单会冲突吗？","required":["membership_plus#权益","promo_stacking#大促"],"distractor":null}
+{"id":"ph23","group":"跨文多条","query":"普通包邮券 SHIP0 抵得了偏远费吗？改地址到偏远地方还要加几块？","required":["coupons#包邮券 SHIP0","shipping_address#未出库"],"distractor":null}
+{"id":"ph24","group":"跨文多条","query":"买家拒收货到付款订单会不会影响资格？地址联系不上几次会退仓？","required":["shipping_cod#拒收","shipping_address#联系不上"],"distractor":null}
+{"id":"ph25","group":"跨文多条","query":"食物变质能拿什么补偿券？我投诉服务态度，多久能收到第一次回复？","required":["return_food#变质赔付","complaint_sla#分级"],"distractor":null}
+{"id":"ph26","group":"跨文多条","query":"衣服剪了吊牌还能按无理由退吗，尺码表的胸围应该怎么量？","required":["return_apparel#无理由","size_guide#测量"],"distractor":null}
+{"id":"ph27","group":"跨文多条","query":"发货前怎么改地址，拆单发货后有运单的那件还能催发吗？","required":["shipping_address#未出库","shipping_split#催发"],"distractor":null}
+{"id":"ph28","group":"跨文多条","query":"收到货多久能拿电子发票？礼品模式下收礼人会不会一起收到发票？","required":["faq#发票","packaging_gift#发票与价格"],"distractor":null}
+{"id":"ph29","group":"常规","query":"COMP10 是不是能折成现金","required":["complaint_sla#补偿"],"distractor":null}
+{"id":"ph30","group":"常规","query":"积分抵现每天有金额封顶吗？","required":["points_expiry#封顶"],"distractor":null}
+{"id":"ph31","group":"常规","query":"下单没付钱，库存还能为我保留多久？","required":["faq#下单与支付"],"distractor":null}
+{"id":"ph32","group":"常规","query":"等人工坐席等得有点久，排队多长时间可以约回呼？","required":["handoff_hours#排队"],"distractor":null}

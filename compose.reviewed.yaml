@@ -1,0 +1,19 @@
+# Opt-in. Keep reviewed inputs separate from data, code and the public corpus.
+# docker compose -f docker-compose.yml -f compose.reviewed.yaml up -d --build
+services:
+  init:
+    environment: &review_settings
+      KNOWLEDGE_PUBLICATION_MODE: reviewed
+      KNOWLEDGE_REVIEW_FILE: /run/commercepilot/reviews/policy-release.json
+    volumes:
+      - &release_mount
+        type: bind
+        source: ./data/local/reviews
+        target: /run/commercepilot/reviews
+        read_only: true
+        bind:
+          create_host_path: false
+  api:
+    environment: *review_settings
+    volumes:
+      - *release_mount

@@ -28,5 +28,10 @@
 *.js text eol=lf
 
 # 语言统计时把文档类排除出“代码”口径
-docs/** linguist-documentation
 knowledge/** linguist-documentation
+
+eval/fixtures/** -text
+eval/fixtures/*.zip binary
+# These inputs and outputs are sealed byte-for-byte, including line endings.
+eval/dataset/** -text
+eval/reports/persistent/** -text

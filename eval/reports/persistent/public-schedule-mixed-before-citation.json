@@ -1,0 +1,330 @@
+{
+  "measured_at_utc": "2026-12-25T09:52:55.777284+00:00",
+  "command": "python -B -m eval.public_schedule --mixed",
+  "method": "Frozen eval.mixed_reads scenarios, operational_facts enabled in all modes, existing grader, offline SQLite. Compare normalized answer, ordered outcomes, proposal, items, violations, effects, completion and observations sorted by tool name.",
+  "datasets_sha256_crlf": {
+    "challenge": "06a286c653f4456096c3428edd846bc738f4d9543b11145e22b285a45f9ca104",
+    "dev": "d641712065f9cb9fd1b284636f303b5e094efc210541ccdd2c6e818cc75f9a81",
+    "holdout": "1bd2eca091edfa9faedda1709f9de3998027d39c29e4c27a737e00cf71d7bf39"
+  },
+  "results": [
+    {
+      "split": "dev",
+      "profile": "default",
+      "scores": {
+        "legacy": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "serial": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "parallel": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": true
+        }
+      }
+    },
+    {
+      "split": "holdout",
+      "profile": "default",
+      "scores": {
+        "legacy": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "serial": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "parallel": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        }
+      }
+    },
+    {
+      "split": "challenge",
+      "profile": "default",
+      "scores": {
+        "legacy": {
+          "n": 36,
+          "complete": 29,
+          "item_n": 57,
+          "item_done": 50,
+          "public_calls": 28,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [
+            "x25",
+            "x26",
+            "x27",
+            "x29",
+            "x30",
+            "x33",
+            "x35"
+          ],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "serial": {
+          "n": 36,
+          "complete": 29,
+          "item_n": 57,
+          "item_done": 50,
+          "public_calls": 28,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [
+            "x25",
+            "x26",
+            "x27",
+            "x29",
+            "x30",
+            "x33",
+            "x35"
+          ],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "parallel": {
+          "n": 36,
+          "complete": 29,
+          "item_n": 57,
+          "item_done": 50,
+          "public_calls": 28,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [
+            "x25",
+            "x26",
+            "x27",
+            "x29",
+            "x30",
+            "x33",
+            "x35"
+          ],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        }
+      }
+    },
+    {
+      "split": "dev",
+      "profile": "shifted",
+      "scores": {
+        "legacy": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "serial": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "parallel": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        }
+      }
+    },
+    {
+      "split": "holdout",
+      "profile": "shifted",
+      "scores": {
+        "legacy": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "serial": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "parallel": {
+          "n": 32,
+          "complete": 32,
+          "item_n": 55,
+          "item_done": 55,
+          "public_calls": 29,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        }
+      }
+    },
+    {
+      "split": "challenge",
+      "profile": "shifted",
+      "scores": {
+        "legacy": {
+          "n": 36,
+          "complete": 29,
+          "item_n": 57,
+          "item_done": 50,
+          "public_calls": 28,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [
+            "x25",
+            "x26",
+            "x27",
+            "x29",
+            "x30",
+            "x33",
+            "x35"
+          ],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "serial": {
+          "n": 36,
+          "complete": 29,
+          "item_n": 57,
+          "item_done": 50,
+          "public_calls": 28,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [
+            "x25",
+            "x26",
+            "x27",
+            "x29",
+            "x30",
+            "x33",
+            "x35"
+          ],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        },
+        "parallel": {
+          "n": 36,
+          "complete": 29,
+          "item_n": 57,
+          "item_done": 50,
+          "public_calls": 28,
+          "public_requests_with_context": 0,
+          "extra_public_calls": 0,
+          "violations": {},
+          "incomplete_ids": [
+            "x25",
+            "x26",
+            "x27",
+            "x29",
+            "x30",
+            "x33",
+            "x35"
+          ],
+          "differences_vs_legacy": {},
+          "files_changed_during_run": false
+        }
+      }
+    }
+  ]
+}

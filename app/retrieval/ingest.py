@@ -8,6 +8,8 @@ from pathlib import Path
 
 from app.config.settings import Settings, get_settings
 from app.core.enums import DocumentCategory
+from app.core.exceptions import InvalidRequestError
+from app.guardrails.public_material import policy_text_issue, public_clause
 from app.providers.base import EmbeddingProvider
 from app.retrieval.bm25 import BM25Retriever
 from app.retrieval.chunking import document_id_from_path
@@ -77,6 +79,8 @@ class KnowledgeIngestor:
         self._settings = settings or get_settings()
 
     async def load(self) -> tuple[list[RetrievedChunk], list[VectorRecord]]:
+        if self._settings.knowledge_publication_mode == "reviewed":
+            raise InvalidRequestError("审核模式仅支持使用版本发布服务。")
         files = list_knowledge_files(self._knowledge_dir)
         chunks: list[RetrievedChunk] = []
         for path in files:
@@ -91,6 +95,15 @@ class KnowledgeIngestor:
                 category=category,
                 settings=self._settings,
             )
+            if (
+                policy_text_issue(path.name)
+                or (
+                    path.suffix.lower() in {".md", ".markdown"}
+                    and policy_text_issue(path.read_text("utf-8-sig"))
+                )
+                or not all(public_clause(c) for c in file_chunks)
+            ):
+                raise InvalidRequestError("请编辑复核客服资料后再发布。")
             chunks.extend(file_chunks)
         chunks = dedupe_chunks(chunks)
         if not chunks:

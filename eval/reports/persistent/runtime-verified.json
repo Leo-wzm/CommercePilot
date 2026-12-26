@@ -1,0 +1,665 @@
+{
+  "label": "current",
+  "rounds": 5,
+  "postgres": "16.15",
+  "workers": 2,
+  "model": "offline",
+  "passes": {
+    "overlap": 5,
+    "bounded_admission": 5,
+    "expired_session": 5,
+    "expired_request": 5,
+    "concurrent_first": 5,
+    "stream_interrupted": 5,
+    "stream_committed": 5,
+    "disconnect_during_read": 5,
+    "disconnect_during_send": 5,
+    "switch_after_interruption": 5,
+    "switch_after_crash": 5,
+    "atomic_refund": 5,
+    "distinct_confirmations": 5,
+    "stale_confirmation": 5
+  },
+  "code": {
+    "services/chat_service.py": "dcdb2659ca5bf3e4d7b2096e48112cbe56faa04bd66759a2f0c1f2b49ca3df88",
+    "services/turns.py": "abd96ec1f8aff05b65901e16a17a69f7a4df7cb1650aafc8d97af97d2c8bdbe6",
+    "services/actions.py": "4d6b9f45b3f1cc359aed1529ca02b726463c863e37b3f3c14a60cb8e2093bd84",
+    "services/session_runtime.py": "a79eb3f0983e077d0b5fdde7ed525f9bc9a7eb8e8473432c709e87868e0038e4",
+    "api/routes/chat.py": "130fd399df9b55d096052d9146d655f57e69610563db7b918dadf28e9a840519",
+    "repositories/models.py": "cc2e96113568b413bf9384357475ac48ab5ebc934e4935ec19e729f18d02542e"
+  },
+  "runner_sha256": "516b73f5512d2f67ab2cfb1668a51d1600344ba8446c5b5e66d573e1501e4371",
+  "packages": {
+    "SQLAlchemy": "2.0.54",
+    "asyncpg": "0.30.0",
+    "anyio": "4.15.1",
+    "sse-starlette": "2.4.1"
+  },
+  "observations": [
+    {
+      "postgres": "16.15",
+      "distinct_backends": 2,
+      "checks": {
+        "overlap": {
+          "pass": true,
+          "same_session_waited": true,
+          "ordered": true,
+          "right_order": true,
+          "other_session_progressed": true
+        },
+        "bounded_admission": {
+          "pass": true,
+          "admission_budget_ms": 50,
+          "second_call_ms": 94.0,
+          "rejected_before_unlock": true,
+          "retry_after_unlock": true
+        },
+        "expired_session": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "expired_request": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "concurrent_first": {
+          "pass": true,
+          "responses_including_retries": 12,
+          "sessions": 1,
+          "cards": 1,
+          "committed_user_messages": 1,
+          "other_payload_rejected": true
+        },
+        "stream_interrupted": {
+          "pass": true,
+          "no_partial_history": true,
+          "retryable": true,
+          "same_key_succeeded": true,
+          "cancellation_logged": true,
+          "no_order_in_failure_trace": true
+        },
+        "stream_committed": {
+          "pass": true,
+          "read_only_recovery": true,
+          "replay_same_card": true,
+          "same_message_once": true,
+          "mismatched_recovery_rejected": true
+        },
+        "disconnect_during_read": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "disconnect_during_send": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "switch_after_interruption": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "switch_after_crash": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "atomic_refund": {
+          "pass": true,
+          "after_fault": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          },
+          "no_partial_history": true,
+          "after_retries": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          },
+          "responses_including_retries": 12,
+          "unique_receipts": 1,
+          "idempotent_recovery": true
+        },
+        "distinct_confirmations": {
+          "pass": true,
+          "successful": 12,
+          "distinct_receipts": 1,
+          "state": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          }
+        },
+        "stale_confirmation": {
+          "pass": true,
+          "card_valid_before_resuming": true,
+          "new_owner_completed": true,
+          "stale_confirmation_rejected": true,
+          "after_resume": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          }
+        }
+      }
+    },
+    {
+      "postgres": "16.15",
+      "distinct_backends": 2,
+      "checks": {
+        "overlap": {
+          "pass": true,
+          "same_session_waited": true,
+          "ordered": true,
+          "right_order": true,
+          "other_session_progressed": true
+        },
+        "bounded_admission": {
+          "pass": true,
+          "admission_budget_ms": 50,
+          "second_call_ms": 94.0,
+          "rejected_before_unlock": true,
+          "retry_after_unlock": true
+        },
+        "expired_session": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "expired_request": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "concurrent_first": {
+          "pass": true,
+          "responses_including_retries": 12,
+          "sessions": 1,
+          "cards": 1,
+          "committed_user_messages": 1,
+          "other_payload_rejected": true
+        },
+        "stream_interrupted": {
+          "pass": true,
+          "no_partial_history": true,
+          "retryable": true,
+          "same_key_succeeded": true,
+          "cancellation_logged": true,
+          "no_order_in_failure_trace": true
+        },
+        "stream_committed": {
+          "pass": true,
+          "read_only_recovery": true,
+          "replay_same_card": true,
+          "same_message_once": true,
+          "mismatched_recovery_rejected": true
+        },
+        "disconnect_during_read": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "disconnect_during_send": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "switch_after_interruption": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "switch_after_crash": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "atomic_refund": {
+          "pass": true,
+          "after_fault": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          },
+          "no_partial_history": true,
+          "after_retries": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          },
+          "responses_including_retries": 12,
+          "unique_receipts": 1,
+          "idempotent_recovery": true
+        },
+        "distinct_confirmations": {
+          "pass": true,
+          "successful": 12,
+          "distinct_receipts": 1,
+          "state": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          }
+        },
+        "stale_confirmation": {
+          "pass": true,
+          "card_valid_before_resuming": true,
+          "new_owner_completed": true,
+          "stale_confirmation_rejected": true,
+          "after_resume": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          }
+        }
+      }
+    },
+    {
+      "postgres": "16.15",
+      "distinct_backends": 2,
+      "checks": {
+        "overlap": {
+          "pass": true,
+          "same_session_waited": true,
+          "ordered": true,
+          "right_order": true,
+          "other_session_progressed": true
+        },
+        "bounded_admission": {
+          "pass": true,
+          "admission_budget_ms": 50,
+          "second_call_ms": 93.0,
+          "rejected_before_unlock": true,
+          "retry_after_unlock": true
+        },
+        "expired_session": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "expired_request": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "concurrent_first": {
+          "pass": true,
+          "responses_including_retries": 12,
+          "sessions": 1,
+          "cards": 1,
+          "committed_user_messages": 1,
+          "other_payload_rejected": true
+        },
+        "stream_interrupted": {
+          "pass": true,
+          "no_partial_history": true,
+          "retryable": true,
+          "same_key_succeeded": true,
+          "cancellation_logged": true,
+          "no_order_in_failure_trace": true
+        },
+        "stream_committed": {
+          "pass": true,
+          "read_only_recovery": true,
+          "replay_same_card": true,
+          "same_message_once": true,
+          "mismatched_recovery_rejected": true
+        },
+        "disconnect_during_read": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "disconnect_during_send": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "switch_after_interruption": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "switch_after_crash": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "atomic_refund": {
+          "pass": true,
+          "after_fault": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          },
+          "no_partial_history": true,
+          "after_retries": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          },
+          "responses_including_retries": 12,
+          "unique_receipts": 1,
+          "idempotent_recovery": true
+        },
+        "distinct_confirmations": {
+          "pass": true,
+          "successful": 12,
+          "distinct_receipts": 1,
+          "state": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          }
+        },
+        "stale_confirmation": {
+          "pass": true,
+          "card_valid_before_resuming": true,
+          "new_owner_completed": true,
+          "stale_confirmation_rejected": true,
+          "after_resume": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          }
+        }
+      }
+    },
+    {
+      "postgres": "16.15",
+      "distinct_backends": 2,
+      "checks": {
+        "overlap": {
+          "pass": true,
+          "same_session_waited": true,
+          "ordered": true,
+          "right_order": true,
+          "other_session_progressed": true
+        },
+        "bounded_admission": {
+          "pass": true,
+          "admission_budget_ms": 50,
+          "second_call_ms": 62.0,
+          "rejected_before_unlock": true,
+          "retry_after_unlock": true
+        },
+        "expired_session": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "expired_request": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "concurrent_first": {
+          "pass": true,
+          "responses_including_retries": 12,
+          "sessions": 1,
+          "cards": 1,
+          "committed_user_messages": 1,
+          "other_payload_rejected": true
+        },
+        "stream_interrupted": {
+          "pass": true,
+          "no_partial_history": true,
+          "retryable": true,
+          "same_key_succeeded": true,
+          "cancellation_logged": true,
+          "no_order_in_failure_trace": true
+        },
+        "stream_committed": {
+          "pass": true,
+          "read_only_recovery": true,
+          "replay_same_card": true,
+          "same_message_once": true,
+          "mismatched_recovery_rejected": true
+        },
+        "disconnect_during_read": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "disconnect_during_send": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "switch_after_interruption": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "switch_after_crash": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "atomic_refund": {
+          "pass": true,
+          "after_fault": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          },
+          "no_partial_history": true,
+          "after_retries": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          },
+          "responses_including_retries": 12,
+          "unique_receipts": 1,
+          "idempotent_recovery": true
+        },
+        "distinct_confirmations": {
+          "pass": true,
+          "successful": 12,
+          "distinct_receipts": 1,
+          "state": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          }
+        },
+        "stale_confirmation": {
+          "pass": true,
+          "card_valid_before_resuming": true,
+          "new_owner_completed": true,
+          "stale_confirmation_rejected": true,
+          "after_resume": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          }
+        }
+      }
+    },
+    {
+      "postgres": "16.15",
+      "distinct_backends": 2,
+      "checks": {
+        "overlap": {
+          "pass": true,
+          "same_session_waited": true,
+          "ordered": true,
+          "right_order": true,
+          "other_session_progressed": true
+        },
+        "bounded_admission": {
+          "pass": true,
+          "admission_budget_ms": 50,
+          "second_call_ms": 93.0,
+          "rejected_before_unlock": true,
+          "retry_after_unlock": true
+        },
+        "expired_session": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "expired_request": {
+          "pass": true,
+          "new_owner_completed": true,
+          "stale_owner_rejected": true,
+          "committed_user_messages": 1
+        },
+        "concurrent_first": {
+          "pass": true,
+          "responses_including_retries": 12,
+          "sessions": 1,
+          "cards": 1,
+          "committed_user_messages": 1,
+          "other_payload_rejected": true
+        },
+        "stream_interrupted": {
+          "pass": true,
+          "no_partial_history": true,
+          "retryable": true,
+          "same_key_succeeded": true,
+          "cancellation_logged": true,
+          "no_order_in_failure_trace": true
+        },
+        "stream_committed": {
+          "pass": true,
+          "read_only_recovery": true,
+          "replay_same_card": true,
+          "same_message_once": true,
+          "mismatched_recovery_rejected": true
+        },
+        "disconnect_during_read": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "disconnect_during_send": {
+          "pass": true,
+          "joined_before_return": true,
+          "status_on_return": "retry",
+          "cancelled_trace": true,
+          "lease_on_return": false,
+          "same_key_retry_committed_once": true
+        },
+        "switch_after_interruption": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "switch_after_crash": {
+          "pass": true,
+          "retries": [
+            "rejected",
+            "rejected"
+          ],
+          "cards": 0
+        },
+        "atomic_refund": {
+          "pass": true,
+          "after_fault": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          },
+          "no_partial_history": true,
+          "after_retries": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          },
+          "responses_including_retries": 12,
+          "unique_receipts": 1,
+          "idempotent_recovery": true
+        },
+        "distinct_confirmations": {
+          "pass": true,
+          "successful": 12,
+          "distinct_receipts": 1,
+          "state": {
+            "card": "completed",
+            "refunds": 1,
+            "audits": 1
+          }
+        },
+        "stale_confirmation": {
+          "pass": true,
+          "card_valid_before_resuming": true,
+          "new_owner_completed": true,
+          "stale_confirmation_rejected": true,
+          "after_resume": {
+            "card": "pending",
+            "refunds": 0,
+            "audits": 0
+          }
+        }
+      }
+    }
+  ]
+}

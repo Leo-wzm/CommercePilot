@@ -1,0 +1,7625 @@
+{
+  "queries": {
+    "hello": [
+      "你好",
+      false
+    ],
+    "order": [
+      "ORD10001 的订单状态和金额",
+      false
+    ],
+    "tracking": [
+      "帮我查 ORD10002 的物流",
+      false
+    ],
+    "refund_progress": [
+      "查 ORD10003 的退款进度",
+      false
+    ],
+    "return_progress": [
+      "查一下 ORD10002 的退货申请状态",
+      false
+    ],
+    "clarify": [
+      "这笔订单状态有变化吗",
+      false
+    ],
+    "product": [
+      "SKU-TEE 多少元",
+      false
+    ],
+    "handoff": [
+      "订单 ORD10003 转人工",
+      false
+    ],
+    "refuse_action": [
+      "ORD10003 不要退款",
+      false
+    ],
+    "revoke": [
+      "撤回确认",
+      false
+    ],
+    "erase": [
+      "请清空之前的上下文",
+      false
+    ],
+    "fault_id": [
+      "帮我查 ORD 10001 的订单",
+      false
+    ],
+    "policy": [
+      "七天无理由退货政策是什么",
+      true
+    ],
+    "cancel": [
+      "请取消订单 ORD10003",
+      true
+    ],
+    "refund": [
+      "请给我退款 ORD10003",
+      true
+    ],
+    "return": [
+      "ORD10002 印错了，帮我申请退货",
+      true
+    ],
+    "combo": [
+      "订单 ORD10003 如果没发货就帮我取消，否则查物流",
+      true
+    ]
+  },
+  "summary": {
+    "normal": {
+      "local": {
+        "eager": {
+          "n": 48,
+          "calls": 48,
+          "p50_ms": 59.31,
+          "mean_ms": 61.19,
+          "p95_ms": 80.36
+        },
+        "lazy": {
+          "n": 48,
+          "calls": 0,
+          "p50_ms": 51.89,
+          "mean_ms": 54.57,
+          "p95_ms": 76.15
+        },
+        "mismatches": []
+      },
+      "policy": {
+        "eager": {
+          "n": 20,
+          "calls": 20,
+          "p50_ms": 77.96,
+          "mean_ms": 73.46,
+          "p95_ms": 91.91
+        },
+        "lazy": {
+          "n": 20,
+          "calls": 20,
+          "p50_ms": 74.63,
+          "mean_ms": 71.43,
+          "p95_ms": 93.39
+        },
+        "mismatches": []
+      }
+    },
+    "delay": {
+      "local": {
+        "eager": {
+          "n": 48,
+          "calls": 48,
+          "p50_ms": 116.93,
+          "mean_ms": 118.14,
+          "p95_ms": 146.86
+        },
+        "lazy": {
+          "n": 48,
+          "calls": 0,
+          "p50_ms": 54.69,
+          "mean_ms": 56.79,
+          "p95_ms": 74.84
+        },
+        "mismatches": []
+      },
+      "policy": {
+        "eager": {
+          "n": 20,
+          "calls": 20,
+          "p50_ms": 118.42,
+          "mean_ms": 121.65,
+          "p95_ms": 146.57
+        },
+        "lazy": {
+          "n": 20,
+          "calls": 20,
+          "p50_ms": 122.95,
+          "mean_ms": 122.18,
+          "p95_ms": 154.33
+        },
+        "mismatches": []
+      }
+    },
+    "outage": {
+      "local": {
+        "eager": {
+          "n": 48,
+          "calls": 48,
+          "p50_ms": 51.91,
+          "mean_ms": 55.41,
+          "p95_ms": 81.44
+        },
+        "lazy": {
+          "n": 48,
+          "calls": 0,
+          "p50_ms": 54.34,
+          "mean_ms": 55.67,
+          "p95_ms": 82.89
+        },
+        "mismatches": []
+      },
+      "policy": {
+        "eager": {
+          "n": 20,
+          "calls": 20,
+          "p50_ms": 57.0,
+          "mean_ms": 56.18,
+          "p95_ms": 82.26
+        },
+        "lazy": {
+          "n": 20,
+          "calls": 20,
+          "p50_ms": 52.39,
+          "mean_ms": 58.35,
+          "p95_ms": 86.71
+        },
+        "mismatches": []
+      }
+    }
+  },
+  "delay_ms": 50,
+  "rows": [
+    {
+      "repeat": 0,
+      "case": "hello",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 59.757,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "hello",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 46.639,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "order",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 67.095,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 0,
+      "case": "order",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 59.724,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 0,
+      "case": "tracking",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 54.061,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 0,
+      "case": "tracking",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 50.173,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 0,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 56.473,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 54.419,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 74.618,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 55.399,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "clarify",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 52.173,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "clarify",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 43.262,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "product",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 56.642,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "product",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 45.987,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "handoff",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 70.966,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "handoff",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 50.658,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 75.015,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 51.15,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "revoke",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 48.914,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "revoke",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 53.466,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "erase",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 55.165,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "erase",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 51.614,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "fault_id",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 39.952,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "fault_id",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 41.187,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "policy",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 55.168,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "policy",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 88.503,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "cancel",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 91.913,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "cancel",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 52.175,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refund",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 87.525,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refund",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 85.233,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 83.983,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 62.666,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "combo",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 87.705,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "combo",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 83.42,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "hello",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 116.918,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "hello",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 58.55,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "order",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 114.794,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 0,
+      "case": "order",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 55.41,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 0,
+      "case": "tracking",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 108.246,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 0,
+      "case": "tracking",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 50.504,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 0,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 127.116,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 45.008,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 147.586,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 52.908,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "clarify",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 125.002,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "clarify",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 49.859,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "product",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 117.879,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "product",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 52.869,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "handoff",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 114.865,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "handoff",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 57.988,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 106.934,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 69.227,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "revoke",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 111.758,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "revoke",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 50.039,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "erase",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 130.232,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "erase",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 70.525,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "fault_id",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 93.185,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "fault_id",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 34.579,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "policy",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 92.965,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "policy",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 102.359,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "cancel",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 114.456,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "cancel",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 104.336,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refund",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 115.565,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refund",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 125.124,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 122.87,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 110.991,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "combo",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 107.007,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "combo",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 136.337,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "hello",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 40.23,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "hello",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 33.923,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "order",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 45.053,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 0,
+      "case": "order",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 38.041,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 0,
+      "case": "tracking",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 38.623,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 0,
+      "case": "tracking",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 69.323,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 0,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 51.27,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 42.268,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 40.911,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 39.477,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "clarify",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 33.05,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "clarify",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 54.287,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "product",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 54.711,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "product",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 43.692,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "handoff",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 54.099,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "handoff",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 38.936,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 64.11,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 49.469,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "revoke",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 35.883,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "revoke",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 45.378,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "erase",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 41.235,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "erase",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 48.113,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "fault_id",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 41.131,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "fault_id",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 36.542,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "policy",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 40.957,
+      "card": null,
+      "outcomes": [
+        [
+          "policy",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "policy",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 45.966,
+      "card": null,
+      "outcomes": [
+        [
+          "policy",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "cancel",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 50.326,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "cancel",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 55.68,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refund",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 46.137,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "refund",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 49.11,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 39.799,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "return",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 38.693,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "combo",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 58.692,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 0,
+      "case": "combo",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 71.979,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "hello",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 42.323,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "hello",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 41.056,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "order",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 66.527,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 1,
+      "case": "order",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 75.109,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 1,
+      "case": "tracking",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 59.749,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 1,
+      "case": "tracking",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 49.277,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 1,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 47.643,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 81.861,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 66.112,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 68.93,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "clarify",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 62.764,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "clarify",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 58.227,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "product",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 46.511,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "product",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 47.158,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "handoff",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 82.41,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "handoff",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 79.813,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 51.202,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 65.163,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "revoke",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 55.982,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "revoke",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 80.362,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "erase",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 52.166,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "erase",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 54.808,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "fault_id",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 36.328,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "fault_id",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 37.448,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "policy",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 41.191,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "policy",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 40.235,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "cancel",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 84.07,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "cancel",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 68.456,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refund",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 63.095,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refund",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 55.19,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 68.065,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 75.581,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "combo",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 85.408,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "combo",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 75.174,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "hello",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 47.204,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "hello",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 97.787,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "order",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 77.695,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 1,
+      "case": "order",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 122.069,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 1,
+      "case": "tracking",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 49.853,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 1,
+      "case": "tracking",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 109.003,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 1,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 62.911,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 114.91,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 53.887,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 110.668,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "clarify",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 53.059,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "clarify",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 118.003,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "product",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 65.561,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "product",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 113.386,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "handoff",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 72.864,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "handoff",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 147.071,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 55.299,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 125.524,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "revoke",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 56.624,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "revoke",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 138.805,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "erase",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 64.463,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "erase",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 101.091,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "fault_id",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 48.949,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "fault_id",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 116.938,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "policy",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 120.78,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "policy",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 115.799,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "cancel",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 154.331,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "cancel",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 146.569,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refund",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 130.535,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refund",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 116.967,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 104.536,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 99.117,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "combo",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 131.02,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "combo",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 140.837,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "hello",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 52.541,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "hello",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 56.691,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "order",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 50.822,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 1,
+      "case": "order",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 59.639,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 1,
+      "case": "tracking",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 73.306,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 1,
+      "case": "tracking",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 77.744,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 1,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 56.685,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 63.878,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 54.924,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 63.454,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "clarify",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 57.223,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "clarify",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 43.816,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "product",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 49.071,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "product",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 46.643,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "handoff",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 84.911,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "handoff",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 79.757,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 83.958,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 74.226,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "revoke",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 72.03,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "revoke",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 61.607,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "erase",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 52.055,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "erase",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 60.934,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "fault_id",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 48.522,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "fault_id",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 36.93,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "policy",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 46.538,
+      "card": null,
+      "outcomes": [
+        [
+          "policy",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "policy",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 59.558,
+      "card": null,
+      "outcomes": [
+        [
+          "policy",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "cancel",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 77.484,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "cancel",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 83.157,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refund",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 101.171,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "refund",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 60.02,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 69.162,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "return",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 82.258,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "combo",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 70.921,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 1,
+      "case": "combo",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 65.042,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "hello",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 51.124,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "hello",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 50.786,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "order",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 49.206,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 2,
+      "case": "order",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 77.04,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 2,
+      "case": "tracking",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 78.262,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 2,
+      "case": "tracking",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 64.003,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 2,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 68.968,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 72.377,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 63.94,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 46.845,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "clarify",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 56.409,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "clarify",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 44.484,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "product",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 58.868,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "product",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 50.265,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "handoff",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 55.924,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "handoff",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 64.002,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 66.159,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 75.273,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "revoke",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 54.252,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "revoke",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 61.071,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "erase",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 53.048,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "erase",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 48.272,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "fault_id",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 62.182,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "fault_id",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 54.973,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "policy",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 55.037,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "policy",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 42.319,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "cancel",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 85.729,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "cancel",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 112.679,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refund",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 80.34,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refund",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 78.2,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 81.326,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 81.218,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "combo",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 67.833,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "combo",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 73.003,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "hello",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 115.117,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "hello",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 60.679,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "order",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 106.398,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 2,
+      "case": "order",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 71.313,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 2,
+      "case": "tracking",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 146.856,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 2,
+      "case": "tracking",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 50.026,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 2,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 126.472,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 64.015,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 133.959,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 51.334,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "clarify",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 118.308,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "clarify",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 47.361,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "product",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 124.618,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "product",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 40.859,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "handoff",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 140.153,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "handoff",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 82.982,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 139.678,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 58.013,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "revoke",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 99.943,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "revoke",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 69.803,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "erase",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 117.969,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "erase",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 55.277,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "fault_id",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 125.821,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "fault_id",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 48.148,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "policy",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 106.459,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "policy",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 99.166,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "cancel",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 152.746,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "cancel",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 135.655,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refund",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 119.868,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refund",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 156.78,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 146.454,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 144.33,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "combo",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 141.85,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "combo",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 125.919,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "hello",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 69.299,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "hello",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 63.185,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "order",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 81.444,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 2,
+      "case": "order",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 63.087,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 2,
+      "case": "tracking",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 132.873,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 2,
+      "case": "tracking",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 81.111,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 2,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 74.235,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 72.382,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 56.578,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 77.439,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "clarify",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 73.233,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "clarify",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 77.684,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "product",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 60.809,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "product",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 75.956,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "handoff",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 82.136,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "handoff",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 61.858,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 65.027,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 71.58,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "revoke",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 48.515,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "revoke",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 62.632,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "erase",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 69.12,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "erase",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 82.887,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "fault_id",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 52.558,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "fault_id",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 55.473,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "policy",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 66.286,
+      "card": null,
+      "outcomes": [
+        [
+          "policy",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "policy",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 41.961,
+      "card": null,
+      "outcomes": [
+        [
+          "policy",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "cancel",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 63.579,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "cancel",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 86.706,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refund",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 57.446,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "refund",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 74.348,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 63.884,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "return",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 42.366,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "combo",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 46.009,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 2,
+      "case": "combo",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 61.209,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "hello",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 40.768,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "hello",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 48.474,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "order",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 38.066,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 3,
+      "case": "order",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 48.196,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 3,
+      "case": "tracking",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 56.112,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 3,
+      "case": "tracking",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 82.232,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 3,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 70.881,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 75.806,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 42.197,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return_progress",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 66.55,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "clarify",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 48.073,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "clarify",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 64.624,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "product",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 51.025,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "product",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 45.352,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "handoff",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 52.764,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "handoff",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 73.506,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 76.149,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 70.1,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "revoke",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 42.322,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "revoke",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 71.538,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "erase",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 64.617,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "erase",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 73.668,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "fault_id",
+      "required": false,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 53.475,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "fault_id",
+      "required": false,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 48.496,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "policy",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 43.849,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "policy",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 54.911,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "cancel",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 47.702,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "cancel",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 99.604,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refund",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 76.259,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refund",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 80.527,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 66.22,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 61.289,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "combo",
+      "required": true,
+      "kind": "normal",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 93.385,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "combo",
+      "required": true,
+      "kind": "normal",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 81.605,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "hello",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 38.931,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "hello",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 128.497,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "order",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 52.788,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 3,
+      "case": "order",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 112.603,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 3,
+      "case": "tracking",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 59.298,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 3,
+      "case": "tracking",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 114.1,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 3,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 68.286,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 122.75,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 54.101,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return_progress",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 103.02,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "clarify",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 56.546,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "clarify",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 117.514,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "product",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 74.838,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "product",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 104.217,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "handoff",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 48.999,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "handoff",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 103.791,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 48.92,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 114.65,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "revoke",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 68.259,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "revoke",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 103.392,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "erase",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 48.583,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "erase",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 118.093,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "fault_id",
+      "required": false,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 50.636,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "fault_id",
+      "required": false,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 103.108,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "policy",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 95.829,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "policy",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 98.145,
+      "card": null,
+      "outcomes": [
+        [
+          "return_exchange",
+          "answered"
+        ]
+      ],
+      "citations": 1,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "cancel",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 133.939,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "cancel",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 123.104,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refund",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 111.063,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refund",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 134.431,
+      "card": "create_refund_request",
+      "outcomes": [
+        [
+          "refund",
+          "pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 114.358,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 108.635,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "combo",
+      "required": true,
+      "kind": "delay",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 106.194,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "combo",
+      "required": true,
+      "kind": "delay",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 129.217,
+      "card": "cancel_order",
+      "outcomes": [
+        [
+          "cancel",
+          "pending"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "hello",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 38.262,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "hello",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 44.083,
+      "card": null,
+      "outcomes": [
+        [
+          "greeting",
+          "answered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "order",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 43.706,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 3,
+      "case": "order",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 36.091,
+      "card": null,
+      "outcomes": [
+        [
+          "order",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10001"
+    },
+    {
+      "repeat": 3,
+      "case": "tracking",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 43.184,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 3,
+      "case": "tracking",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 39.147,
+      "card": null,
+      "outcomes": [
+        [
+          "logistics",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": "ORD10002"
+    },
+    {
+      "repeat": 3,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 40.775,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refund_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 45.995,
+      "card": null,
+      "outcomes": [
+        [
+          "refund_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 47.151,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return_progress",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 40.029,
+      "card": null,
+      "outcomes": [
+        [
+          "return_status",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "clarify",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 32.542,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "clarify",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 33.241,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "product",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 40.584,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "product",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 48.574,
+      "card": null,
+      "outcomes": [
+        [
+          "product",
+          "completed"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "handoff",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 54.776,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "handoff",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 64.031,
+      "card": null,
+      "outcomes": [
+        [
+          "handoff",
+          "registered"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 57.965,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refuse_action",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 45.419,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "excluded"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "revoke",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 54.383,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "revoke",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 47.64,
+      "card": null,
+      "outcomes": [
+        [
+          "revoke",
+          "not_pending"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "erase",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 61.993,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "erase",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 47.929,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "fault_id",
+      "required": false,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 0,
+      "ms": 36.151,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "fault_id",
+      "required": false,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 35.826,
+      "card": null,
+      "outcomes": [
+        [
+          "query",
+          "needs_information"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "policy",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 41.768,
+      "card": null,
+      "outcomes": [
+        [
+          "policy",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "policy",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 35.974,
+      "card": null,
+      "outcomes": [
+        [
+          "policy",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "cancel",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 43.762,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "cancel",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 56.556,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refund",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 60.475,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "refund",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 43.527,
+      "card": null,
+      "outcomes": [
+        [
+          "refund",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 40.842,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "return",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 52.151,
+      "card": null,
+      "outcomes": [
+        [
+          "return",
+          "incomplete"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "combo",
+      "required": true,
+      "kind": "outage",
+      "arm": "lazy",
+      "lookups": 1,
+      "ms": 46.867,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    },
+    {
+      "repeat": 3,
+      "case": "combo",
+      "required": true,
+      "kind": "outage",
+      "arm": "eager",
+      "lookups": 1,
+      "ms": 52.22,
+      "card": null,
+      "outcomes": [
+        [
+          "cancel",
+          "incomplete"
+        ],
+        [
+          "logistics",
+          "skipped"
+        ]
+      ],
+      "citations": 0,
+      "orders": null
+    }
+  ]
+}

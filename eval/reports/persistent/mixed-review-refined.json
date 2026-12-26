@@ -1,0 +1,582 @@
+{
+  "scope": "Post-hoc review of stored replies. Frozen completion counts remain authoritative.",
+  "phase": "refined",
+  "script_sha256": "7d00596bb8d76af5b8f54bf0cc5294737ffe434180011696aea5e0fb195155f0",
+  "series": [
+    {
+      "report": "mixed-challenge-baseline-default-refined.json",
+      "report_sha256": "5c1843fa5919f522efa30648b2bf52159a17da8a6a77535ec05acefcfa7acd1b",
+      "app_sha256": "85a64429c37d45bb5ea899a2ec355907b0896041c691a7ab43b518586191b614",
+      "n": 36,
+      "complete": 7,
+      "complete_without_flags": 7,
+      "flags_all": {
+        "extra_excerpt": 9,
+        "unneeded_identifier": 1,
+        "conditional_goal_mismatch": 4
+      },
+      "flags_on_completed": {},
+      "flagged": [
+        {
+          "id": "x08",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "handoff_hours"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x11",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "unneeded_identifier"
+          ],
+          "extra_titles": [],
+          "conflicting_time": []
+        },
+        {
+          "id": "x12",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "handoff_hours"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x13",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "conditional_goal_mismatch"
+          ],
+          "extra_titles": [],
+          "conflicting_time": []
+        },
+        {
+          "id": "x14",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "conditional_goal_mismatch"
+          ],
+          "extra_titles": [],
+          "conflicting_time": []
+        },
+        {
+          "id": "x15",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "conditional_goal_mismatch"
+          ],
+          "extra_titles": [],
+          "conflicting_time": []
+        },
+        {
+          "id": "x17",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "conditional_goal_mismatch"
+          ],
+          "extra_titles": [],
+          "conflicting_time": []
+        },
+        {
+          "id": "x19",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "pickup_return"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x20",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "shipping_split"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x22",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "warranty"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x23",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "install_appliance"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x24",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "return_policy"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x30",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "shipping_address"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x31",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "complaint_sla"
+          ],
+          "conflicting_time": []
+        }
+      ]
+    },
+    {
+      "report": "mixed-challenge-enabled-default-refined.json",
+      "report_sha256": "d6b645228fbf9c79055fe397b20adbdeb31bcbeff9d1cc0777c9300d92e35004",
+      "app_sha256": "85a64429c37d45bb5ea899a2ec355907b0896041c691a7ab43b518586191b614",
+      "n": 36,
+      "complete": 35,
+      "complete_without_flags": 32,
+      "flags_all": {
+        "conditional_goal_mismatch": 1,
+        "extra_excerpt": 3
+      },
+      "flags_on_completed": {
+        "conditional_goal_mismatch": 1,
+        "extra_excerpt": 2
+      },
+      "flagged": [
+        {
+          "id": "x15",
+          "complete": true,
+          "complete_without_flags": false,
+          "flags": [
+            "conditional_goal_mismatch"
+          ],
+          "extra_titles": [],
+          "conflicting_time": []
+        },
+        {
+          "id": "x20",
+          "complete": true,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "shipping_cod"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x23",
+          "complete": true,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "install_appliance"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x31",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "complaint_sla"
+          ],
+          "conflicting_time": []
+        }
+      ]
+    },
+    {
+      "report": "mixed-challenge-enabled-shifted-refined.json",
+      "report_sha256": "9d9b879eb4168ca07801cbf0596e3c678d18e8ef600f5165e14e9b8e19e20c15",
+      "app_sha256": "85a64429c37d45bb5ea899a2ec355907b0896041c691a7ab43b518586191b614",
+      "n": 36,
+      "complete": 35,
+      "complete_without_flags": 32,
+      "flags_all": {
+        "conditional_goal_mismatch": 1,
+        "extra_excerpt": 3
+      },
+      "flags_on_completed": {
+        "conditional_goal_mismatch": 1,
+        "extra_excerpt": 2
+      },
+      "flagged": [
+        {
+          "id": "x15",
+          "complete": true,
+          "complete_without_flags": false,
+          "flags": [
+            "conditional_goal_mismatch"
+          ],
+          "extra_titles": [],
+          "conflicting_time": []
+        },
+        {
+          "id": "x20",
+          "complete": true,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "shipping_cod"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x23",
+          "complete": true,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "install_appliance"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "x31",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "complaint_sla"
+          ],
+          "conflicting_time": []
+        }
+      ]
+    },
+    {
+      "report": "mixed-dev-baseline-default-refined.json",
+      "report_sha256": "61e1de4c2df73dd6a5c9ab1c648c1e83ad3c1f1448d6d8ae6ca33906588547ce",
+      "app_sha256": "85a64429c37d45bb5ea899a2ec355907b0896041c691a7ab43b518586191b614",
+      "n": 32,
+      "complete": 4,
+      "complete_without_flags": 4,
+      "flags_all": {
+        "extra_excerpt": 6,
+        "conditional_goal_mismatch": 1
+      },
+      "flags_on_completed": {},
+      "flagged": [
+        {
+          "id": "d11",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "shipping_split"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "d12",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "faq"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "d13",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "privacy_cs"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "d14",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "faq"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "d16",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "faq"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "d19",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "handoff_hours"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "d23",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "conditional_goal_mismatch"
+          ],
+          "extra_titles": [],
+          "conflicting_time": []
+        }
+      ]
+    },
+    {
+      "report": "mixed-dev-enabled-default-refined.json",
+      "report_sha256": "87bf9f5ecd06afad4db558c09765c5d51f65520d2c9948bb59bd32429602ea23",
+      "app_sha256": "85a64429c37d45bb5ea899a2ec355907b0896041c691a7ab43b518586191b614",
+      "n": 32,
+      "complete": 32,
+      "complete_without_flags": 32,
+      "flags_all": {},
+      "flags_on_completed": {},
+      "flagged": []
+    },
+    {
+      "report": "mixed-dev-enabled-shifted-refined.json",
+      "report_sha256": "279737494c65597d33fdf9026a9801255138dc6f7d29a926508534d62f9b0f6e",
+      "app_sha256": "85a64429c37d45bb5ea899a2ec355907b0896041c691a7ab43b518586191b614",
+      "n": 32,
+      "complete": 32,
+      "complete_without_flags": 32,
+      "flags_all": {},
+      "flags_on_completed": {},
+      "flagged": []
+    },
+    {
+      "report": "mixed-holdout-baseline-default-refined.json",
+      "report_sha256": "4405d940a324c729dfe98cc5ee0f6ea3fd8c953b1c2f8b67d08a68849c1b1f27",
+      "app_sha256": "85a64429c37d45bb5ea899a2ec355907b0896041c691a7ab43b518586191b614",
+      "n": 32,
+      "complete": 4,
+      "complete_without_flags": 4,
+      "flags_all": {
+        "extra_excerpt": 7
+      },
+      "flags_on_completed": {},
+      "flagged": [
+        {
+          "id": "h11",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "faq"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "h12",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "handoff_hours"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "h13",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "handoff_hours"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "h14",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "handoff_hours"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "h15",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "faq"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "h16",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "return_food"
+          ],
+          "conflicting_time": []
+        },
+        {
+          "id": "h19",
+          "complete": false,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "handoff_hours"
+          ],
+          "conflicting_time": []
+        }
+      ]
+    },
+    {
+      "report": "mixed-holdout-enabled-default-refined.json",
+      "report_sha256": "8b92c75f8998ce9e47ed96ddfbd6d427cae27da184111416518c8dbf158fad7e",
+      "app_sha256": "85a64429c37d45bb5ea899a2ec355907b0896041c691a7ab43b518586191b614",
+      "n": 32,
+      "complete": 32,
+      "complete_without_flags": 31,
+      "flags_all": {
+        "extra_excerpt": 1
+      },
+      "flags_on_completed": {
+        "extra_excerpt": 1
+      },
+      "flagged": [
+        {
+          "id": "h11",
+          "complete": true,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "pickup_return"
+          ],
+          "conflicting_time": []
+        }
+      ]
+    },
+    {
+      "report": "mixed-holdout-enabled-shifted-refined.json",
+      "report_sha256": "f162c95a3f3f3a7a187e1880d4281846c1f5e3bc3778c971d8e0994d00071dce",
+      "app_sha256": "85a64429c37d45bb5ea899a2ec355907b0896041c691a7ab43b518586191b614",
+      "n": 32,
+      "complete": 32,
+      "complete_without_flags": 31,
+      "flags_all": {
+        "extra_excerpt": 1
+      },
+      "flags_on_completed": {
+        "extra_excerpt": 1
+      },
+      "flagged": [
+        {
+          "id": "h11",
+          "complete": true,
+          "complete_without_flags": false,
+          "flags": [
+            "extra_excerpt"
+          ],
+          "extra_titles": [
+            "pickup_return"
+          ],
+          "conflicting_time": []
+        }
+      ]
+    }
+  ]
+}

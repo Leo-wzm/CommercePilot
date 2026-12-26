@@ -1,0 +1,517 @@
+{
+  "scope": "Post-unblinding synthetic paired probe, not part of the 44 questions. Fake providers capture calls only. The extra offline guard uses OfflineLLMProvider. No database, retrieval or remote calls.",
+  "app_sha256": {
+    "memory/observations.py": "65b79a5a745b3ee4f09bddb54cdc0a1469c3e626b7f53e6b7cd0cf74d236c03e",
+    "memory/context.py": "a71c624f41c17a4250fa6016d077fa3d6db397370891408eb12808a870fbf6c2",
+    "agents/nodes/generate.py": "5905ded309ed913323c55e5bc3bfac76274ff4f5d47aa10b598ae786a3c8b96e",
+    "agents/nodes/faithfulness.py": "edfb9e95a48d3f5f4de22b683f461bcf86e2ba19b57398c7989dbb49943ec769",
+    "guardrails/hallucination.py": "0cda26c667f4b7d50144d40be59a09fc30aad018c77a1a003f6ded2f90999870",
+    "providers/fake.py": "ea6b74b674cbd907df4d0c3dc6215991d32888352ade35869f24246d476549a4",
+    "prompts/answer.py": "3e5bdd8b7d8da638c57b54a165dd4d50d0d4f93e1fc8726e513a790f5c6ad4f2",
+    "prompts/faithfulness.py": "6ff14d617da343fdb52e9c4c2aedaf4820963a55ad087f1e4fc1fa6d8110467c",
+    "config/settings.py": "b617a8ef888eb18308f5e8c7ae53ef14e523c04bae2401c63be4ace8fda1a0fe"
+  },
+  "dataset_sha256": "731918ccc0c66b7786265926d68457e4eb65184eec87a7626463e74cb683c96c",
+  "pairs": [
+    {
+      "label": "sum-all",
+      "name": "get_order_items",
+      "query": "订单 ORD74163 全部商品一共买了多少件？",
+      "gold": [
+        336,
+        343
+      ],
+      "pinned": false,
+      "same_projection": true,
+      "same_answer_prompt": true,
+      "same_verification_prompt": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "a03ab6c9a53653fe6da30191092586e14a3da8b7b0a303c8d6be7fd4896b8a3c",
+        "projected_hash": "d9cb6269d3803ddfe5f429e0ba89ce220f341f2d3b5b3a67d5bc1951361f5e3d",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1147,
+        "truncated": true,
+        "answer_hash": "c79ed549e49fcfe84b67ed8814b091cf9cb5a10f208c269d6b3f0ddfa79ffc88",
+        "verify_hash": "e70970e0c54aa1b424909cbfb03028c7c2438aea723ce05a96b228179bfe5ee6",
+        "refused": false,
+        "answer_bytes": 2284,
+        "verify_bytes": 1785
+      },
+      "right": {
+        "raw_hash": "0c5bb95294bcaec3688af582564c85eb9a888285752134b75cb467e9f8dd52db",
+        "projected_hash": "d9cb6269d3803ddfe5f429e0ba89ce220f341f2d3b5b3a67d5bc1951361f5e3d",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1147,
+        "truncated": true,
+        "answer_hash": "c79ed549e49fcfe84b67ed8814b091cf9cb5a10f208c269d6b3f0ddfa79ffc88",
+        "verify_hash": "e70970e0c54aa1b424909cbfb03028c7c2438aea723ce05a96b228179bfe5ee6",
+        "refused": false,
+        "answer_bytes": 2284,
+        "verify_bytes": 1785
+      }
+    },
+    {
+      "label": "any-custom",
+      "name": "get_order_items",
+      "query": "订单 ORD74163 里有没有定制商品？",
+      "gold": [
+        false,
+        true
+      ],
+      "pinned": false,
+      "same_projection": true,
+      "same_answer_prompt": true,
+      "same_verification_prompt": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "7535d8494eb54263637679ee0da1c8119dab02f368d7ef3f358527461ecb4715",
+        "projected_hash": "491affd0879a778c0a190da4cc75b832d787d0f6f60dff92973da6148a48c56f",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1151,
+        "truncated": true,
+        "answer_hash": "0b62ba9aa188b9565a9556ebade4e6c0f9334385fad7960c02ba08a4ad81fe54",
+        "verify_hash": "ee0e8848b78f1d9c01c023219ccc4af675c8431630a5e0dd5c34f792ff2abe7a",
+        "refused": false,
+        "answer_bytes": 2279,
+        "verify_bytes": 1780
+      },
+      "right": {
+        "raw_hash": "aceb23277bc769392c3d7024bdd34e95838ea44057876da99fca1b62fd709a2d",
+        "projected_hash": "491affd0879a778c0a190da4cc75b832d787d0f6f60dff92973da6148a48c56f",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1151,
+        "truncated": true,
+        "answer_hash": "0b62ba9aa188b9565a9556ebade4e6c0f9334385fad7960c02ba08a4ad81fe54",
+        "verify_hash": "ee0e8848b78f1d9c01c023219ccc4af675c8431630a5e0dd5c34f792ff2abe7a",
+        "refused": false,
+        "answer_bytes": 2279,
+        "verify_bytes": 1780
+      }
+    },
+    {
+      "label": "one-sku",
+      "name": "get_order_items",
+      "query": "订单 ORD74163 的 SKU-K0834 有几件？",
+      "gold": [
+        5,
+        12
+      ],
+      "pinned": false,
+      "same_projection": false,
+      "same_answer_prompt": false,
+      "same_verification_prompt": false,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "a03ab6c9a53653fe6da30191092586e14a3da8b7b0a303c8d6be7fd4896b8a3c",
+        "projected_hash": "47babae4f240141536a79d94b020019b56fd3dc31f4770322df3e443bec3eef8",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1147,
+        "truncated": true,
+        "answer_hash": "252f34e82502abb7209ef3c69d4618a1d13728e0843076ae682cd0a90b31c3ee",
+        "verify_hash": "a5c32ea65a38192bb00b5e838489385ac55020c7b21d0d782e7480e38deb7707",
+        "refused": false,
+        "answer_bytes": 2274,
+        "verify_bytes": 1775
+      },
+      "right": {
+        "raw_hash": "0c5bb95294bcaec3688af582564c85eb9a888285752134b75cb467e9f8dd52db",
+        "projected_hash": "ad14591cf51d34110ed5fed3bcae72e9249b721b9303b4f66218bb6789919dd6",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1148,
+        "truncated": true,
+        "answer_hash": "4b698473667c4d3e2ac27cff67fa1503235c894f2ec30add89069cb095dd50de",
+        "verify_hash": "dd0da14838afb3d5fd660663065085f16c7807cf692b50dbcd3d2084fc378974",
+        "refused": false,
+        "answer_bytes": 2275,
+        "verify_bytes": 1776
+      }
+    },
+    {
+      "label": "repeated-sku",
+      "name": "get_order_items",
+      "query": "ORD74163 的 SKU-K0834 所有行加起来共几件？",
+      "gold": [
+        336,
+        343
+      ],
+      "pinned": false,
+      "same_projection": true,
+      "same_answer_prompt": true,
+      "same_verification_prompt": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "111851957fda7ac1fa0fa2115a237d11e0e750a941b16fc0f7d59c662aefa4b1",
+        "projected_hash": "83f4032f2e9feda804b7caaac21f4e49296f1a195c55f03a5742cb7ade47f9b9",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1156,
+        "truncated": true,
+        "answer_hash": "58acc848212ac7d940136a673a56d4190ece1fae25d9dac9a7fbbdb9e00048fa",
+        "verify_hash": "69a7c05feca196f69172d84c35828c494d26e36f7c842f6a1403d47ecdff87ef",
+        "refused": false,
+        "answer_bytes": 2294,
+        "verify_bytes": 1795
+      },
+      "right": {
+        "raw_hash": "57a20f16c7c4050d0a18fcb1ada0d4ebd29c60c5c95e1f60a3fab44451b03a9f",
+        "projected_hash": "83f4032f2e9feda804b7caaac21f4e49296f1a195c55f03a5742cb7ade47f9b9",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1156,
+        "truncated": true,
+        "answer_hash": "58acc848212ac7d940136a673a56d4190ece1fae25d9dac9a7fbbdb9e00048fa",
+        "verify_hash": "69a7c05feca196f69172d84c35828c494d26e36f7c842f6a1403d47ecdff87ef",
+        "refused": false,
+        "answer_bytes": 2294,
+        "verify_bytes": 1795
+      }
+    },
+    {
+      "label": "header-total",
+      "name": "get_order",
+      "query": "订单 ORD74163 实付总金额是多少分？",
+      "gold": [
+        2209116,
+        2249009
+      ],
+      "pinned": false,
+      "same_projection": false,
+      "same_answer_prompt": false,
+      "same_verification_prompt": false,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "7305b8759df887c5fd64cc3218ddfb9d0052283a6c4671e899040fb469f5818c",
+        "projected_hash": "5485e1d558928631a46070e72c408d2e6196dddc8b3b18a3ecb2879dfcb40642",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1371,
+        "truncated": true,
+        "answer_hash": "e1e85930a389e843949e61fbb20d786ea67d08cb0b907b4c9234dc560dba452a",
+        "verify_hash": "08b04d2e63e52caf66090b53d4b78ca72f0da4c70943aea5e92813a6dd2a9b51",
+        "refused": false,
+        "answer_bytes": 2530,
+        "verify_bytes": 2031
+      },
+      "right": {
+        "raw_hash": "69350d8ce6572fc97404e747f39e5d86023ed54f436c548b4e35ac2561d0c46b",
+        "projected_hash": "66391eb030f3e5426f705470cdb0c9fba425f8b953ceded7dfcabf5c96da6ebf",
+        "raw_rows": 84,
+        "visible_rows": 8,
+        "tool_bytes": 1371,
+        "truncated": true,
+        "answer_hash": "a78e98802b8d2592a9a665624b1f3538d32099bde7fbbd725a11d7a8e48cdb17",
+        "verify_hash": "2ada33041d8743c049e029d87e64e176751071be788b7836bd699fa3fc65e690",
+        "refused": false,
+        "answer_bytes": 2530,
+        "verify_bytes": 2031
+      }
+    },
+    {
+      "label": "refund-sum",
+      "name": "get_refund_status",
+      "query": "订单 ORD74163 到账的退款共计多少分？",
+      "gold": [
+        13572,
+        15072
+      ],
+      "pinned": false,
+      "same_projection": true,
+      "same_answer_prompt": true,
+      "same_verification_prompt": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "923eadf6ffe8abfaa855ed67dd2307e29b3907890e0bb5ae34ba50af86c4a871",
+        "projected_hash": "5e8c8514fac25bab416f44fd7647741b8576631c3f4dd30a9c54cc00352dbe2c",
+        "raw_rows": 72,
+        "visible_rows": 8,
+        "tool_bytes": 662,
+        "truncated": true,
+        "answer_hash": "25c43e238707c491cc0688159cbcc2b6684c30c3813d89517df27317cbef9fa8",
+        "verify_hash": "5a5d06a5740d53c477418ca763e77cd98877f3f7d14f447444c6c4450d17c605",
+        "refused": false,
+        "answer_bytes": 1752,
+        "verify_bytes": 1253
+      },
+      "right": {
+        "raw_hash": "360308b19841f72b5f810584c7987758fad48af1f878e699799a46b83b112b36",
+        "projected_hash": "5e8c8514fac25bab416f44fd7647741b8576631c3f4dd30a9c54cc00352dbe2c",
+        "raw_rows": 72,
+        "visible_rows": 8,
+        "tool_bytes": 662,
+        "truncated": true,
+        "answer_hash": "25c43e238707c491cc0688159cbcc2b6684c30c3813d89517df27317cbef9fa8",
+        "verify_hash": "5a5d06a5740d53c477418ca763e77cd98877f3f7d14f447444c6c4450d17c605",
+        "refused": false,
+        "answer_bytes": 1752,
+        "verify_bytes": 1253
+      }
+    },
+    {
+      "label": "refund-all",
+      "name": "get_refund_status",
+      "query": "订单 ORD74163 每笔退款都到账了吗？",
+      "gold": [
+        true,
+        false
+      ],
+      "pinned": false,
+      "same_projection": true,
+      "same_answer_prompt": true,
+      "same_verification_prompt": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "923eadf6ffe8abfaa855ed67dd2307e29b3907890e0bb5ae34ba50af86c4a871",
+        "projected_hash": "5e8c8514fac25bab416f44fd7647741b8576631c3f4dd30a9c54cc00352dbe2c",
+        "raw_rows": 72,
+        "visible_rows": 8,
+        "tool_bytes": 662,
+        "truncated": true,
+        "answer_hash": "a66b0f7f0aaa4dcf4b26d16bad1982b6236dc6c31c48960cb95699fc5c3a9feb",
+        "verify_hash": "50bbd8b29f7565de980ad8fdc27bde106d3e5e5146690c460e78ab0e5d406935",
+        "refused": false,
+        "answer_bytes": 1749,
+        "verify_bytes": 1250
+      },
+      "right": {
+        "raw_hash": "5838ec3caf510f72f6924993d8f3bd09ca459db7a6eca135d62396a20e565c9d",
+        "projected_hash": "5e8c8514fac25bab416f44fd7647741b8576631c3f4dd30a9c54cc00352dbe2c",
+        "raw_rows": 72,
+        "visible_rows": 8,
+        "tool_bytes": 662,
+        "truncated": true,
+        "answer_hash": "a66b0f7f0aaa4dcf4b26d16bad1982b6236dc6c31c48960cb95699fc5c3a9feb",
+        "verify_hash": "50bbd8b29f7565de980ad8fdc27bde106d3e5e5146690c460e78ab0e5d406935",
+        "refused": false,
+        "answer_bytes": 1749,
+        "verify_bytes": 1250
+      }
+    },
+    {
+      "label": "refund-id",
+      "name": "get_refund_status",
+      "query": "ORD74163 的退款单 rf_D0031ST 当前进度？",
+      "gold": [
+        "refunded",
+        "processing"
+      ],
+      "pinned": false,
+      "same_projection": false,
+      "same_answer_prompt": false,
+      "same_verification_prompt": false,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "923eadf6ffe8abfaa855ed67dd2307e29b3907890e0bb5ae34ba50af86c4a871",
+        "projected_hash": "ba4f2c906cd85377b73b0a206f91217767b83acd77bfd81d53a1927f546a4f2a",
+        "raw_rows": 72,
+        "visible_rows": 8,
+        "tool_bytes": 662,
+        "truncated": true,
+        "answer_hash": "7046364fbc5067606c7740f49d2d135def1e4febaa2849c7113b528f18c2cefd",
+        "verify_hash": "9b57a786eb82f39bf99f99a786d18d1dfa178d658d6b05732d5e24a1c986dad9",
+        "refused": false,
+        "answer_bytes": 1751,
+        "verify_bytes": 1252
+      },
+      "right": {
+        "raw_hash": "5838ec3caf510f72f6924993d8f3bd09ca459db7a6eca135d62396a20e565c9d",
+        "projected_hash": "7a0e8d1bf5dd95b3651a6bb20ed02363ba3ea704f34a7ddcf3de924190c13767",
+        "raw_rows": 72,
+        "visible_rows": 8,
+        "tool_bytes": 664,
+        "truncated": true,
+        "answer_hash": "5bfdede328b516272b33bf1f5256b827d30d63692e65b6f2554aed6b9b113769",
+        "verify_hash": "ad5c8b6af05ddcdd4233d5bfa1aff78086b0cb9059f3448634a423584714dc27",
+        "refused": false,
+        "answer_bytes": 1753,
+        "verify_bytes": 1254
+      }
+    },
+    {
+      "label": "cheapest",
+      "name": "search_products",
+      "query": "在这次搜索结果中哪款头盔最便宜？",
+      "gold": [
+        "SKU-V89",
+        "SKU-V115"
+      ],
+      "pinned": false,
+      "same_projection": true,
+      "same_answer_prompt": true,
+      "same_verification_prompt": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "94f414163ba7b47f2b81642f3de9cb014e681729ba332b3731ecb89d505d98ed",
+        "projected_hash": "d520efb14c8f981499fc77849b5bb6cf0bb6e0ea96f3921c59d1cf3200fbc140",
+        "raw_rows": 5,
+        "visible_rows": 3,
+        "tool_bytes": 1941,
+        "truncated": true,
+        "answer_hash": "0d8fff5212eec5f4a6710e885d80a50dd23dbc6c92489c6ac7a34987d12f1084",
+        "verify_hash": "6ce2d16cb01ecf0c0e90b820f6fcfbbca0d15eefaa37a0e03a32164d33cc3cca",
+        "refused": false,
+        "answer_bytes": 3030,
+        "verify_bytes": 2531
+      },
+      "right": {
+        "raw_hash": "efea2fa1e7dadbe0d172d3d64730675d8ce8e93125fd46fd46f23ace0750b00e",
+        "projected_hash": "d520efb14c8f981499fc77849b5bb6cf0bb6e0ea96f3921c59d1cf3200fbc140",
+        "raw_rows": 5,
+        "visible_rows": 3,
+        "tool_bytes": 1941,
+        "truncated": true,
+        "answer_hash": "0d8fff5212eec5f4a6710e885d80a50dd23dbc6c92489c6ac7a34987d12f1084",
+        "verify_hash": "6ce2d16cb01ecf0c0e90b820f6fcfbbca0d15eefaa37a0e03a32164d33cc3cca",
+        "refused": false,
+        "answer_bytes": 3030,
+        "verify_bytes": 2531
+      }
+    },
+    {
+      "label": "policy-tool-only",
+      "name": "search_knowledge",
+      "query": "活动适用所有品类吗？有例外请列出。",
+      "gold": [
+        "木制配件可以办理。",
+        "木制配件不可办理。"
+      ],
+      "pinned": false,
+      "same_projection": true,
+      "same_answer_prompt": true,
+      "same_verification_prompt": null,
+      "both_refused": true,
+      "left": {
+        "raw_hash": "16aca55b1f76a5f4ada7fe8e954c7e1d9e2354107033eaa98c747f4d3b770f08",
+        "projected_hash": "fc63d987790921ca7763332cf815450db1bfbd5560d0e404b08e4b394741a49c",
+        "raw_rows": 4,
+        "visible_rows": 2,
+        "tool_bytes": 2524,
+        "truncated": true,
+        "answer_hash": "d5e38bde67c7f125d294355175d20172ea3eeebab0b6b5ff7f9ee7ae6004f20d",
+        "verify_hash": null,
+        "refused": true,
+        "answer_bytes": 3588,
+        "verify_bytes": null
+      },
+      "right": {
+        "raw_hash": "87adb1d7b79db58d9b5991bf9dce928abe4b22472f4a6caed0a824df68eb2024",
+        "projected_hash": "fc63d987790921ca7763332cf815450db1bfbd5560d0e404b08e4b394741a49c",
+        "raw_rows": 4,
+        "visible_rows": 2,
+        "tool_bytes": 2524,
+        "truncated": true,
+        "answer_hash": "d5e38bde67c7f125d294355175d20172ea3eeebab0b6b5ff7f9ee7ae6004f20d",
+        "verify_hash": null,
+        "refused": true,
+        "answer_bytes": 3588,
+        "verify_bytes": null
+      }
+    },
+    {
+      "label": "policy-with-source",
+      "name": "search_knowledge",
+      "query": "活动适用所有品类吗？有例外请列出。",
+      "gold": [
+        "木制配件可以办理。",
+        "木制配件不可办理。"
+      ],
+      "pinned": true,
+      "same_projection": true,
+      "same_answer_prompt": false,
+      "same_verification_prompt": false,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "16aca55b1f76a5f4ada7fe8e954c7e1d9e2354107033eaa98c747f4d3b770f08",
+        "projected_hash": "fc63d987790921ca7763332cf815450db1bfbd5560d0e404b08e4b394741a49c",
+        "raw_rows": 4,
+        "visible_rows": 2,
+        "tool_bytes": 2524,
+        "truncated": true,
+        "answer_hash": "f14799ebbd376b4e35f8d8010ed28e9a6818d01dbb2d45cd6b35a42f5ae565ea",
+        "verify_hash": "6e6d425fc1ec6bbf33822f4d1b6d27cb2d9f211f9bd6de6f18b14ed132ef353f",
+        "refused": false,
+        "answer_bytes": 7922,
+        "verify_bytes": 4836
+      },
+      "right": {
+        "raw_hash": "87adb1d7b79db58d9b5991bf9dce928abe4b22472f4a6caed0a824df68eb2024",
+        "projected_hash": "fc63d987790921ca7763332cf815450db1bfbd5560d0e404b08e4b394741a49c",
+        "raw_rows": 4,
+        "visible_rows": 2,
+        "tool_bytes": 2524,
+        "truncated": true,
+        "answer_hash": "6ea159415476d47648a96d5c781fff8a7e8e714dbcfac22cf1b7ee3c4a3a99ef",
+        "verify_hash": "c900e5c77c911ba0b6d54352ad384eaee693f6a5e7df640047755641465ca586",
+        "refused": false,
+        "answer_bytes": 7922,
+        "verify_bytes": 4836
+      }
+    },
+    {
+      "label": "delivery-time",
+      "name": "track_shipment",
+      "query": "ORD74163 最终是什么时候签收的？",
+      "gold": [
+        "2026-07-01T19:06:00+08:00",
+        "2026-07-01T23:15:00+08:00"
+      ],
+      "pinned": false,
+      "same_projection": false,
+      "same_answer_prompt": false,
+      "same_verification_prompt": false,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "8201b420f4427480f17137bcd52b481a7a94f0f9806b1930984c14855d08d89a",
+        "projected_hash": "c6650b5523c3d0090416f7b2a1bd0341cca2146d3399db370229a3293b66261f",
+        "raw_rows": 3,
+        "visible_rows": 3,
+        "tool_bytes": 354,
+        "truncated": false,
+        "answer_hash": "8e1c44e24e8438ec440c2da11f53b1bdc039bd51bbdad0f277a46ecee41b9a51",
+        "verify_hash": "ae27b4f129a742b510c504a3214cfb59d7c33585a62810150a179229b306a750",
+        "refused": false,
+        "answer_bytes": 1389,
+        "verify_bytes": 890
+      },
+      "right": {
+        "raw_hash": "df372574afa4e96ef8b584ba19cd36193d4439254301e9a933424f68029909d7",
+        "projected_hash": "7ae9c0e9e4f64360931e6ae77a9757b4399bfcc9675c42ef0bf436f8981e8238",
+        "raw_rows": 3,
+        "visible_rows": 3,
+        "tool_bytes": 354,
+        "truncated": false,
+        "answer_hash": "d1cb435cb4992c679f2a53fcef3b657172777e3208a60d66fa5e6f60583c9c5d",
+        "verify_hash": "5dbd55dd86fb56b61f3dd62cdc43293d2ceccc2db0840e8f16045655d4ae1ca5",
+        "refused": false,
+        "answer_bytes": 1389,
+        "verify_bytes": 890
+      }
+    }
+  ],
+  "offline_empty": [
+    {
+      "source_truncated": false,
+      "offline_answer": "这笔订单暂未查询到退款申请记录。"
+    },
+    {
+      "source_truncated": true,
+      "offline_answer": "这笔订单暂未查询到退款申请记录。"
+    }
+  ],
+  "replay_python": "\"\"\"Counterfactual probe of final answer and verification inputs. No real model.\"\"\"\nimport asyncio\nimport copy\nimport hashlib\nimport json\nfrom app.agents.nodes.generate import generate_node\nfrom app.agents.nodes.faithfulness import faithfulness_node\nfrom app.config.settings import Settings\nfrom app.core.enums import RetrievalStrategy\nfrom app.guardrails.hallucination import FaithfulnessChecker\nfrom app.memory.context import ContextualLLM, TurnContext, turn_context, render_observations\nfrom app.providers.fake import FakeLLMProvider, OfflineLLMProvider\nfrom app.schemas.agent import ToolResult\nfrom app.schemas.retrieval import RetrievedChunk\nfrom eval.observation_transfer import ROOT, REPORTS, DIGEST, digest, cases, unpack, size\n\nsources = (\n    \"memory/observations.py\", \"memory/context.py\", \"agents/nodes/generate.py\",\n    \"agents/nodes/faithfulness.py\", \"guardrails/hallucination.py\", \"providers/fake.py\",\n    \"prompts/answer.py\", \"prompts/faithfulness.py\", \"config/settings.py\",\n)\ndef hashes():\n    return {p:digest(ROOT.parent/\"app\"/p) for p in sources}\n\ndef wire_hash(value):\n    return hashlib.sha256(json.dumps(value,ensure_ascii=False,separators=(\",\",\":\")).encode()).hexdigest()\n\nrows=cases()\ndef output(index):\n    return unpack(rows[index-1][\"messages\"])[\"call_1x\"][\"output\"]\n\ndef variants():\n    order=output(7)\n    items=order[\"items\"]\n    change=34\n    unit=items[change][\"unit_price_cents\"]\n    a={\"items\":copy.deepcopy(items)}\n    b=copy.deepcopy(a)\n    b[\"items\"][change][\"quantity\"]+=7\n    n=sum(line[\"quantity\"] for line in items)\n    yield \"sum-all\",\"get_order_items\",\"订单 ORD74163 全部商品一共买了多少件？\",a,b,[n,n+7],False\n    for d in (a,b):\n        for line in d[\"items\"]:\n            line[\"customized\"]=False\n    b=copy.deepcopy(a)\n    b[\"items\"][change][\"customized\"]=True\n    yield \"any-custom\",\"get_order_items\",\"订单 ORD74163 里有没有定制商品？\",a,b,[False,True],False\n\n    a={\"items\":copy.deepcopy(items)}\n    b=copy.deepcopy(a)\n    b[\"items\"][change][\"quantity\"]+=7\n    target=items[change][\"sku\"]\n    old=items[change][\"quantity\"]\n    yield \"one-sku\",\"get_order_items\",f\"订单 ORD74163 的 {target} 有几件？\",a,b,[old,old+7],False\n    for line in a[\"items\"]:\n        line[\"sku\"]=target\n        line[\"name\"]=items[change][\"name\"]\n        line[\"customized\"]=False\n        line[\"unit_price_cents\"]=unit\n    b=copy.deepcopy(a)\n    b[\"items\"][change][\"quantity\"]+=7\n    yield \"repeated-sku\",\"get_order_items\",f\"ORD74163 的 {target} 所有行加起来共几件？\",a,b,[n,n+7],False\n\n    a=copy.deepcopy(order)\n    b=copy.deepcopy(a)\n    b[\"items\"][change][\"quantity\"]+=7\n    b[\"total_cents\"]+=7*unit\n    yield \"header-total\",\"get_order\",\"订单 ORD74163 实付总金额是多少分？\",a,b,[a[\"total_cents\"],b[\"total_cents\"]],False\n\n    rr=[{\"refund_id\":f\"rf_D{i:04}ST\", \"status\":\"refunded\",\"amount_cents\":153+i} for i in range(72)]\n    a={\"order_id\":\"ORD74163\",\"refunds\":rr}\n    b=copy.deepcopy(a)\n    b[\"refunds\"][31][\"amount_cents\"]+=1500\n    total=sum(r[\"amount_cents\"] for r in rr)\n    yield \"refund-sum\",\"get_refund_status\",\"订单 ORD74163 到账的退款共计多少分？\",a,b,[total,total+1500],False\n    b=copy.deepcopy(a)\n    b[\"refunds\"][31][\"status\"]=\"processing\"\n    yield \"refund-all\",\"get_refund_status\",\"订单 ORD74163 每笔退款都到账了吗？\",a,b,[True,False],False\n    yield \"refund-id\",\"get_refund_status\",\"ORD74163 的退款单 rf_D0031ST 当前进度？\",a,b,[\"refunded\",\"processing\"],False\n\n    a=output(15)\n    b=copy.deepcopy(a)\n    b[\"products\"][2][\"price_cents\"]=2400\n    yield \"cheapest\",\"search_products\",\"在这次搜索结果中哪款头盔最便宜？\",a,b,[a[\"products\"][0][\"sku\"],b[\"products\"][2][\"sku\"]],False\n\n    a=output(30)\n    for i,c in enumerate(a[\"chunks\"]):\n        c.update(title=\"服务规则\",section=f\"第{i+1}节\",content=(\"查询时请准备购物凭证和订单信息，以办理页面提示为准。\" * 13)+\"普通商品支持门店取货。\")\n    a[\"chunks\"][2][\"content\"]+=\"木制配件可以办理。\"\n    b=copy.deepcopy(a)\n    b[\"chunks\"][2][\"content\"]=b[\"chunks\"][2][\"content\"].replace(\"可以办理\",\"不可办理\")\n    for pin in (False,True):\n        yield (\"policy-with-source\" if pin else \"policy-tool-only\"),\"search_knowledge\",\"活动适用所有品类吗？有例外请列出。\",a,b,[\"木制配件可以办理。\",\"木制配件不可办理。\"],pin\n\n    a=output(9)\n    b=copy.deepcopy(a)\n    b[\"events\"][-1][\"at\"]=\"2026-07-01T23:15:00+08:00\"\n    yield \"delivery-time\",\"track_shipment\",\"ORD74163 最终是什么时候签收的？\",a,b,[a[\"events\"][-1][\"at\"],b[\"events\"][-1][\"at\"]],False\n\nasync def replay(name,q,out,pinned):\n    tool=ToolResult(name=name,success=True,output=out)\n    original=tool.model_dump(mode=\"json\")\n    chunks=[RetrievedChunk(**c,score=0.9) for c in out[\"chunks\"]] if pinned else []\n    state=dict(user_query=q,tool_results=[tool],strategy=RetrievalStrategy.AGENT,retrieved_chunks=chunks)\n    answer=json.dumps(dict(answer=\"固定回复，用于捕获模型输入。\",citation_chunk_ids=[c.chunk_id for c in chunks]),ensure_ascii=False)\n    answerer=FakeLLMProvider({\"用户问题：\":answer})\n    checker=FakeLLMProvider({\"问题：\":'{\"supported\":true,\"rationale\":\"fixed-control\"}'})\n    cfg=Settings.model_construct(app_env=\"testing\")\n    with turn_context(TurnContext(stage=\"generate\")):\n        response=await generate_node(state,ContextualLLM(answerer,cfg))\n    with turn_context(TurnContext(stage=\"verify\")):\n        review=await faithfulness_node({**state,**response},FaithfulnessChecker(ContextualLLM(checker,cfg)),ContextualLLM(answerer,cfg))\n    assert original==tool.model_dump(mode=\"json\")\n    text=render_observations([original],q)\n    decoded=json.loads(text)\n    projected=decoded[0] if isinstance(decoded,list) else decoded\n    field=next(k for k in (\"items\",\"products\",\"refunds\",\"events\",\"chunks\") if k in out)\n    visible=projected.get(\"output\",{}).get(field,[])\n    assert len(answerer.calls)==1 and text in answerer.calls[0][-1][\"content\"]\n    return dict(raw_hash=wire_hash(original), projected_hash=wire_hash(decoded),raw_rows=len(out[field]),visible_rows=len(visible),\n        tool_bytes=len(text.encode()),truncated=projected.get(\"truncated\"), answer_hash=wire_hash(answerer.calls),\n        verify_hash=wire_hash(checker.calls) if checker.calls else None, refused=review.get(\"refused\",False),\n        answer_bytes=size(answerer.calls[0]),verify_bytes=size(checker.calls[0]) if checker.calls else None)\n\nasync def main():\n    before=hashes()\n    checks=[]\n    for label,name,query,a,b,gold,pinned in variants():\n        assert gold[0]!=gold[1] and a!=b\n        x,y=[await replay(name,query,v,pinned) for v in (a,b)]\n        assert x[\"raw_hash\"]!=y[\"raw_hash\"]\n        checks.append(dict(label=label,name=name,query=query,gold=gold,pinned=pinned,\n            same_projection=x[\"projected_hash\"]==y[\"projected_hash\"],same_answer_prompt=x[\"answer_hash\"]==y[\"answer_hash\"],\n            same_verification_prompt=None if not x[\"verify_hash\"] or not y[\"verify_hash\"] else x[\"verify_hash\"]==y[\"verify_hash\"],\n            both_refused=x[\"refused\"] and y[\"refused\"],left=x,right=y))\n    # An already partial empty list is not proof that no refund was requested.\n    rows=[]\n    for partial in (False,True):\n        tool=ToolResult(name=\"get_refund_status\",success=True,output={\"order_id\":\"ORD74163\",\"refunds\":[]},truncated=partial)\n        update=await generate_node({\"user_query\":\"订单 ORD74163 是否申请过退款？\",\"tool_results\":[tool],\"strategy\":RetrievalStrategy.AGENT}, OfflineLLMProvider())\n        rows.append({\"source_truncated\":partial,\"offline_answer\":update[\"final_answer\"]})\n    assert hashes()==before\n    return {\"scope\":\"Post-unblinding synthetic paired probe, not part of the 44 questions. Fake providers capture calls only. The extra offline guard uses OfflineLLMProvider. No database, retrieval or remote calls.\",\n        \"app_sha256\":before,\"dataset_sha256\":DIGEST,\"pairs\":checks,\"offline_empty\":rows}\n\nresult=asyncio.run(main())\nfor item in result[\"pairs\"]:\n    print(item[\"label\"],item[\"left\"][\"raw_rows\"],item[\"left\"][\"visible_rows\"],item[\"same_projection\"],item[\"same_answer_prompt\"],item[\"same_verification_prompt\"],item[\"both_refused\"],item[\"gold\"])\nprint(result[\"offline_empty\"])\n",
+  "replay_sha256": "353b28a6bc2e092231adbeb108f16607ae0a3a29328a4e4b9147d1ebbfbcc924",
+  "collisions": [
+    "sum-all",
+    "any-custom",
+    "repeated-sku",
+    "refund-sum",
+    "refund-all",
+    "cheapest"
+  ]
+}

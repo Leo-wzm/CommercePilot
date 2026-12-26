@@ -1,0 +1,318 @@
+{
+  "summary": {
+    "baseline": {
+      "answerable": 48,
+      "first": 39,
+      "complete3": 37,
+      "complete5": 37,
+      "documents3": 41,
+      "lure1": 4,
+      "document_only": 4,
+      "macro_recall3": 0.82639,
+      "multi": 17,
+      "multi_complete3": 10,
+      "by_group": {
+        "long_tail": 10,
+        "multi": 8,
+        "negation": 10,
+        "temporal": 9
+      },
+      "unanswerable": 16,
+      "unknown_lure1": 12,
+      "unknown_lure3": 15,
+      "unknown_review": 12,
+      "known_review": 2,
+      "pairs_total": 192,
+      "mean_chars3": 173.9,
+      "mean_ms": 304.799,
+      "p95_ms": 355.652
+    },
+    "current": {
+      "answerable": 48,
+      "first": 41,
+      "complete3": 38,
+      "complete5": 39,
+      "documents3": 42,
+      "lure1": 3,
+      "document_only": 4,
+      "macro_recall3": 0.84722,
+      "multi": 17,
+      "multi_complete3": 11,
+      "by_group": {
+        "long_tail": 11,
+        "multi": 8,
+        "negation": 10,
+        "temporal": 9
+      },
+      "unanswerable": 16,
+      "unknown_lure1": 12,
+      "unknown_lure3": 15,
+      "unknown_review": 11,
+      "known_review": 2,
+      "pairs_total": 322,
+      "mean_chars3": 178.1,
+      "mean_ms": 558.974,
+      "p95_ms": 1044.518
+    },
+    "ce8": {
+      "answerable": 48,
+      "first": 42,
+      "complete3": 41,
+      "complete5": 42,
+      "documents3": 44,
+      "lure1": 2,
+      "document_only": 3,
+      "macro_recall3": 0.89931,
+      "multi": 17,
+      "multi_complete3": 12,
+      "by_group": {
+        "long_tail": 12,
+        "multi": 8,
+        "negation": 11,
+        "temporal": 10
+      },
+      "unanswerable": 16,
+      "unknown_lure1": 12,
+      "unknown_lure3": 14,
+      "unknown_review": 11,
+      "known_review": 2,
+      "pairs_total": 512,
+      "mean_chars3": 183.3,
+      "mean_ms": 835.042,
+      "p95_ms": 1126.387
+    },
+    "mmr": {
+      "answerable": 48,
+      "first": 42,
+      "complete3": 41,
+      "complete5": 42,
+      "documents3": 44,
+      "lure1": 2,
+      "document_only": 3,
+      "macro_recall3": 0.89931,
+      "multi": 17,
+      "multi_complete3": 12,
+      "by_group": {
+        "long_tail": 12,
+        "multi": 8,
+        "negation": 11,
+        "temporal": 10
+      },
+      "unanswerable": 16,
+      "unknown_lure1": 12,
+      "unknown_lure3": 14,
+      "unknown_review": 11,
+      "known_review": 2,
+      "pairs_total": 512,
+      "mean_chars3": 183.3,
+      "mean_ms": 836.665,
+      "p95_ms": 1129.355
+    },
+    "contrast": {
+      "answerable": 48,
+      "first": 43,
+      "complete3": 42,
+      "complete5": 42,
+      "documents3": 45,
+      "lure1": 2,
+      "document_only": 3,
+      "macro_recall3": 0.90972,
+      "multi": 17,
+      "multi_complete3": 13,
+      "by_group": {
+        "long_tail": 12,
+        "multi": 9,
+        "negation": 11,
+        "temporal": 10
+      },
+      "unanswerable": 16,
+      "unknown_lure1": 12,
+      "unknown_lure3": 15,
+      "unknown_review": 11,
+      "known_review": 2,
+      "pairs_total": 512,
+      "mean_chars3": 183.3,
+      "mean_ms": 835.543,
+      "p95_ms": 1127.0
+    },
+    "coverage": {
+      "answerable": 48,
+      "first": 43,
+      "complete3": 40,
+      "complete5": 42,
+      "documents3": 45,
+      "lure1": 2,
+      "document_only": 5,
+      "macro_recall3": 0.88889,
+      "multi": 17,
+      "multi_complete3": 11,
+      "by_group": {
+        "long_tail": 11,
+        "multi": 9,
+        "negation": 11,
+        "temporal": 9
+      },
+      "unanswerable": 16,
+      "unknown_lure1": 12,
+      "unknown_lure3": 15,
+      "unknown_review": 11,
+      "known_review": 2,
+      "pairs_total": 512,
+      "mean_chars3": 184.0,
+      "mean_ms": 835.478,
+      "p95_ms": 1126.91
+    },
+    "heading": {
+      "answerable": 48,
+      "first": 43,
+      "complete3": 42,
+      "complete5": 42,
+      "documents3": 45,
+      "lure1": 2,
+      "document_only": 3,
+      "macro_recall3": 0.90972,
+      "multi": 17,
+      "multi_complete3": 13,
+      "by_group": {
+        "long_tail": 12,
+        "multi": 9,
+        "negation": 11,
+        "temporal": 10
+      },
+      "unanswerable": 16,
+      "unknown_lure1": 12,
+      "unknown_lure3": 15,
+      "unknown_review": 11,
+      "known_review": 2,
+      "pairs_total": 512,
+      "mean_chars3": 182.4,
+      "mean_ms": 855.47,
+      "p95_ms": 1183.876
+    }
+  },
+  "paired": {
+    "baseline_to_current": {
+      "gains": [
+        "et32",
+        "et43"
+      ],
+      "losses": [
+        "et38"
+      ],
+      "ties": 45,
+      "p_two_sided": 1.0
+    },
+    "current_to_ce8": {
+      "gains": [
+        "et05",
+        "et21",
+        "et34"
+      ],
+      "losses": [],
+      "ties": 45,
+      "p_two_sided": 0.25
+    },
+    "ce8_to_mmr": {
+      "gains": [],
+      "losses": [],
+      "ties": 48,
+      "p_two_sided": 1.0
+    },
+    "ce8_to_heading": {
+      "gains": [
+        "et38"
+      ],
+      "losses": [],
+      "ties": 47,
+      "p_two_sided": 1.0
+    },
+    "ce8_to_contrast": {
+      "gains": [
+        "et38"
+      ],
+      "losses": [],
+      "ties": 47,
+      "p_two_sided": 1.0
+    },
+    "contrast_to_coverage": {
+      "gains": [],
+      "losses": [
+        "et05",
+        "et32"
+      ],
+      "ties": 46,
+      "p_two_sided": 0.5
+    },
+    "ce8_to_coverage": {
+      "gains": [
+        "et38"
+      ],
+      "losses": [
+        "et05",
+        "et32"
+      ],
+      "ties": 45,
+      "p_two_sided": 1.0
+    }
+  },
+  "unknown_review": {
+    "unknown_version": {
+      "et49": [
+        "version"
+      ],
+      "et50": [
+        "version"
+      ],
+      "et51": [
+        "version"
+      ],
+      "et52": [
+        "version"
+      ],
+      "et53": [
+        "version"
+      ],
+      "et54": [
+        "version"
+      ],
+      "et55": [
+        "version"
+      ],
+      "et56": [
+        "version"
+      ]
+    },
+    "unknown_detail": {
+      "et57": [
+        "missing_unit"
+      ],
+      "et58": [],
+      "et59": [],
+      "et60": [],
+      "et61": [
+        "missing_unit"
+      ],
+      "et62": [],
+      "et63": [
+        "missing_unit"
+      ],
+      "et64": []
+    }
+  },
+  "shared_pool": {
+    "depth": 8,
+    "complete_ceiling": 42,
+    "missed_any": [
+      "et04",
+      "et07",
+      "et16",
+      "et42",
+      "et46",
+      "et47"
+    ]
+  },
+  "reports": {
+    "evidence-transfer-baseline.json": "f29128488c91ab3352a4eb5e6e1375b458d635d405ef17284cc7387c2bff449e",
+    "evidence-transfer-current.json": "4058b0ecd106c20ab28933db33d68d3c5d38c0b0b57e5d39a2dd32513517e1a1"
+  }
+}

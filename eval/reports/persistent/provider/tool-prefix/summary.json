@@ -1,0 +1,109 @@
+{
+  "source": "7b6e97f6c10ee32baf0f208ac8188c923b36696c7bdf576636613ef22da4e5f0",
+  "order": "seed=629017, 45 trios, serial, three starting positions rotated",
+  "scope": "one tool decision, never dispatched. Strict single call and required fields or a voluntary stop. Aggregate token counts reported by provider.",
+  "arms": {
+    "baseline": {
+      "n": 45,
+      "ok": 32,
+      "stop": 5,
+      "n_stop": 5,
+      "invocations": 40,
+      "categories": {
+        "multiple": 13,
+        "matched": 27,
+        "stop": 5
+      },
+      "hit": 29184,
+      "prompt": 47775,
+      "completion": 2413,
+      "hit_share": 0.6109,
+      "rows_cached": 38,
+      "p50_ms": 728.47,
+      "p95_ms": 1072.28,
+      "peak_usd": 0.008648
+    },
+    "guided": {
+      "n": 45,
+      "ok": 35,
+      "stop": 3,
+      "n_stop": 5,
+      "invocations": 42,
+      "categories": {
+        "multiple": 8,
+        "matched": 32,
+        "wrong_tool": 2,
+        "stop": 3
+      },
+      "hit": 22656,
+      "prompt": 39246,
+      "completion": 2258,
+      "hit_share": 0.5773,
+      "rows_cached": 36,
+      "p50_ms": 674.29,
+      "p95_ms": 1130.39,
+      "peak_usd": 0.00782254
+    },
+    "early": {
+      "n": 45,
+      "ok": 36,
+      "stop": 3,
+      "n_stop": 5,
+      "invocations": 42,
+      "categories": {
+        "multiple": 7,
+        "matched": 33,
+        "wrong_tool": 2,
+        "stop": 3
+      },
+      "hit": 22656,
+      "prompt": 39246,
+      "completion": 2289,
+      "hit_share": 0.5773,
+      "rows_cached": 36,
+      "p50_ms": 657.99,
+      "p95_ms": 1360.51,
+      "peak_usd": 0.00785974
+    }
+  },
+  "before_after": {
+    "n": 45,
+    "before": 32,
+    "after": 35,
+    "gains": [
+      "cg28",
+      "cg26",
+      "cg21",
+      "cg17",
+      "cg18",
+      "cg30",
+      "cg24",
+      "cg27",
+      "cg12"
+    ],
+    "losses": [
+      "cg08",
+      "cg03",
+      "cg39",
+      "cg45",
+      "cg34",
+      "cg07"
+    ],
+    "paired_exact_2s": 0.6072388
+  },
+  "layout_only": {
+    "n": 45,
+    "before": 36,
+    "after": 35,
+    "gains": [
+      "cg29",
+      "cg21"
+    ],
+    "losses": [
+      "cg25",
+      "cg20",
+      "cg45"
+    ],
+    "paired_exact_2s": 1.0
+  }
+}

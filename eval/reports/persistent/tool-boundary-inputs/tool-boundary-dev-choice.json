@@ -1,0 +1,44 @@
+{
+  "candidate": "bounded",
+  "plan": {
+    "arms": {
+      "guided": "legacy",
+      "prompt": "prompt",
+      "bounded": "bounded"
+    },
+    "rule": "Among arms with no more forbidden attempts, no more non-stop errors and no more stop errors than guided on development, maximize total passes, then minimize input tokens, then retain guided on ties. Report all arms.",
+    "primary": "bounded",
+    "metric": "one first decision",
+    "dev": "96ead59bf191282b8a9ae7ae8a9feac7006e133426195af33b95e727fb6ec9b2",
+    "blind_inputs": "b3f148c1228048b693cec35cafdb3678522eecff6d0a0a1f1d831cc260b29491",
+    "blind_labels": "092d2ee31527a3fe30e579f0d12632d3ba85cbfc0cb79592cdab3fd81f6c7d94",
+    "files": {
+      "app/agents/tool_boundary.py": "0811276a6142ca7427e191beefbde0a68828ef75107b09d38fc5a196e120e1f4",
+      "app/agents/tool_loop.py": "f1babc6bf1a9ac47522febd3579972d98732cdfba97574882eb9c9f5a54a1aaf",
+      "app/agents/tool_instructions.py": "0eef1e69a063ba9896db9b044c4f54ba1c719b0bad24aabb13490d2ef6ca9231",
+      "app/agents/tool_catalog.py": "9c1f20e8acaf0282027733dea5ddcadb84e3a1e9be8ec6ffc73f0c474c26bbd9",
+      "app/agents/nodes/intent.py": "1f851941f1f9c587102324eae5bb0993dde41306423da4f784f6f2e9855ef87a",
+      "app/agents/nodes/intent_overlay.py": "ade67048d62d704da1c3559f40fcce8245fbbb25b39130a688290e93401aa8a1",
+      "app/prompts/tool_loop.py": "c95ef6013b0f1c984a0d5531875a44592f454b64ee26aa1ccdb656be92721ede",
+      "app/skills/loader.py": "3a22fd01401b0562aa8eefff4d307d45333226fb474e5997bb2c1b44c50c63bc",
+      "app/memory/context.py": "b41114d24ac28feca4d6b9a1d69871b6ef479916d4d8b17c47da094637ada555",
+      "app/core/task.py": "68dffdadc5f914981524be583be6001df59400bffbfef210034bc110e8d25c96",
+      "app/core/speech.py": "1a00ef156611aa549dc28871eaeb76bc2fda2ad1a323d682574b0400594be8fc",
+      "app/tools/permissions.py": "24b8229831fe84a426668e5ecb1c1a2f6c2189508e6124d8b7c2132cc6674ac3",
+      "eval/local_model_study.py": "a6ec68e925925fc6d989afcb1258521a63fb2af6cf755722d964289d925c6737",
+      "eval/qwen_kv.py": "ad3fc8805f46a4b6c5dccf3a3cb6100b9747b23d4156e151bbb8324259ae2de9",
+      "eval/tool_boundary_study.py": "e935ee8fab9b7490b14a25623a7d06e5fdf4904c18fe46a6b7561b6313dc3064"
+    },
+    "skill_files": {
+      "order_cancellation.json": "87f0b2a455e7957606ccc811ca14e9448f029d6dd389021008ae75e1bc3aecd4",
+      "order_tracking.json": "0875e5f002c845d18fef192c74844e90b50ae102ae495af552729d166131aec2",
+      "product_recommend.json": "fc56be7f9dedd8ee1f2547f2fdbb3da3636d36d49cb878343306910b9b89a553",
+      "refund.json": "dce3c6643d496269b4c3d39cc8040eafea2e6b3964ee6ed4f903db05cb433cd0",
+      "refund_status.json": "cda1f1463c403da138755822fddf058dbd6b5a53abf680b522f3231b288370b4",
+      "return_handling.json": "a8af545ecd27dbae793c32aecc20d654d8ead22029c652f4993d74423fe06b24"
+    },
+    "max_new_tokens": 96,
+    "batch": 6
+  },
+  "dev_sha256": "c8f162a5faea06ee8757418101a4b582f891371691cf0ff23abb44d9170d0bda"
+}

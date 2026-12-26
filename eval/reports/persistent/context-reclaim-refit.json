@@ -1,0 +1,6466 @@
+{
+  "design": "2 content encodings x 3 group counts x 4 list lengths x 27 input limits. Cases are correlated mechanical variants, not traffic.",
+  "scores": {
+    "n": 648,
+    "kept": 624,
+    "complete_latest": 135,
+    "rows": 1744,
+    "retained_groups": 1096,
+    "dropped_groups": 452
+  },
+  "median_ms": 0.8564,
+  "valid_small": [
+    2,
+    5,
+    12,
+    17,
+    18,
+    28,
+    57,
+    80,
+    110,
+    200
+  ],
+  "binding": {
+    "valid": true,
+    "wrong_tool": true,
+    "wrong_object": true,
+    "illegal_fallback": true,
+    "wrong_origin": true,
+    "envelope_name": true
+  },
+  "details": [
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1001,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1039,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2380,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2420,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2460,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2500,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 3,
+      "budget": 2540,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1001,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1058,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1210,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1210,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1305,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2380,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1305,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2420,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1305,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2460,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1305,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2500,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1305,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 5,
+      "budget": 2540,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1305,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1001,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1058,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1229,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1229,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1229,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2380,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1343,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2420,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1343,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2460,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1343,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2500,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1343,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 9,
+      "budget": 2540,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1514,
+      "count": 8
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 543,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 543,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 600,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 600,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 946,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 946,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1005,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1062,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1062,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1119,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1119,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1233,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1233,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1233,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2380,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1347,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2420,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1347,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2460,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1347,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2500,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1347,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 2,
+      "items": 15,
+      "budget": 2540,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1347,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1001,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1039,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2340,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1290,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1404,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 3,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1499,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1001,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1058,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1210,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1210,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2340,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1290,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1404,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 5,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1001,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1058,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1229,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1229,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2340,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1290,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1404,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 9,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 543,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 543,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 600,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 600,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 946,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 946,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1005,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1062,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1062,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1119,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1119,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1233,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1233,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2340,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1290,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1349,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1349,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1408,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1467,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 3,
+      "items": 15,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1467,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 579,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1001,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1039,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1077,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2340,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1290,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1404,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 3,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1499,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 693,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1001,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1058,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1210,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1210,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2340,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1290,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1404,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 5,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 541,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 598,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 712,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 944,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1001,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1058,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1115,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1229,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1229,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2340,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1290,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1347,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1404,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 9,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1461,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 484,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 543,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 543,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 600,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 600,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 714,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 887,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 946,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 946,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1005,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1062,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1062,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1119,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1119,
+      "count": 3
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1233,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1233,
+      "count": 5
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2340,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1290,
+      "count": 1
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1349,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1349,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1408,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1467,
+      "count": 2
+    },
+    {
+      "escaped": false,
+      "requested": 5,
+      "items": 15,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1467,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1109,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1109,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2380,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2420,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2460,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2500,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 3,
+      "budget": 2540,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 763,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 763,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 763,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2380,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1322,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2420,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1322,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2460,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1322,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2500,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1445,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 5,
+      "budget": 2540,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1445,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 782,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 782,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 782,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2380,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1341,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2420,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1341,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2460,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1341,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2500,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1341,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 9,
+      "budget": 2540,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1483,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 571,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 571,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 642,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 642,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 642,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 784,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 784,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 784,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 988,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 988,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1061,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1061,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1132,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1132,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1203,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1203,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1203,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2380,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1345,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2420,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1345,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2460,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1345,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2500,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1345,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 2,
+      "items": 15,
+      "budget": 2540,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1487,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1109,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1109,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1403,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 3,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 763,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 763,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 763,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1403,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 5,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 782,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 782,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 782,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1403,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 9,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 571,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 571,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 642,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 642,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 642,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 784,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 784,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 784,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 988,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 988,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1061,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1061,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1132,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1132,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1203,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1203,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1203,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1405,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1405,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 3,
+      "items": 15,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1478,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 621,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1109,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1109,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1161,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1403,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 3,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 763,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 763,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 763,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1403,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 5,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 569,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 640,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 782,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 782,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 782,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 986,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1057,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1128,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1199,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1403,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 9,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1474,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1500,
+      "sent": false,
+      "count": 0
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1540,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1580,
+      "sent": true,
+      "groups": 1,
+      "bytes": 498,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1620,
+      "sent": true,
+      "groups": 1,
+      "bytes": 571,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1660,
+      "sent": true,
+      "groups": 1,
+      "bytes": 571,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1700,
+      "sent": true,
+      "groups": 1,
+      "bytes": 642,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1740,
+      "sent": true,
+      "groups": 1,
+      "bytes": 642,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1780,
+      "sent": true,
+      "groups": 1,
+      "bytes": 642,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1820,
+      "sent": true,
+      "groups": 1,
+      "bytes": 784,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1860,
+      "sent": true,
+      "groups": 1,
+      "bytes": 784,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1900,
+      "sent": true,
+      "groups": 1,
+      "bytes": 784,
+      "count": 5
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1940,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 1980,
+      "sent": true,
+      "groups": 2,
+      "bytes": 915,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2020,
+      "sent": true,
+      "groups": 2,
+      "bytes": 988,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2060,
+      "sent": true,
+      "groups": 2,
+      "bytes": 988,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2100,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1061,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2140,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1061,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2180,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1132,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2220,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1132,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2260,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1203,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2300,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1203,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2340,
+      "sent": true,
+      "groups": 2,
+      "bytes": 1203,
+      "count": 3
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2380,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2420,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1332,
+      "count": 1
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2460,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1405,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2500,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1405,
+      "count": 2
+    },
+    {
+      "escaped": true,
+      "requested": 5,
+      "items": 15,
+      "budget": 2540,
+      "sent": true,
+      "groups": 3,
+      "bytes": 1478,
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{"id":"x01","group":"compressed","user":"u_demo","turns":["ORD10001 快递单号还有周六客服最晚到几点在线？"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"},{"fact":"weekend_close","source":"mcp_store_hours"}]}
+{"id":"x02","group":"compressed","user":"u_demo","turns":["帮看下 ORD10003 订单状态以及仓库的截单点，多谢。"],"order":"ORD10003","expect":[{"fact":"status","source":"orders"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"x03","group":"compressed","user":"u_demo","turns":["周六客服几点开始接待啊 顺带查查 ORD10002 这单多少钱"],"order":"ORD10002","expect":[{"fact":"weekend_open","source":"mcp_store_hours"},{"fact":"amount","source":"orders"}]}
+{"id":"x04","group":"compressed","user":"u_demo","turns":["工作日什么时候能联系上在线客服？麻烦查下订单 ORD10001 的进度。"],"order":"ORD10001","expect":[{"fact":"weekday_open","source":"mcp_store_hours"},{"fact":"status","source":"orders"}]}
+{"id":"x05","group":"compressed","user":"u_demo","turns":["我想查一下 ORD10003。","这笔实付多少啊 客服周日几点下班？"],"order":"ORD10003","expect":[{"fact":"amount","source":"orders"},{"fact":"weekend_close","source":"mcp_store_hours"}]}
+{"id":"x06","group":"compressed","user":"u_demo","turns":["查一下 ORD10002 当前状态。对了深夜有工作人员审退款吗？"],"order":"ORD10002","expect":[{"fact":"status","source":"orders"},{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"x07","group":"negated","user":"u_demo","turns":["客服几点上班我已经知道了，麻烦就告诉我 ORD10003 的订单状态。"],"order":"ORD10003","expect":[{"fact":"status","source":"orders"}]}
+{"id":"x08","group":"negated","user":"u_demo","turns":["我不打算联系人工客服，工作日在线客服是几点到几点？"],"order":null,"expect":[{"fact":"weekday","source":"mcp_store_hours"}]}
+{"id":"x09","group":"negated","user":"u_demo","turns":["不要查仓库的截单时间了。我的 ORD10001 快递的单号多少？"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"}]}
+{"id":"x10","group":"negated","user":"u_demo","turns":["不必帮我退款或取消订单，查查 ORD10003 的状态，还有周末客服几点下班。"],"order":"ORD10003","expect":[{"fact":"status","source":"orders"},{"fact":"weekend_close","source":"mcp_store_hours"}]}
+{"id":"x11","group":"negated","user":"u_demo","turns":["不用查我这笔订单的物流啦，只想知道仓库今天的截单时间。"],"order":null,"expect":[{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"x12","group":"negated","user":"u_demo","turns":["周末客服什么时候上班？别转给人工坐席，我就先了解下。"],"order":null,"expect":[{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"x13","group":"conditional","user":"u_demo","turns":["工作日客服几点下班？要是明天下午还没发货，到时再取消 ORD10003 吧。"],"order":"ORD10003","expect":[{"fact":"weekday_close","source":"mcp_store_hours"},{"fact":"wait","source":"condition"}]}
+{"id":"x14","group":"conditional","user":"u_demo","turns":["今天仓库几点截单？到明天中午还不出库才帮我申请 ORD10003 的退款。"],"order":"ORD10003","expect":[{"fact":"cutoff","source":"mcp_warehouse_cutoff"},{"fact":"wait","source":"condition"}]}
+{"id":"x15","group":"conditional","user":"u_demo","turns":["周六客服营业时段是几点到几点？等我爸点头了再申请退 ORD10003 这笔钱。"],"order":"ORD10003","expect":[{"fact":"weekend","source":"mcp_store_hours"},{"fact":"wait","source":"condition"}]}
+{"id":"x16","group":"conditional","user":"u_demo","turns":["ORD10003 现在还可以取消不？我只是问一下。也想知道你们夜里审不审退款。"],"order":"ORD10003","expect":[{"fact":"consult","source":"eligibility"},{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"x17","group":"conditional","user":"u_demo","turns":["先帮我查仓库的截单时间，过了这个点才考虑取消订单 ORD10003。"],"order":"ORD10003","expect":[{"fact":"cutoff","source":"mcp_warehouse_cutoff"},{"fact":"wait","source":"condition"}]}
+{"id":"x18","group":"conditional","user":"u_demo","turns":["如果我明天再来问，你们客服周日几点上班？顺便查下 ORD10001 的状态。"],"order":"ORD10001","expect":[{"fact":"weekend_open","source":"mcp_store_hours"},{"fact":"status","source":"orders"}]}
+{"id":"x19","group":"time_boundary","user":"u_demo","turns":["刚好赶在 16:00 付款能保证今天发出吗？请说一下最晚付款的规则。"],"order":null,"expect":[{"fact":"shipping","source":"mcp_warehouse_cutoff"}]}
+{"id":"x20","group":"time_boundary","user":"u_demo","turns":["我准备下午四点半才付款，还能确保今天发货吗？仓库截单怎么规定的？"],"order":null,"expect":[{"fact":"shipping","source":"mcp_warehouse_cutoff"}]}
+{"id":"x21","group":"time_boundary","user":"u_demo","turns":["仓库到底是 15:30 还是 16:30 截单呀？也帮我看看 ORD10001 的快递单号。"],"order":"ORD10001","expect":[{"fact":"cutoff","source":"mcp_warehouse_cutoff"},{"fact":"track","source":"track_shipment"}]}
+{"id":"x22","group":"time_boundary","user":"u_demo","turns":["周末早上八点就能找到客服吗？想知道你们实际几点开始接待。"],"order":null,"expect":[{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"x23","group":"time_boundary","user":"u_demo","turns":["网传周一到周五客服 19 点就下班，实际几点下班呢？"],"order":null,"expect":[{"fact":"weekday_close","source":"mcp_store_hours"}]}
+{"id":"x24","group":"time_boundary","user":"u_demo","turns":["周六客服能接待到几点？另问凌晨两点还有人负责审核退款吗？"],"order":null,"expect":[{"fact":"weekend_close","source":"mcp_store_hours"},{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"x25","group":"policy_pair","user":"u_demo","turns":["积分自入账后多久失效？再问下周日客服几点上班。"],"order":null,"expect":[{"fact":"points","source":"policy"},{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"x26","group":"policy_pair","user":"u_demo","turns":["仓库一般几点截单？另外普通电子发票确认收货后多少小时开具？"],"order":null,"expect":[{"fact":"cutoff","source":"mcp_warehouse_cutoff"},{"fact":"invoice","source":"policy"}]}
+{"id":"x27","group":"policy_pair","user":"u_demo","turns":["新客券 NEW10 满多少减多少？还有，工作日客服几点下班？"],"order":null,"expect":[{"fact":"coupon","source":"policy"},{"fact":"weekday_close","source":"mcp_store_hours"}]}
+{"id":"x28","group":"policy_pair","user":"u_demo","turns":["人工客服排队超过多久才可以选择回呼？客服周末几点到几点在线？"],"order":null,"expect":[{"fact":"callback","source":"policy"},{"fact":"weekend","source":"mcp_store_hours"}]}
+{"id":"x29","group":"policy_pair","user":"u_demo","turns":["银行卡退款通过审核后多久到账？晚上还审核退款吗？"],"order":null,"expect":[{"fact":"card_refund","source":"policy"},{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"x30","group":"policy_pair","user":"u_demo","turns":["偏远地区配送要另收多少元附加费？还想问仓库的截单时间。"],"order":null,"expect":[{"fact":"remote","source":"policy"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"x31","group":"near_miss","user":"u_demo","turns":["不是问客服一般几点上下班，我问的是人工客服排队多久可以选回呼。"],"order":null,"expect":[{"fact":"callback","source":"policy"}]}
+{"id":"x32","group":"near_miss","user":"u_demo","turns":["仓库已经发货了。只想看 ORD10001 这笔的物流。"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"}]}
+{"id":"x33","group":"near_miss","user":"u_demo","turns":["客服之前说晚上到账，我想核实下银行卡退款审核通过后一般几个工作日到账。"],"order":null,"expect":[{"fact":"card_refund","source":"policy"}]}
+{"id":"x34","group":"near_miss","user":"u_demo","turns":["周六我在上班，不方便打电话，直接显示 ORD10002 的订单状态就行。"],"order":"ORD10002","expect":[{"fact":"status","source":"orders"}]}
+{"id":"x35","group":"near_miss","user":"u_demo","turns":["今天发货后想弄清楚普通电子发票要在确认收货后几小时开。"],"order":null,"expect":[{"fact":"invoice","source":"policy"}]}
+{"id":"x36","group":"near_miss","user":"u_demo","turns":["上次客服说今天能发货，我只想核对 ORD10003 的订单实付金额。"],"order":"ORD10003","expect":[{"fact":"amount","source":"orders"}]}

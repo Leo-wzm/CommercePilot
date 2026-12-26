@@ -1,0 +1,129 @@
+{
+  "scope": "Pre-flight asserts a clean session then clears the identity map before each focus call. Compare with post-correction reports before this change. One timed selector iteration per replay, timing excluded.",
+  "app-legacy": {
+    "reference": "recall-reserve-app-legacy.json",
+    "reference_sha256": "5dc706ced1d01134d24ab6d539a9fd55e2f5b731307866ed6383cce79063a091",
+    "n": 521,
+    "repeats": 1,
+    "sql_only": [],
+    "changed_cases": [],
+    "changed_entry_metrics": [],
+    "sha256": {
+      "eval/recall_reserve.py": "c62d375e654cb47103d42bba5bf0242b729699c90c471f5c31a3f8e6ff95b295",
+      "eval/recall_study.py": "f8fa9c581581fb6d2e433cd78071e243cbae52dc36fb195ba132e083703371d6",
+      "eval/recall_replay.py": "77ceebf874eccdef66d9d9aff5f574a67ca777adbb5c52111a1266ee0d6331f9",
+      "eval/dataset/recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+      "app/memory/recall.py": "b4e12e980d0a8a117a11221703f451c453ca15a4e8f5777f63b0777583969d46",
+      "app/memory/constraints.py": "f6d52ff5ff378df793a5cf03166f4420b81db1de8de14a07101319daac3f939d",
+      "app/config/settings.py": "553c0c707870a7231e7dbb923ce4bb8290b12f34e131c433a774fd684d0d25d4",
+      "app/memory/focus.py": "8f8d27811e44ca4c711f747f8ff5c4fe6b55d9a8d907f4c30d161133741a6282",
+      "app/core/task.py": "ead75365074f7a93cfc0ad1b3e255a1d6af271e1e093f0fee851959ca8023167",
+      "app/memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+      "eval/dataset/recall_dev.jsonl": "d60f0648a5d7f3361b28dce7d2139405a686f96fad3e34dcec9d35358361bbff",
+      "eval/dataset/recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+      "eval/dataset/recall_stress.jsonl": "4be6a57eb4c823cd3cb4a7b16fb431b726c699727c8c5a67f89e0d1d3e605035",
+      "eval/dataset/recall_usage.jsonl": "7ccfc0b309af14bef4adc4bd84876e196b18a4ad6c06133585f0907618e6e539",
+      "eval/dataset/recall_challenge.jsonl": "600d89f5c800e9fa6f21bad1da795d83f07e91ac68436aa88d07ad473399da11",
+      "eval/dataset/recall_open.jsonl": "dc1eca9cf5d53c65eaae70c70fd9b874f5504167575ee0b6c069f893e7f11d62",
+      "eval/dataset/recall_audit.jsonl": "b583997ae4a8ca972d32c5acc618773a2e0456530ffdd2347df55920d72fef4f"
+    },
+    "changed_sources": [
+      "eval/recall_reserve.py",
+      "app/config/settings.py"
+    ]
+  },
+  "app-60": {
+    "reference": "recall-reserve-app-60.json",
+    "reference_sha256": "f5a3c189e9f2da086fd67b0fa740a522d50bfe4a3307b7e9e2f3e3c604dbc182",
+    "n": 60,
+    "repeats": 4,
+    "sql_only": [
+      {
+        "SELECT": 249
+      },
+      {
+        "SELECT": 249
+      },
+      {
+        "SELECT": 249
+      },
+      {
+        "SELECT": 249
+      }
+    ],
+    "changed_cases": [],
+    "changed_entry_metrics": [],
+    "sha256": {
+      "eval/recall_reserve.py": "c62d375e654cb47103d42bba5bf0242b729699c90c471f5c31a3f8e6ff95b295",
+      "eval/recall_study.py": "f8fa9c581581fb6d2e433cd78071e243cbae52dc36fb195ba132e083703371d6",
+      "eval/recall_replay.py": "77ceebf874eccdef66d9d9aff5f574a67ca777adbb5c52111a1266ee0d6331f9",
+      "eval/dataset/recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+      "app/memory/recall.py": "b4e12e980d0a8a117a11221703f451c453ca15a4e8f5777f63b0777583969d46",
+      "app/memory/constraints.py": "f6d52ff5ff378df793a5cf03166f4420b81db1de8de14a07101319daac3f939d",
+      "app/config/settings.py": "553c0c707870a7231e7dbb923ce4bb8290b12f34e131c433a774fd684d0d25d4",
+      "app/memory/focus.py": "8f8d27811e44ca4c711f747f8ff5c4fe6b55d9a8d907f4c30d161133741a6282",
+      "app/core/task.py": "ead75365074f7a93cfc0ad1b3e255a1d6af271e1e093f0fee851959ca8023167",
+      "app/memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+      "eval/dataset/recall_dev.jsonl": "d60f0648a5d7f3361b28dce7d2139405a686f96fad3e34dcec9d35358361bbff",
+      "eval/dataset/recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+      "eval/dataset/recall_stress.jsonl": "4be6a57eb4c823cd3cb4a7b16fb431b726c699727c8c5a67f89e0d1d3e605035",
+      "eval/dataset/recall_usage.jsonl": "7ccfc0b309af14bef4adc4bd84876e196b18a4ad6c06133585f0907618e6e539",
+      "eval/dataset/recall_challenge.jsonl": "600d89f5c800e9fa6f21bad1da795d83f07e91ac68436aa88d07ad473399da11",
+      "eval/dataset/recall_open.jsonl": "dc1eca9cf5d53c65eaae70c70fd9b874f5504167575ee0b6c069f893e7f11d62",
+      "eval/dataset/recall_audit.jsonl": "b583997ae4a8ca972d32c5acc618773a2e0456530ffdd2347df55920d72fef4f",
+      "eval/dataset/recall_reserve.jsonl": "dfa94d523f9134512574b531e23ffc45701a64b6e831b9ccf4746bae9c8a9e5b"
+    },
+    "changed_sources": [
+      "eval/recall_reserve.py",
+      "app/config/settings.py"
+    ]
+  },
+  "app-36": {
+    "reference": "recall-reserve-app-36.json",
+    "reference_sha256": "c5ad9846d5e235ab796a169d631e12a734ad8fca60a936f87b5cae57e9261129",
+    "n": 36,
+    "repeats": 4,
+    "sql_only": [
+      {
+        "SELECT": 142
+      },
+      {
+        "SELECT": 142
+      },
+      {
+        "SELECT": 142
+      },
+      {
+        "SELECT": 142
+      }
+    ],
+    "changed_cases": [],
+    "changed_entry_metrics": [],
+    "sha256": {
+      "eval/recall_reserve.py": "c62d375e654cb47103d42bba5bf0242b729699c90c471f5c31a3f8e6ff95b295",
+      "eval/recall_study.py": "f8fa9c581581fb6d2e433cd78071e243cbae52dc36fb195ba132e083703371d6",
+      "eval/recall_replay.py": "77ceebf874eccdef66d9d9aff5f574a67ca777adbb5c52111a1266ee0d6331f9",
+      "eval/dataset/recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+      "app/memory/recall.py": "b4e12e980d0a8a117a11221703f451c453ca15a4e8f5777f63b0777583969d46",
+      "app/memory/constraints.py": "f6d52ff5ff378df793a5cf03166f4420b81db1de8de14a07101319daac3f939d",
+      "app/config/settings.py": "553c0c707870a7231e7dbb923ce4bb8290b12f34e131c433a774fd684d0d25d4",
+      "app/memory/focus.py": "8f8d27811e44ca4c711f747f8ff5c4fe6b55d9a8d907f4c30d161133741a6282",
+      "app/core/task.py": "ead75365074f7a93cfc0ad1b3e255a1d6af271e1e093f0fee851959ca8023167",
+      "app/memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+      "eval/dataset/recall_dev.jsonl": "d60f0648a5d7f3361b28dce7d2139405a686f96fad3e34dcec9d35358361bbff",
+      "eval/dataset/recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+      "eval/dataset/recall_stress.jsonl": "4be6a57eb4c823cd3cb4a7b16fb431b726c699727c8c5a67f89e0d1d3e605035",
+      "eval/dataset/recall_usage.jsonl": "7ccfc0b309af14bef4adc4bd84876e196b18a4ad6c06133585f0907618e6e539",
+      "eval/dataset/recall_challenge.jsonl": "600d89f5c800e9fa6f21bad1da795d83f07e91ac68436aa88d07ad473399da11",
+      "eval/dataset/recall_open.jsonl": "dc1eca9cf5d53c65eaae70c70fd9b874f5504167575ee0b6c069f893e7f11d62",
+      "eval/dataset/recall_audit.jsonl": "b583997ae4a8ca972d32c5acc618773a2e0456530ffdd2347df55920d72fef4f",
+      "eval/dataset/recall_reserve.jsonl": "dfa94d523f9134512574b531e23ffc45701a64b6e831b9ccf4746bae9c8a9e5b",
+      "eval/reports/persistent/recall-reserve-hard-input.json": "984fe36386ea40b84247587b87b1b518ddd5ebebfe967a1e1396bd6dd0c1cc6a"
+    },
+    "changed_sources": [
+      "eval/recall_reserve.py",
+      "app/config/settings.py"
+    ]
+  },
+  "replay_python": "from eval.recall_reserve import REPORTS, run, digest\nimport json\ndef normalized(obj):\n return [{k:v for k,v in row.items() if k != \"median_us\"} for row in obj[\"rows\"]]\nout={\"scope\":\"Pre-flight asserts a clean session then clears the identity map before each focus call. Compare with post-correction reports before this change. One timed selector iteration per replay, timing excluded.\"}\nfor label,dev,hard,reps in [(\"app-legacy\",True,False,1),(\"app-60\",False,False,4),(\"app-36\",False,True,4)]:\n path=REPORTS/f\"recall-reserve-{label}.json\"\n previous=json.loads(path.read_text(\"utf-8\"))\n result={\"reference\":path.name,\"reference_sha256\":digest(path),\"n\":len(previous[\"rows\"]),\"repeats\":reps,\"sql_only\":[],\"changed_cases\":[],\"changed_entry_metrics\":[]}\n for i in range(reps):\n  current=run(dev=dev,hard=hard,repeat=1)\n  if i==0:\n   result[\"sha256\"]=current[\"sha256\"]\n   result[\"changed_sources\"]=[path for path,h in previous[\"sha256\"].items() if current[\"sha256\"][path]!=h]\n  assert result[\"sha256\"]==current[\"sha256\"]\n  result[\"changed_cases\"].extend([x[\"id\"] for x,y in zip(normalized(previous),normalized(current),strict=True) if x!=y])\n  if current[\"integration\"]:\n   integration=current[\"integration\"]\n   result[\"sql_only\"].append(integration[\"sql_after_seed\"])\n   result[\"changed_entry_metrics\"].extend([arm for arm in (\"current\",\"assignment\") if integration[arm]!=previous[\"integration\"][arm]])\n assert not result[\"changed_cases\"] and not result[\"changed_entry_metrics\"]\n out[label]=result\nprint(json.dumps(out,ensure_ascii=False))\n"
+}

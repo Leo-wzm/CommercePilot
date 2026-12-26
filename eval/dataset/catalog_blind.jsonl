@@ -1,0 +1,12 @@
+{"id":"H01","pool":"shop","args":{"query":"不要音箱了，给我看个白色耳机，两百以内的"},"gold":{"scope":"耳机","max":20000,"color":["白色"],"!family":["音箱"]}}
+{"id":"H02","pool":"shop","args":{"category":"服饰","query":"黑上衣有么，预算九十块整"},"gold":{"scope":"上衣","color":["黑色"],"max":9000}}
+{"id":"H03","pool":"shop","args":{"category":"数码","query":"给宿舍买音箱，别推荐无线的"},"gold":{"scope":"音箱","!connectivity":["无线"]}}
+{"id":"H04","pool":"shop","args":{"category":"家居","query":"不想要塑料的水杯，有没有别的"},"gold":{"scope":"水杯","!material":["塑料"]}}
+{"id":"H05","pool":"shop","args":{"query":"便宜点的蓝牙耳机，手头就100"},"gold":{"scope":"?"}}
+{"id":"H06","pool":"shop","args":{"category":"数码","query":"鼠标，100 到 200 之间，贵点也不能超过 200"},"gold":{"scope":"鼠标","min":10000,"max":20000}}
+{"id":"H07","pool":"shop","args":{"query":"有货的水杯让我挑挑，我喜欢蓝色也行白色也行"},"gold":{"scope":"水杯","color":["蓝色","白色"]}}
+{"id":"H08","pool":"shop","args":{"query":"给长辈用的黑色有线鼠标，最多80元"},"gold":{"scope":"鼠标","color":["黑色"],"connectivity":["有线"],"max":8000}}
+{"id":"H09","pool":"shop","args":{"category":"家居","query":"保温杯红色的那种，五十出头"},"gold":{"scope":"?"}}
+{"id":"H10","pool":"shop","args":{"category":"服饰","query":"有没有白色的上衣，把最贵的给我看看"},"gold":{"scope":"上衣","color":["白色"]}}
+{"id":"H11","pool":"shop","args":{"category":"数码","query":"耳机 300 元以下，没货的也别发"},"gold":{"scope":"耳机","max":30000}}
+{"id":"H12","pool":"shop","args":{"query":"买个不到20块的杯子"},"gold":{"scope":"水杯","max":1999}}

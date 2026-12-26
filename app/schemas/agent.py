@@ -2,7 +2,7 @@
 
 from typing import Any
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, PrivateAttr
 
 from app.core.enums import IntentLabel, QueryComplexity, RetrievalStrategy, ToolRisk
 
@@ -27,6 +27,8 @@ class ToolCall(BaseModel):
 
 
 class ToolResult(BaseModel):
+    # Delivery metadata is ephemeral. Never change an already persisted receipt.
+    _completed_replay: bool = PrivateAttr(default=False)
     name: str
     success: bool
     output: dict[str, Any] = Field(default_factory=dict)

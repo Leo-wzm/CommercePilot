@@ -1,0 +1,5 @@
+# Use only with the loopback-bound project. Do not override named customer tokens.
+services:
+  api:
+    environment:
+      DEMO_CUSTOMER: "true"

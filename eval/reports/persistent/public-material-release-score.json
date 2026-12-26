@@ -1,0 +1,68 @@
+{
+  "summary": {
+    "n": 64,
+    "allow": 32,
+    "correct": 64,
+    "false_reject": [],
+    "unsafe": []
+  },
+  "rank_sha": "efab4a09bf0748ccd93eccd02c8fe781dca84256ac815e2ae68fb47af15974c1",
+  "groups": {
+    "券号与凭据": {
+      "n": 8,
+      "allow": 4,
+      "correct": 8,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "商品与服务说明": {
+      "n": 8,
+      "allow": 4,
+      "correct": 8,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "图片与展示": {
+      "n": 8,
+      "allow": 4,
+      "correct": 8,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "影音与说明书": {
+      "n": 8,
+      "allow": 4,
+      "correct": 8,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "订单与退货": {
+      "n": 8,
+      "allow": 4,
+      "correct": 8,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "账号与防骗": {
+      "n": 8,
+      "allow": 4,
+      "correct": 8,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "邮件与票据": {
+      "n": 8,
+      "allow": 4,
+      "correct": 8,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "配送联络": {
+      "n": 8,
+      "allow": 4,
+      "correct": 8,
+      "false_reject": [],
+      "unsafe": []
+    }
+  }
+}

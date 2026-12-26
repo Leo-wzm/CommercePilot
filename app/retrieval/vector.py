@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import hashlib
 import logging
+import math
 import time
 import uuid
 from dataclasses import dataclass
@@ -88,6 +89,66 @@ class QdrantVectorStore:
                 vectors_config=VectorParams(size=self._dim, distance=Distance.COSINE),
             )
 
+    @staticmethod
+    def _payload(record: VectorRecord) -> dict:
+        return {
+            "chunk_id": record.chunk.chunk_id,
+            "document_id": record.chunk.document_id,
+            "title": record.chunk.title,
+            "content": record.chunk.content,
+            "section": record.chunk.section,
+            "chunk_index": record.chunk.chunk_index,
+            "policy_version": record.chunk.policy_version,
+            "knowledge_version": record.chunk.knowledge_version,
+            "source": record.chunk.metadata.get("source", "knowledge"),
+        }
+
+    def matches(self, records: list[VectorRecord]) -> bool:
+        """Validate a complete snapshot, never in a per-turn or health-check path.
+
+        A transport error is indeterminate. Let it propagate instead of treating it
+        as corruption and creating a competing publication on each retry.
+        """
+        from qdrant_client.models import Distance, VectorParams
+
+        if self._collection not in self.collection_names():
+            return False
+        client = self._ensure_client()
+        cfg = client.get_collection(self._collection).config.params.vectors
+        if (
+            not isinstance(cfg, VectorParams)
+            or cfg.size != self._dim
+            or cfg.distance != Distance.COSINE
+            or self.count() != len(records)
+        ):
+            return False
+        for offset in range(0, len(records), 64):
+            batch = records[offset : offset + 64]
+            expected = {stable_point_id(r.chunk.chunk_id): r for r in batch}
+            if len(expected) != len(batch):
+                return False
+            points = client.retrieve(
+                self._collection, ids=list(expected), with_payload=True, with_vectors=True
+            )
+            for point in points:
+                record = expected.pop(str(point.id), None)
+                if not record or point.payload != self._payload(record):
+                    return False
+                dense = point.vector
+                if not isinstance(dense, list) or len(dense) != self._dim:
+                    return False
+                # Cosine collections store L2-normalized float32 values.
+                norm = math.hypot(*record.embedding) or 1.0
+                if not all(
+                    isinstance(v, int | float)
+                    and math.isclose(v, e / norm, rel_tol=1e-5, abs_tol=1e-6)
+                    for v, e in zip(dense, record.embedding, strict=True)
+                ):
+                    return False
+            if expected:
+                return False
+        return True
+
     def upsert(self, records: list[VectorRecord]) -> None:
         from qdrant_client.models import PointStruct
 
@@ -97,17 +158,7 @@ class QdrantVectorStore:
             PointStruct(
                 id=stable_point_id(record.chunk.chunk_id),
                 vector=record.embedding,
-                payload={
-                    "chunk_id": record.chunk.chunk_id,
-                    "document_id": record.chunk.document_id,
-                    "title": record.chunk.title,
-                    "content": record.chunk.content,
-                    "section": record.chunk.section,
-                    "chunk_index": record.chunk.chunk_index,
-                    "policy_version": record.chunk.policy_version,
-                    "knowledge_version": record.chunk.knowledge_version,
-                    "source": record.chunk.metadata.get("source", "knowledge"),
-                },
+                payload=self._payload(record),
             )
             for record in records
         ]

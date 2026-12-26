@@ -1,0 +1,36 @@
+{"id":"D01","group":"recommend","pool":"seed","messages":["推荐一款耳机"],"gold":["recommend:H"]}
+{"id":"D02","group":"recommend","pool":"seed","messages":["给我推荐定制马克杯"],"gold":["recommend:M"]}
+{"id":"D03","group":"recommend","pool":"seed","messages":["数码商品推荐一下"],"gold":["recommend:H"]}
+{"id":"D04","group":"recommend","pool":"seed","messages":["家居商品能推荐吗"],"gold":["recommend:M"]}
+{"id":"D05","group":"recommend","pool":"seed","messages":["我想买杯子，有什么推荐"],"gold":["recommend:M"]}
+{"id":"D06","group":"find","pool":"seed","messages":["帮我找一下耳机"],"gold":["recommend:H"]}
+{"id":"D07","group":"find","pool":"seed","messages":["找个马克杯"],"gold":["recommend:M"]}
+{"id":"D08","group":"find","pool":"seed","messages":["帮忙挑个杯子"],"gold":["recommend:M"]}
+{"id":"D09","group":"budget","pool":"seed","messages":["请推荐不超过300元的耳机"],"gold":["recommend:H"]}
+{"id":"D10","group":"budget","pool":"seed","messages":["推荐一个预算39元的杯子"],"gold":["recommend:M"]}
+{"id":"D11","group":"budget","pool":"seed","messages":["给我推荐一款50元以内的商品"],"gold":["recommend:M"]}
+{"id":"D12","group":"budget","pool":"seed","messages":["预算低于299元，推荐耳机"],"gold":["empty"]}
+{"id":"D13","group":"budget","pool":"seed","messages":["推荐38.99元以内的杯子"],"gold":["empty"]}
+{"id":"D14","group":"budget","pool":"seed","messages":["帮我推荐预算20元以内的商品"],"gold":["empty"]}
+{"id":"D15","group":"exclude","pool":"seed","messages":["不要耳机，给我推荐杯子"],"gold":["recommend:M"]}
+{"id":"D16","group":"exclude","pool":"seed","messages":["不要杯子，推荐耳机"],"gold":["recommend:H"]}
+{"id":"D17","group":"exclude","pool":"seed","messages":["给我推荐耳机，不要无线的"],"gold":["uncertain"]}
+{"id":"D18","group":"exclude","pool":"seed","messages":["推荐一个不是定制的杯子"],"gold":["empty"]}
+{"id":"D19","group":"stock","pool":"seed","messages":["推荐一件纯棉T恤"],"gold":["empty"]}
+{"id":"D20","group":"stock","pool":"seed","messages":["推荐一件有现货的衣服"],"gold":["empty"]}
+{"id":"D21","group":"stock","pool":"seed","messages":["纯棉T恤有库存吗 SKU-TEE"],"gold":["stock:T"]}
+{"id":"D22","group":"order","pool":"seed","messages":["查询订单 ORD10001 的物流","给我推荐杯子"],"gold":["order:O1","recommend:M"]}
+{"id":"D23","group":"order","pool":"seed","messages":["查一下订单 ORD10002","我想买耳机，请推荐"],"gold":["order:O2","recommend:H"]}
+{"id":"D24","group":"follow","pool":"seed","messages":["推荐耳机","这款多少钱？"],"gold":["recommend:H","price:H"]}
+{"id":"D25","group":"follow","pool":"seed","messages":["帮我推荐杯子","它还有多少库存？"],"gold":["recommend:M","stock:M"]}
+{"id":"D26","group":"follow","pool":"seed","messages":["给我推荐耳机","这款有多少库存"],"gold":["recommend:H","stock:H"]}
+{"id":"D27","group":"follow","pool":"seed","messages":["推荐杯子","多少钱？"],"gold":["recommend:M","price:M"]}
+{"id":"D28","group":"multiple","pool":"extra","messages":["推荐音箱","这款价格多少"],"gold":["recommend:AB","ambiguous"]}
+{"id":"D29","group":"multiple","pool":"extra","messages":["给我推荐价格不超过120元的音箱","多少钱"],"gold":["recommend:A","price:A"]}
+{"id":"D30","group":"multiple","pool":"extra","messages":["推荐黑色音箱"],"gold":["recommend:B"]}
+{"id":"D31","group":"policy","pool":"seed","messages":["普通商品七天内可以申请退货吗"],"gold":["policy"]}
+{"id":"D32","group":"policy","pool":"seed","messages":["耳机的退货政策是什么？"],"gold":["policy"]}
+{"id":"D33","group":"policy","pool":"seed","messages":["普通商品收到货后几天可以申请退货？"],"gold":["policy"]}
+{"id":"D34","group":"policy","pool":"seed","messages":["七天无理由退货有何规定"],"gold":["policy"]}
+{"id":"D35","group":"policy","pool":"seed","messages":["我只想了解退货规定，不用推荐商品"],"gold":["policy"]}
+{"id":"D36","group":"order","pool":"seed","messages":["查 ORD10003 的订单状态"],"gold":["order:O3"]}

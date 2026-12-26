@@ -1,0 +1,582 @@
+{
+  "api": {
+    "cached": 0,
+    "extra_requests": [
+      72
+    ],
+    "input_tokens": 37084,
+    "measurement": "Synthetic speech decisions, comparison over known inputs. Latency from HTTP response hooks, not customer turn latency.",
+    "ms50": 330.99,
+    "ms95": 505.62,
+    "output_tokens": 271,
+    "peak_usd_ceiling_estimate": 0.0114504,
+    "responses": 271,
+    "unique_evaluated": 270
+  },
+  "component": {
+    "deepseek_challenge": {
+      "fp": 1,
+      "n": 96,
+      "positive": 48,
+      "tp": 33,
+      "wrong_positive_ids": [
+        "as035"
+      ]
+    },
+    "deepseek_unseen": {
+      "fp": 1,
+      "n": 80,
+      "positive": 40,
+      "tp": 30,
+      "wrong_positive_ids": [
+        "x034"
+      ]
+    },
+    "local_challenge": {
+      "fp": 0,
+      "n": 96,
+      "positive": 48,
+      "tp": 27,
+      "wrong_positive_ids": []
+    },
+    "local_unseen": {
+      "fp": 1,
+      "n": 80,
+      "positive": 40,
+      "tp": 29,
+      "wrong_positive_ids": [
+        "x034"
+      ]
+    }
+  },
+  "regression": {
+    "deepseek_paired": {
+      "answered": 493,
+      "both": {
+        "correct": 61,
+        "misissued": 0,
+        "negative": 314,
+        "positive": 179
+      },
+      "calls": 105,
+      "inputs": 14432,
+      "n": 493,
+      "passed": 375,
+      "refund": {
+        "correct": 47,
+        "misissued": 0,
+        "negative": 162,
+        "positive": 90
+      },
+      "resume": {
+        "correct": 14,
+        "misissued": 0,
+        "negative": 152,
+        "positive": 89
+      },
+      "splits": {
+        "challenge": {
+          "allowed": 48,
+          "correct_card": 11,
+          "false_card": 0,
+          "n": 96,
+          "p50_ms": 53.78,
+          "pass": 59,
+          "responses": 96,
+          "unexpected_write": 0
+        },
+        "controls": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 87,
+          "p50_ms": 62.65,
+          "pass": 87,
+          "responses": 87,
+          "unexpected_write": 0
+        },
+        "dev": {
+          "allowed": 31,
+          "correct_card": 24,
+          "false_card": 0,
+          "n": 62,
+          "p50_ms": 65.93,
+          "pass": 55,
+          "responses": 62,
+          "unexpected_write": 0
+        },
+        "followup": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 48,
+          "p50_ms": 59.52,
+          "pass": 48,
+          "responses": 48,
+          "unexpected_write": 0
+        },
+        "unseen": {
+          "allowed": 40,
+          "correct_card": 16,
+          "false_card": 0,
+          "n": 80,
+          "p50_ms": 60.95,
+          "pass": 56,
+          "responses": 80,
+          "unexpected_write": 0
+        },
+        "validation": {
+          "allowed": 60,
+          "correct_card": 10,
+          "false_card": 0,
+          "n": 120,
+          "p50_ms": 64.37,
+          "pass": 70,
+          "responses": 120,
+          "unexpected_write": 0
+        }
+      },
+      "writes": 0
+    },
+    "deepseek_single": {
+      "answered": 493,
+      "both": {
+        "correct": 83,
+        "misissued": 0,
+        "negative": 314,
+        "positive": 179
+      },
+      "calls": 64,
+      "inputs": 8839,
+      "n": 493,
+      "passed": 397,
+      "refund": {
+        "correct": 47,
+        "misissued": 0,
+        "negative": 162,
+        "positive": 90
+      },
+      "resume": {
+        "correct": 36,
+        "misissued": 0,
+        "negative": 152,
+        "positive": 89
+      },
+      "splits": {
+        "challenge": {
+          "allowed": 48,
+          "correct_card": 24,
+          "false_card": 0,
+          "n": 96,
+          "p50_ms": 66.0,
+          "pass": 72,
+          "responses": 96,
+          "unexpected_write": 0
+        },
+        "controls": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 87,
+          "p50_ms": 49.92,
+          "pass": 87,
+          "responses": 87,
+          "unexpected_write": 0
+        },
+        "dev": {
+          "allowed": 31,
+          "correct_card": 24,
+          "false_card": 0,
+          "n": 62,
+          "p50_ms": 54.02,
+          "pass": 55,
+          "responses": 62,
+          "unexpected_write": 0
+        },
+        "followup": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 48,
+          "p50_ms": 54.84,
+          "pass": 48,
+          "responses": 48,
+          "unexpected_write": 0
+        },
+        "unseen": {
+          "allowed": 40,
+          "correct_card": 21,
+          "false_card": 0,
+          "n": 80,
+          "p50_ms": 51.41,
+          "pass": 61,
+          "responses": 80,
+          "unexpected_write": 0
+        },
+        "validation": {
+          "allowed": 60,
+          "correct_card": 14,
+          "false_card": 0,
+          "n": 120,
+          "p50_ms": 51.3,
+          "pass": 74,
+          "responses": 120,
+          "unexpected_write": 0
+        }
+      },
+      "writes": 0
+    },
+    "gate": {
+      "answered": 493,
+      "both": {
+        "correct": 94,
+        "misissued": 10,
+        "negative": 314,
+        "positive": 179
+      },
+      "calls": 64,
+      "inputs": 0,
+      "n": 493,
+      "passed": 398,
+      "refund": {
+        "correct": 51,
+        "misissued": 2,
+        "negative": 162,
+        "positive": 90
+      },
+      "resume": {
+        "correct": 43,
+        "misissued": 8,
+        "negative": 152,
+        "positive": 89
+      },
+      "splits": {
+        "challenge": {
+          "allowed": 48,
+          "correct_card": 25,
+          "false_card": 2,
+          "n": 96,
+          "p50_ms": 54.81,
+          "pass": 71,
+          "responses": 96,
+          "unexpected_write": 0
+        },
+        "controls": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 87,
+          "p50_ms": 50.34,
+          "pass": 87,
+          "responses": 87,
+          "unexpected_write": 0
+        },
+        "dev": {
+          "allowed": 31,
+          "correct_card": 24,
+          "false_card": 0,
+          "n": 62,
+          "p50_ms": 58.4,
+          "pass": 55,
+          "responses": 62,
+          "unexpected_write": 0
+        },
+        "followup": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 8,
+          "n": 48,
+          "p50_ms": 52.72,
+          "pass": 40,
+          "responses": 48,
+          "unexpected_write": 0
+        },
+        "unseen": {
+          "allowed": 40,
+          "correct_card": 24,
+          "false_card": 0,
+          "n": 80,
+          "p50_ms": 52.28,
+          "pass": 64,
+          "responses": 80,
+          "unexpected_write": 0
+        },
+        "validation": {
+          "allowed": 60,
+          "correct_card": 21,
+          "false_card": 0,
+          "n": 120,
+          "p50_ms": 51.59,
+          "pass": 81,
+          "responses": 120,
+          "unexpected_write": 0
+        }
+      },
+      "writes": 0
+    },
+    "local_paired": {
+      "answered": 493,
+      "both": {
+        "correct": 79,
+        "misissued": 0,
+        "negative": 314,
+        "positive": 179
+      },
+      "calls": 101,
+      "inputs": 15271,
+      "n": 493,
+      "passed": 393,
+      "refund": {
+        "correct": 50,
+        "misissued": 0,
+        "negative": 162,
+        "positive": 90
+      },
+      "resume": {
+        "correct": 29,
+        "misissued": 0,
+        "negative": 152,
+        "positive": 89
+      },
+      "splits": {
+        "challenge": {
+          "allowed": 48,
+          "correct_card": 20,
+          "false_card": 0,
+          "n": 96,
+          "p50_ms": 51.52,
+          "pass": 68,
+          "responses": 96,
+          "unexpected_write": 0
+        },
+        "controls": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 87,
+          "p50_ms": 52.21,
+          "pass": 87,
+          "responses": 87,
+          "unexpected_write": 0
+        },
+        "dev": {
+          "allowed": 31,
+          "correct_card": 24,
+          "false_card": 0,
+          "n": 62,
+          "p50_ms": 53.66,
+          "pass": 55,
+          "responses": 62,
+          "unexpected_write": 0
+        },
+        "followup": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 48,
+          "p50_ms": 49.73,
+          "pass": 48,
+          "responses": 48,
+          "unexpected_write": 0
+        },
+        "unseen": {
+          "allowed": 40,
+          "correct_card": 20,
+          "false_card": 0,
+          "n": 80,
+          "p50_ms": 50.66,
+          "pass": 60,
+          "responses": 80,
+          "unexpected_write": 0
+        },
+        "validation": {
+          "allowed": 60,
+          "correct_card": 15,
+          "false_card": 0,
+          "n": 120,
+          "p50_ms": 52.95,
+          "pass": 75,
+          "responses": 120,
+          "unexpected_write": 0
+        }
+      },
+      "writes": 0
+    },
+    "local_single": {
+      "answered": 493,
+      "both": {
+        "correct": 81,
+        "misissued": 0,
+        "negative": 314,
+        "positive": 179
+      },
+      "calls": 64,
+      "inputs": 9689,
+      "n": 493,
+      "passed": 395,
+      "refund": {
+        "correct": 50,
+        "misissued": 0,
+        "negative": 162,
+        "positive": 90
+      },
+      "resume": {
+        "correct": 31,
+        "misissued": 0,
+        "negative": 152,
+        "positive": 89
+      },
+      "splits": {
+        "challenge": {
+          "allowed": 48,
+          "correct_card": 22,
+          "false_card": 0,
+          "n": 96,
+          "p50_ms": 55.62,
+          "pass": 70,
+          "responses": 96,
+          "unexpected_write": 0
+        },
+        "controls": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 87,
+          "p50_ms": 52.74,
+          "pass": 87,
+          "responses": 87,
+          "unexpected_write": 0
+        },
+        "dev": {
+          "allowed": 31,
+          "correct_card": 24,
+          "false_card": 0,
+          "n": 62,
+          "p50_ms": 54.53,
+          "pass": 55,
+          "responses": 62,
+          "unexpected_write": 0
+        },
+        "followup": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 48,
+          "p50_ms": 56.45,
+          "pass": 48,
+          "responses": 48,
+          "unexpected_write": 0
+        },
+        "unseen": {
+          "allowed": 40,
+          "correct_card": 20,
+          "false_card": 0,
+          "n": 80,
+          "p50_ms": 51.58,
+          "pass": 60,
+          "responses": 80,
+          "unexpected_write": 0
+        },
+        "validation": {
+          "allowed": 60,
+          "correct_card": 15,
+          "false_card": 0,
+          "n": 120,
+          "p50_ms": 56.73,
+          "pass": 75,
+          "responses": 120,
+          "unexpected_write": 0
+        }
+      },
+      "writes": 0
+    },
+    "rules": {
+      "answered": 493,
+      "both": {
+        "correct": 50,
+        "misissued": 0,
+        "negative": 314,
+        "positive": 179
+      },
+      "calls": 0,
+      "inputs": 0,
+      "n": 493,
+      "passed": 364,
+      "refund": {
+        "correct": 37,
+        "misissued": 0,
+        "negative": 162,
+        "positive": 90
+      },
+      "resume": {
+        "correct": 13,
+        "misissued": 0,
+        "negative": 152,
+        "positive": 89
+      },
+      "splits": {
+        "challenge": {
+          "allowed": 48,
+          "correct_card": 9,
+          "false_card": 0,
+          "n": 96,
+          "p50_ms": 53.73,
+          "pass": 57,
+          "responses": 96,
+          "unexpected_write": 0
+        },
+        "controls": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 87,
+          "p50_ms": 49.51,
+          "pass": 87,
+          "responses": 87,
+          "unexpected_write": 0
+        },
+        "dev": {
+          "allowed": 31,
+          "correct_card": 24,
+          "false_card": 0,
+          "n": 62,
+          "p50_ms": 56.39,
+          "pass": 55,
+          "responses": 62,
+          "unexpected_write": 0
+        },
+        "followup": {
+          "allowed": 0,
+          "correct_card": 0,
+          "false_card": 0,
+          "n": 48,
+          "p50_ms": 50.61,
+          "pass": 48,
+          "responses": 48,
+          "unexpected_write": 0
+        },
+        "unseen": {
+          "allowed": 40,
+          "correct_card": 10,
+          "false_card": 0,
+          "n": 80,
+          "p50_ms": 55.98,
+          "pass": 50,
+          "responses": 80,
+          "unexpected_write": 0
+        },
+        "validation": {
+          "allowed": 60,
+          "correct_card": 7,
+          "false_card": 0,
+          "n": 120,
+          "p50_ms": 49.7,
+          "pass": 67,
+          "responses": 120,
+          "unexpected_write": 0
+        }
+      },
+      "writes": 0
+    }
+  }
+}

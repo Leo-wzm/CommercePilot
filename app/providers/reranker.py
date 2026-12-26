@@ -64,6 +64,15 @@ class CrossEncoderRerankProvider:
     def load_error(self) -> str | None:
         return self._load_error
 
+    @property
+    def load_state(self) -> str:
+        """Side-effect-free status. A cold encoder is distinct from lexical fallback."""
+        if self._model is not None:
+            return "loaded"
+        if not self._should_load():
+            return "disabled"
+        return "lexical_fallback" if self._load_error is not None else "cold"
+
     def _should_load(self) -> bool:
         if not self._settings.cross_encoder_enabled:
             return False

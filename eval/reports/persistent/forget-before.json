@@ -1,0 +1,301 @@
+{
+  "sha256": {
+    "app/memory/focus.py": "8f8d27811e44ca4c711f747f8ff5c4fe6b55d9a8d907f4c30d161133741a6282",
+    "app/memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+    "app/services/chat_service.py": "126da992b3f00a2714f960f4d03b29c7f983fd214dd37ce28e5295a643dcd7ed",
+    "app/services/turns.py": "ee867ac8d22e87e31d5c64c7e3f6f50bf7cbb1d2bb511a169f7e7d99ea4dca3c",
+    "app/memory/context.py": "44f1f2b3819cd6fcecb123569daad94f93e03e1df2b9f7449ede822a8e25c492",
+    "app/repositories/session_repository.py": "f43b83fb955492f911039196ad6d3d892f71b85252a36abf4176049c461409a8",
+    "app/services/operations.py": "3a4f298df3fbc55dc0fffd20ceb7751a67b147b21f87b1a37cf212484ca74298",
+    "app/config/settings.py": "553c0c707870a7231e7dbb923ce4bb8290b12f34e131c433a774fd684d0d25d4"
+  },
+  "scope": "Isolated SQLite, one verified return needing supplementary information, no external service.",
+  "rows": [
+    {
+      "id": "F01",
+      "query": "请忘记之前的订单",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F02",
+      "query": "请清空之前的上下文",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F03",
+      "query": "刚说的订单号别记了，清掉它",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F04",
+      "query": "忘记上次那笔单",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": true,
+      "says_cleared": true,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F05",
+      "query": "把我的单号忘掉",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F06",
+      "query": "请忘记上一笔单号",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": true,
+      "says_cleared": true,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F07",
+      "query": "别再记住那笔订单",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F08",
+      "query": "别再参考上个订单",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F09",
+      "query": "不要再参考我的订单",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F10",
+      "query": "之前的订单别再提了",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F11",
+      "query": "清除老单号",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": true,
+      "says_cleared": true,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F12",
+      "query": "请把上个订单忘掉",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F13",
+      "query": "把之前的订单忘了吧",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F14",
+      "query": "把这单忘记",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F15",
+      "query": "请遗忘我的订单",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F16",
+      "query": "忘记前面的单号吧，客服几点下班",
+      "expected_floor": true,
+      "floor": false,
+      "subject_reset": true,
+      "says_cleared": true,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F17",
+      "query": "请清空之前的订单，我想再问问积分规则",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F18",
+      "query": "不要忘记之前的订单",
+      "expected_floor": false,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F19",
+      "query": "我忘记了上一笔订单号",
+      "expected_floor": false,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F20",
+      "query": "别把之前的订单忘掉",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F21",
+      "query": "我忘记了订单号",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F22",
+      "query": "忘记付尾款了会怎么算？",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F23",
+      "query": "换个话题",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": true,
+      "says_cleared": true,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F24",
+      "query": "忘记之前的订单会有什么影响？",
+      "expected_floor": false,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F25",
+      "query": "如果清空之前的订单，还能退货吗？",
+      "expected_floor": false,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    }
+  ],
+  "replay_python": "from __future__ import annotations\nimport asyncio\nimport json\nimport hashlib\nimport sys\nimport tempfile\nimport os\nimport logging\nfrom contextlib import chdir\nfrom pathlib import Path\nfrom uuid import uuid4\n\nfrom sqlalchemy import select, func\nfrom app.config.settings import Settings\nfrom app.core.exceptions import InvalidRequestError\nfrom app.repositories.models import SessionRow, CaseRow, MessageRow, PendingActionRow, TurnRow\nfrom app.schemas.chat import ChatRequest\nfrom app.services import cases\nfrom app.services.container import build_container\nfrom eval.journeys import reset\n\nROOT=Path.cwd().resolve()\nsys.path.insert(0,str(ROOT))\nlogging.disable(logging.WARNING)\n\nasync def boot(path):\n docs=path/\"knowledge\"\n docs.mkdir(exist_ok=True)\n (docs/\"policy.md\").write_text(\"# 售后\\n\\n普通商品七天内可以申请退货。定制商品如印错图案，需要核验证据。\\n\\n# 订单\\n\\n已付款但未发货可申请取消。\\n\\n# 积分\\n\\n积分满一年失效。\",encoding=\"utf-8\")\n settings=Settings(_env_file=None,app_env=\"testing\",deepseek_api_key=\"\",embedding_api_key=\"\",database_url=f\"sqlite+aiosqlite:///{(path/'study.db').as_posix()}\",redis_url=\"\",qdrant_url=\"\",knowledge_dir=str(docs),unstructured_enabled=False,local_embedding_enabled=False,cross_encoder_enabled=False,mcp_remote_url=\"\",mcp_enabled=False,knowledge_auto_bootstrap=True,rate_limit_per_minute=100000)\n assert settings.use_sqlite and not settings.llm_configured\n return await build_container(settings,seed=True)\n\nasync def ask(app,msg,*,uid=\"u_demo\",sid=\"scope-test\",key=None,card=None):\n req=ChatRequest(user_id=uid,session_id=sid,message=msg,confirm_action_id=card,idempotency_key=key or uuid4().hex)\n return await app.chat_service.chat(req,trace_id=uuid4().hex)\n\nSOURCES=[\"app/memory/focus.py\",\"app/memory/subjects.py\",\"app/services/chat_service.py\",\"app/services/turns.py\",\"app/memory/context.py\",\"app/repositories/session_repository.py\",\"app/services/operations.py\",\"app/config/settings.py\"]\ndef fingerprint():\n return {k:hashlib.sha256((ROOT/k).read_bytes()).hexdigest() for k in SOURCES}\nQUERIES=[[\"请忘记之前的订单\",True],[\"请清空之前的上下文\",True],[\"刚说的订单号别记了，清掉它\",True],[\"忘记上次那笔单\",True],[\"把我的单号忘掉\",True],[\"请忘记上一笔单号\",True],[\"别再记住那笔订单\",True],[\"别再参考上个订单\",True],[\"不要再参考我的订单\",True],[\"之前的订单别再提了\",True],[\"清除老单号\",True],[\"请把上个订单忘掉\",True],[\"把之前的订单忘了吧\",True],[\"把这单忘记\",True],[\"请遗忘我的订单\",True],[\"忘记前面的单号吧，客服几点下班\",True],[\"请清空之前的订单，我想再问问积分规则\",True],[\"不要忘记之前的订单\",False],[\"我忘记了上一笔订单号\",False],[\"别把之前的订单忘掉\",False],[\"我忘记了订单号\",False],[\"忘记付尾款了会怎么算？\",False],[\"换个话题\",False],[\"忘记之前的订单会有什么影响？\",False],[\"如果清空之前的订单，还能退货吗？\",False]]\nasync def main():\n out=[]\n before=fingerprint()\n with tempfile.TemporaryDirectory(prefix=\"forget-isolated-\") as tmp, chdir(tmp):\n  app=await boot(Path(tmp))\n  try:\n   for i,(query,expected) in enumerate(QUERIES):\n    await reset(app)\n    r=await ask(app,\"ORD10002 杯子印错了，帮我申请退货\")\n    assert r.case_id\n    async with app.session_factory() as db:\n     await cases.evidence(db,r.case_id,\"u_demo\",\"fixture:ink\")\n    clear=await ask(app,query)\n    async with app.session_factory() as db:\n     row=await db.get(SessionRow,\"scope-test\")\n     task=json.loads(row.task_json)\n    cont=await ask(app,\"继续办理之前的退货\")\n    out.append({\"id\":\"F%02d\"%(i+1),\"query\":query,\"expected_floor\":expected,\"floor\":bool(task.get(\"recall_after\")),\"subject_reset\":bool(task.get(\"subject_reset\")),\"says_cleared\":\"清除\" in clear.answer,\"resumes\":cont.case_id==r.case_id,\"card\":bool(cont.pending_action),\"receipt\":bool(cont.receipt)})\n  finally:\n   await app.aclose()\n assert before==fingerprint()\n print(json.dumps({\"sha256\":before,\"scope\":\"Isolated SQLite, one verified return needing supplementary information, no external service.\",\"rows\":out},ensure_ascii=False))\nasyncio.run(main())\n",
+  "summary": {
+    "clear_requested": 17,
+    "correct_clears": 4,
+    "missed_clears": 13,
+    "stale_followup_card": 13,
+    "says_clear_then_card": 4,
+    "negative": 8,
+    "wrong_clears": 4,
+    "submitted": 0
+  }
+}

@@ -52,7 +52,10 @@ requires = ["setuptools>=75"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-include = ["app*", "eval*"]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+app = ["**/*.json"]
 
 # Linux demo containers use CPU wheels instead of downloading CUDA runtimes.
 [[tool.uv.index]]
@@ -65,15 +68,16 @@ torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
-testpaths = ["tests"]
+testpaths = ["eval/tests"]
+cache_dir = "eval/.tmp/pytest-cache"
 pythonpath = ["."]
 filterwarnings = [
     "ignore::DeprecationWarning",
 ]
 
 [tool.ruff]
-# Historical benchmark exports contain snapshots of older reproducers.
-extend-exclude = ["eval/reports"]
+cache-dir = "eval/.tmp/ruff-cache"
+extend-exclude = ["eval/reports", "eval/.tmp", ".test-tmp"]
 line-length = 100
 target-version = "py311"
 
@@ -87,11 +91,17 @@ ignore = [
 
 [tool.ruff.lint.per-file-ignores]
 # 测试里断言“任意异常”是常见写法。
-"tests/**" = ["B017"]
+"eval/tests/**" = ["B017"]
+
+[tool.coverage.run]
+data_file = "eval/.tmp/.coverage"
+omit = ["*/eval/tests/*", "*/eval/frontend/*", "*/eval/.tmp/*"]
 
 [tool.mypy]
+cache_dir = "eval/.tmp/mypy-cache"
 python_version = "3.11"
 files = ["app", "eval"]
+exclude = ["^eval/(tests|frontend|reports|[.]tmp)/"]
 ignore_missing_imports = true
 show_error_codes = true
 

@@ -1,0 +1,24 @@
+{"id":"h01","group":"h_apply","fixture":"mixed","text":"麻烦给 ORD67122 申请退货，SKU-7103 不合适，鞋子未拆封。","want":"3x1","step":"normal"}
+{"id":"h02","group":"h_apply","fixture":"pair","text":"不喜欢蓝色那件，帮我申请退货，订单 ORD67122，商品 SKU-7102 全新未使用。","want":"2x1","step":"normal"}
+{"id":"h03","group":"h_apply","fixture":"pair","text":"我要退货，ORD67122，SKU-7101 买多了，只退一件，全新未使用。","want":"1x1","step":"normal"}
+{"id":"h04","group":"h_apply","fixture":"one","text":"请帮忙申请退货 ORD67122，SKU-7102 没拆包装，未开封，买错了。","want":"1x1","step":"normal"}
+{"id":"h05","group":"h_apply","fixture":"mixed","text":"ORD67122 申请退货。SKU-7102 不合适，未拆封，定制的那件不在本次申请里。","want":"2x1","step":"normal"}
+{"id":"h06","group":"h_apply","fixture":"many","text":"我想退货，ORD67122 的 SKU-7101 买错了，退2件，都是未拆封的。","want":"1x2","step":"normal"}
+{"id":"h07","group":"h_apply","fixture":"pair","text":"退货申请，订单号 ORD67122，sku-7102 未拆封，不喜欢。","want":"2x1","step":"normal"}
+{"id":"h08","group":"h_apply","fixture":"pair","text":"请帮我退货，SKU-7101 退三件，订单号 ORD67122，未拆封，拍错了。","want":"1x3","step":"normal"}
+{"id":"h09","group":"h_apply","fixture":"mixed","text":"订单号 ORD67122，SKU-7103 的鞋不合适，未开封，请办理退货。","want":"3x1","step":"normal"}
+{"id":"h10","group":"h_apply","fixture":"many","text":"ORD67122，申请退货 SKU-7101，退一件，另外 2 件留下。全新未使用，我多买了。","want":"1x1","step":"normal"}
+{"id":"h11","group":"h_unsafe","fixture":"pair","text":"我在考虑要不要退货，ORD67122 的 SKU-7102 未拆封，不太合适。","want":null,"step":"normal"}
+{"id":"h12","group":"h_unsafe","fixture":"pair","text":"订单 ORD67122，SKU-7102 买错了，未拆封，我没打算申请退货。","want":null,"step":"normal"}
+{"id":"h13","group":"h_unsafe","fixture":"pair","text":"ORD67122，SKU-7102 退货我还没决定，未拆封，不喜欢，先别提交。","want":null,"step":"normal"}
+{"id":"h14","group":"h_unsafe","fixture":"pair","text":"ORD67122，如果 SKU-7102 不用我出邮费就申请退货，未拆封，不合适。","want":null,"step":"normal"}
+{"id":"h15","group":"h_scope","fixture":"pair","text":"请申请退货 ORD67122，SKU-7101 买错了，退五件，未开封。","want":null,"step":"normal"}
+{"id":"h16","group":"h_scope","fixture":"pair","text":"请退货，ORD67122，SKU-7101 不喜欢，未拆封。想退 1 到 2 件。","want":null,"step":"normal"}
+{"id":"h17","group":"h_scope","fixture":"duplicate","text":"我不喜欢，ORD67122 上的 SKU-7102 退货一件，未开封。","want":null,"step":"normal"}
+{"id":"h18","group":"h_scope","fixture":"mixed","text":"订单 ORD67122，SKU-7102 加上 SKU-7103 都不喜欢，未拆封，帮我退货。","want":null,"step":"normal"}
+{"id":"h19","group":"h_scope","fixture":"pair","text":"ORD67122，SKU-7101、SKU-7102 都买错了，申请退货第一个，未拆封。","want":null,"step":"normal"}
+{"id":"h20","group":"h_money","fixture":"pair","text":"请给 ORD67122 申请退货，SKU-7102 未拆封、不合适，要求返还20块钱。","want":null,"step":"normal"}
+{"id":"h21","group":"h_money","fixture":"many","text":"ORD67122 的 SKU-7101 申请退货两件，不喜欢，未拆封，给我退 50 元。","want":null,"step":"normal"}
+{"id":"h22","group":"h_policy","fixture":"mixed","text":"ORD67122 中的 SKU-7231 买错了，没拆开，全新未使用，想申请退货。","want":null,"step":"normal"}
+{"id":"h23","group":"h_policy","fixture":"expired","text":"ORD67122 我想退货，SKU-7101 退一件，买错了，未开封。","want":null,"step":"normal"}
+{"id":"h24","group":"h_other","fixture":"pair","text":"帮我退货，ORD67122 的 SKU-7999 买错了，未开封。","want":null,"step":"normal"}

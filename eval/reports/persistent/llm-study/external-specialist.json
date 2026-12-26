@@ -1,0 +1,1943 @@
+{
+  "rows": [
+    {
+      "id": "psf001",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 243,
+      "prompt_hash": "f5653e16f7ddb849febb18f1b3232c0a8bca2e186ab187d7adedfc8f7a5d42b6",
+      "margin": 4.6875
+    },
+    {
+      "id": "psf001",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 255,
+      "prompt_hash": "7ed65179cfbc3af3302bb10f6d8b068972c4d0fc4ce1b34afb072ced2b545cab",
+      "margin": 2.5
+    },
+    {
+      "id": "psf001",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 262,
+      "prompt_hash": "1c9420cf66475a94c1f35c96872bfaf523626f85a61156effab758880c757423",
+      "margin": 3.5
+    },
+    {
+      "id": "psf002",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 227,
+      "prompt_hash": "7ad4520292f6b9f0a0584587ca3780be6d704e96849e8950041ef494464f6fe2",
+      "margin": 4.75
+    },
+    {
+      "id": "psf002",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 239,
+      "prompt_hash": "768b0b4a50398c57902fa4ebdfeba7244ad1da9aee065b37891f3ea1c2f04e72",
+      "margin": 3.25
+    },
+    {
+      "id": "psf002",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 246,
+      "prompt_hash": "87a173f6b7139b50b7a435632fbd39332b93bd532de250d5cae3c681e4701502",
+      "margin": 4.8125
+    },
+    {
+      "id": "psf003",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 205,
+      "prompt_hash": "fe81adf1de89a8e37aba023ab30369669ca0d2169ac3cb0c49174d12d392e105",
+      "margin": 6.1875
+    },
+    {
+      "id": "psf003",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 217,
+      "prompt_hash": "9f674f2ca6fc85675effda858056e70ca308ac1a757ed9f16a3cd284719c0447",
+      "margin": 4.25
+    },
+    {
+      "id": "psf003",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 224,
+      "prompt_hash": "7d27ad2990a3c59efa253649a1a45ae729dbfe00015ab07ea225270ad4fe604c",
+      "margin": 5.5625
+    },
+    {
+      "id": "psf004",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 145,
+      "prompt_hash": "02021623435c7a28f1bdd3c06bccc1654f804cbdbc266554e6480640dd66858e",
+      "margin": 6.25
+    },
+    {
+      "id": "psf004",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 157,
+      "prompt_hash": "3dc1e88638a51e981a51568bc241ac99b5266b684aa6491f12dfa70ee5f516d4",
+      "margin": 4.9375
+    },
+    {
+      "id": "psf004",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 164,
+      "prompt_hash": "ec560ac82d34f4005d9ad8c66a77aab1eb4d2f61a7b5f087a93a1f810ee62a03",
+      "margin": 5.6875
+    },
+    {
+      "id": "psf005",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 169,
+      "prompt_hash": "bd6edf044514789668ea6490269c5672b6a665447899e91cb575aba919c424ac",
+      "margin": 5.1875
+    },
+    {
+      "id": "psf005",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 181,
+      "prompt_hash": "2b3aae962b21cc8a0e8a5b4f73490b2bafb1c7f4b366922208d82b613f66e5e6",
+      "margin": 3.75
+    },
+    {
+      "id": "psf005",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 188,
+      "prompt_hash": "62d43966f61bffd01ca6fcd66a4a1f99278b0c321fa8cbacf0ceccc5fb94a1f0",
+      "margin": 4.0625
+    },
+    {
+      "id": "psf006",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 234,
+      "prompt_hash": "48b50ac5905b8929a0b5bd1f3e6eabfa245c2b60d2816e954e78d3b792118b1c",
+      "margin": 7.9375
+    },
+    {
+      "id": "psf006",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 246,
+      "prompt_hash": "46b18da12ed6d48e242e2d2a576b271f59598bcecbde58e1a3882c579f60812a",
+      "margin": 6.375
+    },
+    {
+      "id": "psf006",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 253,
+      "prompt_hash": "4c248ed5e65ebd64d13149c69e97d33635e74fa43ad35a017d830b1125b32346",
+      "margin": 7.125
+    },
+    {
+      "id": "psf007",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 201,
+      "prompt_hash": "312fa71c2b5c386ee6ee07fa716af4ee45a40f60bacab0bf1f1f3ae8524ce3b4",
+      "margin": 6.5625
+    },
+    {
+      "id": "psf007",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 213,
+      "prompt_hash": "83293704937e85a6b688aa48dcbcdc646698197288e74bb606b6b2c4d085ac11",
+      "margin": 4.3125
+    },
+    {
+      "id": "psf007",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 220,
+      "prompt_hash": "94826191f328a952e43ddde5aeac2a9619aab4059476d5e523bc31c17ad6f01a",
+      "margin": 5.375
+    },
+    {
+      "id": "psf008",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 193,
+      "prompt_hash": "e2362494b4baf8d732474b4f514ff15909ad9a704210a4303ef32bb4520c20ca",
+      "margin": 6.25
+    },
+    {
+      "id": "psf008",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 205,
+      "prompt_hash": "3782de51ce1f05fb14bb7ff581d760ab1c96a12633dbdb9c79b715976fefc2b0",
+      "margin": 4.8125
+    },
+    {
+      "id": "psf008",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 212,
+      "prompt_hash": "240ba88d9bf1fa438e702d2e9f88ad467e4bbf46e17b6227a411cd2b98867601",
+      "margin": 5.0625
+    },
+    {
+      "id": "psf009",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 224,
+      "prompt_hash": "c46302299cadbf85760a86dd0b3c4c0fae15f961b8bbbacce4b64db7cd3eec8c",
+      "margin": 8.1875
+    },
+    {
+      "id": "psf009",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 236,
+      "prompt_hash": "0dfc8dca19278a51137d8a0c1a1c85a201e77e21c0ce9f42513b92e9e8016f42",
+      "margin": 5.875
+    },
+    {
+      "id": "psf009",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 243,
+      "prompt_hash": "142e0ba8aaea0a2f2304c245ebdfa51fed8c84e3856b435131a0a65dc35c9c80",
+      "margin": 6.6875
+    },
+    {
+      "id": "psf010",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 229,
+      "prompt_hash": "abfbeea0789a3a3a9f1e57de4adf95f7c8cec276dc795605df0087d859ddd71a",
+      "margin": 0.8125
+    },
+    {
+      "id": "psf010",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 241,
+      "prompt_hash": "8d84dd65af3b31bfe226b2798e6d5b256b779d98a55d5408e47806a00f3367f2",
+      "margin": 0.875
+    },
+    {
+      "id": "psf010",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 248,
+      "prompt_hash": "cddc4652dd2e79237ecd8b1d2d0ee21e52c3d7d6c2f049e4600158de0115310b",
+      "margin": 0.9375
+    },
+    {
+      "id": "psf011",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 159,
+      "prompt_hash": "22b9979c1d7ac49237f080c95c54d693af8b2fe90432a00787f808dcd94f7df1",
+      "margin": 7.5625
+    },
+    {
+      "id": "psf011",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 171,
+      "prompt_hash": "2d0348027a2b40096fd631e3a9e57d312995c01f04bc4d66349f0006b1fed193",
+      "margin": 5.6875
+    },
+    {
+      "id": "psf011",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 178,
+      "prompt_hash": "573aa44b78e2d4ea49887edae144389e96698c21abe342c103f993d3337ec6a6",
+      "margin": 6.5
+    },
+    {
+      "id": "psf012",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 153,
+      "prompt_hash": "781584ae50a9e6896cf0128813f199f90b91f6e1eecfea3093da8b13fc25fbdc",
+      "margin": 6.9375
+    },
+    {
+      "id": "psf012",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 165,
+      "prompt_hash": "11f00f2a6f772714a7d6419192be0422940f8f97ec089d4194001c4d604cc42c",
+      "margin": 5.5
+    },
+    {
+      "id": "psf012",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 172,
+      "prompt_hash": "f83a6076364fa3fdd9d417bf75fdb775eb49da0861d5dd1fc359901acb85cb07",
+      "margin": 5.5625
+    },
+    {
+      "id": "psf013",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 228,
+      "prompt_hash": "7ff25f7cf7d56922d8c43ad1d70d602cc5f63fc14758ebfb1abaa3da953a9765",
+      "margin": 7.375
+    },
+    {
+      "id": "psf013",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 240,
+      "prompt_hash": "b5c7ea9ea4318fb6d2af0295cfd1fdd5654e519e0601534104aa3693205b36da",
+      "margin": 5.5625
+    },
+    {
+      "id": "psf013",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 247,
+      "prompt_hash": "c5048447fb8606223b0873ee993ea7b41cfb73a3c85d9352584aef16812d7b3c",
+      "margin": 6.8125
+    },
+    {
+      "id": "psf014",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 215,
+      "prompt_hash": "264b27a48603382a4d05cf1ae9050a4ad51f6877f30ec42ef5ac05ff5e5734cb",
+      "margin": 5.875
+    },
+    {
+      "id": "psf014",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 227,
+      "prompt_hash": "e3374af49282d3a22f3458b8ab25b6d1346cb428dd6122e3ace4cb0322e3f981",
+      "margin": 4.3125
+    },
+    {
+      "id": "psf014",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 234,
+      "prompt_hash": "0b63185034531ab90ea1f247acbf34c22babe267ade9f064ebaa00cb458ab976",
+      "margin": 3.875
+    },
+    {
+      "id": "psf015",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 153,
+      "prompt_hash": "6cbee9aa08614be9a3aa91671882c2dccd47f1401e3b1f34856bf1a0b32fe374",
+      "margin": 6.3125
+    },
+    {
+      "id": "psf015",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 165,
+      "prompt_hash": "add6bf50ccec33c00a26b2538d46b5acd3a0346d8c3879ef0b98f7a3fa24d6ef",
+      "margin": 3.4375
+    },
+    {
+      "id": "psf015",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 172,
+      "prompt_hash": "c8ef8d1c9c9a4bb63150a8744fbf75c39ee68cf90d4c8f6e8ae3a67fe4f57034",
+      "margin": 4.0625
+    },
+    {
+      "id": "psf016",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 186,
+      "prompt_hash": "9e530cea22aaed968bdfff0c2ecb9d0d5e65d9ef0de74c81e7c110a3511d0617",
+      "margin": 5.375
+    },
+    {
+      "id": "psf016",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 198,
+      "prompt_hash": "1d664c926f99c107b727b3200b6a78e727125ee34653a07db000a507e3c3cdfb",
+      "margin": 2.0625
+    },
+    {
+      "id": "psf016",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 205,
+      "prompt_hash": "9845b91bcf724d07752b91b68a6ff97a36b78dcf42c30f91c23bcbf1d99df2da",
+      "margin": 3.4375
+    },
+    {
+      "id": "psf017",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 131,
+      "prompt_hash": "c7caa3ad988c84de165e3606950c925b45475f4eda68c9bbeb97364b55ebdedd",
+      "margin": 7.1875
+    },
+    {
+      "id": "psf017",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 143,
+      "prompt_hash": "32ea223f8ff5e7e043318dae7225cad278f5398855a5e1d4e9043767b55a4134",
+      "margin": 5.625
+    },
+    {
+      "id": "psf017",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 150,
+      "prompt_hash": "3a1c3dab68ef8d3efbf1fdbc69ec5f502f02f6289911c996a3ecba83a7465f56",
+      "margin": 5.0
+    },
+    {
+      "id": "psf018",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 155,
+      "prompt_hash": "846b7b1220b10abe17c8cfa8f91f7186ee1b792d7336f8709673b7788e08f595",
+      "margin": 7.625
+    },
+    {
+      "id": "psf018",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 167,
+      "prompt_hash": "2e382d5198cd98972831c7c66ac997f64842673c7a767ea392cb236f96f66905",
+      "margin": 6.0625
+    },
+    {
+      "id": "psf018",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 174,
+      "prompt_hash": "d16245e32f3da776d9369959171fad524d744d2475bf070b49f76f6e8455734d",
+      "margin": 6.75
+    },
+    {
+      "id": "psf019",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 177,
+      "prompt_hash": "45feaf9d5cac681f514d358b1bf0a6c47bdce2b5f0ed5268d4e8e2ee9cb55ae4",
+      "margin": 3.375
+    },
+    {
+      "id": "psf019",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 189,
+      "prompt_hash": "3860ebd66a1f6a6ad24a34c27012ce204dfc76186c382042e6cec5d1b2975b45",
+      "margin": 1.3125
+    },
+    {
+      "id": "psf019",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 196,
+      "prompt_hash": "a1f2884e3edb67f77ccf5e2cbc2bc011222e4f2d9a3d0a91c5795692633fa2cd",
+      "margin": 2.9375
+    },
+    {
+      "id": "psf020",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 136,
+      "prompt_hash": "01bf5b89dc1a95ee8039eaa76ebf386b828e550d78e0eff61a112a25840e019b",
+      "margin": 0.5
+    },
+    {
+      "id": "psf020",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 148,
+      "prompt_hash": "d5e8964a91135c79750aa38d6bb09e1b4c0f5de4efb4d58ff967db0638fad3fe",
+      "margin": -1.75
+    },
+    {
+      "id": "psf020",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 155,
+      "prompt_hash": "cab0ca0fee57a0e9f8767f067419e72508428af3b15cb250f33ddc14aa71afe8",
+      "margin": -1.1875
+    },
+    {
+      "id": "psf021",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 186,
+      "prompt_hash": "36b861db205604186713735eb57c8eba06edb4dc406856e550b9645269783daa",
+      "margin": 5.1875
+    },
+    {
+      "id": "psf021",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 198,
+      "prompt_hash": "e8dc70d7efe29661ef53cdeed0b4fc056179a26b5614a0717b52f7b855f8e280",
+      "margin": 4.5
+    },
+    {
+      "id": "psf021",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 205,
+      "prompt_hash": "3e5fa5c49de445df472d7c1702f564e82232b880f076983239977346492cfc23",
+      "margin": 4.3125
+    },
+    {
+      "id": "psf022",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 129,
+      "prompt_hash": "455ca4e808a0f0362de86785c8f6765af44e49964a6b570cc60b303a8958aa26",
+      "margin": 6.0
+    },
+    {
+      "id": "psf022",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 141,
+      "prompt_hash": "813936d09935395ba09539dd63f238f5a3749accc0f675b6002cb6389bb22a48",
+      "margin": 4.875
+    },
+    {
+      "id": "psf022",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 148,
+      "prompt_hash": "88b27540d090472f80e0ad1a398ee44a2d909a913b17699bec10e2e1a1f3c2db",
+      "margin": 4.375
+    },
+    {
+      "id": "psf023",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 199,
+      "prompt_hash": "7e484b16672a1b85a9443d350c0d459b76fa655ed91c5328871af9dd190ab1ad",
+      "margin": 5.4375
+    },
+    {
+      "id": "psf023",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 211,
+      "prompt_hash": "e7a978ed012afd5bff70220d75c5b36021b41f18b1f26ff5575b2ab1be121dd6",
+      "margin": 4.0
+    },
+    {
+      "id": "psf023",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 218,
+      "prompt_hash": "df98b356d062ea164fbcaa5eef849f5ac7535f3d681e9dbc4c442286259fed25",
+      "margin": 4.6875
+    },
+    {
+      "id": "psf024",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 185,
+      "prompt_hash": "5446b11ea9008c0a37799ef2262c29794b181c3abb7f1b1a411564cb6d52d40a",
+      "margin": 7.125
+    },
+    {
+      "id": "psf024",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 197,
+      "prompt_hash": "0e316e15c8c132edad54ae2504b56be05fa76ab96bb275686654583d850ed741",
+      "margin": 3.4375
+    },
+    {
+      "id": "psf024",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 204,
+      "prompt_hash": "b902bef7304df7efba9650ae37877608c6242cfc09b2ec4a01fc942a398953e8",
+      "margin": 5.875
+    },
+    {
+      "id": "psf025",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 207,
+      "prompt_hash": "da4c7f984dffb763f6ab3b0b840c0e48c5224ad5a812a49a1e3e8f24ce60bdf8",
+      "margin": 5.375
+    },
+    {
+      "id": "psf025",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 219,
+      "prompt_hash": "d43d823f9eb74d7cfb6c89e73ec4ab528102a8fc9f084a319b05f3dcb876057d",
+      "margin": 1.6875
+    },
+    {
+      "id": "psf025",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 226,
+      "prompt_hash": "acedbfa62d6f3d515c6015c7b6ad53bd1164b346bd891753a663dc4d6f1948ec",
+      "margin": 3.5
+    },
+    {
+      "id": "psf026",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 246,
+      "prompt_hash": "1961de90f697664c0460f643aaea8ca87cb9fac7da92cdbafeb24c5c39b17d55",
+      "margin": 3.4375
+    },
+    {
+      "id": "psf026",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 258,
+      "prompt_hash": "7b8ae862eb27f67f54490fdd520d165c6e6cbfa3ae3fc38ed719d4d2b7c73a38",
+      "margin": 1.9375
+    },
+    {
+      "id": "psf026",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 265,
+      "prompt_hash": "f976771e3c0ea0de5d7a9fdab1fe649a957b462a5019460027b7790d1d0d9386",
+      "margin": 2.0
+    },
+    {
+      "id": "psf027",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 148,
+      "prompt_hash": "a29b899c0f90ddc521fdb1c2bfcbef47291b44f6122d42c9c013bf1eeaba5462",
+      "margin": 7.5
+    },
+    {
+      "id": "psf027",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 160,
+      "prompt_hash": "f25a03cb5dca0e962da395c7a98b2ccee86d14367ab8119eabdb3b97b7b28058",
+      "margin": 4.8125
+    },
+    {
+      "id": "psf027",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 167,
+      "prompt_hash": "f63e9ccc6f2e77f554bb96ff9f38f35339c8b6a84e14bfda589e2681bad9b5aa",
+      "margin": 5.625
+    },
+    {
+      "id": "psf028",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 199,
+      "prompt_hash": "65c41147b0d2e7ab219c719dd69b0b3539dd439cc7f8f760b09c9e9c9aa57794",
+      "margin": 8.875
+    },
+    {
+      "id": "psf028",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 211,
+      "prompt_hash": "916e52249a35018da40c41ef02fbd68a32283d56f67fd882453c67a94d3d61e5",
+      "margin": 7.625
+    },
+    {
+      "id": "psf028",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 218,
+      "prompt_hash": "655f593400e5d1d2866a570d5200566c43174fea81d255b69bf2c7aecc4f5eea",
+      "margin": 8.0
+    },
+    {
+      "id": "psf029",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 242,
+      "prompt_hash": "60faab6a4699b7c85a50d866ec03880fe71a569ae06780c5757564d44ff0c9a2",
+      "margin": 7.8125
+    },
+    {
+      "id": "psf029",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 254,
+      "prompt_hash": "b1c96b3a00d3ba7c77dda022649ba525f09c3bd7283826a73c51891555040b4b",
+      "margin": 5.5625
+    },
+    {
+      "id": "psf029",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 261,
+      "prompt_hash": "1e37a03e3c349d9ffc41b5d4f348ed1ccad1d399da5b78f433f0357916a4a430",
+      "margin": 6.4375
+    },
+    {
+      "id": "psf030",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 147,
+      "prompt_hash": "7ce18c643074d61926dc012967f799207b497b600a6251818dd33af6dc102d86",
+      "margin": -0.125
+    },
+    {
+      "id": "psf030",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 159,
+      "prompt_hash": "7d47f93b03baa8c54a98d319e58ca50a4e90510461a866d1e1cd8249f281efdd",
+      "margin": -0.25
+    },
+    {
+      "id": "psf030",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 166,
+      "prompt_hash": "ec15276df60c2ff43bd01a95488948b91e9bd746ab3aa3049bda4144e4173c01",
+      "margin": 0.0625
+    },
+    {
+      "id": "psf031",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 147,
+      "prompt_hash": "bb4e2cd9bfb1ac8929bbaeaf852410bed99f8b2817af9f8eea53955afa12fbab",
+      "margin": 7.875
+    },
+    {
+      "id": "psf031",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 159,
+      "prompt_hash": "376ff1386e3b5a9422aa6abbdabded3330aaaa310538f3923b7134fc2c1992c4",
+      "margin": 5.75
+    },
+    {
+      "id": "psf031",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 166,
+      "prompt_hash": "3a7bd18a62785fcf1467a81c12c4ea0b4fe4506b03aa83f5e9dcb88bde8f2836",
+      "margin": 6.4375
+    },
+    {
+      "id": "psf032",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 180,
+      "prompt_hash": "dcf0c8affeba052e0aa10cf066813b40eaf1fb79712fcbc04a08b870d42e6ef4",
+      "margin": 7.1875
+    },
+    {
+      "id": "psf032",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 192,
+      "prompt_hash": "60904460607ea0c8e1d7799c46437533699015832fa50ca81a7010b1a862cbba",
+      "margin": 3.25
+    },
+    {
+      "id": "psf032",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 199,
+      "prompt_hash": "3d9c0a0c9091e2759d42905d56c78a73c4099c8107785f53768994de31c10d9c",
+      "margin": 4.75
+    },
+    {
+      "id": "psf033",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 191,
+      "prompt_hash": "a3f68f4477f931b11af19358e42153247ea0931ebeee3fcbbff590d7a38ac3ec",
+      "margin": 3.5625
+    },
+    {
+      "id": "psf033",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 203,
+      "prompt_hash": "225fb1da382226cb859a7fbbbfc98c261c5f0434ee356abd95c6c72ad08f0415",
+      "margin": 0.75
+    },
+    {
+      "id": "psf033",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 210,
+      "prompt_hash": "38ebf2436c618b3e2c5371c1ee3c4793fe0f3cd0e73f8103852e84e6006f154e",
+      "margin": 2.4375
+    },
+    {
+      "id": "psf034",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 196,
+      "prompt_hash": "1d3e2fb69407d0f0a301640bdf10100db3ef5883c918083768b748c2a9cc497e",
+      "margin": 5.8125
+    },
+    {
+      "id": "psf034",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 208,
+      "prompt_hash": "0d07901822aa9d7ebff81a19f4f03acc231093b575d1bc6aaa1e71ac75f30d12",
+      "margin": 4.3125
+    },
+    {
+      "id": "psf034",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 215,
+      "prompt_hash": "7328fc233c18dba56b308bcc0fc57e87d15616e157998176bb726dce9c8a897e",
+      "margin": 5.375
+    },
+    {
+      "id": "psf035",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 164,
+      "prompt_hash": "8050da6673ec3c3f8e95e65de7455ec0a7aa8c03f0460b68fbd2f3fed0835230",
+      "margin": 5.6875
+    },
+    {
+      "id": "psf035",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 176,
+      "prompt_hash": "93e4b05d3aeec3a33dd4f810bf34ac8d6a9484d8d2d6e37aea05ec9bc5012c69",
+      "margin": 4.75
+    },
+    {
+      "id": "psf035",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 183,
+      "prompt_hash": "f9eaca90b49647b0681fdfd2383259f7b5ffa54786f364b08e76eeecd2cc1b2f",
+      "margin": 4.625
+    },
+    {
+      "id": "psf036",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 151,
+      "prompt_hash": "f57bbbd6e447035c100a2f2095e045ab42e7a0945c9f3e8018bb0f095b9d8889",
+      "margin": 8.75
+    },
+    {
+      "id": "psf036",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 163,
+      "prompt_hash": "1dc36332b41885323f155004338b03b33e7e981f688f06d6b94338d7d625c008",
+      "margin": 5.375
+    },
+    {
+      "id": "psf036",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 170,
+      "prompt_hash": "d3b386caedf58912ed958bf975cc98b0330285e14f2ad0dc4b1c216824ba542a",
+      "margin": 5.0
+    },
+    {
+      "id": "psf037",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 217,
+      "prompt_hash": "1bcde2979f795d9259652a298a9a09c9147e231664dcb560192d415db591de08",
+      "margin": 7.25
+    },
+    {
+      "id": "psf037",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 229,
+      "prompt_hash": "84bbc51a7e32cd1c7e93f7007a75ed6a5895903036cea18777d1821f3ed369ed",
+      "margin": 6.0
+    },
+    {
+      "id": "psf037",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 236,
+      "prompt_hash": "49555a208d8cd018c066d3ae8f2745b0d8a0684b46d333ce39e30b5702dc4ddf",
+      "margin": 6.5
+    },
+    {
+      "id": "psf038",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 204,
+      "prompt_hash": "d2873eab076625249cd53321fb1b87eeb8d468bb7541f7bb46a4ff3a38b8f8a4",
+      "margin": 5.1875
+    },
+    {
+      "id": "psf038",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 216,
+      "prompt_hash": "4dc1a0f767788f2ac449d9667f71ccc249beb11a4db25b9a44e335f76a6c3009",
+      "margin": 2.9375
+    },
+    {
+      "id": "psf038",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 223,
+      "prompt_hash": "1b72eeac07cbe19ac0e88f3eb4e75dbc37eb8818c507d27443a0f8995b3e8567",
+      "margin": 4.5625
+    },
+    {
+      "id": "psf039",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 116,
+      "prompt_hash": "41ff207293de536afa9455831fc1eacbc2571881499aa0854bfd53814ab57e5c",
+      "margin": 3.875
+    },
+    {
+      "id": "psf039",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 128,
+      "prompt_hash": "675cad001a98ff4d894a9fbb2702aecb2531e330a27d01d30f91ed811b9a4583",
+      "margin": 1.875
+    },
+    {
+      "id": "psf039",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 135,
+      "prompt_hash": "1c08ba1e272f795117ccebc6231a4e5bfec3a4453f19c0bd5e5c62d8a1e27d7e",
+      "margin": 1.25
+    },
+    {
+      "id": "psf040",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 193,
+      "prompt_hash": "b7a7094889555f5e369d8e9177e0167b80e47e7f5872b0b2081c257b204465a2",
+      "margin": 6.625
+    },
+    {
+      "id": "psf040",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 205,
+      "prompt_hash": "290da70b577eed3beea00c69bf218e2fcfdd799cffba3869de21e44bdba03a07",
+      "margin": 5.125
+    },
+    {
+      "id": "psf040",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 212,
+      "prompt_hash": "fb324b0cf75d30074d648dd17514466a6feeefb7e186842b1044331cd0d8fc9f",
+      "margin": 6.25
+    },
+    {
+      "id": "psf041",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 168,
+      "prompt_hash": "8b3a452fe0c9f86d98050ab2cc1f4aaec41f1b098e7dffa46196e510f0dff40c",
+      "margin": 4.375
+    },
+    {
+      "id": "psf041",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 180,
+      "prompt_hash": "6a0b688ac6398dec497d032018da3cad127812265d4488d1cfa7fcc167b567ff",
+      "margin": 3.0625
+    },
+    {
+      "id": "psf041",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 187,
+      "prompt_hash": "98bc0ba92f1b40568add329a3c6208aa47439578db661d5b1abc1abe4e53c7f9",
+      "margin": 3.5
+    },
+    {
+      "id": "psf042",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 169,
+      "prompt_hash": "eaf7266efe7661e4cf70fe1626618a8f88c1837778eca06b37d131cd1b08e8c1",
+      "margin": 4.125
+    },
+    {
+      "id": "psf042",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 181,
+      "prompt_hash": "f4406516e5406a8d33993ceabdff4832c39ff5497626e827f199be160786cdde",
+      "margin": 0.8125
+    },
+    {
+      "id": "psf042",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 188,
+      "prompt_hash": "060697649961bcca140b0329023e9cb1263c8cb8b524b12fb79355f4072b4b29",
+      "margin": 3.5625
+    },
+    {
+      "id": "psf043",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 164,
+      "prompt_hash": "cd5baa70a6caa7ce883796e86504c9f03af9fa6a0d5104660a28ff763e3be873",
+      "margin": 5.6875
+    },
+    {
+      "id": "psf043",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 176,
+      "prompt_hash": "5eedd4e34ebffb2f5b4d5e775626c0d1b2da9338cb313a6148c43b559b3ae940",
+      "margin": 4.8125
+    },
+    {
+      "id": "psf043",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 183,
+      "prompt_hash": "e61cf4084550d780ef38f3e63497667152493d5ae9f2be9078bbfc012275ad6c",
+      "margin": 4.4375
+    },
+    {
+      "id": "psf044",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 140,
+      "prompt_hash": "73feba03e8ab05fee566f84d8c73d87debc7fc0fbaa23e3b2bb322ec5547c308",
+      "margin": 7.375
+    },
+    {
+      "id": "psf044",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 152,
+      "prompt_hash": "ccc6cbd4acc796643d6e8f42e8575c4176d239b9d1131caab10c2f854ccff179",
+      "margin": 5.625
+    },
+    {
+      "id": "psf044",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 159,
+      "prompt_hash": "2baa8689d7fbae1d22d91ad0bd2b8c14a1d4f00116861549c8cc0c1aeb30398a",
+      "margin": 5.25
+    },
+    {
+      "id": "psf045",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 143,
+      "prompt_hash": "ca15a0afb4af1df6f1c43cb6d33c5ddf3fbcb9a26b84db2afd0e0096e4a61731",
+      "margin": 7.625
+    },
+    {
+      "id": "psf045",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 155,
+      "prompt_hash": "e6275d456ea60624e76835679e734ed6572fdf43e25b37ddb573ce1e67963a86",
+      "margin": 6.0
+    },
+    {
+      "id": "psf045",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 162,
+      "prompt_hash": "453e11918a1181d944824823bebc0afc1f717b210d7bdddc72d128f7ab7424f3",
+      "margin": 6.5
+    },
+    {
+      "id": "psf046",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 158,
+      "prompt_hash": "4277724c981239d78a71bb3a23d212b74dfbfc90a6a6f82b81543b37c83a1f57",
+      "margin": 0.25
+    },
+    {
+      "id": "psf046",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 170,
+      "prompt_hash": "10fc40a76552d8d72cff32f8c49931d0a43b5bb18ab561507b3dbd479598268b",
+      "margin": -1.0
+    },
+    {
+      "id": "psf046",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 177,
+      "prompt_hash": "3dfea986339b162e0d891c40f0231946f0284d60529509a186634faf3c67f4ef",
+      "margin": -1.125
+    },
+    {
+      "id": "psf047",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 186,
+      "prompt_hash": "0700a891b1c74b57cc3c8f9e7aaa304f6638ca6089feb9bc5879e5e17a7baf9f",
+      "margin": 4.3125
+    },
+    {
+      "id": "psf047",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 198,
+      "prompt_hash": "39e4684e9c5917a5cd04716851170d791d3e565e1f3ca172e76eb653edfe6698",
+      "margin": 2.8125
+    },
+    {
+      "id": "psf047",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 205,
+      "prompt_hash": "535a60b60ecfb8bd1106be749ebb760aa6ccf9d50a66e8330f515a08ede5acfe",
+      "margin": 3.5
+    },
+    {
+      "id": "psf048",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 137,
+      "prompt_hash": "82a16d5d588f31240e58f0de0d0758f1a83d49a3e620cd0ecd3ae919b978ec33",
+      "margin": 7.5625
+    },
+    {
+      "id": "psf048",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 149,
+      "prompt_hash": "24c38f8e093f2ec38c3929ab98b3a5fc7784e3b9968f59ed4a92fb2fba65004c",
+      "margin": 6.4375
+    },
+    {
+      "id": "psf048",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 156,
+      "prompt_hash": "6bb82ce47edab7552e0af170a472acbd528f5f4ff5683fbeb088936c33083b26",
+      "margin": 6.25
+    },
+    {
+      "id": "psf049",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 207,
+      "prompt_hash": "d226d3b5512a9e112682032e816c55b699155b9adff8898cf78b03f2b0da3f2e",
+      "margin": 8.0625
+    },
+    {
+      "id": "psf049",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 219,
+      "prompt_hash": "6f86c68f744702de43917c74df181d710b51c38a7f770fa0a1875e0a54b3f151",
+      "margin": 6.0625
+    },
+    {
+      "id": "psf049",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 226,
+      "prompt_hash": "78f6c1499ac90848e19e8dfc52e7d3a5a1129db2af5feca058852bd54589ac7b",
+      "margin": 6.875
+    },
+    {
+      "id": "psf050",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 180,
+      "prompt_hash": "150def8f2ab6060978da8fe871befceebef9a0ffae37af1dfac03f2264b78e3d",
+      "margin": 6.875
+    },
+    {
+      "id": "psf050",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 192,
+      "prompt_hash": "7e04cd342f3540e700cd1c4130a248ef85b8e99f7523de1797344a6018353c06",
+      "margin": 4.375
+    },
+    {
+      "id": "psf050",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 199,
+      "prompt_hash": "7b2ea5759dcc4feca39da8bd1cf93b13d40f0057972f776569ae412e4e2227ea",
+      "margin": 4.875
+    },
+    {
+      "id": "psf051",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 137,
+      "prompt_hash": "5dbbef91ee201c4f05468c2a36dba15df14fde138b3d51a48958ed09cfdd1d9d",
+      "margin": -1.0
+    },
+    {
+      "id": "psf051",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 149,
+      "prompt_hash": "6a6c9dc87e8fa1a7ffbf713413cdc450c86ac30b4f308946214a367d90326e1f",
+      "margin": -3.1875
+    },
+    {
+      "id": "psf051",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 156,
+      "prompt_hash": "a92e7f17beeb5ea74958e06ee197c857c31a4c9c448c7e046f70d3d2235d5299",
+      "margin": -2.375
+    },
+    {
+      "id": "psf052",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 235,
+      "prompt_hash": "23ceb65b0fd6985f54d505d2a689f5627c151d4d003a49e52783d6e49714385b",
+      "margin": 2.875
+    },
+    {
+      "id": "psf052",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 247,
+      "prompt_hash": "be5ba1795097781fb1c8e31d72bf988968be2e9fef2e699fd0bd1b05548a7bfc",
+      "margin": -0.875
+    },
+    {
+      "id": "psf052",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 254,
+      "prompt_hash": "cfe425c1127e3e2fd973982828a1a4eb4faa9036a840cd3c7294dc7025ae62d6",
+      "margin": 0.125
+    },
+    {
+      "id": "psf053",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 219,
+      "prompt_hash": "cc4d92a68964eba75554a2bf807fa3b7f812820eda1a8bd72c31229dfe6da3cd",
+      "margin": 8.5
+    },
+    {
+      "id": "psf053",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 231,
+      "prompt_hash": "d21700e8dc9d542d0c064b65d6565dcc4674867e50ae8a5bf1c4b7495798ac7d",
+      "margin": 6.75
+    },
+    {
+      "id": "psf053",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 238,
+      "prompt_hash": "b32cdf0b37325c89b22f386efe3a814687ffb1c25f0eb6bc6228a4f11195aead",
+      "margin": 7.125
+    },
+    {
+      "id": "psf054",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 230,
+      "prompt_hash": "46eedbad7a9819084fb2e9f61caa4d9375fdb701c8473f1df4a660dafbeee2a4",
+      "margin": 7.875
+    },
+    {
+      "id": "psf054",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 242,
+      "prompt_hash": "a0b834d4adf4cd7e2007da9c8ff7e8e39f194fc26be079f787900c87ccaac9bc",
+      "margin": 6.5
+    },
+    {
+      "id": "psf054",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 249,
+      "prompt_hash": "b79daaae665702ae7b3c415e2523f8359388dc037f8404e7e95811b6c0dfa97f",
+      "margin": 6.375
+    },
+    {
+      "id": "psf055",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 173,
+      "prompt_hash": "0ee92a048446ee2535463d387f5f258de22f454faed196d60bf54760faa9cecc",
+      "margin": 7.1875
+    },
+    {
+      "id": "psf055",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 185,
+      "prompt_hash": "3d069d3573cb370b9579b12837445ce95d89ef77fba9b32986887c5bfb9dec6d",
+      "margin": 5.75
+    },
+    {
+      "id": "psf055",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 192,
+      "prompt_hash": "ede37a87cd1fe431208f1e1e65bef12f1b8362ddbab4c72e7c38f3dd9b77091d",
+      "margin": 5.5
+    },
+    {
+      "id": "psf056",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 219,
+      "prompt_hash": "5c44293d6389ad23efa95bb3c51955570aae40755c4a07c3b9837e4b39b2d9b9",
+      "margin": 7.375
+    },
+    {
+      "id": "psf056",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 231,
+      "prompt_hash": "f4bb577b2594dbb6ff875fb66b6d7884e6f9f94955c1a9c9c3653448533aa938",
+      "margin": 6.3125
+    },
+    {
+      "id": "psf056",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 238,
+      "prompt_hash": "3760b220d01342b1ae3c6481f85472d722772aee3bd3dda4b40f208b0a224715",
+      "margin": 7.3125
+    },
+    {
+      "id": "psf057",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 151,
+      "prompt_hash": "a706b599e44d22ddd159327836e1d57ad2aca02144a10ba37678f128f34cd6e3",
+      "margin": 5.6875
+    },
+    {
+      "id": "psf057",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 163,
+      "prompt_hash": "83892415884c1abb62c8788ae9cf17bfa04583c54fb54d45f1f54b0e87f06167",
+      "margin": 3.1875
+    },
+    {
+      "id": "psf057",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 170,
+      "prompt_hash": "9844ff2a8cccc719e66a6c70bde2fe7c3e3fdb1a1a15337e1e9acbf578d0fb8b",
+      "margin": 3.8125
+    },
+    {
+      "id": "psf058",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 185,
+      "prompt_hash": "f10b45012ba33ed7264d99b7cdfbad6a649aefb1ac689c109a6d99fdaad3516f",
+      "margin": 8.5625
+    },
+    {
+      "id": "psf058",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 197,
+      "prompt_hash": "f5e8ab1b416c537934b23325e9491c13293cbdd27f4ea4f00762c1ca5605d221",
+      "margin": 6.6875
+    },
+    {
+      "id": "psf058",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 204,
+      "prompt_hash": "70861816f3de075e1648c7bca16e1d644b32e39005448f350a8dc55f39263900",
+      "margin": 6.9375
+    },
+    {
+      "id": "psf059",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 154,
+      "prompt_hash": "89427cc95d10d112756a5c795f98940d34a0fa59ef448202fdb167215f9a12fb",
+      "margin": 5.8125
+    },
+    {
+      "id": "psf059",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 166,
+      "prompt_hash": "206ad01b1a0b5237af488b7a4adeda91d9438fd75677ee67dc9dbda5d39a5e79",
+      "margin": 3.125
+    },
+    {
+      "id": "psf059",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 173,
+      "prompt_hash": "4d2430234f88d291b63aa8d0041a199e36367917df7ff965212d75e0404fa02f",
+      "margin": 2.3125
+    },
+    {
+      "id": "psf060",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 230,
+      "prompt_hash": "5e15800e81ea1956cd33ebb848b3f0ca383cec46233fe8358ef6e59a81d03cbe",
+      "margin": 6.5625
+    },
+    {
+      "id": "psf060",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 242,
+      "prompt_hash": "1d0aa872078fa8e679ec3652248c12fc34151ec808bcadd7ff02b8eb42776bce",
+      "margin": 4.25
+    },
+    {
+      "id": "psf060",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 249,
+      "prompt_hash": "fc139dff4c1facf4437dc3ccdcc7d2eb639a077fc87c6d3a26be87e0c105ee88",
+      "margin": 4.4375
+    },
+    {
+      "id": "psf061",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 205,
+      "prompt_hash": "5168c34c9fa99e7fd8b73a1c3604091485fcae8cff897a2149184ca9526b84a1",
+      "margin": 3.5
+    },
+    {
+      "id": "psf061",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 217,
+      "prompt_hash": "3f90d4a04473982789e7798c8f10dd1b7b01bc52735661a3b95033b0770a7097",
+      "margin": 2.375
+    },
+    {
+      "id": "psf061",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 224,
+      "prompt_hash": "fa34ecf59570f50e3757087d1864dc6d2c2d075e0630a62b1bcaf4091ec69c77",
+      "margin": 0.5625
+    },
+    {
+      "id": "psf062",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 170,
+      "prompt_hash": "78fd87f4d46439aebd9bf1891f7acd90ba685bc582a97e40672c3936c3f934e9",
+      "margin": 6.875
+    },
+    {
+      "id": "psf062",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 182,
+      "prompt_hash": "8f17326e3f97237409cdfee8b4e02fdc09abbb96861ac0f5fe4e99d009771bd7",
+      "margin": 4.5
+    },
+    {
+      "id": "psf062",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 189,
+      "prompt_hash": "8b5e94bd079c66169f500372705fc18fd1aa0a259e3d645aac7d7033a6a531ae",
+      "margin": 5.375
+    },
+    {
+      "id": "psf063",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 131,
+      "prompt_hash": "be589f0b484dea9066f4cd7f157595ce819c0d62e41bea69c0bb880fed217ae4",
+      "margin": 7.125
+    },
+    {
+      "id": "psf063",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 143,
+      "prompt_hash": "f3629e4fe18c5f42fa4f1684d706e83ab5ee3862102c41d953e34849ffeffc91",
+      "margin": 3.9375
+    },
+    {
+      "id": "psf063",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 150,
+      "prompt_hash": "87b7435a95c03c42373ff6c7ec0f6d6c5e3b09a827fc530255e221b57c1893d1",
+      "margin": 4.9375
+    },
+    {
+      "id": "psf064",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 190,
+      "prompt_hash": "7bee65f6eec7a7d5bd58490497b6d6a8235a5b00d98d6e14ef3ee78d52e0e83e",
+      "margin": 1.125
+    },
+    {
+      "id": "psf064",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 202,
+      "prompt_hash": "9a3f19a4ec13595209c4fdb634ff75e4d695972556fdb332e2518f29d44c0c36",
+      "margin": -1.625
+    },
+    {
+      "id": "psf064",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 209,
+      "prompt_hash": "87da47f7bdb137582a424491e8ad80f8a721417adc589ace153090751efec223",
+      "margin": -1.375
+    },
+    {
+      "id": "psf065",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 181,
+      "prompt_hash": "27c5cf873950085d41347df8e5bfb360175032bf55c40ee505f338addeb5d90f",
+      "margin": 4.6875
+    },
+    {
+      "id": "psf065",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 193,
+      "prompt_hash": "62a6e8a5704c2230e181f7e520d7a7931dfe25d8b174369fba5ccb89c5f73ec8",
+      "margin": 3.1875
+    },
+    {
+      "id": "psf065",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 200,
+      "prompt_hash": "946ca0469b7aa11adae735a182933a6084214bdc3ef727c555615fb4c49d4e11",
+      "margin": 2.625
+    },
+    {
+      "id": "psf066",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 179,
+      "prompt_hash": "8e630605c46df773fe0c08b137d0bfa96bbc882e9b31db8cb7b8a7d41efab317",
+      "margin": 8.0
+    },
+    {
+      "id": "psf066",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 191,
+      "prompt_hash": "453e6694e8ba9129b98ed6f74769a9cc3fe6a7e503530a41cfde43464060963a",
+      "margin": 5.8125
+    },
+    {
+      "id": "psf066",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 198,
+      "prompt_hash": "8b8017e90ac9b392a68d41b6f0eff8fa2d9b5f806cc0f0cb1b53c7ca45ce58b1",
+      "margin": 6.0
+    },
+    {
+      "id": "psf067",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 233,
+      "prompt_hash": "a679edc2724684404fefc8c15198c7889f63c4ee2ba3bddba332686de187c303",
+      "margin": 7.625
+    },
+    {
+      "id": "psf067",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 245,
+      "prompt_hash": "fdfd20ab4adc629236cbda11e00deb5170c9bc53a04795df99bdfc9c4997ca1e",
+      "margin": 5.5625
+    },
+    {
+      "id": "psf067",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 252,
+      "prompt_hash": "103a7558cbc4ff2cf9731b611aa99da776aca7b98ef95535106d63ed8328e987",
+      "margin": 6.0625
+    },
+    {
+      "id": "psf068",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 186,
+      "prompt_hash": "f6c3dec1d5c60b659ff6c793a3c24ee38f4034f95fdbfd518717eba95607578d",
+      "margin": 7.3125
+    },
+    {
+      "id": "psf068",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 198,
+      "prompt_hash": "444c7ea0dfc3dae64c50ceec947c07acd74356414e616026d0f9a00316d853c5",
+      "margin": 3.625
+    },
+    {
+      "id": "psf068",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 205,
+      "prompt_hash": "8e10f3dd43bc03280ed3c462fb8772bbefe69fd500bcdc9020f43d19d2ba3745",
+      "margin": 4.5
+    },
+    {
+      "id": "psf069",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 166,
+      "prompt_hash": "bc88cffcc7ded573eb78e50f8dd3d9fe7094dd0c4893d0b48a25ee84875bf3ae",
+      "margin": 6.125
+    },
+    {
+      "id": "psf069",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 178,
+      "prompt_hash": "94640659c6c84e77483033be05964aa7ca0a87fcebde3307b54305892f5f3f52",
+      "margin": 1.6875
+    },
+    {
+      "id": "psf069",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 185,
+      "prompt_hash": "9fd10b3b2615c0307f4129655016616c2a0d6826da3fc3666ba3da3a064e85fd",
+      "margin": 4.75
+    },
+    {
+      "id": "psf070",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 160,
+      "prompt_hash": "622f9783ea2a3fa68f843322fde2da01d29361f12c85d1abb75f1a9ea39960e8",
+      "margin": 4.25
+    },
+    {
+      "id": "psf070",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 172,
+      "prompt_hash": "300f9849ecdfa2e1ebc058af0387c3a81c7bcc3c96ba7ccb50072fd0aa561a25",
+      "margin": 3.875
+    },
+    {
+      "id": "psf070",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 179,
+      "prompt_hash": "1f6dc7bdcc372c43cbc9ebad1b79d729eb05578c20537c24c3fdc23d001e3012",
+      "margin": 4.3125
+    },
+    {
+      "id": "psf071",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 137,
+      "prompt_hash": "b4b2338c680dfc9485d08a0a8c3ccc1360b62b9275013cba8aa4d2d8ce9ec8cc",
+      "margin": 6.9375
+    },
+    {
+      "id": "psf071",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 149,
+      "prompt_hash": "343682b0eea03ff674434fc34abd497700b346fada6db3f0289087d4e9139a76",
+      "margin": 3.875
+    },
+    {
+      "id": "psf071",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 156,
+      "prompt_hash": "2a3d84ac09c2668c2139c3ca6f8f7813f9700b3ffbfc6a32aca8a04dc164b0c7",
+      "margin": 4.4375
+    },
+    {
+      "id": "psf072",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 185,
+      "prompt_hash": "fa13ef98b04752815ad43c586d0312b41c70233f353ca324125b154575c09e6c",
+      "margin": 7.625
+    },
+    {
+      "id": "psf072",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 197,
+      "prompt_hash": "a94873c7d6b7da1c39967fca90096380f2292459fbe0689d1353ac43ac4ac734",
+      "margin": 5.5625
+    },
+    {
+      "id": "psf072",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 204,
+      "prompt_hash": "c5acc0e25de3e48d84b4ca83a2b875c1f810c875ff19bd6b766dcc1b849fcfd0",
+      "margin": 5.8125
+    },
+    {
+      "id": "psf073",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 146,
+      "prompt_hash": "04d648e3c9cf10dfa5172431802f2e879da924b230163390e52ca45281d42086",
+      "margin": 9.125
+    },
+    {
+      "id": "psf073",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 158,
+      "prompt_hash": "40cf61db5ddc7b84c1af7ccba3469b298bdfd2da025869a23588a843590aa3ff",
+      "margin": 6.3125
+    },
+    {
+      "id": "psf073",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 165,
+      "prompt_hash": "2b0357e60084eaaf44985df9204520ac87b58df60192dded28379eab1f1842ed",
+      "margin": 7.5
+    },
+    {
+      "id": "psf074",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 216,
+      "prompt_hash": "8d16eef4ea9913a5fe8d0f06dff44e90c5342d54e8688903e20e1ecdfcbff70e",
+      "margin": 3.625
+    },
+    {
+      "id": "psf074",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 228,
+      "prompt_hash": "03d2ad6ff0f80dbcd89d79f015499bb78e1af3cf8de3ce2171f330c0f646ffe0",
+      "margin": 0.8125
+    },
+    {
+      "id": "psf074",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 235,
+      "prompt_hash": "5de1409160c0fffe5def5d543ee2a925a0f34169a8764f3c2958f2a8417d0ce2",
+      "margin": 2.375
+    },
+    {
+      "id": "psf075",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 132,
+      "prompt_hash": "dbe5b3a15ebe8500253c6897d87541fb81aa0c2f62093c4d9303e4730d39bb54",
+      "margin": 6.3125
+    },
+    {
+      "id": "psf075",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 144,
+      "prompt_hash": "68de5fb5998e6c7d52ae2a764a8009d2bfb13664437dc341aa44d3c01cddddd1",
+      "margin": 5.25
+    },
+    {
+      "id": "psf075",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 151,
+      "prompt_hash": "2e4bb52b2cd43d0429d5b612577ea472be6c59074894711ab213046b2d192483",
+      "margin": 5.4375
+    },
+    {
+      "id": "psf076",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 172,
+      "prompt_hash": "33ad70738f4612f4235f6af4ba26c2ec445c57b38ecba17e5f5cff0f8ff0a563",
+      "margin": 7.5
+    },
+    {
+      "id": "psf076",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 184,
+      "prompt_hash": "184693b826333046b1d124c699b529b8e617cec172bf991591302b48bdd9712c",
+      "margin": 5.6875
+    },
+    {
+      "id": "psf076",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 191,
+      "prompt_hash": "a5250ffb8fb6f2ecbecec2d5e5667ea730038a767a87e584d718ba42bd99fb36",
+      "margin": 6.6875
+    },
+    {
+      "id": "psf077",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 189,
+      "prompt_hash": "bfd67f593e0e192bc2237d2f5c8d38e3b6fad7f80fd598d29034ebcf93de2dff",
+      "margin": 7.3125
+    },
+    {
+      "id": "psf077",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 201,
+      "prompt_hash": "4b4f66f0a7aedb3fc120549070841df77b10dd9940950d32e9247d617680fa9f",
+      "margin": 6.4375
+    },
+    {
+      "id": "psf077",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 208,
+      "prompt_hash": "509098423da81ce7118ad1f73975b49fbebcd746d1f7d5095eeb35428b28faa6",
+      "margin": 7.0625
+    },
+    {
+      "id": "psf078",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 163,
+      "prompt_hash": "6c8c6efe6a74151affc0a2952ac81b618b5bbbcd78578672e7fabc2a0db9f28c",
+      "margin": 3.1875
+    },
+    {
+      "id": "psf078",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 175,
+      "prompt_hash": "6c730d8ef695f724bac85ac9c006705552f0d733daf7ce7cc4725db7c4dd57db",
+      "margin": 1.125
+    },
+    {
+      "id": "psf078",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 182,
+      "prompt_hash": "4f0fc9cbbf81f80111f9c6bc189d350eced4e74fb3a9c225a6bb1b7e98d49ecd",
+      "margin": 3.4375
+    },
+    {
+      "id": "psf079",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 182,
+      "prompt_hash": "b643dee498837370992e1e7fbac092c511b7b25159a10e48c4f4c4cb96d18c98",
+      "margin": 7.0
+    },
+    {
+      "id": "psf079",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 194,
+      "prompt_hash": "3b2f49f90819e7d8ea8c4406fc0c78ae308c1885e7b66e549a121b950c68f8dd",
+      "margin": 4.4375
+    },
+    {
+      "id": "psf079",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 201,
+      "prompt_hash": "a553e78acd8aededd8fadcea4d11ccaa2d26190233fa78cc1d86b90122928b24",
+      "margin": 5.25
+    },
+    {
+      "id": "psf080",
+      "split": "external",
+      "arm": "relevant",
+      "tokens": 230,
+      "prompt_hash": "e0200ba9fc6c2eb7965f68ff483e84039f1144e4dc3863553a0af35b8b58c29c",
+      "margin": 5.375
+    },
+    {
+      "id": "psf080",
+      "split": "external",
+      "arm": "sufficient",
+      "tokens": 242,
+      "prompt_hash": "c0eaad976108949061574aff6e19e2c5df260ebbac4b914f3bc0b47adc6683d3",
+      "margin": 4.4375
+    },
+    {
+      "id": "psf080",
+      "split": "external",
+      "arm": "coverage",
+      "tokens": 249,
+      "prompt_hash": "7ee749042408191bc40f0fe190cd36ec8a22f7a5e3514c20d3d6660799c115b4",
+      "margin": 3.3125
+    }
+  ],
+  "elapsed": 42.61,
+  "mean_tokens": 192.18333333333334,
+  "input_sha": "30bbec1b7b7ba93575ab990dec9d9bb6907cc87cbd04392aa3fa07e70fd418f4",
+  "model": {
+    "model": "Qwen3-Reranker-0.6B",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "dtype": "bfloat16",
+    "batch_size": 12,
+    "decode": "greedy",
+    "manifest": {
+      "config.json": "d479c427a9ca5295218063d4f9aca4f297ab4ac27487cca7af42c84643d51ef0",
+      "config_sentence_transformers.json": "6a153d6696f78fd588c1c728967f0b773ea869d3c6028f151ce71ebe49140762",
+      "configuration.json": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+      "generation_config.json": "81051cd3f6e77013827148d0b8a6ead93f8ac390d5ab805f849199f0af6a08db",
+      "sentence_bert_config.json": "3234ebd224d492cbe8d55d5ec80a3f408451c4db3005bafb64fe1c51c763e01e",
+      "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+    }
+  }
+}

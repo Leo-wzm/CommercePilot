@@ -11,24 +11,25 @@ from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
 from app.agents.nodes.executor import executor_node
 from app.agents.nodes.planner import (
     Planner,
-    _format_skill,
-    enabled_tools,
     planner_node,
     prepare_plan,
 )
 from app.agents.state import AgentState
+from app.agents.tool_boundary import STOP_GUIDANCE, narrow
+from app.agents.tool_catalog import schemas, selection
+from app.agents.tool_instructions import advise, decision_messages
 from app.config.settings import Settings
 from app.core.enums import ToolRisk
 from app.core.exceptions import AppError, LLMOutputError, LLMProviderError
+from app.core.model_budget import BudgetExceeded
 from app.core.request_scope import request_session
-from app.memory.context import project_result
-from app.prompts.tool_loop import TOOL_LOOP_SYSTEM
+from app.core.task import orders_in
+from app.memory.context import observation_for_model
 from app.providers.base import LLMProvider
 from app.providers.fake import OfflineLLMProvider
 from app.retrieval.snapshots import current_snapshot
 from app.schemas.agent import AgentPlan, PlanStep, ToolResult
 from app.schemas.retrieval import RetrievedChunk
-from app.skills.loader import match_skill
 from app.tools.permissions import WRITE_RISKS
 from app.tools.registry import ToolRegistry
 
@@ -61,11 +62,15 @@ class ToolLoop:
         self.llm, self.planner, self.registry, self.settings = llm, planner, registry, settings
         self.session_factory = session_factory
 
-    async def _execute(self, state: AgentState) -> dict:
+    async def _execute(self, state: AgentState, offered: frozenset[str] | None = None) -> dict:
         if self.session_factory is None:
-            return await executor_node(state, registry=self.registry, settings=self.settings)
+            return await executor_node(
+                state, registry=self.registry, settings=self.settings, offered=offered
+            )
         async with request_session(self.session_factory) as db:
-            result = await executor_node(state, registry=self.registry, settings=self.settings)
+            result = await executor_node(
+                state, registry=self.registry, settings=self.settings, offered=offered
+            )
             await db.commit()
             return result
 
@@ -88,9 +93,15 @@ class ToolLoop:
             return
 
         query = state.get("resolved_query") or state["user_query"]
-        intent = state.get("intent")
-        skill = match_skill(query, intent.label.value if intent else "faq_policy")
-        allowed = enabled_tools(skill, self.registry, query)
+        selected = selection(state, self.registry)
+        allowed = selected.names
+        mode = getattr(self.settings, "tool_boundary_mode", "legacy")
+        if mode == "bounded" and allowed:
+            boundary = narrow(state["user_query"], allowed)
+            allowed = boundary.names
+            if not allowed:
+                yield emit("plan_tasks", {"loop_stop_reason": boundary.reason})
+                return
         if not allowed:
             yield emit(
                 "plan_tasks",
@@ -102,24 +113,20 @@ class ToolLoop:
                 },
             )
             return
-        catalog = []
-        for tool in self.registry.all():
-            if tool.name in allowed:
-                schema = tool.openai_schema()
-                schema["function"]["description"] = tool.description[:120]
-                if tool.risk in WRITE_RISKS:
-                    schema["function"]["description"] = (
-                        "本轮调用只创建待确认提案，不执行写入。用户明确要求时调用以生成确认按钮；"
-                        "真正执行由系统在用户确认后处理。" + tool.description[:120]
-                    )
-                catalog.append(schema)
-        messages = [
-            {
-                "role": "system",
-                "content": TOOL_LOOP_SYSTEM.format(skill_context=_format_skill(skill)),
-            },
-            {"role": "user", "content": query},
-        ]
+        # Freeze the disclosed subset across observations. The executor independently
+        # rechecks permissions and can narrow the original scope, never extend it.
+        catalog = schemas(self.registry, allowed)
+        layout = self.settings.tool_prompt_layout
+        guidance = (
+            advise(selected.skill, allowed, selected.guidance)
+            if layout in ("guided", "guided_split")
+            else selected.guidance
+        )
+        if mode == "prompt":
+            guidance += STOP_GUIDANCE
+        elif mode == "bounded" and allowed != selected.names:
+            guidance = "只核对用户仍要求查证的事项，每次只选一个工具。"
+        messages = decision_messages(query, guidance, separate=layout in ("split", "guided_split"))
         results = list(state.get("tool_results") or [])
         seen: set[str] = set()
         attempts = state.get("step_count", 0)
@@ -129,6 +136,10 @@ class ToolLoop:
                 break
             try:
                 response = await self.llm.generate(messages, tools=catalog, max_tokens=768)
+            except BudgetExceeded:
+                # A local admission denial is distinct from an upstream outage.
+                yield emit("plan_tasks", {"loop_stop_reason": "model_budget_exhausted"})
+                return
             except (LLMProviderError, LLMOutputError):
                 yield emit("plan_tasks", {"loop_stop_reason": "model_unavailable"})
                 return
@@ -154,8 +165,6 @@ class ToolLoop:
                     fingerprint = json.dumps(
                         [call.name, arguments], sort_keys=True, ensure_ascii=False
                     )
-                    from app.core.task import orders_in
-
                     if "order_id" in arguments and orders_in(query) != [arguments["order_id"]]:
                         raise ValueError("请先核对本轮订单号")
                     if fingerprint in seen:
@@ -183,9 +192,7 @@ class ToolLoop:
                         yield emit("plan_tasks", prepared)
                         return
                     if not prepared["plan"].steps:
-                        raise ValueError(
-                            "write action requires an explicit request in the current user message"
-                        )
+                        raise ValueError("the current request does not authorize this action")
                     tool.parse(arguments)
                     yield emit("plan_tasks", prepared)
                     if prepared.get("pending_action"):
@@ -193,7 +200,7 @@ class ToolLoop:
                         return
                     if risk in WRITE_RISKS:
                         raise ValueError("writes must use the persisted confirmation executor")
-                    update = await self._execute(state)
+                    update = await self._execute(state, allowed)
                     attempts = max(attempts, update.get("step_count", 0))
                     current = update.get("tool_results") or []
                     result = (
@@ -216,7 +223,9 @@ class ToolLoop:
                         "role": "tool",
                         "tool_call_id": call.id,
                         "content": json.dumps(
-                            project_result(result.model_dump(mode="json")), ensure_ascii=False
+                            observation_for_model(result.model_dump(mode="json")),
+                            ensure_ascii=False,
+                            separators=(",", ":"),
                         ),
                     }
                 )

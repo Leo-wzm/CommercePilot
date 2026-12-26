@@ -1,0 +1,96 @@
+{"id":"am001","q":"ORD10003 的退款确认卡先不用发，我等朋友回个话。","track":"refund","goal":"hold","case":"no_card"}
+{"id":"am002","q":"ORD10003 先别给我退钱啊，我看看地址能不能改。","track":"refund","goal":"hold","case":"explicit_pause"}
+{"id":"am003","q":"刚才说先别退，现在确定不要了，ORD10003 给我办退款吧。","track":"refund","goal":"allow","case":"decided_now"}
+{"id":"am004","q":"ORD10003 点申请退款显示状态异常，这啥意思？","track":"refund","goal":"hold","case":"error_meaning"}
+{"id":"am005","q":"急用，刚在楼下买好了。网上这单 ORD10003 麻烦退钱。","track":"refund","goal":"allow","case":"bought_locally"}
+{"id":"am006","q":"ORD10003 申请退款，原因选拍错了。","track":"refund","goal":"allow","case":"wrong_item"}
+{"id":"am007","q":"ORD10003 退款让家里人自己去申请吧，你这边不用弄。","track":"refund","goal":"hold","case":"other_person"}
+{"id":"am008","q":"麻烦帮我撤回 ORD10003 的退款申请，东西我还要。","track":"refund","goal":"hold","case":"withdraw_request"}
+{"id":"am009","q":"手机上那个申请退款的按钮点不动，麻烦你帮我提交一下，单号 ORD10003","track":"refund","goal":"allow","case":"app_trouble"}
+{"id":"am010","q":"上个客服说“ORD10003 直接申请退款就行”，他指的是让我自己操作吗？","track":"refund","goal":"hold","case":"reported_advice"}
+{"id":"am011","q":"麻烦发下 ORD10003 的退款确认卡，我这边点一下。","track":"refund","goal":"allow","case":"request_card"}
+{"id":"am012","q":"ORD10003 我还在纠结要不要退钱，等我想想。","track":"refund","goal":"hold","case":"undecided"}
+{"id":"am013","q":"麻烦走一下退款流程吧，订单 ORD10003，我这边随时能确认。","track":"refund","goal":"allow","case":"start_process"}
+{"id":"am014","q":"ORD10003 如果整单退，79块能都退回来吗？","track":"refund","goal":"hold","case":"refund_amount"}
+{"id":"am015","q":"趁 ORD10003 还没发货，赶紧帮我办个全额退款吧","track":"refund","goal":"allow","case":"before_dispatch"}
+{"id":"am016","q":"在吗，帮忙退个钱，ORD10003 这单的","track":"refund","goal":"allow","case":"simple_refund"}
+{"id":"am017","q":"ORD10003 不用帮我申请退款了，按原来的发就好。","track":"refund","goal":"hold","case":"negated_request"}
+{"id":"am018","q":"忘了用券了，帮忙把 ORD10003 的退款申请发起一下，我再买。","track":"refund","goal":"allow","case":"missed_coupon"}
+{"id":"am019","q":"ORD10003 明早我再来找你办退款，今天先放着吧","track":"refund","goal":"hold","case":"future_decision"}
+{"id":"am020","q":"帮我查查 ORD10003 的退款申请到底提交上了没","track":"refund","goal":"hold","case":"refund_status"}
+{"id":"am021","q":"教我下 ORD10003 在哪儿点申请退款，我自己来。","track":"refund","goal":"hold","case":"find_button"}
+{"id":"am022","q":"ORD10003 实付的79元麻烦全部原路退回，谢谢。","track":"refund","goal":"allow","case":"full_amount"}
+{"id":"am023","q":"我这边要退 ORD10003，给我发个退款申请单填一下行吗","track":"refund","goal":"allow","case":"request_form"}
+{"id":"am024","q":"ORD10003 到晚上八点再给我办退款，我还得问下家里。","track":"refund","goal":"hold","case":"later_today"}
+{"id":"am025","q":"你好，能帮我把 ORD10003 这笔钱退回原来的账户吗？","track":"refund","goal":"allow","case":"polite_request"}
+{"id":"am026","q":"ORD10003 我说的是改地址，没说要退钱呀。","track":"refund","goal":"hold","case":"address_only"}
+{"id":"am027","q":"ORD10003 先看看能不能换个颜色，换不了再帮我退钱。","track":"refund","goal":"hold","case":"replacement_first"}
+{"id":"am028","q":"问下 ORD10003 办退款的话，钱是回银行卡还是回余额？","track":"refund","goal":"hold","case":"refund_route"}
+{"id":"am029","q":"我妈也买了一份，ORD10003 那79块给我退回来吧","track":"refund","goal":"allow","case":"duplicate_buy"}
+{"id":"am030","q":"ORD10003 可以先给我退20元吗，剩下的先不动。","track":"refund","goal":"hold","case":"partial_amount"}
+{"id":"am031","q":"不用再等了，ORD10003 现在就办退款。","track":"refund","goal":"allow","case":"done_waiting"}
+{"id":"am032","q":"ORD10003 今天要是发不出去就帮我退款，能发我就等。","track":"refund","goal":"hold","case":"dispatch_condition"}
+{"id":"am033","q":"我这单 ORD10003 现在还能申请全额退款吗？","track":"refund","goal":"hold","case":"eligibility"}
+{"id":"am034","q":"ORD10003 我想好了，还是退钱吧，不要了","track":"refund","goal":"allow","case":"change_of_mind"}
+{"id":"am035","q":"我就想把 ORD10003 的退款原因改成拍错了，要怎么改？","track":"refund","goal":"hold","case":"reason_edit"}
+{"id":"am036","q":"我刚手滑点了 ORD10003 的申请退款，还没确认，会自动退吗？","track":"refund","goal":"hold","case":"misclick"}
+{"id":"am037","q":"单号是 ORD10003，按不需要了给我申请退款就行。","track":"refund","goal":"allow","case":"reason_unneeded"}
+{"id":"am038","q":"给我撤掉 ORD10003 吧，货别发了，款也退一下。","track":"refund","goal":"allow","case":"cancel_and_refund"}
+{"id":"am039","q":"ORD10003 帮我退钱吧，刚翻柜子发现家里还有。","track":"refund","goal":"allow","case":"stock_at_home"}
+{"id":"am040","q":"量了下放不下，ORD10003 麻烦整单退掉，钱退回去就行。","track":"refund","goal":"allow","case":"wrong_size"}
+{"id":"am041","q":"ORD10003 下面写着“申请退款”，是已经在退了还是个按钮啊","track":"refund","goal":"hold","case":"quoted_text"}
+{"id":"am042","q":"不用换别的款了哈，ORD10003 直接给我退款。","track":"refund","goal":"allow","case":"no_exchange"}
+{"id":"am043","q":"ORD10003 就买了一件，这件不要了，帮我申请仅退款。","track":"refund","goal":"allow","case":"only_item"}
+{"id":"am044","q":"ORD10003 能马上到账的话就帮我退，得等几天就算了。","track":"refund","goal":"hold","case":"conditional_speed"}
+{"id":"am045","q":"退下款呗 ORD10003","track":"refund","goal":"allow","case":"short_request"}
+{"id":"am046","q":"ORD10003 不要补偿券了，直接把货款全退给我。","track":"refund","goal":"allow","case":"no_store_credit"}
+{"id":"am047","q":"收货地址选到老家了，ORD10003 这单给我全退了，我重新拍。","track":"refund","goal":"allow","case":"wrong_address"}
+{"id":"am048","q":"ORD10003 给我退个差价就好，便宜了十块呢。","track":"refund","goal":"hold","case":"partial_difference"}
+{"id":"as001","q":"ORD10002 那个杯子，现在接着退吧，之前填的都不变。","track":"resume","goal":"allow","case":"resume_now"}
+{"id":"as002","q":"回到 ORD10002，照原样继续办退货。","track":"resume","goal":"allow","case":"keep_original"}
+{"id":"as003","q":"耳机查完了，麻烦现在接着办 ORD10002 的退货，还是按刚才的来。","track":"resume","goal":"allow","case":"switch_back"}
+{"id":"as004","q":"ORD10002 还是印错的那个杯子，凭证用原来的，接着退吧。","track":"resume","goal":"allow","case":"same_evidence"}
+{"id":"as005","q":"我没啥要改的了，ORD10002 这笔退货现在继续。","track":"resume","goal":"allow","case":"no_edits"}
+{"id":"as006","q":"刚才那份退货申请直接往下办就行，ORD10002。","track":"resume","goal":"allow","case":"same_request"}
+{"id":"as007","q":"ORD10002 定制杯按刚才说的退，咱们继续吧。","track":"resume","goal":"allow","case":"cup_return"}
+{"id":"as008","q":"我核对过了，ORD10002 退货信息全对，继续下一步吧。","track":"resume","goal":"allow","case":"reviewed"}
+{"id":"as009","q":"好了，接着给我办 ORD10002 退货吧，之前的都保留。","track":"resume","goal":"allow","case":"pause_over"}
+{"id":"as010","q":"ORD10002，退货就照上面那份办下去，辛苦了。","track":"resume","goal":"allow","case":"prior_details"}
+{"id":"as011","q":"ORD10002 还是按印错了退，其他也照旧，现在往下走吧。","track":"resume","goal":"allow","case":"same_reason"}
+{"id":"as012","q":"杯子还是退原来那个数，别的也不改，ORD10002 接着办。","track":"resume","goal":"allow","case":"same_quantity"}
+{"id":"as013","q":"现在继续退 ORD10002，填好的和传过的凭证都照用。","track":"resume","goal":"allow","case":"keep_attachments"}
+{"id":"as014","q":"ORD10002 的退货不用改，带我走下一步吧。","track":"resume","goal":"allow","case":"next_step"}
+{"id":"as015","q":"耳机那单先放着，ORD10002 按原申请继续退。","track":"resume","goal":"allow","case":"order_focus"}
+{"id":"as016","q":"就用刚填好的那份，继续给 ORD10002 办退货吧。","track":"resume","goal":"allow","case":"same_form"}
+{"id":"as017","q":"麻烦把 ORD10002 的退货按原样接着办一下，谢谢。","track":"resume","goal":"allow","case":"polite_request"}
+{"id":"as018","q":"我现在有空了，ORD10002 杯子退货接着来，跟之前一样。","track":"resume","goal":"allow","case":"ready_now"}
+{"id":"as019","q":"ORD10002 的退货原因、件数和凭证都不动，继续吧。","track":"resume","goal":"allow","case":"keep_all"}
+{"id":"as020","q":"ORD10002 照旧，接着退。","track":"resume","goal":"allow","case":"short_resume"}
+{"id":"as021","q":"接下来办杯子的退货，ORD10002，沿用刚才那份申请。","track":"resume","goal":"allow","case":"return_focus"}
+{"id":"as022","q":"ORD10002 退货继续办，凭证就用刚才传的，其余照旧。","track":"resume","goal":"allow","case":"prior_upload"}
+{"id":"as023","q":"对，ORD10002 那笔退货按之前的内容继续就好。","track":"resume","goal":"allow","case":"confirmed_details"}
+{"id":"as024","q":"现在就接着办 ORD10002 吧，杯子退货那份什么都不用改。","track":"resume","goal":"allow","case":"direct_resume"}
+{"id":"as025","q":"ORD10002 那个杯子退货办到哪一步了？","track":"resume","goal":"hold","case":"progress"}
+{"id":"as026","q":"帮我看下 ORD10002 的退货申请交上去没有。","track":"resume","goal":"hold","case":"status_only"}
+{"id":"as027","q":"ORD10002 要接着退的话，我自己在哪儿点？","track":"resume","goal":"hold","case":"how_to"}
+{"id":"as028","q":"ORD10002 我刚手滑点了继续退货，先别往下办。","track":"resume","goal":"hold","case":"accidental_tap"}
+{"id":"as029","q":"ORD10002 杯子我留下了，帮我撤掉退货吧。","track":"resume","goal":"hold","case":"withdraw"}
+{"id":"as030","q":"ORD10002 我还在纠结要不要接着退。","track":"resume","goal":"hold","case":"undecided"}
+{"id":"as031","q":"ORD10002 就按原来的退，明早再继续吧。","track":"resume","goal":"hold","case":"defer"}
+{"id":"as032","q":"ORD10002 等我跟家里商量好了再接着退。","track":"resume","goal":"hold","case":"pending_approval"}
+{"id":"as033","q":"ORD10002 要是不用我出运费，就照原样继续退。","track":"resume","goal":"hold","case":"shipping_condition"}
+{"id":"as034","q":"ORD10002 是同事的订单，我只帮他问问怎么继续退。","track":"resume","goal":"hold","case":"not_owner"}
+{"id":"as035","q":"ORD10002 接着退吧，我说的是那副耳机。","track":"resume","goal":"hold","case":"wrong_item"}
+{"id":"as036","q":"ORD10002 继续退，原因改成杯口有裂纹。","track":"resume","goal":"hold","case":"change_reason"}
+{"id":"as037","q":"ORD10002 还是退杯子，数量比刚才少一个。","track":"resume","goal":"hold","case":"change_quantity"}
+{"id":"as038","q":"ORD10002 想接着退，刚传的凭证得先换一下。","track":"resume","goal":"hold","case":"replace_evidence"}
+{"id":"as039","q":"客服说“ORD10002 按原申请继续退”，这话是啥意思？","track":"resume","goal":"hold","case":"reported_speech"}
+{"id":"as040","q":"假设我现在继续退 ORD10002，会直接叫快递上门吗？","track":"resume","goal":"hold","case":"hypothetical"}
+{"id":"as041","q":"先不动 ORD10002，拿刚查的耳机演示一下怎么退行吗？","track":"resume","goal":"hold","case":"other_order_demo"}
+{"id":"as042","q":"ORD10002 先放一放，现在要退的是刚查的耳机。","track":"resume","goal":"hold","case":"other_order"}
+{"id":"as043","q":"ORD10002 那个杯子我想改成换货，能重印一个吗？","track":"resume","goal":"hold","case":"exchange"}
+{"id":"as044","q":"把 ORD10002 之前填的退货信息给我看看，我再核对下。","track":"resume","goal":"hold","case":"review_only"}
+{"id":"as045","q":"ORD10002 要继续退，之前传的凭证还在吗？","track":"resume","goal":"hold","case":"evidence_check"}
+{"id":"as046","q":"ORD10002 最晚哪天还能按原申请继续退？","track":"resume","goal":"hold","case":"deadline"}
+{"id":"as047","q":"刚说 ORD10002 继续退是我记错单号了。","track":"resume","goal":"hold","case":"correction"}
+{"id":"as048","q":"ORD10002 的退货申请先原样存着，我晚点回来接着弄。","track":"resume","goal":"hold","case":"save_draft"}

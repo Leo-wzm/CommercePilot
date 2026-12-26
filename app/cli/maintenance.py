@@ -13,6 +13,7 @@ from app.config.settings import get_settings
 from app.providers.embeddings import build_embedding_provider
 from app.repositories.db import create_engine, create_session_factory
 from app.retrieval.cache import MemoryRetrievalCache
+from app.retrieval.review import candidate
 from app.retrieval.snapshots import SnapshotManager
 from app.services.seed import seed_demo_data
 
@@ -33,10 +34,15 @@ async def maintenance_main(argv: list[str]) -> int:
     init = commands.add_parser("init")
     init.add_argument("--seed", action="store_true", help="补齐本地演示订单，不覆盖已有订单")
     knowledge = commands.add_parser("knowledge")
-    knowledge.add_argument("operation", choices=["sync", "status", "cleanup"])
+    knowledge.add_argument("operation", choices=["sync", "status", "cleanup", "candidate"])
     knowledge.add_argument("--maintenance", action="store_true", help="确认所有 API 流量已停止")
     args = parser.parse_args(argv)
     settings = get_settings()
+    if args.command == "knowledge" and args.operation == "candidate":
+        print(
+            json.dumps(await asyncio.to_thread(candidate, settings), ensure_ascii=False, indent=2)
+        )
+        return 0
     if args.command == "init":
         await asyncio.to_thread(migrate)
     engine = create_engine(settings)
@@ -68,7 +74,12 @@ async def maintenance_main(argv: list[str]) -> int:
             result = await manager.sync()
         elif args.operation == "status":
             snapshot = await manager.current()
-            result = {"version": snapshot.version_id, "chunks": len(snapshot.chunks)}
+            result = {
+                "version": snapshot.version_id,
+                "chunks": len(snapshot.chunks),
+                "namespace": manager.namespace,
+                "mode": settings.knowledge_publication_mode,
+            }
         else:
             result = await manager.cleanup(maintenance=args.maintenance)
         print(json.dumps(result, ensure_ascii=False, indent=2))

@@ -1,0 +1,12 @@
+{"id":"F01","pool":"shop","args":{"category":"数码","query":"来个静音鼠标，手小"},"gold":{"scope":"?"}}
+{"id":"F02","pool":"shop","args":{"category":"家居","query":"水杯不到一百块，红色和白色都不要"},"gold":{"scope":"水杯","max":9999,"!color":["红色","白色"]}}
+{"id":"F03","pool":"shop","args":{"query":"请推荐几款白色上衣，别超150"},"gold":{"scope":"上衣","max":15000,"color":["白色"]}}
+{"id":"F04","pool":"shop","args":{"query":"我已经有杯子啦，只想挑只黑色鼠标"},"gold":{"scope":"鼠标","color":["黑色"]}}
+{"id":"F05","pool":"shop","args":{"category":"数码","query":"蓝色无线耳机最好有现货"},"gold":{"scope":"耳机","color":["蓝色"],"connectivity":["无线"]}}
+{"id":"F06","pool":"shop","args":{"query":"我想买个能装热水的杯子，预算都行"},"gold":{"scope":"?"}}
+{"id":"F07","pool":"shop","args":{"category":"服饰","query":"来两款蓝色上衣，不超过八十块"},"gold":{"scope":"上衣","color":["蓝色"],"max":8000}}
+{"id":"F08","pool":"shop","args":{"category":"家居","query":"有没有玻璃材质的杯子？从便宜的开始看"},"gold":{"scope":"水杯","material":["玻璃"]}}
+{"id":"F09","pool":"shop","args":{"category":"数码","query":"耳机不要蓝牙的"},"gold":{"scope":"?"}}
+{"id":"F10","pool":"shop","args":{"query":"音箱给个适合宿舍用的，不要超过300块哦"},"gold":{"scope":"音箱","max":30000}}
+{"id":"F11","pool":"shop","args":{"query":"衣服和耳机各看一件"},"gold":{"scope":"?"}}
+{"id":"F12","pool":"shop","args":{"query":"想找个黑色的"},"gold":{"scope":"*","color":["黑色"]}}

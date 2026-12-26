@@ -1,0 +1,307 @@
+{
+  "scope": "SQLite, Qdrant, synthetic 4 clauses, fake embeddings 16D. Time for sync only.",
+  "rounds": 3,
+  "total": 33,
+  "passed": 3,
+  "unchanged_median_ms": 9.41,
+  "fault_median_ms": 9.66,
+  "rows": [
+    {
+      "case": "normal",
+      "intact": true,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.41,
+      "pass": true
+    },
+    {
+      "case": "absent",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.4,
+      "pass": false
+    },
+    {
+      "case": "one_missing",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.1,
+      "pass": false
+    },
+    {
+      "case": "orphan",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.35,
+      "pass": false
+    },
+    {
+      "case": "id_swap",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 8.98,
+      "pass": false
+    },
+    {
+      "case": "text",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 8.86,
+      "pass": false
+    },
+    {
+      "case": "version",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.28,
+      "pass": false
+    },
+    {
+      "case": "direction",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.27,
+      "pass": false
+    },
+    {
+      "case": "zero",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.43,
+      "pass": false
+    },
+    {
+      "case": "metric",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.82,
+      "pass": false
+    },
+    {
+      "case": "other_dimension",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.66,
+      "pass": false
+    },
+    {
+      "case": "normal",
+      "intact": true,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 8.82,
+      "pass": true
+    },
+    {
+      "case": "absent",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 10.28,
+      "pass": false
+    },
+    {
+      "case": "one_missing",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.76,
+      "pass": false
+    },
+    {
+      "case": "orphan",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 10.13,
+      "pass": false
+    },
+    {
+      "case": "id_swap",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 8.76,
+      "pass": false
+    },
+    {
+      "case": "text",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.64,
+      "pass": false
+    },
+    {
+      "case": "version",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.8,
+      "pass": false
+    },
+    {
+      "case": "direction",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 10.32,
+      "pass": false
+    },
+    {
+      "case": "zero",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 10.56,
+      "pass": false
+    },
+    {
+      "case": "metric",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 10.58,
+      "pass": false
+    },
+    {
+      "case": "other_dimension",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.6,
+      "pass": false
+    },
+    {
+      "case": "normal",
+      "intact": true,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.48,
+      "pass": true
+    },
+    {
+      "case": "absent",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.31,
+      "pass": false
+    },
+    {
+      "case": "one_missing",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 10.07,
+      "pass": false
+    },
+    {
+      "case": "orphan",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.28,
+      "pass": false
+    },
+    {
+      "case": "id_swap",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 15.26,
+      "pass": false
+    },
+    {
+      "case": "text",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 10.34,
+      "pass": false
+    },
+    {
+      "case": "version",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 10.18,
+      "pass": false
+    },
+    {
+      "case": "direction",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.66,
+      "pass": false
+    },
+    {
+      "case": "zero",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 9.93,
+      "pass": false
+    },
+    {
+      "case": "metric",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 10.12,
+      "pass": false
+    },
+    {
+      "case": "other_dimension",
+      "intact": false,
+      "switched": false,
+      "no_op_after": true,
+      "embedded": 0,
+      "sync_ms": 8.56,
+      "pass": false
+    }
+  ]
+}

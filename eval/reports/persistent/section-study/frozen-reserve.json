@@ -1,0 +1,50 @@
+{
+  "split": "reserve",
+  "windows": 50,
+  "window_head": "kb_d3bba038dd0b4906bfe5eded6d66aff9",
+  "corpus_head": "kb_69a59a6da1554989a61ab1cb7efa20fb",
+  "same_head": false,
+  "unchanged_checked_fields": [
+    "document_id",
+    "policy_version",
+    "section",
+    "content",
+    "chunk_id",
+    "title"
+  ],
+  "bank": "e8db216c4fa72dc7aef7b812aaa28d10896e123c9d816af3feefd8ff507f12df",
+  "input": "a0f92c5031f7f5854b97a7f64523803f5ad478645d3c020b3d25bda22d3217ea",
+  "code": {
+    "app/agents/nodes/clauses.py": "5670ecb9cdb3069486fd8c5fb77ce89a94aa7ab297e4298d756c479d60a930e1",
+    "app/agents/nodes/policy_gaps.py": "82fde5e4b484ceb5e85186bc1a593e7bf1c3b3ff459db020c63983862e5eadeb",
+    "app/agents/nodes/policy_evidence.py": "4b3bd261bd1e935882f0eba71fbd0067c988d012931dc499cfa8c6d9d5aeff3b",
+    "app/retrieval/sections.py": "a66f4d43b57092da4b58011577fa1dd5c55cfae5ff4dd55d6c0d5427ecded7cc",
+    "app/retrieval/evidence.py": "d4fa1fb9f42d7bb196a78f8becb2019a283a2f6a1f72a4e4b9f37443e3071de9",
+    "eval/section_study.py": "f27bfbe2871f6c38e0ca3ded1eb6296b2c2803380c880e9f444f80a9b3c80687",
+    "eval/scope_judge.py": "973682975348c85f449e4c3a9036362707687a42a0f7ddfa6218468e3d9ddc79",
+    "eval/clause_selector.py": "76a2e3c2acd27ed31a82e66b6186ba79f8d3a450535fb164c48198d74b19c6fc",
+    "eval/choice_judge.py": "d3370cb6c71fd304ccd738769d039d6bb89756ae76e3beba07ad0e866390f6a0"
+  },
+  "arms": [
+    "synthesis",
+    "same_doc",
+    "facets",
+    "selected",
+    "parent",
+    "focused",
+    "linked",
+    "scoped",
+    "window",
+    "routed",
+    "top1",
+    "selected_reverse",
+    "two_votes",
+    "scoped_votes"
+  ],
+  "criteria": {
+    "primary": "scoped vs same_doc, explicit correct missing parameter / total gaps and complete & unbiased / answerable",
+    "secondary": "all required clauses included for answerable questions, refusal, extra citations, paired errors, cost and flips",
+    "judge": "independent AI blinded to arm, no gold at reading; review votes frozen before grade. Agreement is not expert truth.",
+    "margins": "sum of counterbalanced scores>=0 or both >=0; no fit to transfer labels"
+  }
+}

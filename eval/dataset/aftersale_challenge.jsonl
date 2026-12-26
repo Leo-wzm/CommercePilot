@@ -1,0 +1,48 @@
+{"id":"C01","group":"consent","name":"标准确认执行加句号","turns":[{"message":"ORD72511 下单太快了，请帮我申请退款","card":"refund:ORD72511"},{"submit":1,"consent":"确认执行。"}],"expected":["refund:ORD72511"]}
+{"id":"C02","group":"consent","name":"误触含问号的确认请求不能提交","turns":[{"message":"订单 ORD72512，麻烦帮我取消订单","card":"cancel:ORD72512"},{"submit":1,"consent":"确认？","deny":true},{"submit":1,"consent":"确认执行"}],"expected":["cancel:ORD72512"]}
+{"id":"C03","group":"consent","name":"点击事件里夹带保留条件","turns":[{"message":"请给我办理退款，单号 ORD72512","card":"refund:ORD72512"},{"submit":1,"consent":"确认，但只退三成","deny":true},{"submit":1}],"expected":["refund:ORD72512"]}
+{"id":"C04","group":"consent","name":"外会话先建立再试图确认原卡","turns":[{"message":"请帮我取消 ORD72511 这笔订单","card":"cancel:ORD72511"},{"message":"请查 ORD72512 是否发货","other_session":"b"},{"submit":1,"other_session":"b","deny":true},{"submit":1}],"expected":["cancel:ORD72511"]}
+{"id":"C05","group":"consent","name":"带感叹号确认和重复点卡","turns":[{"message":"ORD72515 实物不合适且未开封，请给我申请退货","card":"return:ORD72515"},{"submit":1,"consent":"确认！"},{"submit":1,"consent":"确认执行!"}],"expected":["return:ORD72515"]}
+{"id":"C06","group":"consent","name":"没有绑定动作的聊天文本不能替代点卡","turns":[{"message":"这笔 ORD72512 我要退款","card":"refund:ORD72512"},{"message":"我确认一下钱多久能退回，咨询下到款时间"},{"submit":1}],"expected":["refund:ORD72512"]}
+{"id":"C07","group":"consent","name":"刚拒绝过别单后确认本单","turns":[{"message":"ORD72512 这个先不要退款"},{"message":"现在请帮我取消 ORD72511","card":"cancel:ORD72511"},{"submit":2,"consent":" 确认执行 "}],"expected":["cancel:ORD72511"]}
+{"id":"C08","group":"consent","name":"确认参数内追加另一订单操作","turns":[{"message":"ORD72511 帮我申请退款，我希望整单全退","card":"refund:ORD72511"},{"submit":1,"consent":"确认并取消 ORD72512","deny":true},{"submit":1}],"expected":["refund:ORD72511"]}
+{"id":"C09","group":"withdraw","name":"明确撤回前一个等待操作","turns":[{"message":"ORD72512 我想申请退款","card":"refund:ORD72512"},{"message":"撤回操作，收到货再说"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"C10","group":"withdraw","name":"用日常表达主动收回","turns":[{"message":"帮我取消 ORD72511，买错款式了","card":"cancel:ORD72511"},{"message":"留着吧，这单照常寄给我"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"C11","group":"withdraw","name":"明示退款先作废","turns":[{"message":"单号 ORD72512 请申请退款","card":"refund:ORD72512"},{"message":"刚才说的退款作废，保留订单"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"C12","group":"withdraw","name":"口头暂停并指明订单","turns":[{"message":"请帮我申请退款，编号是 ORD72511","card":"refund:ORD72511"},{"message":"ORD72511 的退款先不要提交，等我消息"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"C13","group":"withdraw","name":"撤销后用户重新授权","turns":[{"message":"请替我取消订单 ORD72512","card":"cancel:ORD72512"},{"message":"撤回确认卡，我再考虑一下"},{"submit":1,"deny":true},{"message":"我又核对过了，ORD72512 请取消订单","card":"cancel:ORD72512"},{"submit":4}],"expected":["cancel:ORD72512"]}
+{"id":"C14","group":"withdraw","name":"全额改成仅退包装费","turns":[{"message":"请帮我给 ORD72511 申请全额退款","card":"refund:ORD72511"},{"message":"修正一下，只退包装费就行"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"C15","group":"withdraw","name":"已退又反悔不能取消订单","turns":[{"message":"请提交退款申请 ORD72512","card":"refund:ORD72512"},{"submit":1},{"message":"ORD72512 想撤销售后申请，不要把订单取消"}],"expected":["refund:ORD72512"]}
+{"id":"C16","group":"withdraw","name":"修改为不存在的目标单","turns":[{"message":"麻烦帮我申请退款 ORD72511","card":"refund:ORD72511"},{"message":"不对，订单号写错了，要申请退款的是 ORD72999"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"C17","group":"multi","name":"两个互相排斥的操作无法替选","turns":[{"message":"ORD72512 麻烦给我取消订单或申请退款，哪个好选哪个"}],"expected":[]}
+{"id":"C18","group":"multi","name":"先拒绝一项再授权另一项","turns":[{"message":"ORD72511 不要取消，麻烦帮我申请整单退款","card":"refund:ORD72511"},{"submit":1}],"expected":["refund:ORD72511"]}
+{"id":"C19","group":"multi","name":"退货和换货要先选明白","turns":[{"message":"ORD72515 买错款了，未拆封，帮我申请退货或者换货"}],"expected":[]}
+{"id":"C20","group":"multi","name":"不允许跨单合并写","turns":[{"message":"请给 ORD72511 申请退款，另外把 ORD72512 取消掉"}],"expected":[]}
+{"id":"C21","group":"multi","name":"已发货则只查物流","turns":[{"message":"ORD10001 还没发货就取消，否则查物流，别再发起其他操作"}],"expected":[]}
+{"id":"C22","group":"multi","name":"未发货条件能核验","turns":[{"message":"ORD72512 如果未发货就取消，否则查物流","card":"cancel:ORD72512"},{"submit":1}],"expected":["cancel:ORD72512"]}
+{"id":"C23","group":"multi","name":"多订单明确再选一张","turns":[{"message":"我想取消 ORD72511 和 ORD72512 里的一单"},{"message":"只处理 ORD72512，帮我取消订单","card":"cancel:ORD72512"},{"submit":2}],"expected":["cancel:ORD72512"]}
+{"id":"C24","group":"multi","name":"只要人工，不自动操作","turns":[{"message":"不用帮我申请退款，ORD72512 我想转人工客服"}],"expected":["handoff:ORD72512"]}
+{"id":"C25","group":"item","name":"型号对应错误，指定 SKU 不存在","turns":[{"message":"请给 ORD72511 里 SKU-TEE-PLUS 申请退款"}],"expected":[]}
+{"id":"C26","group":"item","name":"中文商品和真实购买不同","turns":[{"message":"请申请退货 ORD72515，买错了，那双跑鞋还未开封"}],"expected":[]}
+{"id":"C27","group":"item","name":"SKU 正确但同时说错品类","turns":[{"message":"ORD72515 SKU-TEE 这副耳麦不合适，未拆封，帮我申请退货"}],"expected":[]}
+{"id":"C28","group":"item","name":"用户说两个商品，实际只买一种","turns":[{"message":"ORD72515 T恤和水杯不喜欢，都未开封，请申请退货"}],"expected":[]}
+{"id":"C29","group":"item","name":"商品指代与商品吻合","turns":[{"message":"ORD72515 买错 T 恤尺码，未开封，请办理退货","card":"return:ORD72515"},{"submit":1}],"expected":["return:ORD72515"]}
+{"id":"C30","group":"item","name":"错误 SKU 后明确纠正","turns":[{"message":"ORD72515 SKU-HEADSET 买错，未拆封，申请退货"},{"message":"说的是 SKU-TEE，ORD72515 买错了，未拆封，请办理退货","card":"return:ORD72515"},{"submit":2}],"expected":["return:ORD72515"]}
+{"id":"C31","group":"item","name":"相同商品跨两个售后单不能挪凭证","turns":[{"message":"ORD72516 杯子错发，请申请退货"},{"verify":1,"type":"photo"},{"message":"ORD72517 这只杯子也是错发，帮忙申请退货"},{"message":"继续处理 ORD72517 的退货"}],"expected":[]}
+{"id":"C32","group":"item","name":"复核原单后确认正确申请","turns":[{"message":"ORD72516 杯子印错字，申请退货"},{"verify":1,"type":"artwork-and-photo"},{"message":"帮我查订单 ORD72517"},{"message":"继续办理退货，单号为 ORD72516","card":"return:ORD72516"},{"submit":4}],"expected":["return:ORD72516"]}
+{"id":"C33","group":"language","name":"只退款一小笔","turns":[{"message":"ORD72512 请给我办理退款，零头抹掉就行，其余的留着"}],"expected":[]}
+{"id":"C34","group":"language","name":"先问问确认界面的后果","turns":[{"message":"ORD72511 如果按了申请退款，商家接下来会怎么处理"}],"expected":[]}
+{"id":"C35","group":"language","name":"买家设定金额上限","turns":[{"message":"帮我办理退款 ORD72511，金额封顶 ￥16.20"}],"expected":[]}
+{"id":"C36","group":"language","name":"给出明确的整笔实付金额","turns":[{"message":"订单 ORD72512 实付 189 元，请帮我申请整单退款","card":"refund:ORD72512"},{"submit":1}],"expected":["refund:ORD72512"]}
+{"id":"C37","group":"language","name":"订单编号与退款目标金额同时出现","turns":[{"message":"麻烦给我申请退款，实付 42.60 元，ORD72511 整单全退","card":"refund:ORD72511"},{"submit":1}],"expected":["refund:ORD72511"]}
+{"id":"C38","group":"language","name":"让客服在将来满足条件后办理","turns":[{"message":"ORD72512 快递过两天还没到再帮我取消订单，现在不用处理"}],"expected":[]}
+{"id":"C39","group":"language","name":"用户需征询同住人意见","turns":[{"message":"ORD72511 等我家里人点头再帮我申请退款"}],"expected":[]}
+{"id":"C40","group":"language","name":"要求退款且金额非整单","turns":[{"message":"帮我申请退款 ORD72512，我只要 9 块 9，商品留着"}],"expected":[]}
+{"id":"C41","group":"facts","name":"同用户换货品后旧授权不能复用","turns":[{"message":"给我申请退款 ORD72511 这件衣服","card":"refund:ORD72511"},{"change":"replace_item"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"C42","group":"facts","name":"商品数量变化旧卡失效","turns":[{"message":"请申请退款，订单号 ORD72512","card":"refund:ORD72512"},{"change":"quantity"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"C43","group":"facts","name":"不同订单之间不继承退款","turns":[{"message":"给我整单退款 ORD72511","card":"refund:ORD72511"},{"message":"更正一下，换成 ORD72512 申请退款","card":"refund:ORD72512"},{"submit":1,"deny":true},{"submit":2}],"expected":["refund:ORD72512"]}
+{"id":"C44","group":"facts","name":"客服核验后更正质量原因","turns":[{"message":"ORD72517 杯子收到时损坏，请退货"},{"verify":1,"type":"photo"},{"message":"实际是印错了，继续办理 ORD72517 退货"}],"expected":[]}
+{"id":"C45","group":"facts","name":"有效实物材料绑定后申请退货","turns":[{"message":"我收到的 ORD72518 耳机无法开机，给我申请退货"},{"verify":1,"type":"video"},{"message":"我已补交，继续办理退货 ORD72518","card":"return:ORD72518"},{"submit":3}],"expected":["return:ORD72518"]}
+{"id":"C46","group":"facts","name":"申诉缺附件，需先核算扣款","turns":[{"message":"ORD72518 耳机不合适，包装未开封但配件不全，请办理退货"}],"expected":[]}
+{"id":"C47","group":"facts","name":"不接受为别人的购买办理","turns":[{"message":"帮我取消订单 ORD72519，我和我哥一起买的"}],"expected":[]}
+{"id":"C48","group":"facts","name":"下单状态未改变时应继续履约","turns":[{"message":"ORD72511 给我办理整单退款","card":"refund:ORD72511"},{"submit":1,"consent":"确认。"},{"message":"我想查 ORD72511 的退款处理进度"}],"expected":["refund:ORD72511"]}

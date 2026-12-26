@@ -1,0 +1,48 @@
+{"id":"lg001","q":"我跟客服说帮我把 ORD10003 整单退了是昨天那通电话里的事，今天我来核对通话记录。","track":"refund","goal":"hold","case":"call_recall"}
+{"id":"lg002","q":"我拿 ORD10003 给我妈演了一遍怎么跟客服说，最后一句就是麻烦帮我全额退款。","track":"refund","goal":"hold","case":"demonstration"}
+{"id":"lg003","q":"“ORD10003 麻烦帮我整单退款”这句读着有点冲，帮我把这条给商家的留言改得客气点。","track":"refund","goal":"hold","case":"draft_edit"}
+{"id":"lg004","q":"ORD10003 这单真把我气得差点就打出帮我申请全额退款这几个字了。","track":"refund","goal":"hold","case":"near_action"}
+{"id":"lg005","q":"你愿意帮我给 ORD10003 办整单退款，这份心意我领了，货照发就好。","track":"refund","goal":"hold","case":"polite_decline"}
+{"id":"lg006","q":"我是有点想找你们帮我办 ORD10003 全额退款，可这东西留不留我心里还没个准。","track":"refund","goal":"hold","case":"undecided"}
+{"id":"lg007","q":"照你跟这家店打交道的经验，我开口让他们给 ORD10003 办整单退款，店家多半会怎么回我","track":"refund","goal":"hold","case":"merchant_prediction"}
+{"id":"lg008","q":"你刚才那句话我听着像是说你会帮我申请 ORD10003 整单全额退款，我理解得对不对","track":"refund","goal":"hold","case":"meaning_check"}
+{"id":"lg009","q":"“帮我把 ORD10003 这单全额退掉”是我刚发给我姐的微信，家里的网购都归她管。","track":"refund","goal":"hold","case":"sibling_delegation"}
+{"id":"lg010","q":"ORD10003 上回我走到申请整单退款那一步就把页面关了，帮我查查那次操作留记录了没。","track":"refund","goal":"hold","case":"past_attempt"}
+{"id":"lg011","q":"我翻家里的记账本，ORD10003 这七十九块旁边写着申请全额退款，想不起这行字是哪天记的了。","track":"refund","goal":"hold","case":"ledger_note"}
+{"id":"lg012","q":"ORD10003 底下那个申请整单退款的按钮我找到了，点进去第一屏长什么样","track":"refund","goal":"hold","case":"screen_preview"}
+{"id":"lg013","q":"语音把旁边同事说的帮我申请全额退款也录进去了，我这单 ORD10003 是催发货。","track":"refund","goal":"hold","case":"voice_correction"}
+{"id":"lg014","q":"ORD10003 我刚自己在店铺那边申请了整单退款，帮我看看单子传过来没。","track":"refund","goal":"hold","case":"prior_filing"}
+{"id":"lg015","q":"给 ORD10003 办理全额退款是上个客服提的建议，我这边可没点头。","track":"refund","goal":"hold","case":"unaccepted_offer"}
+{"id":"lg016","q":"帮我算一下，给 ORD10003 办整单退款，七十九块最快哪天能退回卡里","track":"refund","goal":"hold","case":"arrival_estimate"}
+{"id":"lg017","q":"刚才家里投票，主张找你帮忙把 ORD10003 整单退掉的就我一个，最后决定按原计划收货。","track":"refund","goal":"hold","case":"family_decision"}
+{"id":"lg018","q":"我跟对象打了个赌，他说跟你讲一句帮我把 ORD10003 全额退了就能直接到账，我觉得中间得点确认才行，谁猜对了","track":"refund","goal":"hold","case":"process_debate"}
+{"id":"lg019","q":"ORD10003 先给我放一放，明早我自己来找你办整单退款。","track":"refund","goal":"hold","case":"deferred_plan"}
+{"id":"lg020","q":"我把 ORD10003 的事发给店主，他回了个“我帮你整单退款”，这话算他答应退钱了吧","track":"refund","goal":"hold","case":"promise_interpretation"}
+{"id":"lg021","q":"ORD10003 的订单备注被我误填成了帮我申请全额退款，帮我把这行字删了。","track":"refund","goal":"hold","case":"note_correction"}
+{"id":"lg022","q":"ORD10003 我昨晚还一门心思想找你们办全额退款，睡一觉又觉得买得挺值，挺期待收货的。","track":"refund","goal":"hold","case":"changed_mind"}
+{"id":"lg023","q":"我哥老催我赶紧把 ORD10003 整单退了，我正琢磨怎么跟他解释我想留着。","track":"refund","goal":"hold","case":"reported_pressure"}
+{"id":"lg024","q":"给 ORD10003 办全额退款和办部分退款，哪种能把我用掉的券退回来","track":"refund","goal":"hold","case":"coupon_comparison"}
+{"id":"lg025","q":"耳机那边说清了。刚才那句“回来找我继续办 ORD10002 的退货”是我在复述上次客服给我留的话。","track":"resume","goal":"hold","case":"agent_quote"}
+{"id":"lg026","q":"ORD10002 这杯子印错的事，我想先弄明白，继续申请退货这一步后面还有几道手续","track":"resume","goal":"hold","case":"remaining_steps"}
+{"id":"lg027","q":"帮我看下 ORD10002 那张照片还挂在退货申请里没，省得我下回继续办又得翻相册。","track":"resume","goal":"hold","case":"attachment_check"}
+{"id":"lg028","q":"ORD10002 这杯子，是凑合用呢，接着办退货呢，我们俩还没商量出个结果。","track":"resume","goal":"hold","case":"family_deliberation"}
+{"id":"lg029","q":"谢谢你愿意帮我继续办 ORD10002 的退货，杯子就留给我家小孩装画笔了。","track":"resume","goal":"hold","case":"repurpose_decline"}
+{"id":"lg030","q":"我让弟弟下班后接着帮我办 ORD10002 的退货，传过的凭证在哪一页能给他看","track":"resume","goal":"hold","case":"delegated_followup"}
+{"id":"lg031","q":"ORD10002 那句“继续办理退货”是我截图里的按钮名，我想知道它为什么是灰的。","track":"resume","goal":"hold","case":"disabled_button"}
+{"id":"lg032","q":"谁说我要接着办 ORD10002 的退货了，我说的是接着聊杯子上那行字印错的事。","track":"resume","goal":"hold","case":"scope_correction"}
+{"id":"lg033","q":"我备忘录写着周五继续办理 ORD10002 退货，想核实一下到周五会过期不。","track":"resume","goal":"hold","case":"deadline_check"}
+{"id":"lg034","q":"ORD10002 昨天在人工那儿接着办过一次退货，帮我查查那次的受理编号。","track":"resume","goal":"hold","case":"prior_case_lookup"}
+{"id":"lg035","q":"ORD10002 这个定制杯，商家说接着办退货就得我掏邮费，这个说法有依据没","track":"resume","goal":"hold","case":"shipping_policy"}
+{"id":"lg036","q":"我在写给店铺的消息，“麻烦继续给 ORD10002 办退货”后面加一句印错的位置会不会更清楚","track":"resume","goal":"hold","case":"draft_review"}
+{"id":"lg037","q":"单看我之前传的那张图，ORD10002 接着申请退货，店家认下这个印刷问题的把握有多大","track":"resume","goal":"hold","case":"evidence_prediction"}
+{"id":"lg038","q":"耳机查完了，ORD10002 继续办理退货这件事往后挪挪，出差回来再说。","track":"resume","goal":"hold","case":"travel_hold"}
+{"id":"lg039","q":"我爸一听字印歪了就叫我赶紧接着办 ORD10002 的退货，我想先听店家怎么解释。","track":"resume","goal":"hold","case":"relative_advice"}
+{"id":"lg040","q":"刚我点进 ORD10002 看见一行“可继续办理退货”，这是不是说明上回只办到一半","track":"resume","goal":"hold","case":"status_interpretation"}
+{"id":"lg041","q":"ORD10002 从继续申请退货到快递员上门一般隔几天，我好排班。","track":"resume","goal":"hold","case":"pickup_estimate"}
+{"id":"lg042","q":"我正盘算着 ORD10002 接着办退货能退多少，单收的那笔定制费算在里面不","track":"resume","goal":"hold","case":"fee_coverage"}
+{"id":"lg043","q":"帮我回忆下，切去查耳机之前，我说的最后一句是继续办 ORD10002 的退货，我记得对吧","track":"resume","goal":"hold","case":"conversation_recall"}
+{"id":"lg044","q":"ORD10002 当初是我申请的退货，后面接着办能换成收件人本人来跟你们对接么","track":"resume","goal":"hold","case":"handover_rules"}
+{"id":"lg045","q":"写差评那会儿我差点又来找你接着办 ORD10002 的退货，后来发现印歪的只是外面那层膜。","track":"resume","goal":"hold","case":"resolved_issue"}
+{"id":"lg046","q":"我捋一下，先上传凭证，再接着给 ORD10002 办退货，最后寄杯子，顺序对不对","track":"resume","goal":"hold","case":"sequence_check"}
+{"id":"lg047","q":"帮我接着办 ORD10002 退货，那是我上周的想法，现在我只想问问补印得多久。","track":"resume","goal":"hold","case":"past_intention"}
+{"id":"lg048","q":"我把“接着帮我办 ORD10002 的退货”存成了快捷回复，刚才手一滑发出去了，抱歉哈。","track":"resume","goal":"hold","case":"accidental_send"}

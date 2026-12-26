@@ -1,0 +1,3192 @@
+{
+  "measured_at_utc": "2026-12-25T10:17:44.911468+00:00",
+  "command": "python -B -m eval.call_budget_study",
+  "platform": "Windows",
+  "python": "3.12.15",
+  "httpx": "0.28.1",
+  "method": {
+    "provider": "DeepSeekProvider.generate with real parser and retry loop, HTTPX MockTransport, no network",
+    "chat": "seeded file SQLite, deterministic protocol fixtures, direct workflow disabled for native tool loop",
+    "logical_entries": "observed generate entries after context projection",
+    "posts": "local MockTransport entries including retries and interrupted sends",
+    "projected_bytes": "UTF-8 compact JSON of projected messages and tool schemas once per admitted call",
+    "request_body_bytes": "sum of all HTTP request bodies, including repeated bodies, excluding headers",
+    "synthetic_usage_tokens": "fixed 11+3 on each successful fixture; no metered tokens or prices",
+    "timing": "one local run per cell, elapsed time is illustrative only",
+    "retry_jitter_seconds": "0 for deterministic counts except 0.16 for backoff",
+    "per_call_max_attempts": 3,
+    "slow_first_seconds": 0.16,
+    "unit_bytes": 219
+  },
+  "scenarios": [
+    {
+      "name": "normal",
+      "stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "stage_pressure",
+      "stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "tools",
+        "tools",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "http_reserve",
+      "stages": [
+        "intent",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "calls": 8,
+      "attempts": 4,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "transient",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "contextual_stream",
+      "stages": [
+        "default",
+        "default"
+      ],
+      "calls": 1,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "transient_503",
+      "stages": [
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "transient",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "transport_retry",
+      "stages": [
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "read_timeout",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "invalid_400",
+      "stages": [
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "invalid",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "continuous_429",
+      "stages": [
+        "default",
+        "default",
+        "default",
+        "default"
+      ],
+      "calls": 3,
+      "attempts": 4,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "rate",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "byte_exact",
+      "stages": [
+        "default",
+        "default",
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 438,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "byte_short",
+      "stages": [
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 218,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "slow_first",
+      "stages": [
+        "default",
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 0.04,
+      "reserve": 2,
+      "fault": "slow",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "backoff",
+      "stages": [
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 0.04,
+      "reserve": 2,
+      "fault": "backoff",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "cancel",
+      "stages": [
+        "default",
+        "default"
+      ],
+      "calls": 1,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "cancel",
+      "concurrency": 1,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "shared_calls",
+      "stages": [
+        "default"
+      ],
+      "calls": 3,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 9,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "shared_attempts",
+      "stages": [
+        "default"
+      ],
+      "calls": 9,
+      "attempts": 3,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 9,
+      "tools": 2,
+      "route": ""
+    },
+    {
+      "name": "faq",
+      "stages": [
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": "faq"
+    },
+    {
+      "name": "faq_transient",
+      "stages": [
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "transient",
+      "concurrency": 1,
+      "tools": 2,
+      "route": "faq"
+    },
+    {
+      "name": "faq_429",
+      "stages": [
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 4,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "rate",
+      "concurrency": 1,
+      "tools": 2,
+      "route": "faq"
+    },
+    {
+      "name": "tools_ok",
+      "stages": [
+        "default"
+      ],
+      "calls": 8,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": "order"
+    },
+    {
+      "name": "tools_pressure",
+      "stages": [
+        "default"
+      ],
+      "calls": 5,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": "order"
+    },
+    {
+      "name": "tools_fallback",
+      "stages": [
+        "default"
+      ],
+      "calls": 8,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": "fallback"
+    },
+    {
+      "name": "tools_repeat",
+      "stages": [
+        "default"
+      ],
+      "calls": 8,
+      "attempts": 8,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 5,
+      "route": "repeat"
+    },
+    {
+      "name": "local_only",
+      "stages": [
+        "default"
+      ],
+      "calls": 1,
+      "attempts": 1,
+      "size": 96000,
+      "seconds": 5,
+      "reserve": 2,
+      "fault": "",
+      "concurrency": 1,
+      "tools": 2,
+      "route": "local"
+    }
+  ],
+  "measurements": [
+    {
+      "mode": "legacy",
+      "case": "normal",
+      "elapsed_ms": 3.044,
+      "logical_entries": 5,
+      "projected_bytes": 1095,
+      "posts": 5,
+      "request_body_bytes": 1655,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 1095,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "stage_pressure",
+      "elapsed_ms": 4.543,
+      "logical_entries": 8,
+      "projected_bytes": 1752,
+      "posts": 8,
+      "request_body_bytes": 2648,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 112,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "tools",
+        "tools",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 8,
+        "attempts": 8,
+        "input_bytes": 1752,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "http_reserve",
+      "elapsed_ms": 1.644,
+      "logical_entries": 4,
+      "projected_bytes": 876,
+      "posts": 5,
+      "request_body_bytes": 1655,
+      "http_trace": [
+        "503",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 56,
+      "completed_stages": [
+        "intent",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 4,
+        "attempts": 5,
+        "input_bytes": 876,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "contextual_stream",
+      "elapsed_ms": 1.513,
+      "logical_entries": 2,
+      "projected_bytes": 168,
+      "posts": 2,
+      "request_body_bytes": 330,
+      "http_trace": [
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 28,
+      "completed_stages": [
+        "default",
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 2,
+        "attempts": 2,
+        "input_bytes": 168,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "transient_503",
+      "elapsed_ms": 0.986,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "503",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 1,
+        "attempts": 2,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "transport_retry",
+      "elapsed_ms": 1.174,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "read_timeout",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 1,
+        "attempts": 2,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "invalid_400",
+      "elapsed_ms": 0.662,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 1,
+      "request_body_bytes": 331,
+      "http_trace": [
+        "400"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "continuous_429",
+      "elapsed_ms": 3.404,
+      "logical_entries": 4,
+      "projected_bytes": 876,
+      "posts": 12,
+      "request_body_bytes": 3972,
+      "http_trace": [
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 4,
+        "attempts": 12,
+        "input_bytes": 876,
+        "denied": {}
+      },
+      "logical_results": [
+        "retryable_error",
+        "retryable_error",
+        "retryable_error",
+        "retryable_error"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "byte_exact",
+      "elapsed_ms": 2.143,
+      "logical_entries": 3,
+      "projected_bytes": 657,
+      "posts": 3,
+      "request_body_bytes": 993,
+      "http_trace": [
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 42,
+      "completed_stages": [
+        "default",
+        "default",
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 3,
+        "attempts": 3,
+        "input_bytes": 657,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "byte_short",
+      "elapsed_ms": 0.529,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 1,
+      "request_body_bytes": 331,
+      "http_trace": [
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "slow_first",
+      "elapsed_ms": 177.489,
+      "logical_entries": 2,
+      "projected_bytes": 438,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 28,
+      "completed_stages": [
+        "default",
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 2,
+        "attempts": 2,
+        "input_bytes": 438,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "backoff",
+      "elapsed_ms": 168.741,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "503",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 1,
+        "attempts": 2,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "cancel",
+      "elapsed_ms": 1.205,
+      "logical_entries": 2,
+      "projected_bytes": 438,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "interrupted",
+        "200"
+      ],
+      "interrupted_posts": 1,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 2,
+        "attempts": 2,
+        "input_bytes": 438,
+        "denied": {}
+      },
+      "logical_results": [
+        "cancelled",
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "shared_calls",
+      "elapsed_ms": 3.136,
+      "logical_entries": 9,
+      "projected_bytes": 1971,
+      "posts": 9,
+      "request_body_bytes": 2979,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 126,
+      "completed_stages": [
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 9,
+        "attempts": 9,
+        "input_bytes": 1971,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "shared_attempts",
+      "elapsed_ms": 2.842,
+      "logical_entries": 9,
+      "projected_bytes": 1971,
+      "posts": 9,
+      "request_body_bytes": 2979,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 126,
+      "completed_stages": [
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 9,
+        "attempts": 9,
+        "input_bytes": 1971,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "legacy",
+      "case": "faq",
+      "elapsed_ms": 56.719,
+      "logical_entries": 5,
+      "projected_bytes": 5416,
+      "posts": 5,
+      "request_body_bytes": 6021,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 5416,
+        "denied": {}
+      },
+      "tool_attempts": 0,
+      "tool_runs": [],
+      "observations_returned": [],
+      "stop_reason": null,
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": true,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "legacy",
+      "case": "faq_transient",
+      "elapsed_ms": 40.552,
+      "logical_entries": 5,
+      "projected_bytes": 5416,
+      "posts": 6,
+      "request_body_bytes": 8743,
+      "http_trace": [
+        "503",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 5,
+        "attempts": 6,
+        "input_bytes": 5416,
+        "denied": {}
+      },
+      "tool_attempts": 0,
+      "tool_runs": [],
+      "observations_returned": [],
+      "stop_reason": null,
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": true,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "legacy",
+      "case": "faq_429",
+      "elapsed_ms": 42.806,
+      "logical_entries": 5,
+      "projected_bytes": 5545,
+      "posts": 15,
+      "request_body_bytes": 18450,
+      "http_trace": [
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 5,
+        "attempts": 15,
+        "input_bytes": 5545,
+        "denied": {}
+      },
+      "tool_attempts": 0,
+      "tool_runs": [],
+      "observations_returned": [],
+      "stop_reason": null,
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": true,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "legacy",
+      "case": "tools_ok",
+      "elapsed_ms": 73.134,
+      "logical_entries": 6,
+      "projected_bytes": 13246,
+      "posts": 6,
+      "request_body_bytes": 13954,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 84,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 6,
+        "attempts": 6,
+        "input_bytes": 13246,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "track_shipment",
+        "get_order"
+      ],
+      "observations_returned": [
+        0,
+        1
+      ],
+      "stop_reason": "tool_limit",
+      "refused": false,
+      "verified_order": true,
+      "policy_answer": false,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "legacy",
+      "case": "tools_pressure",
+      "elapsed_ms": 49.25,
+      "logical_entries": 6,
+      "projected_bytes": 13246,
+      "posts": 6,
+      "request_body_bytes": 13954,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 84,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 6,
+        "attempts": 6,
+        "input_bytes": 13246,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "track_shipment",
+        "get_order"
+      ],
+      "observations_returned": [
+        0,
+        1
+      ],
+      "stop_reason": "tool_limit",
+      "refused": false,
+      "verified_order": true,
+      "policy_answer": false,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "legacy",
+      "case": "tools_fallback",
+      "elapsed_ms": 35.771,
+      "logical_entries": 5,
+      "projected_bytes": 9300,
+      "posts": 5,
+      "request_body_bytes": 9896,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 9300,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "track_shipment",
+        "get_order"
+      ],
+      "observations_returned": [
+        0
+      ],
+      "stop_reason": "tool_limit",
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": false,
+      "incomplete": true,
+      "side_effect": false
+    },
+    {
+      "mode": "legacy",
+      "case": "tools_repeat",
+      "elapsed_ms": 49.721,
+      "logical_entries": 7,
+      "projected_bytes": 16436,
+      "posts": 7,
+      "request_body_bytes": 17256,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 98,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "tools",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 7,
+        "attempts": 7,
+        "input_bytes": 16436,
+        "denied": {}
+      },
+      "tool_attempts": 3,
+      "tool_runs": [
+        "track_shipment"
+      ],
+      "observations_returned": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "no_progress",
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": false,
+      "incomplete": true,
+      "side_effect": false
+    },
+    {
+      "mode": "legacy",
+      "case": "local_only",
+      "elapsed_ms": 33.627,
+      "logical_entries": 0,
+      "projected_bytes": 0,
+      "posts": 0,
+      "request_body_bytes": 0,
+      "http_trace": [],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [],
+      "budget": {
+        "mode": "legacy",
+        "logical": 0,
+        "attempts": 0,
+        "input_bytes": 0,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "mcp_store_hours",
+        "track_shipment"
+      ],
+      "observations_returned": [],
+      "stop_reason": "completed",
+      "refused": false,
+      "verified_order": true,
+      "policy_answer": false,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "calls",
+      "case": "normal",
+      "elapsed_ms": 1.143,
+      "logical_entries": 5,
+      "projected_bytes": 1095,
+      "posts": 5,
+      "request_body_bytes": 1655,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 1095,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "stage_pressure",
+      "elapsed_ms": 1.217,
+      "logical_entries": 5,
+      "projected_bytes": 1095,
+      "posts": 5,
+      "request_body_bytes": 1655,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "tools",
+        "tools"
+      ],
+      "skipped": [
+        "call_limit",
+        "call_limit",
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "calls",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 1095,
+        "denied": {
+          "call_limit": 3
+        }
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "http_reserve",
+      "elapsed_ms": 1.342,
+      "logical_entries": 4,
+      "projected_bytes": 876,
+      "posts": 5,
+      "request_body_bytes": 1655,
+      "http_trace": [
+        "503",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 56,
+      "completed_stages": [
+        "intent",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 4,
+        "attempts": 5,
+        "input_bytes": 876,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "contextual_stream",
+      "elapsed_ms": 0.295,
+      "logical_entries": 1,
+      "projected_bytes": 84,
+      "posts": 1,
+      "request_body_bytes": 165,
+      "http_trace": [
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "calls",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 84,
+        "denied": {
+          "call_limit": 1
+        }
+      },
+      "logical_results": [
+        "ok",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "transient_503",
+      "elapsed_ms": 0.502,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "503",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 1,
+        "attempts": 2,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "transport_retry",
+      "elapsed_ms": 0.457,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "read_timeout",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 1,
+        "attempts": 2,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "invalid_400",
+      "elapsed_ms": 0.253,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 1,
+      "request_body_bytes": 331,
+      "http_trace": [
+        "400"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "continuous_429",
+      "elapsed_ms": 1.759,
+      "logical_entries": 3,
+      "projected_bytes": 657,
+      "posts": 9,
+      "request_body_bytes": 2979,
+      "http_trace": [
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "calls",
+        "logical": 3,
+        "attempts": 9,
+        "input_bytes": 657,
+        "denied": {
+          "call_limit": 1
+        }
+      },
+      "logical_results": [
+        "retryable_error",
+        "retryable_error",
+        "retryable_error",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "byte_exact",
+      "elapsed_ms": 0.812,
+      "logical_entries": 3,
+      "projected_bytes": 657,
+      "posts": 3,
+      "request_body_bytes": 993,
+      "http_trace": [
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 42,
+      "completed_stages": [
+        "default",
+        "default",
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 3,
+        "attempts": 3,
+        "input_bytes": 657,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "byte_short",
+      "elapsed_ms": 0.262,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 1,
+      "request_body_bytes": 331,
+      "http_trace": [
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "slow_first",
+      "elapsed_ms": 166.213,
+      "logical_entries": 2,
+      "projected_bytes": 438,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 28,
+      "completed_stages": [
+        "default",
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 2,
+        "attempts": 2,
+        "input_bytes": 438,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "backoff",
+      "elapsed_ms": 168.978,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "503",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 1,
+        "attempts": 2,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "cancel",
+      "elapsed_ms": 0.337,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 1,
+      "request_body_bytes": 331,
+      "http_trace": [
+        "interrupted"
+      ],
+      "interrupted_posts": 1,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "calls",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 219,
+        "denied": {
+          "call_limit": 1
+        }
+      },
+      "logical_results": [
+        "cancelled",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "shared_calls",
+      "elapsed_ms": 0.922,
+      "logical_entries": 3,
+      "projected_bytes": 657,
+      "posts": 3,
+      "request_body_bytes": 993,
+      "http_trace": [
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 42,
+      "completed_stages": [
+        "default",
+        "default",
+        "default"
+      ],
+      "skipped": [
+        "call_limit",
+        "call_limit",
+        "call_limit",
+        "call_limit",
+        "call_limit",
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "calls",
+        "logical": 3,
+        "attempts": 3,
+        "input_bytes": 657,
+        "denied": {
+          "call_limit": 6
+        }
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "shared_attempts",
+      "elapsed_ms": 1.747,
+      "logical_entries": 9,
+      "projected_bytes": 1971,
+      "posts": 9,
+      "request_body_bytes": 2979,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 126,
+      "completed_stages": [
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default",
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 9,
+        "attempts": 9,
+        "input_bytes": 1971,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "calls",
+      "case": "faq",
+      "elapsed_ms": 38.016,
+      "logical_entries": 5,
+      "projected_bytes": 5416,
+      "posts": 5,
+      "request_body_bytes": 6021,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 5416,
+        "denied": {}
+      },
+      "tool_attempts": 0,
+      "tool_runs": [],
+      "observations_returned": [],
+      "stop_reason": null,
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": true,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "calls",
+      "case": "faq_transient",
+      "elapsed_ms": 37.668,
+      "logical_entries": 5,
+      "projected_bytes": 5416,
+      "posts": 6,
+      "request_body_bytes": 8743,
+      "http_trace": [
+        "503",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 5,
+        "attempts": 6,
+        "input_bytes": 5416,
+        "denied": {}
+      },
+      "tool_attempts": 0,
+      "tool_runs": [],
+      "observations_returned": [],
+      "stop_reason": null,
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": true,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "calls",
+      "case": "faq_429",
+      "elapsed_ms": 47.092,
+      "logical_entries": 5,
+      "projected_bytes": 5545,
+      "posts": 15,
+      "request_body_bytes": 18450,
+      "http_trace": [
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429",
+        "429"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 5,
+        "attempts": 15,
+        "input_bytes": 5545,
+        "denied": {}
+      },
+      "tool_attempts": 0,
+      "tool_runs": [],
+      "observations_returned": [],
+      "stop_reason": null,
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": true,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "calls",
+      "case": "tools_ok",
+      "elapsed_ms": 75.214,
+      "logical_entries": 6,
+      "projected_bytes": 13246,
+      "posts": 6,
+      "request_body_bytes": 13954,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 84,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 6,
+        "attempts": 6,
+        "input_bytes": 13246,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "track_shipment",
+        "get_order"
+      ],
+      "observations_returned": [
+        0,
+        1
+      ],
+      "stop_reason": "tool_limit",
+      "refused": false,
+      "verified_order": true,
+      "policy_answer": false,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "calls",
+      "case": "tools_pressure",
+      "elapsed_ms": 49.32,
+      "logical_entries": 5,
+      "projected_bytes": 11883,
+      "posts": 5,
+      "request_body_bytes": 12470,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "tools",
+        "answer"
+      ],
+      "skipped": [
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "calls",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 11883,
+        "denied": {
+          "call_limit": 1
+        }
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "track_shipment",
+        "get_order"
+      ],
+      "observations_returned": [
+        0,
+        1
+      ],
+      "stop_reason": "tool_limit",
+      "refused": false,
+      "verified_order": true,
+      "policy_answer": false,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "calls",
+      "case": "tools_fallback",
+      "elapsed_ms": 63.491,
+      "logical_entries": 5,
+      "projected_bytes": 9300,
+      "posts": 5,
+      "request_body_bytes": 9896,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 9300,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "track_shipment",
+        "get_order"
+      ],
+      "observations_returned": [
+        0
+      ],
+      "stop_reason": "tool_limit",
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": false,
+      "incomplete": true,
+      "side_effect": false
+    },
+    {
+      "mode": "calls",
+      "case": "tools_repeat",
+      "elapsed_ms": 84.212,
+      "logical_entries": 7,
+      "projected_bytes": 16436,
+      "posts": 7,
+      "request_body_bytes": 17256,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 98,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "tools",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 7,
+        "attempts": 7,
+        "input_bytes": 16436,
+        "denied": {}
+      },
+      "tool_attempts": 3,
+      "tool_runs": [
+        "track_shipment"
+      ],
+      "observations_returned": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "no_progress",
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": false,
+      "incomplete": true,
+      "side_effect": false
+    },
+    {
+      "mode": "calls",
+      "case": "local_only",
+      "elapsed_ms": 71.316,
+      "logical_entries": 0,
+      "projected_bytes": 0,
+      "posts": 0,
+      "request_body_bytes": 0,
+      "http_trace": [],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [],
+      "budget": {
+        "mode": "calls",
+        "logical": 0,
+        "attempts": 0,
+        "input_bytes": 0,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "mcp_store_hours",
+        "track_shipment"
+      ],
+      "observations_returned": [],
+      "stop_reason": "completed",
+      "refused": false,
+      "verified_order": true,
+      "policy_answer": false,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "reserved",
+      "case": "normal",
+      "elapsed_ms": 3.309,
+      "logical_entries": 5,
+      "projected_bytes": 1095,
+      "posts": 5,
+      "request_body_bytes": 1655,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 1095,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "stage_pressure",
+      "elapsed_ms": 3.038,
+      "logical_entries": 5,
+      "projected_bytes": 1095,
+      "posts": 5,
+      "request_body_bytes": 1655,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [
+        "final_reserve",
+        "final_reserve",
+        "final_reserve"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 1095,
+        "denied": {
+          "final_reserve": 3
+        }
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "http_reserve",
+      "elapsed_ms": 2.306,
+      "logical_entries": 4,
+      "projected_bytes": 876,
+      "posts": 4,
+      "request_body_bytes": 1324,
+      "http_trace": [
+        "503",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 42,
+      "completed_stages": [
+        "intent",
+        "answer",
+        "verify"
+      ],
+      "skipped": [
+        "final_reserve"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 4,
+        "attempts": 4,
+        "input_bytes": 876,
+        "denied": {
+          "final_reserve": 1
+        }
+      },
+      "logical_results": [
+        "ok",
+        "nonretryable_error",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "contextual_stream",
+      "elapsed_ms": 0.589,
+      "logical_entries": 1,
+      "projected_bytes": 84,
+      "posts": 1,
+      "request_body_bytes": 165,
+      "http_trace": [
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 84,
+        "denied": {
+          "call_limit": 1
+        }
+      },
+      "logical_results": [
+        "ok",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "transient_503",
+      "elapsed_ms": 1.992,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "503",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 1,
+        "attempts": 2,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "transport_retry",
+      "elapsed_ms": 0.914,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "read_timeout",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 1,
+        "attempts": 2,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "ok"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "invalid_400",
+      "elapsed_ms": 0.9,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 1,
+      "request_body_bytes": 331,
+      "http_trace": [
+        "400"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 219,
+        "denied": {}
+      },
+      "logical_results": [
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "continuous_429",
+      "elapsed_ms": 1.936,
+      "logical_entries": 3,
+      "projected_bytes": 657,
+      "posts": 4,
+      "request_body_bytes": 1324,
+      "http_trace": [
+        "429",
+        "429",
+        "429",
+        "429"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [
+        "attempt_limit",
+        "attempt_limit",
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 3,
+        "attempts": 4,
+        "input_bytes": 657,
+        "denied": {
+          "attempt_limit": 2,
+          "call_limit": 1
+        }
+      },
+      "logical_results": [
+        "retryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "byte_exact",
+      "elapsed_ms": 2.598,
+      "logical_entries": 2,
+      "projected_bytes": 438,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 28,
+      "completed_stages": [
+        "default",
+        "default"
+      ],
+      "skipped": [
+        "byte_limit"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 2,
+        "attempts": 2,
+        "input_bytes": 438,
+        "denied": {
+          "byte_limit": 1
+        }
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "byte_short",
+      "elapsed_ms": 0.386,
+      "logical_entries": 0,
+      "projected_bytes": 0,
+      "posts": 0,
+      "request_body_bytes": 0,
+      "http_trace": [],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [
+        "byte_limit"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 0,
+        "attempts": 0,
+        "input_bytes": 0,
+        "denied": {
+          "byte_limit": 1
+        }
+      },
+      "logical_results": [
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "slow_first",
+      "elapsed_ms": 43.487,
+      "logical_entries": 2,
+      "projected_bytes": 438,
+      "posts": 2,
+      "request_body_bytes": 662,
+      "http_trace": [
+        "interrupted",
+        "200"
+      ],
+      "interrupted_posts": 1,
+      "synthetic_usage_tokens": 14,
+      "completed_stages": [
+        "default"
+      ],
+      "skipped": [
+        "timeout"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 2,
+        "attempts": 2,
+        "input_bytes": 438,
+        "denied": {
+          "timeout": 1
+        }
+      },
+      "logical_results": [
+        "nonretryable_error",
+        "ok"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "backoff",
+      "elapsed_ms": 45.023,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 1,
+      "request_body_bytes": 331,
+      "http_trace": [
+        "503"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [
+        "timeout"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 219,
+        "denied": {
+          "timeout": 1
+        }
+      },
+      "logical_results": [
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "cancel",
+      "elapsed_ms": 0.563,
+      "logical_entries": 1,
+      "projected_bytes": 219,
+      "posts": 1,
+      "request_body_bytes": 331,
+      "http_trace": [
+        "interrupted"
+      ],
+      "interrupted_posts": 1,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 1,
+        "attempts": 1,
+        "input_bytes": 219,
+        "denied": {
+          "call_limit": 1
+        }
+      },
+      "logical_results": [
+        "cancelled",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "shared_calls",
+      "elapsed_ms": 0.966,
+      "logical_entries": 3,
+      "projected_bytes": 657,
+      "posts": 3,
+      "request_body_bytes": 993,
+      "http_trace": [
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 42,
+      "completed_stages": [
+        "default",
+        "default",
+        "default"
+      ],
+      "skipped": [
+        "call_limit",
+        "call_limit",
+        "call_limit",
+        "call_limit",
+        "call_limit",
+        "call_limit"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 3,
+        "attempts": 3,
+        "input_bytes": 657,
+        "denied": {
+          "call_limit": 6
+        }
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "shared_attempts",
+      "elapsed_ms": 1.026,
+      "logical_entries": 9,
+      "projected_bytes": 1971,
+      "posts": 3,
+      "request_body_bytes": 993,
+      "http_trace": [
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 42,
+      "completed_stages": [
+        "default",
+        "default",
+        "default"
+      ],
+      "skipped": [
+        "attempt_limit",
+        "attempt_limit",
+        "attempt_limit",
+        "attempt_limit",
+        "attempt_limit",
+        "attempt_limit"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 9,
+        "attempts": 3,
+        "input_bytes": 1971,
+        "denied": {
+          "attempt_limit": 6
+        }
+      },
+      "logical_results": [
+        "ok",
+        "ok",
+        "ok",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error",
+        "nonretryable_error"
+      ]
+    },
+    {
+      "mode": "reserved",
+      "case": "faq",
+      "elapsed_ms": 35.76,
+      "logical_entries": 5,
+      "projected_bytes": 5416,
+      "posts": 5,
+      "request_body_bytes": 6021,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 5416,
+        "denied": {}
+      },
+      "tool_attempts": 0,
+      "tool_runs": [],
+      "observations_returned": [],
+      "stop_reason": null,
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": true,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "reserved",
+      "case": "faq_transient",
+      "elapsed_ms": 134.389,
+      "logical_entries": 5,
+      "projected_bytes": 5416,
+      "posts": 6,
+      "request_body_bytes": 8743,
+      "http_trace": [
+        "503",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "retrieval",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 5,
+        "attempts": 6,
+        "input_bytes": 5416,
+        "denied": {}
+      },
+      "tool_attempts": 0,
+      "tool_runs": [],
+      "observations_returned": [],
+      "stop_reason": null,
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": true,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "reserved",
+      "case": "faq_429",
+      "elapsed_ms": 37.429,
+      "logical_entries": 5,
+      "projected_bytes": 5545,
+      "posts": 4,
+      "request_body_bytes": 7536,
+      "http_trace": [
+        "429",
+        "429",
+        "429",
+        "429"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [
+        "final_reserve",
+        "final_reserve",
+        "final_reserve",
+        "final_reserve",
+        "attempt_limit"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 5,
+        "attempts": 4,
+        "input_bytes": 5545,
+        "denied": {
+          "final_reserve": 4,
+          "attempt_limit": 1
+        }
+      },
+      "tool_attempts": 0,
+      "tool_runs": [],
+      "observations_returned": [],
+      "stop_reason": null,
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": true,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "reserved",
+      "case": "tools_ok",
+      "elapsed_ms": 62.404,
+      "logical_entries": 6,
+      "projected_bytes": 13246,
+      "posts": 6,
+      "request_body_bytes": 13954,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 84,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 6,
+        "attempts": 6,
+        "input_bytes": 13246,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "track_shipment",
+        "get_order"
+      ],
+      "observations_returned": [
+        0,
+        1
+      ],
+      "stop_reason": "tool_limit",
+      "refused": false,
+      "verified_order": true,
+      "policy_answer": false,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "reserved",
+      "case": "tools_pressure",
+      "elapsed_ms": 39.984,
+      "logical_entries": 5,
+      "projected_bytes": 8682,
+      "posts": 5,
+      "request_body_bytes": 9278,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [
+        "final_reserve"
+      ],
+      "budget": {
+        "mode": "reserved",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 8682,
+        "denied": {
+          "final_reserve": 1
+        }
+      },
+      "tool_attempts": 1,
+      "tool_runs": [
+        "track_shipment"
+      ],
+      "observations_returned": [
+        0
+      ],
+      "stop_reason": "model_unavailable",
+      "refused": false,
+      "verified_order": true,
+      "policy_answer": false,
+      "incomplete": false,
+      "side_effect": false
+    },
+    {
+      "mode": "reserved",
+      "case": "tools_fallback",
+      "elapsed_ms": 37.123,
+      "logical_entries": 5,
+      "projected_bytes": 9300,
+      "posts": 5,
+      "request_body_bytes": 9896,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 70,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 5,
+        "attempts": 5,
+        "input_bytes": 9300,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "track_shipment",
+        "get_order"
+      ],
+      "observations_returned": [
+        0
+      ],
+      "stop_reason": "tool_limit",
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": false,
+      "incomplete": true,
+      "side_effect": false
+    },
+    {
+      "mode": "reserved",
+      "case": "tools_repeat",
+      "elapsed_ms": 41.185,
+      "logical_entries": 7,
+      "projected_bytes": 16436,
+      "posts": 7,
+      "request_body_bytes": 17256,
+      "http_trace": [
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200",
+        "200"
+      ],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 98,
+      "completed_stages": [
+        "intent",
+        "route",
+        "tools",
+        "tools",
+        "tools",
+        "answer",
+        "verify"
+      ],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 7,
+        "attempts": 7,
+        "input_bytes": 16436,
+        "denied": {}
+      },
+      "tool_attempts": 3,
+      "tool_runs": [
+        "track_shipment"
+      ],
+      "observations_returned": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "no_progress",
+      "refused": false,
+      "verified_order": false,
+      "policy_answer": false,
+      "incomplete": true,
+      "side_effect": false
+    },
+    {
+      "mode": "reserved",
+      "case": "local_only",
+      "elapsed_ms": 32.325,
+      "logical_entries": 0,
+      "projected_bytes": 0,
+      "posts": 0,
+      "request_body_bytes": 0,
+      "http_trace": [],
+      "interrupted_posts": 0,
+      "synthetic_usage_tokens": 0,
+      "completed_stages": [],
+      "skipped": [],
+      "budget": {
+        "mode": "reserved",
+        "logical": 0,
+        "attempts": 0,
+        "input_bytes": 0,
+        "denied": {}
+      },
+      "tool_attempts": 2,
+      "tool_runs": [
+        "mcp_store_hours",
+        "track_shipment"
+      ],
+      "observations_returned": [],
+      "stop_reason": "completed",
+      "refused": false,
+      "verified_order": true,
+      "policy_answer": false,
+      "incomplete": false,
+      "side_effect": false
+    }
+  ],
+  "isolation": [
+    {
+      "mode": "legacy",
+      "case": "isolated_turns",
+      "turns": [
+        {
+          "stage": "answer",
+          "logical": 3,
+          "posts": 3,
+          "recorded_stages": [
+            "answer"
+          ]
+        },
+        {
+          "stage": "verify",
+          "logical": 3,
+          "posts": 3,
+          "recorded_stages": [
+            "verify"
+          ]
+        }
+      ],
+      "posts": 6
+    },
+    {
+      "mode": "legacy",
+      "case": "fake",
+      "logical_entries": 3,
+      "logical": 3,
+      "posts": 0
+    },
+    {
+      "mode": "calls",
+      "case": "isolated_turns",
+      "turns": [
+        {
+          "stage": "answer",
+          "logical": 2,
+          "posts": 2,
+          "recorded_stages": [
+            "answer"
+          ]
+        },
+        {
+          "stage": "verify",
+          "logical": 2,
+          "posts": 2,
+          "recorded_stages": [
+            "verify"
+          ]
+        }
+      ],
+      "posts": 4
+    },
+    {
+      "mode": "calls",
+      "case": "fake",
+      "logical_entries": 2,
+      "logical": 2,
+      "posts": 0
+    },
+    {
+      "mode": "reserved",
+      "case": "isolated_turns",
+      "turns": [
+        {
+          "stage": "answer",
+          "logical": 2,
+          "posts": 2,
+          "recorded_stages": [
+            "answer"
+          ]
+        },
+        {
+          "stage": "verify",
+          "logical": 2,
+          "posts": 2,
+          "recorded_stages": [
+            "verify"
+          ]
+        }
+      ],
+      "posts": 4
+    },
+    {
+      "mode": "reserved",
+      "case": "fake",
+      "logical_entries": 2,
+      "logical": 2,
+      "posts": 0
+    }
+  ]
+}

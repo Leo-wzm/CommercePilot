@@ -2,7 +2,7 @@
 
 from datetime import datetime
 
-from sqlalchemy import DateTime, ForeignKey, Integer, String, Text
+from sqlalchemy import DateTime, ForeignKey, Index, Integer, String, Text
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
 from app.core.time import utcnow
@@ -98,7 +98,15 @@ class SessionRow(Base):
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
 
 
+class SessionLease(Base):
+    __tablename__ = "session_leases"
+    session_id: Mapped[str] = mapped_column(String(64), primary_key=True)
+    owner: Mapped[str] = mapped_column(String(64))
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+
+
 class MessageRow(Base):
+    __table_args__ = (Index("ix_history_window", "session_id", "id"),)
     __tablename__ = "messages"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
@@ -166,6 +174,8 @@ class KnowledgeVersionRow(Base):
     version_id: Mapped[str] = mapped_column(String(64), primary_key=True)
     namespace: Mapped[str] = mapped_column(String(128), index=True)
     manifest_json: Mapped[str] = mapped_column(Text)
+    review_digest: Mapped[str | None] = mapped_column(String(64), nullable=True)
+    review_ticket: Mapped[str | None] = mapped_column(String(40), nullable=True)
     collection_name: Mapped[str] = mapped_column(String(192))
     embedding_fingerprint: Mapped[str] = mapped_column(Text)
     chunk_count: Mapped[int] = mapped_column(Integer)
@@ -187,6 +197,8 @@ class TurnRow(Base):
     __tablename__ = "turn_requests"
     user_id: Mapped[str] = mapped_column(String(64), primary_key=True)
     request_key: Mapped[str] = mapped_column(String(128), primary_key=True)
+    bound_revision: Mapped[int | None] = mapped_column(Integer)
+    predecessor: Mapped[str | None] = mapped_column(String(64))
     session_id: Mapped[str] = mapped_column(String(64))
     fingerprint: Mapped[str] = mapped_column(String(64))
     owner: Mapped[str] = mapped_column(String(64))
@@ -196,6 +208,9 @@ class TurnRow(Base):
 
 
 class CaseRow(Base):
+    __table_args__ = (
+        Index("ix_case_resume", "session_id", "user_id", "stage", "goal", "order_id"),
+    )
     __tablename__ = "service_cases"
     case_id: Mapped[str] = mapped_column(String(64), primary_key=True)
     user_id: Mapped[str] = mapped_column(String(64))
@@ -212,6 +227,23 @@ class CaseRow(Base):
     version: Mapped[int] = mapped_column(Integer, default=1)
     receipt: Mapped[str | None] = mapped_column(Text)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class HandoffSessionRow(Base):
+    """One accepted handoff receipt shared with a second session of the same user."""
+
+    __tablename__ = "handoff_sessions"
+
+    case_id: Mapped[str] = mapped_column(
+        ForeignKey("service_cases.case_id", ondelete="CASCADE"), primary_key=True
+    )
+    session_id: Mapped[str] = mapped_column(
+        ForeignKey("sessions.session_id", ondelete="CASCADE"), primary_key=True
+    )
+    ticket_id: Mapped[str] = mapped_column(
+        ForeignKey("handoff_tickets.ticket_id", ondelete="CASCADE")
+    )
+    user_id: Mapped[str] = mapped_column(String(64))
 
 
 class TicketRow(Base):

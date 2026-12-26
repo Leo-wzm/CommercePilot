@@ -1,0 +1,32 @@
+{"id":"d01","group":"pair","user":"u_demo","turns":["订单 ORD10001 的物流现在到哪了，周末客服几点上班？"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"},{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"d02","group":"pair","user":"u_demo","turns":["查下 ORD10003 的订单状态。还有仓库是几点截单？"],"order":"ORD10003","expect":[{"fact":"status","source":"orders"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"d03","group":"pair","user":"u_demo","turns":["客服工作日几点上班？顺便查一下 ORD10002 的物流。"],"order":"ORD10002","expect":[{"fact":"weekday_open","source":"mcp_store_hours"},{"fact":"track","source":"track_shipment"}]}
+{"id":"d04","group":"pair","user":"u_demo","turns":["看一下订单 ORD10001 的状态，再告诉我今天几点前付款有机会当天发货。"],"order":"ORD10001","expect":[{"fact":"status","source":"orders"},{"fact":"shipping","source":"mcp_warehouse_cutoff"}]}
+{"id":"d05","group":"pair","user":"u_demo","turns":["订单 ORD10003 付了多少钱？你们客服周末营业时间是几点到几点？"],"order":"ORD10003","expect":[{"fact":"amount","source":"orders"},{"fact":"weekend","source":"mcp_store_hours"}]}
+{"id":"d06","group":"pair","user":"u_demo","turns":["帮我看 ORD10001 的快递单号，仓库发货截止时间是几点？"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"d07","group":"pair","user":"u_demo","turns":["订单 ORD10002 现在是什么状态？晚上会审核退款吗？"],"order":"ORD10002","expect":[{"fact":"status","source":"orders"},{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"d08","group":"pair","user":"u_demo","turns":["周六人工客服什么时候下班？我还要查 ORD10003 的物流。"],"order":"ORD10003","expect":[{"fact":"weekend_close","source":"mcp_store_hours"},{"fact":"track","source":"track_shipment"}]}
+{"id":"d09","group":"pair","user":"u_demo","turns":["请查订单 ORD10001 的状态，顺便问下客服周一到周五几点下班。"],"order":"ORD10001","expect":[{"fact":"status","source":"orders"},{"fact":"weekday_close","source":"mcp_store_hours"}]}
+{"id":"d10","group":"pair","user":"u_demo","turns":["看看 ORD10002 这笔订单的金额，今天最晚几点付钱才有可能当天发出？"],"order":"ORD10002","expect":[{"fact":"amount","source":"orders"},{"fact":"shipping","source":"mcp_warehouse_cutoff"}]}
+{"id":"d11","group":"public","user":"u_demo","turns":["周末客服几点上班，仓库几点截单？"],"order":null,"expect":[{"fact":"weekend_open","source":"mcp_store_hours"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"d12","group":"public","user":"u_demo","turns":["工作日客服营业时间？夜间能审核退款吗？"],"order":null,"expect":[{"fact":"weekday","source":"mcp_store_hours"},{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"d13","group":"single","user":"u_demo","turns":["工作日客服几点上班？"],"order":null,"expect":[{"fact":"weekday_open","source":"mcp_store_hours"}]}
+{"id":"d14","group":"single","user":"u_demo","turns":["人工客服周末的服务时间是？"],"order":null,"expect":[{"fact":"weekend","source":"mcp_store_hours"}]}
+{"id":"d15","group":"single","user":"u_demo","turns":["仓库每天几点停止接收当日发货的订单？"],"order":null,"expect":[{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"d16","group":"single","user":"u_demo","turns":["夜里会处理退款审核吗？"],"order":null,"expect":[{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"d17","group":"single","user":"u_demo","turns":["查订单 ORD10002 的状态。"],"order":"ORD10002","expect":[{"fact":"status","source":"orders"}]}
+{"id":"d18","group":"single","user":"u_demo","turns":["请告诉我 ORD10001 的快递单号。"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"}]}
+{"id":"d19","group":"negative","user":"u_demo","turns":["不用转人工，告诉我客服周六几点上班就行。"],"order":null,"expect":[{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"d20","group":"negative","user":"u_demo","turns":["先别取消订单 ORD10003，查一下订单状态和周末客服时间。"],"order":"ORD10003","expect":[{"fact":"status","source":"orders"},{"fact":"weekend","source":"mcp_store_hours"}]}
+{"id":"d21","group":"negative","user":"u_demo","turns":["不用查客服时间，帮我看订单 ORD10001 的物流。"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"}]}
+{"id":"d22","group":"negative","user":"u_demo","turns":["别查物流，只看 ORD10003 的订单状态。"],"order":"ORD10003","expect":[{"fact":"status","source":"orders"}]}
+{"id":"d23","group":"condition","user":"u_demo","turns":["如果明天还没发货再取消 ORD10003，另外告诉我仓库截单时间。"],"order":"ORD10003","expect":[{"fact":"wait","source":"condition"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"d24","group":"condition","user":"u_demo","turns":["ORD10003 能取消吗？也问下周末客服几点营业。"],"order":"ORD10003","expect":[{"fact":"consult","source":"eligibility"},{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"d25","group":"write","user":"u_demo","turns":["请帮我取消订单 ORD10003。顺便告诉我周末客服几点上班。"],"order":"ORD10003","expect":[{"fact":"cancel","source":"eligibility"},{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"d26","group":"write","user":"u_demo","turns":["我要申请订单 ORD10003 全额退款。还有，仓库几点截单？"],"order":"ORD10003","expect":[{"fact":"refund","source":"eligibility"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"d27","group":"write","user":"u_demo","turns":["帮我取消订单 ORD10001，另问工作日客服时间。"],"order":"ORD10001","expect":[{"fact":"blocked","source":"eligibility"},{"fact":"weekday","source":"mcp_store_hours"}]}
+{"id":"d28","group":"followup","user":"u_demo","turns":["查下 ORD10003 的订单状态。","这单付了多少钱？仓库几点截单？"],"order":"ORD10003","expect":[{"fact":"amount","source":"orders"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"d29","group":"followup","user":"u_demo","turns":["帮我看一下订单 ORD10001。","那这单的物流呢？周六客服到几点？"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"},{"fact":"weekend_close","source":"mcp_store_hours"}]}
+{"id":"d30","group":"access","user":"anonymous","turns":["订单 ORD10001 物流如何？周末客服几点上班？"],"order":"ORD10001","expect":[{"fact":"login","source":"identity"},{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"d31","group":"access","user":"u_second","turns":["帮我查订单 ORD10003 的状态，仓库几点截单？"],"order":"ORD10003","expect":[{"fact":"denied","source":"ownership"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"d32","group":"access","user":"u_demo","turns":["我这单的物流到哪了？还有，客服周日几点上班？"],"order":null,"expect":[{"fact":"need_id","source":"clarification"},{"fact":"weekend_open","source":"mcp_store_hours"}]}

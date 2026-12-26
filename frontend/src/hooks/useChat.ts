@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useReducer, useRef, useState } from "react";
 import type { ChatResponse, Conversation, Message } from "../types";
-import { serviceStatus, streamChat } from "../lib/api";
-import { loadConversations, saveConversations } from "../lib/storage";
+import { recoverTurn, serviceStatus, streamChat } from "../lib/api";
+import { loadConversations, saveChanges, session } from "../lib/storage";
 
 interface State {
   conversations: Conversation[];
@@ -14,7 +14,7 @@ type Action =
   | { type: "start"; conversation: Conversation; user: Message; assistant: Message }
   | { type: "token"; conversationId: string; messageId: string; text: string }
   | { type: "complete"; conversationId: string; messageId: string; response: ChatResponse }
-  | { type: "fail"; conversationId: string; messageId: string; message: string; stopped: boolean }
+  | { type: "fail"; conversationId: string; messageId: string; message: string; stopped: boolean; confirming: boolean; stale?: boolean }
   | { type: "dismiss"; conversationId: string; messageId: string };
 
 function updateConversation(
@@ -58,6 +58,7 @@ function reducer(state: State, action: Action): State {
       return updateConversation(state, action.conversationId, (item) => ({
         ...item,
         sessionId: action.response.session_id,
+        sessionVersion: action.response.session_version ?? undefined,
         updatedAt: Date.now(),
         messages: item.messages.map((message) => message.id === action.messageId
           ? {
@@ -76,10 +77,13 @@ function reducer(state: State, action: Action): State {
     case "fail":
       return updateConversation(state, action.conversationId, (item) => ({
         ...item,
+        stale: action.stale || item.stale,
         messages: item.messages.map((message) => message.id === action.messageId
           ? {
               ...message,
-              content: action.stopped ? message.content || "已停止生成。" : action.message,
+              content: action.stopped
+                ? action.confirming ? "已停止接收回复。操作可能已提交，请先核对办理状态。" : message.content || "已停止生成。"
+                : action.message,
               state: action.stopped ? "stopped" : "error",
             }
           : message),
@@ -94,12 +98,13 @@ function reducer(state: State, action: Action): State {
   }
 }
 
+const ACTIVE_KEY = "commercepilot:active:6.3";
 const DEMO_USER_ID = import.meta.env.VITE_DEMO_USER_ID || "u_demo";
 
 export function useChat() {
   const [state, dispatch] = useReducer(reducer, undefined, () => ({
     conversations: loadConversations(),
-    activeId: sessionStorage.getItem("commercepilot:active:6.3"),
+    activeId: session.get(ACTIVE_KEY) ?? null,
   }));
   const stateRef = useRef(state);
   stateRef.current = state;
@@ -107,29 +112,40 @@ export function useChat() {
   const busyRef = useRef(false);
   const [busy, setBusy] = useState(false);
 
-  useEffect(() => {
-    if (state.activeId) sessionStorage.setItem("commercepilot:active:6.3",state.activeId);
-    else sessionStorage.removeItem("commercepilot:active:6.3");
-    const timer = window.setTimeout(() => saveConversations(state.conversations), 300);
-    return () => window.clearTimeout(timer);
-  }, [state.conversations, state.activeId]);
+  const persisted = useRef(state.conversations);
+  const persist = useCallback((next: Conversation[]) => {
+    saveChanges(persisted.current, next);
+    persisted.current = next;
+  }, []);
 
   useEffect(() => {
-    const flush = () => saveConversations(stateRef.current.conversations);
+    session.set(ACTIVE_KEY, state.activeId);
+  }, [state.activeId]);
+
+  useEffect(() => {
+    if (persisted.current === state.conversations) return;
+    if (!busy) return persist(state.conversations);
+    const timer = window.setTimeout(() => persist(state.conversations), 300);
+    return () => window.clearTimeout(timer);
+  }, [busy, persist, state.conversations]);
+
+  useEffect(() => {
+    const flush = () => persist(stateRef.current.conversations);
     window.addEventListener("pagehide", flush);
     return () => window.removeEventListener("pagehide", flush);
-  }, []);
+  }, [persist]);
 
   useEffect(() => () => requestRef.current?.abort(), []);
 
   const stop = useCallback(() => requestRef.current?.abort(), []);
 
   const retry = useRef<{key: string; id: string} | null>(null);
-  const send = useCallback(async (raw: string, confirmActionId?: string) => {
+  const send = useCallback(async (raw: string, confirmActionId?: string, selection?: { case_id: string; version: number }) => {
     const text = raw.trim();
     if (!text || text.length > 4000 || busyRef.current) return false;
     const current = stateRef.current;
     const existing = current.conversations.find((item) => item.id === current.activeId);
+    if (existing?.stale || (selection && (!existing?.sessionId || existing.sessionVersion === undefined || confirmActionId))) return false;
     const conversation: Conversation = existing ?? {
       id: crypto.randomUUID(),
       title: text.length > 32 ? `${text.slice(0, 32)}…` : text,
@@ -144,10 +160,14 @@ export function useChat() {
     setBusy(true);
     dispatch({ type: "start", conversation, user, assistant });
 
-    const key = JSON.stringify([current.activeId ?? conversation.id, conversation.sessionId, text, confirmActionId]);
+    // Keep the old key shape for pending retries from a pre-version session.
+    const identity = [conversation.id, conversation.sessionId, text, confirmActionId];
+    if (selection) identity.push(selection.case_id, String(selection.version));
+    const key = JSON.stringify(conversation.sessionVersion === undefined
+      ? identity : [...identity, conversation.sessionVersion]);
     const retryKey = "commercepilot:retry:" + conversation.id;
-    const demo = !sessionStorage.getItem("customer_token");
-    const saved = demo ? sessionStorage.getItem(retryKey) : null;
+    const demo = session.get("customer_token") === null;
+    const saved = demo ? session.get(retryKey) : null;
     let requestId = retry.current?.key === key ? retry.current.id : user.id;
     if (saved) {
       try {
@@ -157,47 +177,72 @@ export function useChat() {
     }
     retry.current = {key, id: requestId};
     if (demo) {
-      try {
-        sessionStorage.setItem(retryKey, JSON.stringify(retry.current));
-        sessionStorage.setItem("commercepilot:active:6.3", conversation.id);
-        if (!existing) saveConversations([conversation, ...current.conversations]);
-      } catch { /* Keep the in-memory key if browser storage is full. */ }
+      session.set(retryKey, JSON.stringify(retry.current));
+      session.set(ACTIVE_KEY, conversation.id);
+      if (!existing) persist([{ ...conversation, messages: [user, assistant] }, ...current.conversations]);
     }
+    const payload = {
+      message: text,
+      user_id: DEMO_USER_ID,
+      idempotency_key: requestId,
+      ...(conversation.sessionId ? { session_id: conversation.sessionId } : {}),
+      ...(conversation.sessionId && conversation.sessionVersion !== undefined
+        ? { expected_session_version: conversation.sessionVersion } : {}),
+      ...(selection ? { resume_case: selection } : {}),
+      ...(confirmActionId ? { confirm_action_id: confirmActionId } : {}),
+    };
     let answered = false;
+    let changed = false;
+    let published = false;
+    const clearRetry = () => {
+      retry.current = null;
+      session.set(retryKey, null);
+    };
+    const complete = (response: ChatResponse) => {
+      if (answered) return;
+      answered = true;
+      clearRetry();
+      dispatch({ type: "complete", conversationId: conversation.id, messageId: assistant.id, response });
+    };
     try {
-      await streamChat(
-        {
-          message: text,
-          user_id: DEMO_USER_ID,
-          idempotency_key: requestId,
-          ...(conversation.sessionId ? { session_id: conversation.sessionId } : {}),
-          ...(confirmActionId ? { confirm_action_id: confirmActionId } : {}),
-        },
-        (event) => {
-          if (event.event === "error") throw new Error(event.message);
-          if (event.event === "token") {
-            dispatch({ type: "token", conversationId: conversation.id, messageId: assistant.id, text: event.text });
-          }
-          if (event.event === "answer") {
-            answered = true;
-            retry.current = null;
-          sessionStorage.removeItem(retryKey);
-            dispatch({ type: "complete", conversationId: conversation.id, messageId: assistant.id, response: event.data });
-          }
-        },
-        controller.signal,
-      );
-      if (!answered) throw new Error("连接已结束，但未收到最终回答。请重试。");
+      await streamChat(payload, (event) => {
+        if (event.event === "error") {
+          changed = event.status === "superseded";
+          throw new Error(event.message);
+        }
+        if (event.event === "token" && !answered) {
+          published = true;
+          dispatch({ type: "token", conversationId: conversation.id, messageId: assistant.id, text: event.text });
+        }
+        if (event.event === "answer") complete(event.data);
+      }, controller.signal);
+      if (!answered) throw new Error("连接已断开，目前无法确认处理结果。请用原消息重试或查询进度。");
       return true;
     } catch (error) {
+      if (answered) return true;
+      // A token is emitted only after the DB transaction commits. Stopping
+      // delivery then warrants one read-only receipt lookup, never a new turn.
       const stopped = controller.signal.aborted;
+      if (!changed && (!stopped || published)) {
+        const signal = stopped ? AbortSignal.timeout(1800) : controller.signal;
+        const saved = await recoverTurn(payload, signal, stopped).catch(() => null);
+        if (saved === "superseded") changed = true;
+        else if (saved) {
+          complete(saved);
+          return true;
+        }
+      }
+      if (changed) clearRetry();
       if (!answered) {
         dispatch({
           type: "fail",
           conversationId: conversation.id,
           messageId: assistant.id,
-          stopped,
-          message: error instanceof Error ? error.message : "请求失败，请稍后重试。",
+          stopped: controller.signal.aborted && !changed,
+          stale: changed,
+          confirming: Boolean(confirmActionId),
+          message: changed ? "会话已更新，本次请求没有执行。"
+            : error instanceof Error ? error.message : "请求失败，请稍后重试。",
         });
       }
       return false;
@@ -206,7 +251,7 @@ export function useChat() {
       busyRef.current = false;
       setBusy(false);
     }
-  }, []);
+  }, [persist]);
 
   const select = useCallback((id: string | null) => {
     stop();
@@ -215,7 +260,7 @@ export function useChat() {
 
   const remove = useCallback((id: string) => {
     if (stateRef.current.activeId === id) stop();
-    sessionStorage.removeItem("commercepilot:retry:" + id);
+    session.set("commercepilot:retry:" + id, null);
     dispatch({ type: "delete", id });
   }, [stop]);
 

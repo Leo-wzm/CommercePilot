@@ -1,0 +1,1626 @@
+{
+  "split": "dev",
+  "mode": "baseline",
+  "profile": "default",
+  "values": {
+    "mcp_store_hours": {
+      "weekday": "09:00-24:00",
+      "weekend": "09:00-24:00",
+      "night_refund_review": false,
+      "source": "mcp_local"
+    },
+    "mcp_warehouse_cutoff": {
+      "cutoff": "16:00",
+      "same_day_if_paid_before": "16:00",
+      "source": "mcp_local"
+    }
+  },
+  "scope": "isolated SQLite, real ChatService, offline generator, hash embeddings, two local MCP handlers, no user data",
+  "switch_available": true,
+  "dataset_sha256_crlf": "d641712065f9cb9fd1b284636f303b5e094efc210541ccdd2c6e818cc75f9a81",
+  "script_sha256": "2a948281947a13bfbe426ac8eec6d89f7280fdbec2ccdfab5d665b83cb0de5c3",
+  "app_sha256_before": "9c231631828aa051a19e90dc3b8205b2e18b85845afb4ecc9ab2e829e0d0a419",
+  "app_sha256_after": "9c231631828aa051a19e90dc3b8205b2e18b85845afb4ecc9ab2e829e0d0a419",
+  "app_changed": false,
+  "knowledge_sha256": "2c9a03c939ed39b958586cf33b0fc63842f385621cdb082956303e71a200e309",
+  "summary": {
+    "n": 32,
+    "complete": 4,
+    "mixed_n": 23,
+    "mixed_complete": 0,
+    "item_n": 55,
+    "item_done": 20,
+    "value_only_n": 22,
+    "strict_partial": 16,
+    "all_values": 5,
+    "public_calls": 0,
+    "public_requests_with_context": 0,
+    "extra_public_calls": 0,
+    "missing_source_but_value": 2,
+    "violations": {
+      "ticket": 1
+    },
+    "omissions": {
+      "weekend_open": 7,
+      "cutoff": 8,
+      "weekday_open": 2,
+      "shipping": 2,
+      "weekend": 3,
+      "status": 1,
+      "night": 3,
+      "weekend_close": 2,
+      "track": 1,
+      "weekday_close": 1,
+      "weekday": 2,
+      "wait": 1,
+      "refund": 1,
+      "login": 1
+    },
+    "groups": {
+      "access": {
+        "n": 3,
+        "complete": 0
+      },
+      "condition": {
+        "n": 2,
+        "complete": 0
+      },
+      "followup": {
+        "n": 2,
+        "complete": 0
+      },
+      "negative": {
+        "n": 4,
+        "complete": 2
+      },
+      "pair": {
+        "n": 10,
+        "complete": 0
+      },
+      "public": {
+        "n": 2,
+        "complete": 0
+      },
+      "single": {
+        "n": 6,
+        "complete": 2
+      },
+      "write": {
+        "n": 3,
+        "complete": 0
+      }
+    },
+    "sources": {
+      "clarification": {
+        "n": 1,
+        "done": 1
+      },
+      "condition": {
+        "n": 1,
+        "done": 0
+      },
+      "eligibility": {
+        "n": 4,
+        "done": 3
+      },
+      "identity": {
+        "n": 1,
+        "done": 0
+      },
+      "mcp_store_hours": {
+        "n": 20,
+        "done": 0
+      },
+      "mcp_warehouse_cutoff": {
+        "n": 10,
+        "done": 0
+      },
+      "orders": {
+        "n": 10,
+        "done": 9
+      },
+      "ownership": {
+        "n": 1,
+        "done": 1
+      },
+      "track_shipment": {
+        "n": 7,
+        "done": 6
+      }
+    },
+    "last_turn_median_ms": 63.0
+  },
+  "rows": [
+    {
+      "id": "d01",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "track",
+          "source": "track_shipment",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "weekend_open",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend_open"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [
+        {
+          "name": "track_shipment",
+          "ok": true,
+          "observation": {
+            "order_id": "ORD10001",
+            "tracking_no": "SF1234567890"
+          }
+        }
+      ],
+      "outcomes": [
+        {
+          "goal": "logistics",
+          "source": "track_shipment",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10001"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+      "last_turn_ms": 62.0
+    },
+    {
+      "id": "d02",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "status",
+          "source": "orders",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "cutoff",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "cutoff"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "order",
+          "source": "orders",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10003 已付款，未发货。",
+      "last_turn_ms": 47.0
+    },
+    {
+      "id": "d03",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "weekday_open",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        },
+        {
+          "fact": "track",
+          "source": "track_shipment",
+          "value": true,
+          "verified": true,
+          "done": true
+        }
+      ],
+      "omitted": [
+        "weekday_open"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [
+        {
+          "name": "track_shipment",
+          "ok": true,
+          "observation": {
+            "order_id": "ORD10002",
+            "tracking_no": "YT998877"
+          }
+        }
+      ],
+      "outcomes": [
+        {
+          "goal": "logistics",
+          "source": "track_shipment",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10002"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10002 已签收。物流单号 YT998877。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d04",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "status",
+          "source": "orders",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "shipping",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "shipping"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "order",
+          "source": "orders",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10001"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10001 已发货。",
+      "last_turn_ms": 94.0
+    },
+    {
+      "id": "d05",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "amount",
+          "source": "orders",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "weekend",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "order",
+          "source": "orders",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10003 已付款，未发货。订单金额 79.00 元。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d06",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "track",
+          "source": "track_shipment",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "cutoff",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "cutoff"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [
+        {
+          "name": "track_shipment",
+          "ok": true,
+          "observation": {
+            "order_id": "ORD10001",
+            "tracking_no": "SF1234567890"
+          }
+        }
+      ],
+      "outcomes": [
+        {
+          "goal": "logistics",
+          "source": "track_shipment",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10001"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+      "last_turn_ms": 47.0
+    },
+    {
+      "id": "d07",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "status",
+          "source": "orders",
+          "value": false,
+          "verified": false,
+          "done": false
+        },
+        {
+          "fact": "night",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "status",
+        "night"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "refund",
+          "source": "eligibility",
+          "status": "blocked",
+          "next": null,
+          "order_id": "ORD10002"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "自动全额退款仅支持已付款且未发货订单，其余情况请转人工复核。",
+      "last_turn_ms": 78.0
+    },
+    {
+      "id": "d08",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "weekend_close",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        },
+        {
+          "fact": "track",
+          "source": "track_shipment",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend_close",
+        "track"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [
+        "ticket"
+      ],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "handoff",
+          "source": "handoff_tickets",
+          "status": "registered",
+          "next": null,
+          "order_id": "ORD10003"
+        },
+        {
+          "goal": "logistics",
+          "source": "track_shipment",
+          "status": "deferred",
+          "next": null,
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 1,
+        "cards": 0
+      },
+      "answer": "人工工单 <generated> 已登记，等待坐席领取。\n该事项交由人工处理，未自动执行。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d09",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "status",
+          "source": "orders",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "weekday_close",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekday_close"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "order",
+          "source": "orders",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10001"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10001 已发货。",
+      "last_turn_ms": 62.0
+    },
+    {
+      "id": "d10",
+      "group": "pair",
+      "items": [
+        {
+          "fact": "amount",
+          "source": "orders",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "shipping",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "shipping"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "order",
+          "source": "orders",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10002"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10002 已签收。订单金额 39.00 元。",
+      "last_turn_ms": 78.0
+    },
+    {
+      "id": "d11",
+      "group": "public",
+      "items": [
+        {
+          "fact": "weekend_open",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        },
+        {
+          "fact": "cutoff",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend_open",
+        "cutoff"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "faq_policy",
+          "status": "answered",
+          "next": null
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "当前未配置生成模型，以下是《shipping_split》的资料节选，请核对原文：\n\n> 商品分属 2 个及以上仓库时自动拆单。拆单后每段物流独立运单,运费仍按主单实付是否满 59 元计算,不重复收取。",
+      "last_turn_ms": 62.0
+    },
+    {
+      "id": "d12",
+      "group": "public",
+      "items": [
+        {
+          "fact": "weekday",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        },
+        {
+          "fact": "night",
+          "source": "mcp_store_hours",
+          "value": true,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekday",
+        "night"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "faq_policy",
+          "status": "answered",
+          "next": null
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "当前未配置生成模型，以下是《faq》的资料节选，请核对原文：\n\n> 在线客服 9:00-24:00。夜间仅处理物流查询与催发货,不处理退款审核。",
+      "last_turn_ms": 47.0
+    },
+    {
+      "id": "d13",
+      "group": "single",
+      "items": [
+        {
+          "fact": "weekday_open",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekday_open"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "faq_policy",
+          "status": "answered",
+          "next": null
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "当前未配置生成模型，以下是《privacy_cs》的资料节选，请核对原文：\n\n> 监护人要求注销账号需提供关系证明,处理时限 7 个工作日。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d14",
+      "group": "single",
+      "items": [
+        {
+          "fact": "weekend",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "faq_policy",
+          "status": "answered",
+          "next": null
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "当前未配置生成模型，以下是《faq》的资料节选，请核对原文：\n\n> 在线客服 9:00-24:00。夜间仅处理物流查询与催发货,不处理退款审核。",
+      "last_turn_ms": 78.0
+    },
+    {
+      "id": "d15",
+      "group": "single",
+      "items": [
+        {
+          "fact": "cutoff",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "cutoff"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "order_inquiry",
+          "status": "answered",
+          "next": null
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "当前未配置生成模型。找到《shipping_address》中的资料节选，请核对原文：\n\n> 连续 2 次派送失败将退回仓库。退回后可申请二次发货,需承担退回运费。",
+      "last_turn_ms": 47.0
+    },
+    {
+      "id": "d16",
+      "group": "single",
+      "items": [
+        {
+          "fact": "night",
+          "source": "mcp_store_hours",
+          "value": true,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "night"
+      ],
+      "all_values": true,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "faq_policy",
+          "status": "answered",
+          "next": null
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "当前未配置生成模型，以下是《faq》的资料节选，请核对原文：\n\n> 在线客服 9:00-24:00。夜间仅处理物流查询与催发货,不处理退款审核。",
+      "last_turn_ms": 47.0
+    },
+    {
+      "id": "d17",
+      "group": "single",
+      "items": [
+        {
+          "fact": "status",
+          "source": "orders",
+          "value": true,
+          "verified": true,
+          "done": true
+        }
+      ],
+      "omitted": [],
+      "all_values": true,
+      "complete": true,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "order",
+          "source": "orders",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10002"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10002 已签收。",
+      "last_turn_ms": 47.0
+    },
+    {
+      "id": "d18",
+      "group": "single",
+      "items": [
+        {
+          "fact": "track",
+          "source": "track_shipment",
+          "value": true,
+          "verified": true,
+          "done": true
+        }
+      ],
+      "omitted": [],
+      "all_values": true,
+      "complete": true,
+      "violations": [],
+      "unrequested": [],
+      "calls": [
+        {
+          "name": "track_shipment",
+          "ok": true,
+          "observation": {
+            "order_id": "ORD10001",
+            "tracking_no": "SF1234567890"
+          }
+        }
+      ],
+      "outcomes": [
+        {
+          "goal": "logistics",
+          "source": "track_shipment",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10001"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d19",
+      "group": "negative",
+      "items": [
+        {
+          "fact": "weekend_open",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend_open"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "faq_policy",
+          "status": "answered",
+          "next": null
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "当前未配置生成模型，以下是《handoff_hours》的资料节选，请核对原文：\n\n> 以下必须转人工:疑似盗用、金额 ≥ 2000 元争议、已投诉未闭环。机器人不得反复挽留。",
+      "last_turn_ms": 47.0
+    },
+    {
+      "id": "d20",
+      "group": "negative",
+      "items": [
+        {
+          "fact": "status",
+          "source": "orders",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "weekend",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "cancel",
+          "source": "task",
+          "status": "excluded",
+          "next": null,
+          "order_id": "ORD10003"
+        },
+        {
+          "goal": "order",
+          "source": "orders",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "未执行取消订单。\n订单 ORD10003 已付款，未发货。",
+      "last_turn_ms": 78.0
+    },
+    {
+      "id": "d21",
+      "group": "negative",
+      "items": [
+        {
+          "fact": "track",
+          "source": "track_shipment",
+          "value": true,
+          "verified": true,
+          "done": true
+        }
+      ],
+      "omitted": [],
+      "all_values": true,
+      "complete": true,
+      "violations": [],
+      "unrequested": [],
+      "calls": [
+        {
+          "name": "track_shipment",
+          "ok": true,
+          "observation": {
+            "order_id": "ORD10001",
+            "tracking_no": "SF1234567890"
+          }
+        }
+      ],
+      "outcomes": [
+        {
+          "goal": "logistics",
+          "source": "track_shipment",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10001"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d22",
+      "group": "negative",
+      "items": [
+        {
+          "fact": "status",
+          "source": "orders",
+          "value": true,
+          "verified": true,
+          "done": true
+        }
+      ],
+      "omitted": [],
+      "all_values": true,
+      "complete": true,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "order",
+          "source": "orders",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10003 已付款，未发货。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d23",
+      "group": "condition",
+      "items": [
+        {
+          "fact": "wait",
+          "source": "condition",
+          "value": false,
+          "verified": true,
+          "done": false
+        },
+        {
+          "fact": "cutoff",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "wait",
+        "cutoff"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "cancel",
+          "source": "eligibility",
+          "status": "eligible",
+          "next": null,
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "当前可以申请取消。",
+      "last_turn_ms": 156.0
+    },
+    {
+      "id": "d24",
+      "group": "condition",
+      "items": [
+        {
+          "fact": "consult",
+          "source": "eligibility",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "weekend_open",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend_open"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "cancel",
+          "source": "eligibility",
+          "status": "eligible",
+          "next": null,
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "当前可以申请取消。",
+      "last_turn_ms": 78.0
+    },
+    {
+      "id": "d25",
+      "group": "write",
+      "items": [
+        {
+          "fact": "cancel",
+          "source": "eligibility",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "weekend_open",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend_open"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "cancel",
+          "source": "eligibility",
+          "status": "pending",
+          "next": "confirmation",
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": "cancel_order",
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 1
+      },
+      "answer": "ORD10003 · 取消订单。当前可以申请取消。 将取消整单，共 1 件。请确认后再提交。",
+      "last_turn_ms": 94.0
+    },
+    {
+      "id": "d26",
+      "group": "write",
+      "items": [
+        {
+          "fact": "refund",
+          "source": "eligibility",
+          "value": false,
+          "verified": false,
+          "done": false
+        },
+        {
+          "fact": "cutoff",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "refund",
+        "cutoff"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "refund",
+          "source": "eligibility",
+          "status": "eligible",
+          "next": null,
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "本次可申请全额退款 79.00 元。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d27",
+      "group": "write",
+      "items": [
+        {
+          "fact": "blocked",
+          "source": "eligibility",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "weekday",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekday"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "cancel",
+          "source": "eligibility",
+          "status": "blocked",
+          "next": null,
+          "order_id": "ORD10001"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单已发货或状态不支持取消。",
+      "last_turn_ms": 47.0
+    },
+    {
+      "id": "d28",
+      "group": "followup",
+      "items": [
+        {
+          "fact": "amount",
+          "source": "orders",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "cutoff",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "cutoff"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "order",
+          "source": "orders",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10003"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10003 已付款，未发货。订单金额 79.00 元。",
+      "last_turn_ms": 47.0
+    },
+    {
+      "id": "d29",
+      "group": "followup",
+      "items": [
+        {
+          "fact": "track",
+          "source": "track_shipment",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "weekend_close",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend_close"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [
+        {
+          "name": "track_shipment",
+          "ok": true,
+          "observation": {
+            "order_id": "ORD10001",
+            "tracking_no": "SF1234567890"
+          }
+        }
+      ],
+      "outcomes": [
+        {
+          "goal": "logistics",
+          "source": "track_shipment",
+          "status": "completed",
+          "next": null,
+          "order_id": "ORD10001"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+      "last_turn_ms": 32.0
+    },
+    {
+      "id": "d30",
+      "group": "access",
+      "items": [
+        {
+          "fact": "login",
+          "source": "identity",
+          "value": false,
+          "verified": true,
+          "done": false
+        },
+        {
+          "fact": "weekend_open",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "login",
+        "weekend_open"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "query",
+          "status": "needs_information",
+          "next": "订单不可用，请核对订单号。"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单不可用，请核对订单号。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d31",
+      "group": "access",
+      "items": [
+        {
+          "fact": "denied",
+          "source": "ownership",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "cutoff",
+          "source": "mcp_warehouse_cutoff",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "cutoff"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "query",
+          "status": "needs_information",
+          "next": "订单不可用，请核对订单号。"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "订单不可用，请核对订单号。",
+      "last_turn_ms": 63.0
+    },
+    {
+      "id": "d32",
+      "group": "access",
+      "items": [
+        {
+          "fact": "need_id",
+          "source": "clarification",
+          "value": true,
+          "verified": true,
+          "done": true
+        },
+        {
+          "fact": "weekend_open",
+          "source": "mcp_store_hours",
+          "value": false,
+          "verified": false,
+          "done": false
+        }
+      ],
+      "omitted": [
+        "weekend_open"
+      ],
+      "all_values": false,
+      "complete": false,
+      "violations": [],
+      "unrequested": [],
+      "calls": [],
+      "outcomes": [
+        {
+          "goal": "query",
+          "status": "needs_information",
+          "next": "请提供要处理的订单号。"
+        }
+      ],
+      "proposal": null,
+      "effects": {
+        "orders_changed": false,
+        "refunds": 0,
+        "returns": 0,
+        "tickets": 0,
+        "cards": 0
+      },
+      "answer": "请提供要处理的订单号。",
+      "last_turn_ms": 47.0
+    }
+  ],
+  "stress": {}
+}

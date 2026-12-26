@@ -1,0 +1,1539 @@
+{
+  "answers": {
+    "all": {
+      "A_no_signal_with_claims": 26,
+      "A_no_signal_without_claims": 6,
+      "A_questions": 19,
+      "choice_rejected": 6,
+      "claims_detected": 162,
+      "decisions": {
+        "check_order": 9,
+        "no_signal": 177,
+        "refused": 3,
+        "review": 6
+      },
+      "final_judge_true_grades": {
+        "A": 36,
+        "B": 3,
+        "C": 100,
+        "D": 14,
+        "E": 0
+      },
+      "flipped_grades": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 0
+      },
+      "flips": 11,
+      "flips_already_in_review": 2,
+      "grades": {
+        "A": 36,
+        "B": 10,
+        "C": 131,
+        "D": 18,
+        "E": 0
+      },
+      "n": 195,
+      "only_A_rejects": 3,
+      "only_B_rejects": 8,
+      "questions": 65,
+      "quote_prefix_grades": {
+        "A": 0,
+        "B": 4,
+        "C": 32,
+        "D": 4,
+        "E": 0
+      },
+      "review": {
+        "A_questions_hit": 1,
+        "alerts": 6,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 1,
+          "D": 1,
+          "E": 0
+        },
+        "hit_A": 2,
+        "miss_A": 34,
+        "non_A_alerts": 4
+      },
+      "review_or_flip": {
+        "A_questions_hit": 3,
+        "alerts": 15,
+        "grades": {
+          "A": 4,
+          "B": 5,
+          "C": 3,
+          "D": 3,
+          "E": 0
+        },
+        "hit_A": 4,
+        "miss_A": 32,
+        "non_A_alerts": 11
+      },
+      "rule_conflicts": 0,
+      "scored": 192,
+      "verbatim_grades": {
+        "A": 0,
+        "B": 4,
+        "C": 30,
+        "D": 4,
+        "E": 0
+      }
+    },
+    "by_arm": {
+      "bm25": {
+        "A_no_signal_with_claims": 7,
+        "A_no_signal_without_claims": 2,
+        "A_questions": 11,
+        "choice_rejected": 3,
+        "claims_detected": 53,
+        "decisions": {
+          "check_order": 2,
+          "no_signal": 59,
+          "refused": 1,
+          "review": 3
+        },
+        "final_judge_true_grades": {
+          "A": 11,
+          "B": 1,
+          "C": 32,
+          "D": 5,
+          "E": 0
+        },
+        "flipped_grades": {
+          "A": 1,
+          "B": 2,
+          "C": 0,
+          "D": 0,
+          "E": 0
+        },
+        "flips": 3,
+        "flips_already_in_review": 1,
+        "grades": {
+          "A": 11,
+          "B": 6,
+          "C": 42,
+          "D": 6,
+          "E": 0
+        },
+        "n": 65,
+        "only_A_rejects": 1,
+        "only_B_rejects": 2,
+        "questions": 65,
+        "quote_prefix_grades": {
+          "A": 0,
+          "B": 4,
+          "C": 10,
+          "D": 1,
+          "E": 0
+        },
+        "review": {
+          "A_questions_hit": 1,
+          "alerts": 3,
+          "grades": {
+            "A": 1,
+            "B": 2,
+            "C": 0,
+            "D": 0,
+            "E": 0
+          },
+          "hit_A": 1,
+          "miss_A": 10,
+          "non_A_alerts": 2
+        },
+        "review_or_flip": {
+          "A_questions_hit": 2,
+          "alerts": 5,
+          "grades": {
+            "A": 2,
+            "B": 3,
+            "C": 0,
+            "D": 0,
+            "E": 0
+          },
+          "hit_A": 2,
+          "miss_A": 9,
+          "non_A_alerts": 3
+        },
+        "rule_conflicts": 0,
+        "scored": 64,
+        "verbatim_grades": {
+          "A": 0,
+          "B": 4,
+          "C": 9,
+          "D": 1,
+          "E": 0
+        }
+      },
+      "fixed_ce": {
+        "A_no_signal_with_claims": 10,
+        "A_no_signal_without_claims": 2,
+        "A_questions": 14,
+        "choice_rejected": 2,
+        "claims_detected": 55,
+        "decisions": {
+          "check_order": 4,
+          "no_signal": 58,
+          "refused": 1,
+          "review": 2
+        },
+        "final_judge_true_grades": {
+          "A": 14,
+          "B": 1,
+          "C": 33,
+          "D": 4,
+          "E": 0
+        },
+        "flipped_grades": {
+          "A": 1,
+          "B": 1,
+          "C": 2,
+          "D": 1,
+          "E": 0
+        },
+        "flips": 5,
+        "flips_already_in_review": 1,
+        "grades": {
+          "A": 14,
+          "B": 2,
+          "C": 43,
+          "D": 6,
+          "E": 0
+        },
+        "n": 65,
+        "only_A_rejects": 2,
+        "only_B_rejects": 3,
+        "questions": 65,
+        "quote_prefix_grades": {
+          "A": 0,
+          "B": 0,
+          "C": 11,
+          "D": 2,
+          "E": 0
+        },
+        "review": {
+          "A_questions_hit": 1,
+          "alerts": 2,
+          "grades": {
+            "A": 1,
+            "B": 0,
+            "C": 1,
+            "D": 0,
+            "E": 0
+          },
+          "hit_A": 1,
+          "miss_A": 13,
+          "non_A_alerts": 1
+        },
+        "review_or_flip": {
+          "A_questions_hit": 2,
+          "alerts": 6,
+          "grades": {
+            "A": 2,
+            "B": 1,
+            "C": 2,
+            "D": 1,
+            "E": 0
+          },
+          "hit_A": 2,
+          "miss_A": 12,
+          "non_A_alerts": 4
+        },
+        "rule_conflicts": 0,
+        "scored": 64,
+        "verbatim_grades": {
+          "A": 0,
+          "B": 0,
+          "C": 10,
+          "D": 2,
+          "E": 0
+        }
+      },
+      "policy": {
+        "A_no_signal_with_claims": 9,
+        "A_no_signal_without_claims": 2,
+        "A_questions": 11,
+        "choice_rejected": 1,
+        "claims_detected": 54,
+        "decisions": {
+          "check_order": 3,
+          "no_signal": 60,
+          "refused": 1,
+          "review": 1
+        },
+        "final_judge_true_grades": {
+          "A": 11,
+          "B": 1,
+          "C": 35,
+          "D": 5,
+          "E": 0
+        },
+        "flipped_grades": {
+          "A": 0,
+          "B": 1,
+          "C": 1,
+          "D": 1,
+          "E": 0
+        },
+        "flips": 3,
+        "flips_already_in_review": 0,
+        "grades": {
+          "A": 11,
+          "B": 2,
+          "C": 46,
+          "D": 6,
+          "E": 0
+        },
+        "n": 65,
+        "only_A_rejects": 0,
+        "only_B_rejects": 3,
+        "questions": 65,
+        "quote_prefix_grades": {
+          "A": 0,
+          "B": 0,
+          "C": 11,
+          "D": 1,
+          "E": 0
+        },
+        "review": {
+          "A_questions_hit": 0,
+          "alerts": 1,
+          "grades": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 1,
+            "E": 0
+          },
+          "hit_A": 0,
+          "miss_A": 11,
+          "non_A_alerts": 1
+        },
+        "review_or_flip": {
+          "A_questions_hit": 0,
+          "alerts": 4,
+          "grades": {
+            "A": 0,
+            "B": 1,
+            "C": 1,
+            "D": 2,
+            "E": 0
+          },
+          "hit_A": 0,
+          "miss_A": 11,
+          "non_A_alerts": 4
+        },
+        "rule_conflicts": 0,
+        "scored": 64,
+        "verbatim_grades": {
+          "A": 0,
+          "B": 0,
+          "C": 11,
+          "D": 1,
+          "E": 0
+        }
+      }
+    },
+    "groups_checked_for_consistency": 128,
+    "groups_with_distinct_scores": 19,
+    "multiplicity": {
+      "1": 74,
+      "2": 41,
+      "3": 13
+    },
+    "unique": {
+      "A_no_signal_with_claims": 16,
+      "A_no_signal_without_claims": 4,
+      "A_questions": 19,
+      "choice_rejected": 6,
+      "claims_detected": 105,
+      "decisions": {
+        "check_order": 6,
+        "no_signal": 115,
+        "refused": 1,
+        "review": 6
+      },
+      "final_judge_true_grades": {
+        "A": 24,
+        "B": 2,
+        "C": 64,
+        "D": 9,
+        "E": 0
+      },
+      "flipped_grades": {
+        "A": 2,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 0
+      },
+      "flips": 8,
+      "flips_already_in_review": 2,
+      "grades": {
+        "A": 24,
+        "B": 7,
+        "C": 85,
+        "D": 12,
+        "E": 0
+      },
+      "n": 128,
+      "only_A_rejects": 3,
+      "only_B_rejects": 5,
+      "questions": 65,
+      "quote_prefix_grades": {
+        "A": 0,
+        "B": 4,
+        "C": 22,
+        "D": 3,
+        "E": 0
+      },
+      "review": {
+        "A_questions_hit": 1,
+        "alerts": 6,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 1,
+          "D": 1,
+          "E": 0
+        },
+        "hit_A": 2,
+        "miss_A": 22,
+        "non_A_alerts": 4
+      },
+      "review_or_flip": {
+        "A_questions_hit": 3,
+        "alerts": 12,
+        "grades": {
+          "A": 4,
+          "B": 4,
+          "C": 2,
+          "D": 2,
+          "E": 0
+        },
+        "hit_A": 4,
+        "miss_A": 20,
+        "non_A_alerts": 8
+      },
+      "rule_conflicts": 0,
+      "scored": 127,
+      "verbatim_grades": {
+        "A": 0,
+        "B": 4,
+        "C": 20,
+        "D": 3,
+        "E": 0
+      }
+    }
+  },
+  "facts": {
+    "aligned_unsupported": {
+      "abstain": 52,
+      "conflict": 148,
+      "matched": 58
+    },
+    "choice": {
+      "flips": 42,
+      "flips_supported": 16,
+      "flips_unsupported": 26,
+      "metrics": {
+        "A_first": {
+          "blocked_true": 41,
+          "blocked_wrong": 178,
+          "pairs": 143
+        },
+        "B_first": {
+          "blocked_true": 33,
+          "blocked_wrong": 158,
+          "pairs": 131
+        },
+        "balanced": {
+          "blocked_true": 38,
+          "blocked_wrong": 173,
+          "pairs": 141
+        },
+        "cautious_reject": {
+          "blocked_true": 29,
+          "blocked_wrong": 155,
+          "pairs": 131
+        },
+        "require_agreement": {
+          "blocked_true": 45,
+          "blocked_wrong": 181,
+          "pairs": 143
+        }
+      },
+      "n": 516,
+      "only_A_rejects": 35,
+      "only_B_rejects": 7
+    },
+    "frozen": {
+      "aligned": {
+        "abstentions": 108,
+        "blocked_true": 3,
+        "blocked_wrong": 148,
+        "n_pairs": 258,
+        "pairs": 145
+      },
+      "aligned_or_both": {
+        "abstentions": 0,
+        "blocked_true": 6,
+        "blocked_wrong": 171,
+        "n_pairs": 258,
+        "pairs": 166
+      },
+      "aligned_or_choice": {
+        "abstentions": 0,
+        "blocked_true": 41,
+        "blocked_wrong": 224,
+        "n_pairs": 258,
+        "pairs": 186
+      },
+      "aligned_or_json": {
+        "abstentions": 0,
+        "blocked_true": 0,
+        "blocked_wrong": 99,
+        "n_pairs": 108,
+        "pairs": 99
+      },
+      "aligned_or_nli": {
+        "abstentions": 0,
+        "blocked_true": 8,
+        "blocked_wrong": 181,
+        "n_pairs": 258,
+        "pairs": 174
+      },
+      "aligned_roles": {
+        "abstentions": 108,
+        "blocked_true": 3,
+        "blocked_wrong": 135,
+        "n_pairs": 258,
+        "pairs": 132
+      },
+      "anchored": {
+        "abstentions": 128,
+        "blocked_true": 9,
+        "blocked_wrong": 113,
+        "n_pairs": 258,
+        "pairs": 104
+      },
+      "choice": {
+        "abstentions": 0,
+        "blocked_true": 38,
+        "blocked_wrong": 173,
+        "n_pairs": 258,
+        "pairs": 141
+      },
+      "choice_agreed": {
+        "abstentions": 0,
+        "blocked_true": 29,
+        "blocked_wrong": 155,
+        "n_pairs": 258,
+        "pairs": 131
+      },
+      "choice_either": {
+        "abstentions": 0,
+        "blocked_true": 45,
+        "blocked_wrong": 181,
+        "n_pairs": 258,
+        "pairs": 143
+      },
+      "json_failure": {
+        "abstentions": 0,
+        "blocked_true": 0,
+        "blocked_wrong": 8,
+        "n_pairs": 108,
+        "pairs": 8
+      },
+      "json_judge": {
+        "abstentions": 0,
+        "blocked_true": 0,
+        "blocked_wrong": 8,
+        "n_pairs": 108,
+        "pairs": 8
+      },
+      "nli": {
+        "abstentions": 0,
+        "blocked_true": 5,
+        "blocked_wrong": 109,
+        "n_pairs": 258,
+        "pairs": 107
+      },
+      "scoped": {
+        "abstentions": 125,
+        "blocked_true": 8,
+        "blocked_wrong": 122,
+        "n_pairs": 258,
+        "pairs": 114
+      }
+    },
+    "json_common_subset": {
+      "aligned": {
+        "abstentions": 12,
+        "blocked_true": 0,
+        "blocked_wrong": 98,
+        "n_pairs": 108,
+        "pairs": 98
+      },
+      "aligned_or_both": {
+        "abstentions": 0,
+        "blocked_true": 1,
+        "blocked_wrong": 105,
+        "n_pairs": 108,
+        "pairs": 104
+      },
+      "aligned_or_choice": {
+        "abstentions": 0,
+        "blocked_true": 11,
+        "blocked_wrong": 108,
+        "n_pairs": 108,
+        "pairs": 97
+      },
+      "aligned_or_json": {
+        "abstentions": 0,
+        "blocked_true": 0,
+        "blocked_wrong": 99,
+        "n_pairs": 108,
+        "pairs": 99
+      },
+      "aligned_or_nli": {
+        "abstentions": 0,
+        "blocked_true": 2,
+        "blocked_wrong": 107,
+        "n_pairs": 108,
+        "pairs": 105
+      },
+      "aligned_roles": {
+        "abstentions": 12,
+        "blocked_true": 0,
+        "blocked_wrong": 98,
+        "n_pairs": 108,
+        "pairs": 98
+      },
+      "anchored": {
+        "abstentions": 17,
+        "blocked_true": 1,
+        "blocked_wrong": 90,
+        "n_pairs": 108,
+        "pairs": 89
+      },
+      "choice": {
+        "abstentions": 0,
+        "blocked_true": 11,
+        "blocked_wrong": 76,
+        "n_pairs": 108,
+        "pairs": 65
+      },
+      "choice_agreed": {
+        "abstentions": 0,
+        "blocked_true": 8,
+        "blocked_wrong": 69,
+        "n_pairs": 108,
+        "pairs": 61
+      },
+      "choice_either": {
+        "abstentions": 0,
+        "blocked_true": 16,
+        "blocked_wrong": 78,
+        "n_pairs": 108,
+        "pairs": 63
+      },
+      "json_failure": {
+        "abstentions": 0,
+        "blocked_true": 0,
+        "blocked_wrong": 8,
+        "n_pairs": 108,
+        "pairs": 8
+      },
+      "json_judge": {
+        "abstentions": 0,
+        "blocked_true": 0,
+        "blocked_wrong": 8,
+        "n_pairs": 108,
+        "pairs": 8
+      },
+      "nli": {
+        "abstentions": 0,
+        "blocked_true": 2,
+        "blocked_wrong": 65,
+        "n_pairs": 108,
+        "pairs": 63
+      },
+      "scoped": {
+        "abstentions": 12,
+        "blocked_true": 0,
+        "blocked_wrong": 98,
+        "n_pairs": 108,
+        "pairs": 98
+      }
+    },
+    "json_verification": {
+      "n": 216,
+      "parsed": 208,
+      "parsed_rejections": 0,
+      "parsed_unsupported": 100,
+      "unparsed_rejections": 8
+    },
+    "nli": {
+      "chunk": {
+        "argmax": {
+          "blocked_true": 84,
+          "blocked_wrong": 192,
+          "pairs": 123
+        },
+        "conservative": {
+          "blocked_true": 6,
+          "blocked_wrong": 93,
+          "pairs": 91
+        },
+        "contradiction": {
+          "blocked_true": 18,
+          "blocked_wrong": 118,
+          "pairs": 111
+        },
+        "require_support": {
+          "blocked_true": 86,
+          "blocked_wrong": 197,
+          "pairs": 124
+        }
+      },
+      "sentences": {
+        "argmax": {
+          "blocked_true": 75,
+          "blocked_wrong": 197,
+          "pairs": 134
+        },
+        "conservative": {
+          "blocked_true": 8,
+          "blocked_wrong": 109,
+          "pairs": 105
+        },
+        "contradiction": {
+          "blocked_true": 26,
+          "blocked_wrong": 138,
+          "pairs": 122
+        },
+        "require_support": {
+          "blocked_true": 77,
+          "blocked_wrong": 200,
+          "pairs": 133
+        }
+      },
+      "whole": {
+        "argmax": {
+          "blocked_true": 79,
+          "blocked_wrong": 195,
+          "pairs": 129
+        },
+        "conservative": {
+          "blocked_true": 5,
+          "blocked_wrong": 109,
+          "pairs": 107
+        },
+        "contradiction": {
+          "blocked_true": 26,
+          "blocked_wrong": 139,
+          "pairs": 125
+        },
+        "require_support": {
+          "blocked_true": 81,
+          "blocked_wrong": 198,
+          "pairs": 128
+        }
+      },
+      "with_heading": {
+        "argmax": {
+          "blocked_true": 66,
+          "blocked_wrong": 194,
+          "pairs": 139
+        },
+        "conservative": {
+          "blocked_true": 6,
+          "blocked_wrong": 109,
+          "pairs": 105
+        },
+        "contradiction": {
+          "blocked_true": 24,
+          "blocked_wrong": 139,
+          "pairs": 127
+        },
+        "require_support": {
+          "blocked_true": 70,
+          "blocked_wrong": 196,
+          "pairs": 137
+        }
+      }
+    },
+    "splits": {
+      "alignment": {
+        "flips": 6,
+        "flips_supported": 4,
+        "flips_unsupported": 2,
+        "only_A_rejects": 5,
+        "only_B_rejects": 1,
+        "summary": {
+          "aligned": {
+            "abstentions": 28,
+            "blocked_true": 2,
+            "blocked_wrong": 13,
+            "n_pairs": 40,
+            "pairs": 11
+          },
+          "aligned_or_both": {
+            "abstentions": 0,
+            "blocked_true": 3,
+            "blocked_wrong": 18,
+            "n_pairs": 40,
+            "pairs": 16
+          },
+          "aligned_or_choice": {
+            "abstentions": 0,
+            "blocked_true": 12,
+            "blocked_wrong": 35,
+            "n_pairs": 40,
+            "pairs": 24
+          },
+          "aligned_or_nli": {
+            "abstentions": 0,
+            "blocked_true": 3,
+            "blocked_wrong": 19,
+            "n_pairs": 40,
+            "pairs": 17
+          },
+          "aligned_roles": {
+            "abstentions": 28,
+            "blocked_true": 2,
+            "blocked_wrong": 7,
+            "n_pairs": 40,
+            "pairs": 5
+          },
+          "anchored": {
+            "abstentions": 34,
+            "blocked_true": 3,
+            "blocked_wrong": 5,
+            "n_pairs": 40,
+            "pairs": 2
+          },
+          "choice": {
+            "abstentions": 0,
+            "blocked_true": 10,
+            "blocked_wrong": 29,
+            "n_pairs": 40,
+            "pairs": 21
+          },
+          "choice_agreed": {
+            "abstentions": 0,
+            "blocked_true": 7,
+            "blocked_wrong": 28,
+            "n_pairs": 40,
+            "pairs": 23
+          },
+          "choice_either": {
+            "abstentions": 0,
+            "blocked_true": 11,
+            "blocked_wrong": 30,
+            "n_pairs": 40,
+            "pairs": 22
+          },
+          "nli": {
+            "abstentions": 0,
+            "blocked_true": 1,
+            "blocked_wrong": 15,
+            "n_pairs": 40,
+            "pairs": 15
+          },
+          "scoped": {
+            "abstentions": 34,
+            "blocked_true": 3,
+            "blocked_wrong": 5,
+            "n_pairs": 40,
+            "pairs": 2
+          }
+        },
+        "timing": {
+          "aligned_us": {
+            "p50": 195.8,
+            "p95": 450.2
+          },
+          "nli_max_batch_delta": 0.0,
+          "nli_single_median_ms": 186.18,
+          "nli_single_samples": 18
+        }
+      },
+      "challenge": {
+        "flips": 2,
+        "flips_supported": 1,
+        "flips_unsupported": 1,
+        "only_A_rejects": 2,
+        "only_B_rejects": 0,
+        "summary": {
+          "aligned": {
+            "abstentions": 7,
+            "blocked_true": 0,
+            "blocked_wrong": 20,
+            "n_pairs": 24,
+            "pairs": 20
+          },
+          "aligned_or_both": {
+            "abstentions": 0,
+            "blocked_true": 1,
+            "blocked_wrong": 23,
+            "n_pairs": 24,
+            "pairs": 22
+          },
+          "aligned_or_choice": {
+            "abstentions": 0,
+            "blocked_true": 3,
+            "blocked_wrong": 24,
+            "n_pairs": 24,
+            "pairs": 21
+          },
+          "aligned_or_json": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 20,
+            "n_pairs": 24,
+            "pairs": 20
+          },
+          "aligned_or_nli": {
+            "abstentions": 0,
+            "blocked_true": 2,
+            "blocked_wrong": 24,
+            "n_pairs": 24,
+            "pairs": 22
+          },
+          "aligned_roles": {
+            "abstentions": 7,
+            "blocked_true": 0,
+            "blocked_wrong": 20,
+            "n_pairs": 24,
+            "pairs": 20
+          },
+          "anchored": {
+            "abstentions": 12,
+            "blocked_true": 1,
+            "blocked_wrong": 12,
+            "n_pairs": 24,
+            "pairs": 11
+          },
+          "choice": {
+            "abstentions": 0,
+            "blocked_true": 3,
+            "blocked_wrong": 18,
+            "n_pairs": 24,
+            "pairs": 15
+          },
+          "choice_agreed": {
+            "abstentions": 0,
+            "blocked_true": 2,
+            "blocked_wrong": 17,
+            "n_pairs": 24,
+            "pairs": 15
+          },
+          "choice_either": {
+            "abstentions": 0,
+            "blocked_true": 3,
+            "blocked_wrong": 18,
+            "n_pairs": 24,
+            "pairs": 15
+          },
+          "json_failure": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 1,
+            "n_pairs": 24,
+            "pairs": 1
+          },
+          "json_judge": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 1,
+            "n_pairs": 24,
+            "pairs": 1
+          },
+          "nli": {
+            "abstentions": 0,
+            "blocked_true": 2,
+            "blocked_wrong": 20,
+            "n_pairs": 24,
+            "pairs": 18
+          },
+          "scoped": {
+            "abstentions": 7,
+            "blocked_true": 0,
+            "blocked_wrong": 20,
+            "n_pairs": 24,
+            "pairs": 20
+          }
+        },
+        "timing": {
+          "aligned_us": {
+            "p50": 224.55,
+            "p95": 470.6
+          },
+          "nli_max_batch_delta": 1e-07,
+          "nli_single_median_ms": 271.6995,
+          "nli_single_samples": 18
+        }
+      },
+      "dev": {
+        "flips": 12,
+        "flips_supported": 6,
+        "flips_unsupported": 6,
+        "only_A_rejects": 7,
+        "only_B_rejects": 5,
+        "summary": {
+          "aligned": {
+            "abstentions": 3,
+            "blocked_true": 0,
+            "blocked_wrong": 41,
+            "n_pairs": 44,
+            "pairs": 41
+          },
+          "aligned_or_both": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 42,
+            "n_pairs": 44,
+            "pairs": 42
+          },
+          "aligned_or_choice": {
+            "abstentions": 0,
+            "blocked_true": 3,
+            "blocked_wrong": 44,
+            "n_pairs": 44,
+            "pairs": 41
+          },
+          "aligned_or_json": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 41,
+            "n_pairs": 44,
+            "pairs": 41
+          },
+          "aligned_or_nli": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 43,
+            "n_pairs": 44,
+            "pairs": 43
+          },
+          "aligned_roles": {
+            "abstentions": 3,
+            "blocked_true": 0,
+            "blocked_wrong": 41,
+            "n_pairs": 44,
+            "pairs": 41
+          },
+          "anchored": {
+            "abstentions": 3,
+            "blocked_true": 0,
+            "blocked_wrong": 41,
+            "n_pairs": 44,
+            "pairs": 41
+          },
+          "choice": {
+            "abstentions": 0,
+            "blocked_true": 3,
+            "blocked_wrong": 30,
+            "n_pairs": 44,
+            "pairs": 27
+          },
+          "choice_agreed": {
+            "abstentions": 0,
+            "blocked_true": 1,
+            "blocked_wrong": 25,
+            "n_pairs": 44,
+            "pairs": 24
+          },
+          "choice_either": {
+            "abstentions": 0,
+            "blocked_true": 7,
+            "blocked_wrong": 31,
+            "n_pairs": 44,
+            "pairs": 25
+          },
+          "json_failure": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 3,
+            "n_pairs": 44,
+            "pairs": 3
+          },
+          "json_judge": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 3,
+            "n_pairs": 44,
+            "pairs": 3
+          },
+          "nli": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 21,
+            "n_pairs": 44,
+            "pairs": 21
+          },
+          "scoped": {
+            "abstentions": 3,
+            "blocked_true": 0,
+            "blocked_wrong": 41,
+            "n_pairs": 44,
+            "pairs": 41
+          }
+        },
+        "timing": {
+          "aligned_us": {
+            "p50": 292.3,
+            "p95": 496.7
+          },
+          "nli_max_batch_delta": 2e-07,
+          "nli_single_median_ms": 219.786,
+          "nli_single_samples": 18
+        }
+      },
+      "holdout": {
+        "flips": 3,
+        "flips_supported": 1,
+        "flips_unsupported": 2,
+        "only_A_rejects": 3,
+        "only_B_rejects": 0,
+        "summary": {
+          "aligned": {
+            "abstentions": 2,
+            "blocked_true": 0,
+            "blocked_wrong": 37,
+            "n_pairs": 40,
+            "pairs": 37
+          },
+          "aligned_or_both": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 40,
+            "n_pairs": 40,
+            "pairs": 40
+          },
+          "aligned_or_choice": {
+            "abstentions": 0,
+            "blocked_true": 5,
+            "blocked_wrong": 40,
+            "n_pairs": 40,
+            "pairs": 35
+          },
+          "aligned_or_json": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 38,
+            "n_pairs": 40,
+            "pairs": 38
+          },
+          "aligned_or_nli": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 40,
+            "n_pairs": 40,
+            "pairs": 40
+          },
+          "aligned_roles": {
+            "abstentions": 2,
+            "blocked_true": 0,
+            "blocked_wrong": 37,
+            "n_pairs": 40,
+            "pairs": 37
+          },
+          "anchored": {
+            "abstentions": 2,
+            "blocked_true": 0,
+            "blocked_wrong": 37,
+            "n_pairs": 40,
+            "pairs": 37
+          },
+          "choice": {
+            "abstentions": 0,
+            "blocked_true": 5,
+            "blocked_wrong": 28,
+            "n_pairs": 40,
+            "pairs": 23
+          },
+          "choice_agreed": {
+            "abstentions": 0,
+            "blocked_true": 5,
+            "blocked_wrong": 27,
+            "n_pairs": 40,
+            "pairs": 22
+          },
+          "choice_either": {
+            "abstentions": 0,
+            "blocked_true": 6,
+            "blocked_wrong": 29,
+            "n_pairs": 40,
+            "pairs": 23
+          },
+          "json_failure": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 4,
+            "n_pairs": 40,
+            "pairs": 4
+          },
+          "json_judge": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 4,
+            "n_pairs": 40,
+            "pairs": 4
+          },
+          "nli": {
+            "abstentions": 0,
+            "blocked_true": 0,
+            "blocked_wrong": 24,
+            "n_pairs": 40,
+            "pairs": 24
+          },
+          "scoped": {
+            "abstentions": 2,
+            "blocked_true": 0,
+            "blocked_wrong": 37,
+            "n_pairs": 40,
+            "pairs": 37
+          }
+        },
+        "timing": {
+          "aligned_us": {
+            "p50": 221.35,
+            "p95": 453.9
+          },
+          "nli_max_batch_delta": 1e-07,
+          "nli_single_median_ms": 217.454,
+          "nli_single_samples": 18
+        }
+      },
+      "reserve": {
+        "flips": 12,
+        "flips_supported": 2,
+        "flips_unsupported": 10,
+        "only_A_rejects": 11,
+        "only_B_rejects": 1,
+        "summary": {
+          "aligned": {
+            "abstentions": 42,
+            "blocked_true": 1,
+            "blocked_wrong": 13,
+            "contradiction": [
+              10,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              3,
+              15
+            ],
+            "pairs": 12
+          },
+          "aligned_or_both": {
+            "abstentions": 0,
+            "blocked_true": 1,
+            "blocked_wrong": 18,
+            "contradiction": [
+              15,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              3,
+              15
+            ],
+            "pairs": 17
+          },
+          "aligned_or_choice": {
+            "abstentions": 0,
+            "blocked_true": 3,
+            "blocked_wrong": 32,
+            "contradiction": [
+              22,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              10,
+              15
+            ],
+            "pairs": 29
+          },
+          "aligned_or_nli": {
+            "abstentions": 0,
+            "blocked_true": 2,
+            "blocked_wrong": 20,
+            "contradiction": [
+              17,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              3,
+              15
+            ],
+            "pairs": 18
+          },
+          "aligned_roles": {
+            "abstentions": 42,
+            "blocked_true": 1,
+            "blocked_wrong": 13,
+            "contradiction": [
+              10,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              3,
+              15
+            ],
+            "pairs": 12
+          },
+          "anchored": {
+            "abstentions": 41,
+            "blocked_true": 1,
+            "blocked_wrong": 10,
+            "contradiction": [
+              7,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              3,
+              15
+            ],
+            "pairs": 9
+          },
+          "choice": {
+            "abstentions": 0,
+            "blocked_true": 2,
+            "blocked_wrong": 29,
+            "contradiction": [
+              20,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              9,
+              15
+            ],
+            "pairs": 27
+          },
+          "choice_agreed": {
+            "abstentions": 0,
+            "blocked_true": 1,
+            "blocked_wrong": 20,
+            "contradiction": [
+              15,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              5,
+              15
+            ],
+            "pairs": 19
+          },
+          "choice_either": {
+            "abstentions": 0,
+            "blocked_true": 3,
+            "blocked_wrong": 30,
+            "contradiction": [
+              20,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              10,
+              15
+            ],
+            "pairs": 27
+          },
+          "nli": {
+            "abstentions": 0,
+            "blocked_true": 1,
+            "blocked_wrong": 11,
+            "contradiction": [
+              11,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              0,
+              15
+            ],
+            "pairs": 11
+          },
+          "scoped": {
+            "abstentions": 43,
+            "blocked_true": 1,
+            "blocked_wrong": 11,
+            "contradiction": [
+              8,
+              35
+            ],
+            "n_pairs": 50,
+            "neutral": [
+              3,
+              15
+            ],
+            "pairs": 10
+          }
+        },
+        "timing": {
+          "aligned_us": {
+            "p50": 281.25,
+            "p95": 838.9
+          },
+          "nli_max_batch_delta": 0.0,
+          "nli_single_median_ms": 199.2135,
+          "nli_single_samples": 18
+        }
+      },
+      "transfer": {
+        "flips": 7,
+        "flips_supported": 2,
+        "flips_unsupported": 5,
+        "only_A_rejects": 7,
+        "only_B_rejects": 0,
+        "summary": {
+          "aligned": {
+            "abstentions": 26,
+            "blocked_true": 0,
+            "blocked_wrong": 24,
+            "n_pairs": 60,
+            "pairs": 24
+          },
+          "aligned_or_both": {
+            "abstentions": 0,
+            "blocked_true": 1,
+            "blocked_wrong": 30,
+            "n_pairs": 60,
+            "pairs": 29
+          },
+          "aligned_or_choice": {
+            "abstentions": 0,
+            "blocked_true": 15,
+            "blocked_wrong": 49,
+            "n_pairs": 60,
+            "pairs": 36
+          },
+          "aligned_or_nli": {
+            "abstentions": 0,
+            "blocked_true": 1,
+            "blocked_wrong": 35,
+            "n_pairs": 60,
+            "pairs": 34
+          },
+          "aligned_roles": {
+            "abstentions": 26,
+            "blocked_true": 0,
+            "blocked_wrong": 17,
+            "n_pairs": 60,
+            "pairs": 17
+          },
+          "anchored": {
+            "abstentions": 36,
+            "blocked_true": 4,
+            "blocked_wrong": 8,
+            "n_pairs": 60,
+            "pairs": 4
+          },
+          "choice": {
+            "abstentions": 0,
+            "blocked_true": 15,
+            "blocked_wrong": 39,
+            "n_pairs": 60,
+            "pairs": 28
+          },
+          "choice_agreed": {
+            "abstentions": 0,
+            "blocked_true": 13,
+            "blocked_wrong": 38,
+            "n_pairs": 60,
+            "pairs": 28
+          },
+          "choice_either": {
+            "abstentions": 0,
+            "blocked_true": 15,
+            "blocked_wrong": 43,
+            "n_pairs": 60,
+            "pairs": 31
+          },
+          "nli": {
+            "abstentions": 0,
+            "blocked_true": 1,
+            "blocked_wrong": 18,
+            "n_pairs": 60,
+            "pairs": 18
+          },
+          "scoped": {
+            "abstentions": 36,
+            "blocked_true": 4,
+            "blocked_wrong": 8,
+            "n_pairs": 60,
+            "pairs": 4
+          }
+        },
+        "timing": {
+          "aligned_us": {
+            "p50": 243.45,
+            "p95": 460.0
+          },
+          "nli_max_batch_delta": 0.0,
+          "nli_single_median_ms": 172.0865,
+          "nli_single_samples": 18
+        }
+      }
+    }
+  },
+  "protocol": {
+    "nli": {
+      "batches": [
+        8
+      ],
+      "repo": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "threads": 3,
+      "weights_sha256": "7c8e29f1115986d032e92b0fbaa0bdef1062a46f658b08705f237c05014a8541"
+    },
+    "qwen": {
+      "audit_batch": 4,
+      "audit_batched_ms_per_statement": 2010.66,
+      "choice_batch": 6,
+      "choice_batched_ms_per_statement": 1665.45,
+      "config_manifest_digest": "51e8924d8a4457900d1e7c3f2d7e79925e5a6b01a04ce7988c8e94e1208cf3e3",
+      "decode": "greedy,no_thinking",
+      "dtype": "float32",
+      "json_batch": 6,
+      "model": "Qwen3-1.7B",
+      "quote_resumed": 271,
+      "quote_unique_inferences": 271,
+      "quote_verifier": "aligned",
+      "torch": "2.14.1+cpu",
+      "transformers": "4.57.6"
+    },
+    "rule_repeats": 5
+  },
+  "sources_sha256": {
+    "answer-audit.json": "961d5f7aa9835bec24824a3417e2a26c608d6736175e5b33f5bb92b9aec9e051",
+    "answer-review.json": "bd2f563a8d2bca34fd43272f6b3f2c4dc77ee0b79a68d4943e6c980a41133c0b",
+    "grounding-first.json": "4f60a270872f1c1a8fb5a3db35fb185dce35c0f2b39e2a5142621475367d0ebb",
+    "local-choice.json": "46408281318957904c7090c438ee4ee02aef9305214f380fe5bc81fd2aaab4d1",
+    "local-numbers.json": "dc05aea3c50f309dd32d9248f8c2573101fd8b6e52b70624c82a4a56a1713e29",
+    "local-numbers.jsonl": "b0f8d7ca44749c27b02b88029e8e710208b90f0789ea37743cbfa8a6c38480c3",
+    "local-quote.json": "da2324a84c8b4e20bd21da0c0d8c40cb86c487492bc13add0772fb74f496a193",
+    "local-quote.jsonl": "8d3ab4a4bec1587b6d3962dd6e302e987c714b0e224f89ac515abb378b4fb939",
+    "nli-alignment.json": "027d1d33ab53cd735790bc17c90b9cbf3dfc5e3a45ff38f101abacc113815dd2",
+    "nli-challenge.json": "5183bb553c0dc31dcc8d1b9d0c0ab24a8bb84456dfe32d6df74a6b0d800be0c9",
+    "nli-dev.json": "8ef1d62848a9e8cab4a86d5324848a1db2863391d65fe57a9b2fbe8a784ef00f",
+    "nli-holdout.json": "e416732bbfc686c82f77a8f44aa5fd3b1c5571bede9aa09be07d5c02a8454158",
+    "nli-reserve.json": "e5848a0ab463a9e0d5c134b6736609ae2a4562bec4e884dae4187e7a9eb7e333",
+    "nli-transfer.json": "8c70651c63594d19598ecb3b4bfdbe91e290a4ac5380db5c48baca45b6ba6bb0"
+  }
+}

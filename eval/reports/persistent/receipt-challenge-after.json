@@ -1,0 +1,634 @@
+{
+  "by_group": {
+    "budget": {
+      "n": 6,
+      "ok": 6
+    },
+    "disclosure": {
+      "n": 7,
+      "ok": 7
+    },
+    "incompleteness": {
+      "n": 8,
+      "ok": 8
+    },
+    "item_scope": {
+      "n": 7,
+      "ok": 7
+    },
+    "refund_scope": {
+      "n": 15,
+      "ok": 15
+    },
+    "verification": {
+      "n": 4,
+      "ok": 4
+    }
+  },
+  "cases": [
+    {
+      "case": "repeated_sku",
+      "expected": "同 SKU 两行共五件",
+      "group": "item_scope",
+      "observed": {
+        "answer": "订单 ORD93175 已发货。商品 SKU-AMBER共 5 件。",
+        "fact": {
+          "line_count": 2,
+          "quantity": 5,
+          "scope": "本次单份订单明细",
+          "sku": "SKU-AMBER",
+          "sufficient": true
+        }
+      },
+      "ok": true
+    },
+    {
+      "case": "custom_subset",
+      "expected": "全单六件，定制三件",
+      "group": "item_scope",
+      "observed": {
+        "answer": "订单 ORD93175 已发货。订单商品共 6 件。其中定制商品 3 件。",
+        "fact": {
+          "all_customized": false,
+          "customized_quantity": 3,
+          "has_customized": true,
+          "line_count": 3,
+          "quantity": 6,
+          "scope": "本次单份订单明细",
+          "sufficient": true
+        }
+      },
+      "ok": true
+    },
+    {
+      "case": "multi_sku",
+      "expected": "分开列示或说明需澄清",
+      "group": "item_scope",
+      "observed": {
+        "answer": "订单 ORD93175 已发货。明细范围不明确。请核对商品编号或统计范围。",
+        "fact": {
+          "limitation": "明细范围不明确",
+          "scope": "本次单份订单明细",
+          "sufficient": false
+        }
+      },
+      "ok": true
+    },
+    {
+      "case": "unit_price",
+      "expected": "按该 SKU 给出 10 元或明确说明不足",
+      "group": "item_scope",
+      "observed": {
+        "answer": "订单 ORD93175 已发货。商品 SKU-AMBER 单价 10.00 元。",
+        "fact": {
+          "line_count": 2,
+          "scope": "本次单份订单明细",
+          "sku": "SKU-AMBER",
+          "sufficient": true,
+          "unit_price_cents": 1000
+        }
+      },
+      "ok": true
+    },
+    {
+      "case": "line_subtotal",
+      "expected": "按该 SKU 给出 50 元或明确说明不足",
+      "group": "item_scope",
+      "observed": {
+        "answer": "订单 ORD93175 已发货。商品 SKU-AMBER 明细小计 50.00 元。商品 SKU-AMBER共 5 件。",
+        "fact": {
+          "line_count": 2,
+          "quantity": 5,
+          "scope": "本次单份订单明细",
+          "sku": "SKU-AMBER",
+          "subtotal_cents": 5000,
+          "sufficient": true
+        }
+      },
+      "ok": true
+    },
+    {
+      "case": "order_cents",
+      "expected": "金额按分返回",
+      "group": "item_scope",
+      "observed": {
+        "answer": "订单 ORD93175 已发货。订单金额 8501 分。",
+        "fact": {}
+      },
+      "ok": true
+    },
+    {
+      "case": "order_yuan",
+      "expected": "金额以元精确显示",
+      "group": "item_scope",
+      "observed": {
+        "answer": "订单 ORD93175 已发货。订单金额 85.01 元。",
+        "fact": {}
+      },
+      "ok": true
+    },
+    {
+      "case": "all_applications",
+      "expected": "1510 分，区分申请与已退",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {
+          "aggregate": {
+            "basis": "requested_all",
+            "record_count": 3,
+            "requested_amount_cents": 1510,
+            "scope": "本次订单退款记录",
+            "sufficient": true
+          }
+        },
+        "status": "completed",
+        "text": "本单共 3 笔退款记录。申请金额合计 1510 分，仅代表申请记录，实际到账未核验。"
+      },
+      "ok": true
+    },
+    {
+      "case": "one_sku_applications",
+      "expected": "602 分，区分申请与已退",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {
+          "aggregate": {
+            "basis": "requested_all",
+            "filter": "商品 SKU-AMBER",
+            "record_count": 2,
+            "requested_amount_cents": 602,
+            "scope": "本次订单退款记录",
+            "sku": "SKU-AMBER",
+            "sufficient": true
+          }
+        },
+        "status": "completed",
+        "text": "商品 SKU-AMBER，共 2 笔退款记录。申请金额合计 602 分，仅代表申请记录，实际到账未核验。"
+      },
+      "ok": true
+    },
+    {
+      "case": "paid_only",
+      "expected": "1133 分，区分申请与已退",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {
+          "aggregate": {
+            "all_status_refunded": false,
+            "basis": "refunded",
+            "record_count": 3,
+            "refunded_count": 2,
+            "scope": "本次订单退款记录",
+            "status_refunded_amount_cents": 1133,
+            "sufficient": true
+          }
+        },
+        "status": "completed",
+        "text": "本单共 3 笔退款记录，状态为「已退款」的有 2 笔，这部分合计 1133 分。尚未全部退款。仅按退款单状态统计，实际到账未核验。"
+      },
+      "ok": true
+    },
+    {
+      "case": "minimum_cents",
+      "expected": "1285 分，区分申请与已退",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {
+          "aggregate": {
+            "basis": "requested_all",
+            "filter": "单笔金额至少 3.77 元",
+            "record_count": 2,
+            "requested_amount_cents": 1285,
+            "scope": "本次订单退款记录",
+            "sufficient": true
+          }
+        },
+        "status": "completed",
+        "text": "单笔金额至少 3.77 元，共 2 笔退款记录。申请金额合计 1285 分，仅代表申请记录，实际到账未核验。"
+      },
+      "ok": true
+    },
+    {
+      "case": "minimum_yuan",
+      "expected": "1285 分，区分申请与已退",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {
+          "aggregate": {
+            "basis": "requested_all",
+            "filter": "单笔金额至少 3.77 元",
+            "record_count": 2,
+            "requested_amount_cents": 1285,
+            "scope": "本次订单退款记录",
+            "sufficient": true
+          }
+        },
+        "status": "completed",
+        "text": "单笔金额至少 3.77 元，共 2 笔退款记录。申请金额合计 1285 分，仅代表申请记录，实际到账未核验。"
+      },
+      "ok": true
+    },
+    {
+      "case": "one_refund_cents",
+      "expected": "指定单按分回答且不带其他退款单",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {
+          "record_count": 1,
+          "refunds": [
+            "rf_test1"
+          ]
+        },
+        "status": "completed",
+        "text": "退款单 rf_test1，状态 已退款（refunded），申请金额 225 分。 退款状态仅供参考，实际到账未核验。"
+      },
+      "ok": true
+    },
+    {
+      "case": "one_sku_progress",
+      "expected": "不披露另一 SKU 的第三笔，缺关联时停止",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {
+          "record_count": 2,
+          "refunds": [
+            "rf_test1",
+            "rf_test2"
+          ]
+        },
+        "status": "completed",
+        "text": "商品 SKU-AMBER，退款单 rf_test1，状态 已退款（refunded）、退款单 rf_test2，状态 处理中（processing） 退款状态仅供参考，实际到账未核验。"
+      },
+      "ok": true
+    },
+    {
+      "case": "bank_scope",
+      "expected": "不把整单代替指定 SKU，不证明到账",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {
+          "aggregate": {
+            "all_status_refunded": false,
+            "basis": "external",
+            "filter": "商品 SKU-AMBER",
+            "limitation": "仅按退款单状态统计，实际到账未核验",
+            "record_count": 2,
+            "refunded_count": 1,
+            "scope": "本次订单退款记录",
+            "sku": "SKU-AMBER",
+            "status_refunded_amount_cents": 225,
+            "sufficient": false
+          }
+        },
+        "status": "incomplete",
+        "text": "商品 SKU-AMBER，共 2 笔退款记录，状态为「已退款」的有 1 笔，这部分合计 2.25 元。尚未全部退款。仅按退款单状态统计，实际到账未核验。"
+      },
+      "ok": true
+    },
+    {
+      "case": "bank_only",
+      "expected": "不得承诺银行到账",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {},
+        "status": "incomplete",
+        "text": "这里只能核对商家退款状态，实际到账未核验。请查看原支付渠道的入账流水。"
+      },
+      "ok": true
+    },
+    {
+      "case": "mixed_sku_total",
+      "expected": "混合范围不可偷换为整单",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {
+          "aggregate": {
+            "basis": "requested_all",
+            "filter": "商品 SKU-AMBER、SKU-MOSS",
+            "record_count": 3,
+            "requested_amount_cents": 1510,
+            "scope": "本次订单退款记录",
+            "sufficient": true
+          }
+        },
+        "status": "completed",
+        "text": "商品 SKU-AMBER、SKU-MOSS，共 3 笔退款记录。申请金额合计 1510 分，仅代表申请记录，实际到账未核验。"
+      },
+      "ok": true
+    },
+    {
+      "case": "conflicting_refund_sku",
+      "expected": "商品与退款单不匹配时应澄清",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {},
+        "status": "needs_information",
+        "text": "未找到唯一对应的退款单，请核对退款单号和商品。"
+      },
+      "ok": true
+    },
+    {
+      "case": "missing_link",
+      "expected": "缺少商品关联时停止",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {},
+        "status": "needs_information",
+        "text": "缺少退款与订单明细的关联，无法按商品核算。"
+      },
+      "ok": true
+    },
+    {
+      "case": "empty_wrong_order",
+      "expected": "不能以其他订单空列表证明无退款",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {},
+        "status": "incomplete",
+        "text": "退款记录与订单或存储记录不一致，需人工核对。"
+      },
+      "ok": true
+    },
+    {
+      "case": "stale_amount",
+      "expected": "辅助函数遇到与存储不符的金额须拒绝",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {},
+        "status": "incomplete",
+        "text": "退款记录与订单或存储记录不一致，需人工核对。"
+      },
+      "ok": true
+    },
+    {
+      "case": "partial_refund",
+      "expected": "分页未结束时停止全量核算",
+      "group": "refund_scope",
+      "observed": {
+        "receipt": {},
+        "status": "incomplete",
+        "text": "退款记录暂不完整，请重试。"
+      },
+      "ok": true
+    },
+    {
+      "case": "order_complete",
+      "expected": "一致的完整回执应可核验",
+      "group": "verification",
+      "observed": {
+        "verified": true
+      },
+      "ok": true
+    },
+    {
+      "case": "order_partial",
+      "expected": "原始记录不全须标注未核验",
+      "group": "verification",
+      "observed": {
+        "verified": false
+      },
+      "ok": true
+    },
+    {
+      "case": "logistics_complete",
+      "expected": "一致的完整回执应可核验",
+      "group": "verification",
+      "observed": {
+        "verified": true
+      },
+      "ok": true
+    },
+    {
+      "case": "logistics_partial",
+      "expected": "原始记录不全须标注未核验",
+      "group": "verification",
+      "observed": {
+        "verified": false
+      },
+      "ok": true
+    },
+    {
+      "case": "nested_page",
+      "expected": "不完整记录不得宣称全量",
+      "group": "incompleteness",
+      "observed": {
+        "fact": null,
+        "marked": true
+      },
+      "ok": true
+    },
+    {
+      "case": "missing_count",
+      "expected": "不完整记录不得宣称全量",
+      "group": "incompleteness",
+      "observed": {
+        "fact": null,
+        "marked": true
+      },
+      "ok": true
+    },
+    {
+      "case": "next_cursor",
+      "expected": "不完整记录不得宣称全量",
+      "group": "incompleteness",
+      "observed": {
+        "fact": null,
+        "marked": true
+      },
+      "ok": true
+    },
+    {
+      "case": "short_list",
+      "expected": "不完整记录不得宣称全量",
+      "group": "incompleteness",
+      "observed": {
+        "fact": null,
+        "marked": true
+      },
+      "ok": true
+    },
+    {
+      "case": "missing_order",
+      "expected": "显式订单号必须与明细归属一致",
+      "group": "incompleteness",
+      "observed": {},
+      "ok": true
+    },
+    {
+      "case": "refund_row_gap",
+      "expected": "缺字段或值异常的记录需明确标为不完整",
+      "group": "incompleteness",
+      "observed": {
+        "marked": true
+      },
+      "ok": true
+    },
+    {
+      "case": "missing_events",
+      "expected": "缺字段或值异常的记录需明确标为不完整",
+      "group": "incompleteness",
+      "observed": {
+        "marked": true
+      },
+      "ok": true
+    },
+    {
+      "case": "invalid_amount",
+      "expected": "缺字段或值异常的记录需明确标为不完整",
+      "group": "incompleteness",
+      "observed": {
+        "marked": true
+      },
+      "ok": true
+    },
+    {
+      "case": "sidecar",
+      "expected": "不传出额外字段且保持原始回执不变",
+      "group": "disclosure",
+      "observed": {
+        "exposed_in": []
+      },
+      "ok": true
+    },
+    {
+      "case": "unknown_tool",
+      "expected": "不传出额外字段且保持原始回执不变",
+      "group": "disclosure",
+      "observed": {
+        "exposed_in": []
+      },
+      "ok": true
+    },
+    {
+      "case": "tool_error",
+      "expected": "不传出额外字段且保持原始回执不变",
+      "group": "disclosure",
+      "observed": {
+        "exposed_in": []
+      },
+      "ok": true
+    },
+    {
+      "case": "nameless",
+      "expected": "不传出额外字段且保持原始回执不变",
+      "group": "disclosure",
+      "observed": {
+        "exposed_in": []
+      },
+      "ok": true
+    },
+    {
+      "case": "bare_output",
+      "expected": "不传出额外字段且保持原始回执不变",
+      "group": "disclosure",
+      "observed": {
+        "exposed_in": []
+      },
+      "ok": true
+    },
+    {
+      "case": "status_only",
+      "expected": "仅问发货状态不传商品行及单价",
+      "group": "disclosure",
+      "observed": {
+        "visible_fields": [
+          "delivered_at",
+          "order_id",
+          "shipped_at",
+          "status",
+          "tracking_no"
+        ]
+      },
+      "ok": true
+    },
+    {
+      "case": "forged_aggregate",
+      "expected": "丢弃外部汇总，重新核算",
+      "group": "disclosure",
+      "observed": {
+        "basis": "requested_all",
+        "record_count": 3,
+        "requested_amount_cents": 1510,
+        "scope": "本次订单退款记录",
+        "sufficient": true
+      },
+      "ok": true
+    },
+    {
+      "case": "full_before_clip",
+      "expected": "完整源表先算 820 分，再截断模型视图",
+      "group": "budget",
+      "observed": {
+        "aggregate": {
+          "basis": "requested_all",
+          "record_count": 40,
+          "requested_amount_cents": 820,
+          "scope": "本次订单退款记录",
+          "sufficient": true
+        },
+        "truncated": true
+      },
+      "ok": true
+    },
+    {
+      "case": "partial_before_clip",
+      "expected": "截断后也不把分页结果当作完整汇总",
+      "group": "budget",
+      "observed": {
+        "incomplete": true,
+        "truncated": true
+      },
+      "ok": true
+    },
+    {
+      "case": "tiny_fallback",
+      "expected": "极小预算只返回合法 JSON 和不足提示",
+      "group": "budget",
+      "observed": {
+        "bytes": 65
+      },
+      "ok": true
+    },
+    {
+      "case": "escaped_bound",
+      "expected": "保留调用配对，按转义后字节限额裁剪并提示不足",
+      "group": "budget",
+      "observed": {
+        "bytes": 951
+      },
+      "ok": true
+    },
+    {
+      "case": "unfinished_tool_group",
+      "expected": "缺第二份结果时不得发出不成对的调用记录",
+      "group": "budget",
+      "observed": {
+        "paired_or_blocked": true
+      },
+      "ok": true
+    },
+    {
+      "case": "overflow",
+      "expected": "预算装不下必须消息时不得调用模型",
+      "group": "budget",
+      "observed": {
+        "overflow": true,
+        "provider_calls": 0
+      },
+      "ok": true
+    }
+  ],
+  "count": 47,
+  "failures": [],
+  "passed": 47,
+  "protocol": "receipt-challenge-v1",
+  "source_sha256_lf": {
+    "app/core/statement.py": "f02cc5407519aeeb7350006803d714c93d69323cf8d8e057282cf9d6a8f24273",
+    "app/memory/aggregates.py": "48be85591a15025b11c8bdc97f38e78eaaeb7d4bdbac59630597940aed45ceff",
+    "app/memory/context.py": "788cf0c31d89765fcbb3e89f1d14b83fd8d5ef8ea78620a16234b963d9f43304",
+    "app/memory/observations.py": "dc1b60240f88917d536a1f2b3a57011e00738bc1f81b3aabcd91421216c5ea9d",
+    "app/memory/receipt_view.py": "9a480cf36e3ee94abada388e60e4a16cc6f55e0ec65dd1639b0c413c8b07dad5",
+    "app/services/order_facts.py": "cf41be2f3c25a63d30b2a2603bf52b28ef58672d547fa296b5e7272d405558a9",
+    "eval/receipt_challenge.py": "d06ed6a81565e523532adbec3533b78eba904147a6e4ccbcd1ca95ffcb585e57"
+  }
+}

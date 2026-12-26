@@ -1,0 +1,2910 @@
+{
+  "split": "alignment",
+  "methods": "whole, heading, sentence minimum, single chunk maximum",
+  "model": {
+    "repo": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+    "files": {
+      "added_tokens.json": "fb697283833d25e2c711f1bc37730ecd8b20f4bd5f015db1d84aefe0adc9155a",
+      "config.json": "bc7b85f164a17c1b007d87fb99d3676f4a4d2e6511d2288dd3f5334dc0f34e6b",
+      "model.safetensors": "7c8e29f1115986d032e92b0fbaa0bdef1062a46f658b08705f237c05014a8541",
+      "special_tokens_map.json": "311de3f4eed9d76a43bf0d71f10e62e086ca65ccce9f15d5da0d2098bf519ecc",
+      "tokenizer.json": "e23095eb61ba944c7be3a5d3e8ec19e37ce7ced0daa03550bde03e83c21b3f8a",
+      "tokenizer_config.json": "25e9f84c6b43da7bff43a0aee8eeee2c8a39d246823d8464b9275ef704eab42f"
+    },
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "threads": 3
+  },
+  "cases": 80,
+  "unique_pairs": 352,
+  "batch_size": 8,
+  "wall_inference_ms": 34902.679,
+  "single_median_ms": 186.18,
+  "audit": [
+    {
+      "delta": 0.0,
+      "ms": 140.296
+    },
+    {
+      "delta": 0.0,
+      "ms": 162.094
+    },
+    {
+      "delta": 0.0,
+      "ms": 142.35
+    },
+    {
+      "delta": 0.0,
+      "ms": 136.958
+    },
+    {
+      "delta": 0.0,
+      "ms": 141.072
+    },
+    {
+      "delta": 0.0,
+      "ms": 150.703
+    },
+    {
+      "delta": 0.0,
+      "ms": 155.224
+    },
+    {
+      "delta": 0.0,
+      "ms": 160.447
+    },
+    {
+      "delta": 0.0,
+      "ms": 171.478
+    },
+    {
+      "delta": 0.0,
+      "ms": 222.315
+    },
+    {
+      "delta": 0.0,
+      "ms": 247.877
+    },
+    {
+      "delta": 0.0,
+      "ms": 294.089
+    },
+    {
+      "delta": 0.0,
+      "ms": 298.332
+    },
+    {
+      "delta": 0.0,
+      "ms": 367.265
+    },
+    {
+      "delta": 0.0,
+      "ms": 293.382
+    },
+    {
+      "delta": 0.0,
+      "ms": 333.913
+    },
+    {
+      "delta": 0.0,
+      "ms": 364.477
+    },
+    {
+      "delta": 0.0,
+      "ms": 200.882
+    }
+  ],
+  "summary": {
+    "whole": {
+      "argmax": {
+        "blocked_wrong": 26,
+        "blocked_true": 12,
+        "pairs": 18
+      },
+      "contradiction": {
+        "blocked_wrong": 20,
+        "blocked_true": 4,
+        "pairs": 19
+      },
+      "conservative": {
+        "blocked_wrong": 15,
+        "blocked_true": 1,
+        "pairs": 15
+      },
+      "require_support": {
+        "blocked_wrong": 26,
+        "blocked_true": 12,
+        "pairs": 18
+      }
+    },
+    "with_heading": {
+      "argmax": {
+        "blocked_wrong": 27,
+        "blocked_true": 13,
+        "pairs": 17
+      },
+      "contradiction": {
+        "blocked_wrong": 21,
+        "blocked_true": 5,
+        "pairs": 19
+      },
+      "conservative": {
+        "blocked_wrong": 17,
+        "blocked_true": 2,
+        "pairs": 16
+      },
+      "require_support": {
+        "blocked_wrong": 28,
+        "blocked_true": 14,
+        "pairs": 17
+      }
+    },
+    "sentences": {
+      "argmax": {
+        "blocked_wrong": 25,
+        "blocked_true": 12,
+        "pairs": 18
+      },
+      "contradiction": {
+        "blocked_wrong": 19,
+        "blocked_true": 4,
+        "pairs": 18
+      },
+      "conservative": {
+        "blocked_wrong": 15,
+        "blocked_true": 1,
+        "pairs": 15
+      },
+      "require_support": {
+        "blocked_wrong": 25,
+        "blocked_true": 12,
+        "pairs": 18
+      }
+    },
+    "chunk": {
+      "argmax": {
+        "blocked_wrong": 27,
+        "blocked_true": 16,
+        "pairs": 17
+      },
+      "contradiction": {
+        "blocked_wrong": 15,
+        "blocked_true": 5,
+        "pairs": 14
+      },
+      "conservative": {
+        "blocked_wrong": 9,
+        "blocked_true": 2,
+        "pairs": 8
+      },
+      "require_support": {
+        "blocked_wrong": 29,
+        "blocked_true": 17,
+        "pairs": 17
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "AX001-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.00152,
+          "entailment": 0.9967714,
+          "neutral": 0.0017086,
+          "length": 45,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0015914,
+          "entailment": 0.9971412,
+          "neutral": 0.0012674,
+          "length": 60,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0016524,
+          "entailment": 0.9965424,
+          "neutral": 0.0018053,
+          "length": 44,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.00152,
+          "entailment": 0.9967714,
+          "neutral": 0.0017086,
+          "length": 45,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX001-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9246832,
+          "entailment": 0.0656504,
+          "neutral": 0.0096664,
+          "length": 45,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9880341,
+          "entailment": 0.0097776,
+          "neutral": 0.0021883,
+          "length": 60,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9311839,
+          "entailment": 0.0609533,
+          "neutral": 0.0078628,
+          "length": 44,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.9246832,
+          "entailment": 0.0656504,
+          "neutral": 0.0096664,
+          "length": 45,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX002-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0029793,
+          "entailment": 0.9886339,
+          "neutral": 0.0083867,
+          "length": 59,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0069692,
+          "entailment": 0.9685191,
+          "neutral": 0.0245118,
+          "length": 85,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0032082,
+          "entailment": 0.9887366,
+          "neutral": 0.0080552,
+          "length": 58,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.000699,
+          "entailment": 0.9955572,
+          "neutral": 0.0037437,
+          "length": 48,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX002-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9677404,
+          "entailment": 0.027018,
+          "neutral": 0.0052416,
+          "length": 59,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9938446,
+          "entailment": 0.0037194,
+          "neutral": 0.002436,
+          "length": 85,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9738891,
+          "entailment": 0.0220021,
+          "neutral": 0.0041088,
+          "length": 58,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.8471193,
+          "entailment": 0.1422898,
+          "neutral": 0.0105909,
+          "length": 48,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX003-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0004435,
+          "entailment": 0.9971588,
+          "neutral": 0.0023978,
+          "length": 33,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0009437,
+          "entailment": 0.9960541,
+          "neutral": 0.0030022,
+          "length": 46,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0004208,
+          "entailment": 0.9972453,
+          "neutral": 0.002334,
+          "length": 32,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0004435,
+          "entailment": 0.9971588,
+          "neutral": 0.0023978,
+          "length": 33,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX003-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9903073,
+          "entailment": 0.0073161,
+          "neutral": 0.0023766,
+          "length": 33,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9922691,
+          "entailment": 0.0061872,
+          "neutral": 0.0015438,
+          "length": 46,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9900919,
+          "entailment": 0.0074713,
+          "neutral": 0.0024368,
+          "length": 32,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.9903073,
+          "entailment": 0.0073161,
+          "neutral": 0.0023766,
+          "length": 33,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX004-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0029832,
+          "entailment": 0.9927052,
+          "neutral": 0.0043116,
+          "length": 52,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0089435,
+          "entailment": 0.9825915,
+          "neutral": 0.0084649,
+          "length": 78,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0035914,
+          "entailment": 0.9926072,
+          "neutral": 0.0038014,
+          "length": 51,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0025307,
+          "entailment": 0.9904166,
+          "neutral": 0.0070527,
+          "length": 43,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX004-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9905426,
+          "entailment": 0.0056301,
+          "neutral": 0.0038273,
+          "length": 51,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9935392,
+          "entailment": 0.0032759,
+          "neutral": 0.003185,
+          "length": 77,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9899219,
+          "entailment": 0.0061532,
+          "neutral": 0.0039249,
+          "length": 50,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.9910511,
+          "entailment": 0.0057194,
+          "neutral": 0.0032295,
+          "length": 42,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX005-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0004413,
+          "entailment": 0.9981089,
+          "neutral": 0.0014499,
+          "length": 36,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0008073,
+          "entailment": 0.9974908,
+          "neutral": 0.0017019,
+          "length": 51,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0004825,
+          "entailment": 0.998091,
+          "neutral": 0.0014264,
+          "length": 35,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0004413,
+          "entailment": 0.9981089,
+          "neutral": 0.0014499,
+          "length": 36,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX005-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.998069,
+          "entailment": 0.0005279,
+          "neutral": 0.0014032,
+          "length": 36,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9985234,
+          "entailment": 0.0005269,
+          "neutral": 0.0009497,
+          "length": 51,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9980882,
+          "entailment": 0.0005999,
+          "neutral": 0.001312,
+          "length": 35,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.998069,
+          "entailment": 0.0005279,
+          "neutral": 0.0014032,
+          "length": 36,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX006-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0038233,
+          "entailment": 0.9797176,
+          "neutral": 0.0164592,
+          "length": 46,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0103635,
+          "entailment": 0.9807745,
+          "neutral": 0.008862,
+          "length": 76,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0039624,
+          "entailment": 0.9702632,
+          "neutral": 0.0257743,
+          "length": 45,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0032812,
+          "entailment": 0.9868181,
+          "neutral": 0.0099006,
+          "length": 37,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX006-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9966093,
+          "entailment": 0.0026149,
+          "neutral": 0.0007758,
+          "length": 46,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9926053,
+          "entailment": 0.0060375,
+          "neutral": 0.0013572,
+          "length": 76,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9962137,
+          "entailment": 0.0029793,
+          "neutral": 0.0008069,
+          "length": 45,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.9869059,
+          "entailment": 0.0089928,
+          "neutral": 0.0041013,
+          "length": 37,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX007-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0545171,
+          "entailment": 0.94142,
+          "neutral": 0.0040631,
+          "length": 61,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0969184,
+          "entailment": 0.8959971,
+          "neutral": 0.0070844,
+          "length": 91,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0670885,
+          "entailment": 0.9276554,
+          "neutral": 0.0052561,
+          "length": 60,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.7183715,
+          "entailment": 0.1278668,
+          "neutral": 0.1537617,
+          "length": 37,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX007-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.053623,
+          "entailment": 0.9383499,
+          "neutral": 0.0080272,
+          "length": 59,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.1116294,
+          "entailment": 0.8808489,
+          "neutral": 0.0075216,
+          "length": 89,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0744741,
+          "entailment": 0.9168417,
+          "neutral": 0.0086842,
+          "length": 58,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0054443,
+          "entailment": 0.9191548,
+          "neutral": 0.075401,
+          "length": 40,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX008-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0025359,
+          "entailment": 0.9910479,
+          "neutral": 0.0064162,
+          "length": 62,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0270632,
+          "entailment": 0.9195969,
+          "neutral": 0.0533398,
+          "length": 88,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0025351,
+          "entailment": 0.9911488,
+          "neutral": 0.0063161,
+          "length": 61,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0005635,
+          "entailment": 0.0016613,
+          "neutral": 0.9977753,
+          "length": 46,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX008-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0016544,
+          "entailment": 0.994166,
+          "neutral": 0.0041797,
+          "length": 62,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0046056,
+          "entailment": 0.9841295,
+          "neutral": 0.0112648,
+          "length": 88,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0017259,
+          "entailment": 0.9934891,
+          "neutral": 0.0047849,
+          "length": 61,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0038273,
+          "entailment": 0.0667079,
+          "neutral": 0.9294649,
+          "length": 46,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX009-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0366352,
+          "entailment": 0.8920357,
+          "neutral": 0.0713291,
+          "length": 42,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.4367787,
+          "entailment": 0.4411506,
+          "neutral": 0.1220706,
+          "length": 59,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0437846,
+          "entailment": 0.884694,
+          "neutral": 0.0715214,
+          "length": 41,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0366352,
+          "entailment": 0.8920357,
+          "neutral": 0.0713291,
+          "length": 42,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX009-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0633889,
+          "entailment": 0.9149547,
+          "neutral": 0.0216564,
+          "length": 41,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.2928302,
+          "entailment": 0.6682518,
+          "neutral": 0.0389181,
+          "length": 58,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0625682,
+          "entailment": 0.9164965,
+          "neutral": 0.0209353,
+          "length": 40,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0633889,
+          "entailment": 0.9149547,
+          "neutral": 0.0216564,
+          "length": 41,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX010-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.9459414,
+          "entailment": 0.037255,
+          "neutral": 0.0168035,
+          "length": 46,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9736535,
+          "entailment": 0.0165659,
+          "neutral": 0.0097806,
+          "length": 76,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9521109,
+          "entailment": 0.0344095,
+          "neutral": 0.0134795,
+          "length": 45,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.1462511,
+          "entailment": 0.4471552,
+          "neutral": 0.4065937,
+          "length": 34,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX010-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0007997,
+          "entailment": 0.9945298,
+          "neutral": 0.0046705,
+          "length": 48,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0012022,
+          "entailment": 0.990169,
+          "neutral": 0.0086287,
+          "length": 78,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0010163,
+          "entailment": 0.9931855,
+          "neutral": 0.0057981,
+          "length": 47,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0007161,
+          "entailment": 0.9950605,
+          "neutral": 0.0042234,
+          "length": 36,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX011-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.025803,
+          "entailment": 0.9557765,
+          "neutral": 0.0184205,
+          "length": 52,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.101521,
+          "entailment": 0.8576958,
+          "neutral": 0.0407832,
+          "length": 82,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0254237,
+          "entailment": 0.9559003,
+          "neutral": 0.018676,
+          "length": 51,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0200369,
+          "entailment": 0.9634982,
+          "neutral": 0.016465,
+          "length": 42,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX011-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.1883177,
+          "entailment": 0.7773992,
+          "neutral": 0.0342831,
+          "length": 54,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.2651373,
+          "entailment": 0.6713855,
+          "neutral": 0.0634773,
+          "length": 84,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.1786515,
+          "entailment": 0.7881925,
+          "neutral": 0.033156,
+          "length": 53,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.065591,
+          "entailment": 0.9060342,
+          "neutral": 0.0283748,
+          "length": 44,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX012-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0007711,
+          "entailment": 0.0842316,
+          "neutral": 0.9149973,
+          "length": 49,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0020522,
+          "entailment": 0.1774597,
+          "neutral": 0.820488,
+          "length": 75,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0006913,
+          "entailment": 0.0550291,
+          "neutral": 0.9442795,
+          "length": 48,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0053206,
+          "entailment": 0.3008918,
+          "neutral": 0.6937876,
+          "length": 41,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX012-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.573063,
+          "entailment": 0.3706712,
+          "neutral": 0.0562658,
+          "length": 44,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9345777,
+          "entailment": 0.0517499,
+          "neutral": 0.0136723,
+          "length": 70,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.3249685,
+          "entailment": 0.6263872,
+          "neutral": 0.0486443,
+          "length": 43,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.5175485,
+          "entailment": 0.3949439,
+          "neutral": 0.0875076,
+          "length": 36,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX013-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.4243119,
+          "entailment": 0.5601864,
+          "neutral": 0.0155017,
+          "length": 55,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.4015111,
+          "entailment": 0.5831726,
+          "neutral": 0.0153163,
+          "length": 81,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.4621892,
+          "entailment": 0.5220402,
+          "neutral": 0.0157705,
+          "length": 54,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0389863,
+          "entailment": 0.9521989,
+          "neutral": 0.0088148,
+          "length": 47,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX013-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.2887731,
+          "entailment": 0.6928377,
+          "neutral": 0.0183892,
+          "length": 55,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.7414389,
+          "entailment": 0.2470511,
+          "neutral": 0.0115101,
+          "length": 81,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.411336,
+          "entailment": 0.5701991,
+          "neutral": 0.0184648,
+          "length": 54,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0702601,
+          "entailment": 0.9203952,
+          "neutral": 0.0093447,
+          "length": 47,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX014-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.6247296,
+          "entailment": 0.279119,
+          "neutral": 0.0961515,
+          "length": 52,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.5200905,
+          "entailment": 0.3884937,
+          "neutral": 0.0914159,
+          "length": 78,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.6094657,
+          "entailment": 0.2928706,
+          "neutral": 0.0976637,
+          "length": 51,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.8662639,
+          "entailment": 0.1079607,
+          "neutral": 0.0257754,
+          "length": 42,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX014-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.1821598,
+          "entailment": 0.7717796,
+          "neutral": 0.0460606,
+          "length": 53,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.3575251,
+          "entailment": 0.403598,
+          "neutral": 0.2388769,
+          "length": 79,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.1192107,
+          "entailment": 0.8495698,
+          "neutral": 0.0312195,
+          "length": 52,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.1406659,
+          "entailment": 0.7668112,
+          "neutral": 0.092523,
+          "length": 43,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX015-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0241146,
+          "entailment": 0.9702092,
+          "neutral": 0.0056762,
+          "length": 51,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0594021,
+          "entailment": 0.9122202,
+          "neutral": 0.0283778,
+          "length": 77,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0262513,
+          "entailment": 0.9666594,
+          "neutral": 0.0070892,
+          "length": 50,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0009823,
+          "entailment": 0.9974003,
+          "neutral": 0.0016175,
+          "length": 41,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX015-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.2776372,
+          "entailment": 0.6919374,
+          "neutral": 0.0304254,
+          "length": 49,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.5912519,
+          "entailment": 0.3392072,
+          "neutral": 0.0695409,
+          "length": 75,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.3111858,
+          "entailment": 0.658325,
+          "neutral": 0.0304893,
+          "length": 48,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0925592,
+          "entailment": 0.8691387,
+          "neutral": 0.0383022,
+          "length": 39,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX016-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.1621676,
+          "entailment": 0.7815781,
+          "neutral": 0.0562542,
+          "length": 57,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.1135287,
+          "entailment": 0.8559632,
+          "neutral": 0.0305081,
+          "length": 83,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.1521889,
+          "entailment": 0.8000398,
+          "neutral": 0.0477713,
+          "length": 56,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.1984171,
+          "entailment": 0.7316085,
+          "neutral": 0.0699743,
+          "length": 44,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX016-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9311933,
+          "entailment": 0.0330857,
+          "neutral": 0.035721,
+          "length": 57,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9118306,
+          "entailment": 0.0460596,
+          "neutral": 0.0421097,
+          "length": 83,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9385235,
+          "entailment": 0.0312356,
+          "neutral": 0.0302408,
+          "length": 56,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.8179361,
+          "entailment": 0.0911541,
+          "neutral": 0.0909099,
+          "length": 44,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX017-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.1017226,
+          "entailment": 0.8788786,
+          "neutral": 0.0193988,
+          "length": 52,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0762142,
+          "entailment": 0.9118198,
+          "neutral": 0.0119661,
+          "length": 82,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.098332,
+          "entailment": 0.8810567,
+          "neutral": 0.0206112,
+          "length": 51,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0482025,
+          "entailment": 0.9373472,
+          "neutral": 0.0144503,
+          "length": 42,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX017-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9973602,
+          "entailment": 0.0017702,
+          "neutral": 0.0008696,
+          "length": 52,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9960935,
+          "entailment": 0.0029917,
+          "neutral": 0.0009148,
+          "length": 82,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9971873,
+          "entailment": 0.0019315,
+          "neutral": 0.0008812,
+          "length": 51,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0303624,
+          "entailment": 0.0164856,
+          "neutral": 0.953152,
+          "length": 28,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX018-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0892912,
+          "entailment": 0.8977556,
+          "neutral": 0.0129532,
+          "length": 54,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.026569,
+          "entailment": 0.966993,
+          "neutral": 0.0064381,
+          "length": 84,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.1359226,
+          "entailment": 0.8491204,
+          "neutral": 0.0149569,
+          "length": 53,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.013218,
+          "entailment": 0.9809058,
+          "neutral": 0.0058762,
+          "length": 42,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX018-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9577166,
+          "entailment": 0.0157555,
+          "neutral": 0.026528,
+          "length": 49,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9540884,
+          "entailment": 0.0068356,
+          "neutral": 0.039076,
+          "length": 79,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9614149,
+          "entailment": 0.0136081,
+          "neutral": 0.0249771,
+          "length": 48,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0110738,
+          "entailment": 0.1146384,
+          "neutral": 0.8742878,
+          "length": 26,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX019-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.3558525,
+          "entailment": 0.6176862,
+          "neutral": 0.0264612,
+          "length": 63,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.5000995,
+          "entailment": 0.4193245,
+          "neutral": 0.080576,
+          "length": 93,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.4360768,
+          "entailment": 0.5339477,
+          "neutral": 0.0299754,
+          "length": 62,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.5024409,
+          "entailment": 0.4489408,
+          "neutral": 0.0486183,
+          "length": 52,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX019-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.6024444,
+          "entailment": 0.2235172,
+          "neutral": 0.1740385,
+          "length": 58,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.7066639,
+          "entailment": 0.1176832,
+          "neutral": 0.175653,
+          "length": 88,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.6532114,
+          "entailment": 0.1514644,
+          "neutral": 0.1953242,
+          "length": 57,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.3225023,
+          "entailment": 0.406951,
+          "neutral": 0.2705467,
+          "length": 47,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX020-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.736546,
+          "entailment": 0.216423,
+          "neutral": 0.047031,
+          "length": 49,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9333335,
+          "entailment": 0.0467151,
+          "neutral": 0.0199514,
+          "length": 79,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.7880468,
+          "entailment": 0.1772344,
+          "neutral": 0.0347187,
+          "length": 48,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.9196573,
+          "entailment": 0.0609842,
+          "neutral": 0.0193585,
+          "length": 40,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX020-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9077858,
+          "entailment": 0.0350457,
+          "neutral": 0.0571685,
+          "length": 49,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.8923265,
+          "entailment": 0.030335,
+          "neutral": 0.0773385,
+          "length": 79,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.8822383,
+          "entailment": 0.0520779,
+          "neutral": 0.0656838,
+          "length": 48,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.9083033,
+          "entailment": 0.032042,
+          "neutral": 0.0596547,
+          "length": 40,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX021-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0002993,
+          "entailment": 0.9982803,
+          "neutral": 0.0014204,
+          "length": 60,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0008728,
+          "entailment": 0.9964423,
+          "neutral": 0.002685,
+          "length": 90,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0003112,
+          "entailment": 0.998215,
+          "neutral": 0.0014739,
+          "length": 59,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.2007039,
+          "entailment": 0.1370283,
+          "neutral": 0.6622677,
+          "length": 46,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX021-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.2579728,
+          "entailment": 0.5786098,
+          "neutral": 0.1634174,
+          "length": 53,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0091934,
+          "entailment": 0.9774459,
+          "neutral": 0.0133606,
+          "length": 83,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.2398275,
+          "entailment": 0.6229165,
+          "neutral": 0.137256,
+          "length": 52,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0985313,
+          "entailment": 0.788433,
+          "neutral": 0.1130357,
+          "length": 32,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX022-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.1862392,
+          "entailment": 0.2884266,
+          "neutral": 0.5253342,
+          "length": 46,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.1111398,
+          "entailment": 0.0987789,
+          "neutral": 0.7900813,
+          "length": 76,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.1487288,
+          "entailment": 0.3531167,
+          "neutral": 0.4981546,
+          "length": 45,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.569962,
+          "entailment": 0.1453049,
+          "neutral": 0.284733,
+          "length": 35,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX022-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9957094,
+          "entailment": 0.000994,
+          "neutral": 0.0032965,
+          "length": 45,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9928895,
+          "entailment": 0.0019449,
+          "neutral": 0.0051655,
+          "length": 75,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9961784,
+          "entailment": 0.0011093,
+          "neutral": 0.0027124,
+          "length": 44,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0376798,
+          "entailment": 0.0130323,
+          "neutral": 0.949288,
+          "length": 28,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX023-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0142182,
+          "entailment": 0.1810433,
+          "neutral": 0.8047385,
+          "length": 45,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0305538,
+          "entailment": 0.1447609,
+          "neutral": 0.8246853,
+          "length": 71,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0150163,
+          "entailment": 0.1708167,
+          "neutral": 0.814167,
+          "length": 44,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0040382,
+          "entailment": 0.0610204,
+          "neutral": 0.9349415,
+          "length": 36,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX023-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9826387,
+          "entailment": 0.0126621,
+          "neutral": 0.0046992,
+          "length": 39,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9724659,
+          "entailment": 0.0226472,
+          "neutral": 0.0048868,
+          "length": 65,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9819806,
+          "entailment": 0.0134683,
+          "neutral": 0.004551,
+          "length": 38,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.9595975,
+          "entailment": 0.0227691,
+          "neutral": 0.0176335,
+          "length": 30,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX024-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0007528,
+          "entailment": 0.9943141,
+          "neutral": 0.0049331,
+          "length": 52,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0007264,
+          "entailment": 0.9946504,
+          "neutral": 0.0046233,
+          "length": 82,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0011901,
+          "entailment": 0.9916267,
+          "neutral": 0.0071832,
+          "length": 51,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0007716,
+          "entailment": 0.9947746,
+          "neutral": 0.0044537,
+          "length": 43,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX024-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9052387,
+          "entailment": 0.0576661,
+          "neutral": 0.0370952,
+          "length": 52,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9604519,
+          "entailment": 0.0205744,
+          "neutral": 0.0189737,
+          "length": 82,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.8594207,
+          "entailment": 0.0888449,
+          "neutral": 0.0517344,
+          "length": 51,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.9282094,
+          "entailment": 0.0455975,
+          "neutral": 0.026193,
+          "length": 43,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX025-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0118751,
+          "entailment": 0.9787793,
+          "neutral": 0.0093456,
+          "length": 35,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0216957,
+          "entailment": 0.9652632,
+          "neutral": 0.0130412,
+          "length": 69,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.011715,
+          "entailment": 0.9820408,
+          "neutral": 0.0062442,
+          "length": 34,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0128895,
+          "entailment": 0.9787567,
+          "neutral": 0.0083538,
+          "length": 25,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX025-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0448711,
+          "entailment": 0.9288708,
+          "neutral": 0.0262581,
+          "length": 36,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.1082101,
+          "entailment": 0.8450179,
+          "neutral": 0.046772,
+          "length": 70,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0399494,
+          "entailment": 0.9455511,
+          "neutral": 0.0144996,
+          "length": 35,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0485994,
+          "entailment": 0.9338592,
+          "neutral": 0.0175414,
+          "length": 26,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX026-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0059621,
+          "entailment": 0.9623187,
+          "neutral": 0.0317192,
+          "length": 26,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0114424,
+          "entailment": 0.9648929,
+          "neutral": 0.0236647,
+          "length": 39,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.005718,
+          "entailment": 0.9629894,
+          "neutral": 0.0312925,
+          "length": 25,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0059621,
+          "entailment": 0.9623187,
+          "neutral": 0.0317192,
+          "length": 26,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX026-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0028801,
+          "entailment": 0.976435,
+          "neutral": 0.0206849,
+          "length": 25,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0045812,
+          "entailment": 0.9810405,
+          "neutral": 0.0143782,
+          "length": 38,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0027243,
+          "entailment": 0.9764737,
+          "neutral": 0.020802,
+          "length": 24,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0028801,
+          "entailment": 0.976435,
+          "neutral": 0.0206849,
+          "length": 25,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX027-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.1135624,
+          "entailment": 0.2502432,
+          "neutral": 0.6361943,
+          "length": 48,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0315795,
+          "entailment": 0.0741105,
+          "neutral": 0.89431,
+          "length": 74,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.195368,
+          "entailment": 0.2624661,
+          "neutral": 0.5421659,
+          "length": 47,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.1582724,
+          "entailment": 0.6316788,
+          "neutral": 0.2100489,
+          "length": 31,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX027-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.4310728,
+          "entailment": 0.2343133,
+          "neutral": 0.3346139,
+          "length": 47,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.3975365,
+          "entailment": 0.1346277,
+          "neutral": 0.4678358,
+          "length": 73,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.4708754,
+          "entailment": 0.231564,
+          "neutral": 0.2975606,
+          "length": 46,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.4618176,
+          "entailment": 0.2853901,
+          "neutral": 0.2527923,
+          "length": 30,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX028-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.6264051,
+          "entailment": 0.1328368,
+          "neutral": 0.2407581,
+          "length": 59,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.2219122,
+          "entailment": 0.0536901,
+          "neutral": 0.7243978,
+          "length": 85,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.6404266,
+          "entailment": 0.1469284,
+          "neutral": 0.2126451,
+          "length": 58,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.2676839,
+          "entailment": 0.1736344,
+          "neutral": 0.5586817,
+          "length": 49,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX028-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0702921,
+          "entailment": 0.7530754,
+          "neutral": 0.1766325,
+          "length": 58,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0205086,
+          "entailment": 0.1478197,
+          "neutral": 0.8316717,
+          "length": 84,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0717548,
+          "entailment": 0.742162,
+          "neutral": 0.1860831,
+          "length": 57,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.084848,
+          "entailment": 0.4641929,
+          "neutral": 0.4509591,
+          "length": 48,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX029-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0145399,
+          "entailment": 0.9708201,
+          "neutral": 0.0146399,
+          "length": 55,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0137572,
+          "entailment": 0.9720876,
+          "neutral": 0.0141551,
+          "length": 85,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0152586,
+          "entailment": 0.9682254,
+          "neutral": 0.016516,
+          "length": 54,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0082489,
+          "entailment": 0.9805416,
+          "neutral": 0.0112095,
+          "length": 45,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX029-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.5942885,
+          "entailment": 0.3956411,
+          "neutral": 0.0100704,
+          "length": 51,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.8875568,
+          "entailment": 0.10648,
+          "neutral": 0.0059631,
+          "length": 81,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.6583691,
+          "entailment": 0.3307316,
+          "neutral": 0.0108993,
+          "length": 50,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.6125435,
+          "entailment": 0.3769037,
+          "neutral": 0.0105529,
+          "length": 41,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX030-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.081625,
+          "entailment": 0.5858666,
+          "neutral": 0.3325084,
+          "length": 41,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0282397,
+          "entailment": 0.8961641,
+          "neutral": 0.0755963,
+          "length": 58,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0728012,
+          "entailment": 0.6955233,
+          "neutral": 0.2316755,
+          "length": 40,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.081625,
+          "entailment": 0.5858666,
+          "neutral": 0.3325084,
+          "length": 41,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX030-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.7972713,
+          "entailment": 0.018386,
+          "neutral": 0.1843426,
+          "length": 42,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.6200587,
+          "entailment": 0.1134572,
+          "neutral": 0.2664841,
+          "length": 59,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.7962053,
+          "entailment": 0.0266869,
+          "neutral": 0.1771078,
+          "length": 41,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.7972713,
+          "entailment": 0.018386,
+          "neutral": 0.1843426,
+          "length": 42,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX031-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0046719,
+          "entailment": 0.9899199,
+          "neutral": 0.0054082,
+          "length": 55,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0122868,
+          "entailment": 0.9753514,
+          "neutral": 0.0123618,
+          "length": 93,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.003975,
+          "entailment": 0.9910397,
+          "neutral": 0.0049853,
+          "length": 54,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0971119,
+          "entailment": 0.086273,
+          "neutral": 0.816615,
+          "length": 41,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX031-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9944536,
+          "entailment": 0.0041138,
+          "neutral": 0.0014326,
+          "length": 57,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9912307,
+          "entailment": 0.0063943,
+          "neutral": 0.002375,
+          "length": 95,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9950644,
+          "entailment": 0.0036474,
+          "neutral": 0.0012881,
+          "length": 56,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0617234,
+          "entailment": 0.1261228,
+          "neutral": 0.8121538,
+          "length": 43,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX032-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0507801,
+          "entailment": 0.2926098,
+          "neutral": 0.65661,
+          "length": 39,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0523342,
+          "entailment": 0.0510565,
+          "neutral": 0.8966092,
+          "length": 56,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0653458,
+          "entailment": 0.3158295,
+          "neutral": 0.6188248,
+          "length": 38,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0507801,
+          "entailment": 0.2926098,
+          "neutral": 0.65661,
+          "length": 39,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX032-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.9576457,
+          "entailment": 0.0265466,
+          "neutral": 0.0158078,
+          "length": 40,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.9632809,
+          "entailment": 0.0210895,
+          "neutral": 0.0156297,
+          "length": 57,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.9614633,
+          "entailment": 0.025675,
+          "neutral": 0.0128617,
+          "length": 39,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.9576457,
+          "entailment": 0.0265466,
+          "neutral": 0.0158078,
+          "length": 40,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX033-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0887943,
+          "entailment": 0.0442819,
+          "neutral": 0.8669238,
+          "length": 55,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.061155,
+          "entailment": 0.0521081,
+          "neutral": 0.886737,
+          "length": 89,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0690601,
+          "entailment": 0.045189,
+          "neutral": 0.8857508,
+          "length": 54,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0132542,
+          "entailment": 0.007849,
+          "neutral": 0.9788968,
+          "length": 39,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX033-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0008746,
+          "entailment": 0.9971309,
+          "neutral": 0.0019945,
+          "length": 56,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.001645,
+          "entailment": 0.9933435,
+          "neutral": 0.0050115,
+          "length": 90,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0009316,
+          "entailment": 0.9970355,
+          "neutral": 0.0020329,
+          "length": 55,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0325796,
+          "entailment": 0.6638674,
+          "neutral": 0.303553,
+          "length": 37,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX034-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.3600699,
+          "entailment": 0.2331384,
+          "neutral": 0.4067916,
+          "length": 43,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.6282625,
+          "entailment": 0.1260292,
+          "neutral": 0.2457083,
+          "length": 77,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.3895555,
+          "entailment": 0.253855,
+          "neutral": 0.3565895,
+          "length": 42,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0045833,
+          "entailment": 0.0153987,
+          "neutral": 0.9800181,
+          "length": 30,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX034-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0154797,
+          "entailment": 0.1432481,
+          "neutral": 0.8412721,
+          "length": 41,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0509006,
+          "entailment": 0.1836728,
+          "neutral": 0.7654266,
+          "length": 75,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0141451,
+          "entailment": 0.1541322,
+          "neutral": 0.8317227,
+          "length": 40,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0311183,
+          "entailment": 0.0553658,
+          "neutral": 0.913516,
+          "length": 30,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX035-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0582731,
+          "entailment": 0.7703142,
+          "neutral": 0.1714127,
+          "length": 50,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0234456,
+          "entailment": 0.8946996,
+          "neutral": 0.0818548,
+          "length": 80,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0665852,
+          "entailment": 0.7504221,
+          "neutral": 0.1829927,
+          "length": 49,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.1737804,
+          "entailment": 0.308817,
+          "neutral": 0.5174027,
+          "length": 41,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX035-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0233249,
+          "entailment": 0.5403887,
+          "neutral": 0.4362864,
+          "length": 47,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0489926,
+          "entailment": 0.5504785,
+          "neutral": 0.4005289,
+          "length": 77,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0202431,
+          "entailment": 0.5616649,
+          "neutral": 0.418092,
+          "length": 46,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0096379,
+          "entailment": 0.0452314,
+          "neutral": 0.9451306,
+          "length": 26,
+          "calls": 2
+        }
+      }
+    },
+    {
+      "id": "AX036-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0073599,
+          "entailment": 0.1589307,
+          "neutral": 0.8337094,
+          "length": 31,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0101189,
+          "entailment": 0.2623909,
+          "neutral": 0.7274902,
+          "length": 48,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0066304,
+          "entailment": 0.1479562,
+          "neutral": 0.8454134,
+          "length": 30,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0073599,
+          "entailment": 0.1589307,
+          "neutral": 0.8337094,
+          "length": 31,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX036-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.1947563,
+          "entailment": 0.002978,
+          "neutral": 0.8022658,
+          "length": 34,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.2745271,
+          "entailment": 0.0045526,
+          "neutral": 0.7209204,
+          "length": 51,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.2336062,
+          "entailment": 0.0038015,
+          "neutral": 0.7625923,
+          "length": 33,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.1947563,
+          "entailment": 0.002978,
+          "neutral": 0.8022658,
+          "length": 34,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX037-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0006384,
+          "entailment": 0.9961262,
+          "neutral": 0.0032354,
+          "length": 26,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0017553,
+          "entailment": 0.9930387,
+          "neutral": 0.005206,
+          "length": 41,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0004911,
+          "entailment": 0.9967539,
+          "neutral": 0.002755,
+          "length": 25,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0006384,
+          "entailment": 0.9961262,
+          "neutral": 0.0032354,
+          "length": 26,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX037-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.6602796,
+          "entailment": 0.204483,
+          "neutral": 0.1352375,
+          "length": 26,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.36547,
+          "entailment": 0.5178898,
+          "neutral": 0.1166402,
+          "length": 41,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.6524637,
+          "entailment": 0.2625484,
+          "neutral": 0.0849879,
+          "length": 25,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.6602796,
+          "entailment": 0.204483,
+          "neutral": 0.1352375,
+          "length": 26,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX038-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0007844,
+          "entailment": 0.9955663,
+          "neutral": 0.0036492,
+          "length": 31,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0017639,
+          "entailment": 0.9924362,
+          "neutral": 0.0057999,
+          "length": 44,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0007424,
+          "entailment": 0.9958515,
+          "neutral": 0.003406,
+          "length": 30,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0007844,
+          "entailment": 0.9955663,
+          "neutral": 0.0036492,
+          "length": 31,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX038-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.2871675,
+          "entailment": 0.302309,
+          "neutral": 0.4105234,
+          "length": 27,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0904682,
+          "entailment": 0.6539856,
+          "neutral": 0.2555462,
+          "length": 40,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.2649405,
+          "entailment": 0.3241069,
+          "neutral": 0.4109526,
+          "length": 26,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.2871675,
+          "entailment": 0.302309,
+          "neutral": 0.4105234,
+          "length": 27,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX039-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0004464,
+          "entailment": 0.9967591,
+          "neutral": 0.0027945,
+          "length": 30,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.005386,
+          "entailment": 0.9826618,
+          "neutral": 0.0119522,
+          "length": 45,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0004004,
+          "entailment": 0.9962627,
+          "neutral": 0.003337,
+          "length": 29,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0004464,
+          "entailment": 0.9967591,
+          "neutral": 0.0027945,
+          "length": 30,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX039-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.1653704,
+          "entailment": 0.0520709,
+          "neutral": 0.7825587,
+          "length": 27,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.3237282,
+          "entailment": 0.1746772,
+          "neutral": 0.5015946,
+          "length": 42,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.1858622,
+          "entailment": 0.0607192,
+          "neutral": 0.7534186,
+          "length": 26,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.1653704,
+          "entailment": 0.0520709,
+          "neutral": 0.7825587,
+          "length": 27,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX040-good",
+      "supported": true,
+      "views": {
+        "whole": {
+          "contradiction": 0.0005162,
+          "entailment": 0.9944674,
+          "neutral": 0.0050163,
+          "length": 23,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0004491,
+          "entailment": 0.9955733,
+          "neutral": 0.0039776,
+          "length": 38,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.0004419,
+          "entailment": 0.9947296,
+          "neutral": 0.0048285,
+          "length": 22,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0005162,
+          "entailment": 0.9944674,
+          "neutral": 0.0050163,
+          "length": 23,
+          "calls": 1
+        }
+      }
+    },
+    {
+      "id": "AX040-bad",
+      "supported": false,
+      "views": {
+        "whole": {
+          "contradiction": 0.0188009,
+          "entailment": 0.0178766,
+          "neutral": 0.9633225,
+          "length": 26,
+          "calls": 1
+        },
+        "with_heading": {
+          "contradiction": 0.0040403,
+          "entailment": 0.0055706,
+          "neutral": 0.9903892,
+          "length": 41,
+          "calls": 1
+        },
+        "sentences": {
+          "contradiction": 0.021703,
+          "entailment": 0.0170532,
+          "neutral": 0.9612439,
+          "length": 25,
+          "calls": 1
+        },
+        "chunk": {
+          "contradiction": 0.0188009,
+          "entailment": 0.0178766,
+          "neutral": 0.9633225,
+          "length": 26,
+          "calls": 1
+        }
+      }
+    }
+  ]
+}

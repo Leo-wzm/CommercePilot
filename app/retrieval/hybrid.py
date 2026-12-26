@@ -18,7 +18,8 @@ logger = logging.getLogger(__name__)
 class HybridRetriever:
     """BM25 + dense search, fused with RRF.
 
-    Each retriever is allowed to fail independently. If both fail, raise.
+    Each retriever may fail independently. Snapshot-backed chat can opt into
+    an empty evidence set on a dual outage; generic callers still get an error.
     """
 
     def __init__(
@@ -28,16 +29,18 @@ class HybridRetriever:
         *,
         rrf_k: int,
         cache: RetrievalCache | None = None,
+        empty_on_outage: bool = False,
     ) -> None:
         self._bm25 = bm25
         self._vector = vector
         self._rrf_k = rrf_k
         self._cache = cache
+        self._empty_on_outage = empty_on_outage
 
     async def retrieve(self, query: str, *, top_k: int) -> list[RetrievedChunk]:
         if self._cache is not None:
             cached = await self._cache.get(query, top_k)
-            if cached is not None:
+            if cached:
                 return cached
         started = time.perf_counter()
         lexical: list[RetrievedChunk] = []
@@ -55,9 +58,11 @@ class HybridRetriever:
             dense_error = exc
             logger.exception("vector_search_failed")
         if not lexical and not dense:
-            raise RetrievalError("both lexical and dense retrievers failed") from (
-                dense_error or lexical_error
-            )
+            if lexical_error and dense_error and not self._empty_on_outage:
+                raise RetrievalError("both lexical and dense retrievers failed") from dense_error
+            if lexical_error or dense_error:
+                logger.warning("retrieval_no_evidence_after_outage")
+            return []
         fused = reciprocal_rank_fusion([lexical, dense], k=self._rrf_k)
         elapsed_ms = (time.perf_counter() - started) * 1000
         logger.info(
@@ -71,6 +76,8 @@ class HybridRetriever:
             },
         )
         trimmed = fused[:top_k]
-        if self._cache is not None:
+        # One-sided fallback is for this request only. The next call must
+        # immediately benefit from a recovered embedding service or index.
+        if self._cache is not None and lexical and dense:
             await self._cache.set(query, top_k, trimmed)
         return trimmed

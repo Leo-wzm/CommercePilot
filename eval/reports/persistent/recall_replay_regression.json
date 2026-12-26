@@ -1,0 +1,4645 @@
+{
+  "source": "in-memory SQLite | local BGE | no HTTP or write tools",
+  "sha256": {
+    "recall_replay.py": "1f18ac04c9c3d28e430648994a6afff105525c49131a48c90942fb52bd7420c1",
+    "recall.py": "5caf8e05017c1e99e60cd7e98d78ef1e072b4634e695ec1e22baeb4d230e67fa",
+    "focus.py": "8b936cf02da6801d098b6c2963ea4828dc97c356dbf685cc3a552162ce284976",
+    "subjects.py": "81f191dcffe1451b7fee67f37f822c103793759e1dbe4b382f98cff0c4b324fb",
+    "task.py": "2b7f4674135ea03c3ba4d555b517aad29cb59c04351b2181126f4f71f10f05df",
+    "recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+    "recall_dev.jsonl": "d60f0648a5d7f3361b28dce7d2139405a686f96fad3e34dcec9d35358361bbff",
+    "recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+    "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026"
+  },
+  "sql_after_seed": {
+    "SELECT": 822
+  },
+  "dev": {
+    "n": 126,
+    "answerable": 80,
+    "sql": {
+      "exact": 122,
+      "offered": 76,
+      "bge_calls": 10,
+      "failed_ids": [
+        "T03",
+        "T07",
+        "T08",
+        "T09"
+      ],
+      "extra_ids": [],
+      "active_with_hint": [],
+      "applied_to_decoy": []
+    },
+    "focus": {
+      "exact": 122,
+      "offered": 76,
+      "bge_calls": 10,
+      "failed_ids": [
+        "T03",
+        "T07",
+        "T08",
+        "T09"
+      ],
+      "extra_ids": [],
+      "active_with_hint": [],
+      "applied_to_decoy": []
+    },
+    "focus_with_decoy": {
+      "exact": 122,
+      "offered": 76,
+      "bge_calls": 10,
+      "failed_ids": [
+        "T03",
+        "T07",
+        "T08",
+        "T09"
+      ],
+      "extra_ids": [],
+      "active_with_hint": [],
+      "applied_to_decoy": []
+    },
+    "rows": [
+      {
+        "id": "R01",
+        "gold": "A",
+        "sql": {
+          "offer": "A",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R02",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R03",
+        "gold": "C",
+        "sql": {
+          "offer": "C",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "C",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "C",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R04",
+        "gold": "D",
+        "sql": {
+          "offer": "D",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R05",
+        "gold": "E",
+        "sql": {
+          "offer": "E",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "E",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "E",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R06",
+        "gold": "N",
+        "sql": {
+          "offer": "N",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "N",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "N",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R07",
+        "gold": "S",
+        "sql": {
+          "offer": "S",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "S",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "S",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R08",
+        "gold": "K",
+        "sql": {
+          "offer": "K",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "K",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "K",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R09",
+        "gold": "L",
+        "sql": {
+          "offer": "L",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "L",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "L",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R10",
+        "gold": "J",
+        "sql": {
+          "offer": "J",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "J",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "J",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R11",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R12",
+        "gold": "C",
+        "sql": {
+          "offer": "C",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "C",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "C",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R13",
+        "gold": "A",
+        "sql": {
+          "offer": "A",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R14",
+        "gold": "F",
+        "sql": {
+          "offer": "F",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R15",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R16",
+        "gold": "D",
+        "sql": {
+          "offer": "D",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R17",
+        "gold": "E",
+        "sql": {
+          "offer": "E",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "E",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "E",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R18",
+        "gold": "F",
+        "sql": {
+          "offer": "F",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R19",
+        "gold": "BL",
+        "sql": {
+          "offer": "BL",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "BL",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "BL",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R20",
+        "gold": "J",
+        "sql": {
+          "offer": "J",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "J",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "J",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R21",
+        "gold": "I",
+        "sql": {
+          "offer": "I",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "I",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "I",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R22",
+        "gold": "F",
+        "sql": {
+          "offer": "F",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R23",
+        "gold": "A",
+        "sql": {
+          "offer": "A",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R24",
+        "gold": "G",
+        "sql": {
+          "offer": "G",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "G",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "G",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R25",
+        "gold": "DH",
+        "sql": {
+          "offer": "DH",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "DH",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "DH",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R26",
+        "gold": "J",
+        "sql": {
+          "offer": "J",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "J",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "J",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R27",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R28",
+        "gold": "T",
+        "sql": {
+          "offer": "T",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "T",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "T",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R29",
+        "gold": "E",
+        "sql": {
+          "offer": "E",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "E",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "E",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R30",
+        "gold": "P",
+        "sql": {
+          "offer": "P",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "P",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "P",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R31",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R32",
+        "gold": "A",
+        "sql": {
+          "offer": "A",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R33",
+        "gold": "AM",
+        "sql": {
+          "offer": "AM",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "AM",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "AM",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R34",
+        "gold": "C",
+        "sql": {
+          "offer": "C",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "C",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "C",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R35",
+        "gold": "Q",
+        "sql": {
+          "offer": "Q",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "Q",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "Q",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R36",
+        "gold": "GB",
+        "sql": {
+          "offer": "BG",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "BG",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "BG",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R37",
+        "gold": "H",
+        "sql": {
+          "offer": "H",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "H",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "H",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R38",
+        "gold": "F",
+        "sql": {
+          "offer": "F",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R39",
+        "gold": "D",
+        "sql": {
+          "offer": "D",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R40",
+        "gold": "TC",
+        "sql": {
+          "offer": "CT",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "CT",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "CT",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R41",
+        "gold": "A",
+        "sql": {
+          "offer": "A",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R42",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R43",
+        "gold": "A",
+        "sql": {
+          "offer": "A",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R44",
+        "gold": "D",
+        "sql": {
+          "offer": "D",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R45",
+        "gold": "G",
+        "sql": {
+          "offer": "G",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "G",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "G",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R46",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R47",
+        "gold": "AM",
+        "sql": {
+          "offer": "AM",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "AM",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "AM",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R48",
+        "gold": "GB",
+        "sql": {
+          "offer": "BG",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "BG",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "BG",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R49",
+        "gold": "OC",
+        "sql": {
+          "offer": "CO",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "CO",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "CO",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R50",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R51",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R52",
+        "gold": "PG",
+        "sql": {
+          "offer": "GP",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "GP",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "GP",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R53",
+        "gold": "DH",
+        "sql": {
+          "offer": "DH",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "DH",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "DH",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R54",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R55",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R56",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R57",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R58",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R59",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R60",
+        "gold": "F",
+        "sql": {
+          "offer": "F",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R61",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R62",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R63",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R64",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R65",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "reference",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R66",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R67",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R68",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R69",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R70",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R71",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R72",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R73",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R74",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R75",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R76",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R77",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R78",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R79",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "R80",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S01",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S02",
+        "gold": "A",
+        "sql": {
+          "offer": "A",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S03",
+        "gold": "E",
+        "sql": {
+          "offer": "E",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "E",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "E",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S04",
+        "gold": "A",
+        "sql": {
+          "offer": "A",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S05",
+        "gold": "BP",
+        "sql": {
+          "offer": "BP",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "BP",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "BP",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S06",
+        "gold": "D",
+        "sql": {
+          "offer": "D",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S07",
+        "gold": "C",
+        "sql": {
+          "offer": "C",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "C",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "C",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S08",
+        "gold": "Q",
+        "sql": {
+          "offer": "Q",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "Q",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "Q",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S09",
+        "gold": "S",
+        "sql": {
+          "offer": "S",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "S",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "S",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S10",
+        "gold": "N",
+        "sql": {
+          "offer": "N",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "N",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "N",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S11",
+        "gold": "N",
+        "sql": {
+          "offer": "N",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "N",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "N",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S12",
+        "gold": "A",
+        "sql": {
+          "offer": "A",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "A",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S13",
+        "gold": "R",
+        "sql": {
+          "offer": "R",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "R",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "R",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S14",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S15",
+        "gold": "GB",
+        "sql": {
+          "offer": "BG",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "BG",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "BG",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S16",
+        "gold": "F",
+        "sql": {
+          "offer": "F",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "F",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S17",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S18",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S19",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S20",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S21",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S22",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S23",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S24",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S25",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S26",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S27",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S28",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S29",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "S30",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T01",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T02",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T03",
+        "gold": "B",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T04",
+        "gold": "B",
+        "sql": {
+          "offer": "B",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "B",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T05",
+        "gold": "D",
+        "sql": {
+          "offer": "D",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "D",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T06",
+        "gold": "H",
+        "sql": {
+          "offer": "H",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "H",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "H",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T07",
+        "gold": "Q",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T08",
+        "gold": "A",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T09",
+        "gold": "A",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T10",
+        "gold": "N",
+        "sql": {
+          "offer": "N",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "N",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "N",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T11",
+        "gold": "BG",
+        "sql": {
+          "offer": "BG",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "BG",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "BG",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T12",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T13",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T14",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T15",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "T16",
+        "gold": "L",
+        "sql": {
+          "offer": "L",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "L",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "L",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      }
+    ]
+  },
+  "holdout": {
+    "n": 80,
+    "answerable": 47,
+    "sql": {
+      "exact": 76,
+      "offered": 43,
+      "bge_calls": 6,
+      "failed_ids": [
+        "U33",
+        "U42",
+        "U46",
+        "U48"
+      ],
+      "extra_ids": [],
+      "active_with_hint": [],
+      "applied_to_decoy": []
+    },
+    "focus": {
+      "exact": 76,
+      "offered": 43,
+      "bge_calls": 6,
+      "failed_ids": [
+        "U33",
+        "U42",
+        "U46",
+        "U48"
+      ],
+      "extra_ids": [],
+      "active_with_hint": [],
+      "applied_to_decoy": []
+    },
+    "focus_with_decoy": {
+      "exact": 76,
+      "offered": 43,
+      "bge_calls": 6,
+      "failed_ids": [
+        "U33",
+        "U42",
+        "U46",
+        "U48"
+      ],
+      "extra_ids": [],
+      "active_with_hint": [],
+      "applied_to_decoy": []
+    },
+    "rows": [
+      {
+        "id": "U01",
+        "gold": "b",
+        "sql": {
+          "offer": "b",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "b",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "b",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U02",
+        "gold": "f",
+        "sql": {
+          "offer": "f",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "f",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "f",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U03",
+        "gold": "ch",
+        "sql": {
+          "offer": "ch",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "ch",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "ch",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U04",
+        "gold": "e",
+        "sql": {
+          "offer": "e",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "e",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "e",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U05",
+        "gold": "i",
+        "sql": {
+          "offer": "i",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "i",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "i",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U06",
+        "gold": "am",
+        "sql": {
+          "offer": "am",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "am",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "am",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U07",
+        "gold": "o",
+        "sql": {
+          "offer": "o",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "o",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "o",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U08",
+        "gold": "g",
+        "sql": {
+          "offer": "g",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "g",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "g",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U09",
+        "gold": "s",
+        "sql": {
+          "offer": "s",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "s",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "s",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U10",
+        "gold": "u",
+        "sql": {
+          "offer": "u",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "u",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "u",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U11",
+        "gold": "c",
+        "sql": {
+          "offer": "c",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "c",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "c",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U12",
+        "gold": "g",
+        "sql": {
+          "offer": "g",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "g",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "g",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U13",
+        "gold": "bn",
+        "sql": {
+          "offer": "bn",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "bn",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "bn",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U14",
+        "gold": "jt",
+        "sql": {
+          "offer": "jt",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "jt",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "jt",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U15",
+        "gold": "h",
+        "sql": {
+          "offer": "h",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "h",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "h",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U16",
+        "gold": "f",
+        "sql": {
+          "offer": "f",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "f",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "f",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U17",
+        "gold": "q",
+        "sql": {
+          "offer": "q",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "q",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "q",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U18",
+        "gold": "a",
+        "sql": {
+          "offer": "a",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "a",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "a",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U19",
+        "gold": "j",
+        "sql": {
+          "offer": "j",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "j",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "j",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U20",
+        "gold": "a",
+        "sql": {
+          "offer": "a",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "a",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "a",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U21",
+        "gold": "b",
+        "sql": {
+          "offer": "b",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "b",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "b",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U22",
+        "gold": "n",
+        "sql": {
+          "offer": "n",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "n",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "n",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U23",
+        "gold": "c",
+        "sql": {
+          "offer": "c",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "c",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "c",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U24",
+        "gold": "t",
+        "sql": {
+          "offer": "t",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "t",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "t",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U25",
+        "gold": "v",
+        "sql": {
+          "offer": "v",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "v",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "v",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U26",
+        "gold": "b",
+        "sql": {
+          "offer": "b",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "b",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "b",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U27",
+        "gold": "i",
+        "sql": {
+          "offer": "i",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "i",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "i",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U28",
+        "gold": "g",
+        "sql": {
+          "offer": "g",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "g",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "g",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U29",
+        "gold": "e",
+        "sql": {
+          "offer": "e",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "e",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "e",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U30",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U31",
+        "gold": "a",
+        "sql": {
+          "offer": "a",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "a",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "a",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U32",
+        "gold": "ft",
+        "sql": {
+          "offer": "ft",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "ft",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "ft",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U33",
+        "gold": "t",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U34",
+        "gold": "d",
+        "sql": {
+          "offer": "d",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "d",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "d",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U35",
+        "gold": "j",
+        "sql": {
+          "offer": "j",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "j",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "j",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U36",
+        "gold": "b",
+        "sql": {
+          "offer": "b",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "b",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "b",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U37",
+        "gold": "bk",
+        "sql": {
+          "offer": "bk",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "bk",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "bk",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U38",
+        "gold": "e",
+        "sql": {
+          "offer": "e",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "e",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "e",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U39",
+        "gold": "iv",
+        "sql": {
+          "offer": "iv",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "iv",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "iv",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U40",
+        "gold": "g",
+        "sql": {
+          "offer": "g",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "g",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "g",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U41",
+        "gold": "x",
+        "sql": {
+          "offer": "x",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "x",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "x",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U42",
+        "gold": "s",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U43",
+        "gold": "o",
+        "sql": {
+          "offer": "o",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "o",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "o",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U44",
+        "gold": "m",
+        "sql": {
+          "offer": "m",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "m",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "m",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U45",
+        "gold": "c",
+        "sql": {
+          "offer": "c",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "c",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "c",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U46",
+        "gold": "p",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U47",
+        "gold": "m",
+        "sql": {
+          "offer": "m",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "m",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "m",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U48",
+        "gold": "k",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U49",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U50",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U51",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U52",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U53",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U54",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U55",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U56",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U57",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U58",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U59",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U60",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U61",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "reference",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U62",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U63",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U64",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "reference",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U65",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U66",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U67",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U68",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U69",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U70",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U71",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 1
+        },
+        "focus": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 1,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U72",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U73",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "reference",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U74",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U75",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U76",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U77",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "reference",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U78",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "reference",
+          "active": true,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U79",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      },
+      {
+        "id": "U80",
+        "gold": "",
+        "sql": {
+          "offer": "",
+          "calls": 0
+        },
+        "focus": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        },
+        "focus_with_decoy": {
+          "offer": "",
+          "calls": 0,
+          "source": "none",
+          "active": false,
+          "decoy_with_apply": false
+        }
+      }
+    ]
+  }
+}

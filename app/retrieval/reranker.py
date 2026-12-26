@@ -10,6 +10,15 @@ class DocumentReranker:
     def __init__(self, provider: RerankProvider) -> None:
         self._provider = provider
 
+    @property
+    def provider(self) -> RerankProvider:
+        return self._provider
+
+    @property
+    def lexical_only(self) -> bool:
+        """True only for a provider explicitly running the character-overlap fallback."""
+        return getattr(self._provider, "backend", None) == "lexical"
+
     async def rerank(
         self,
         query: str,

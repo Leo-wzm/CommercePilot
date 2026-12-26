@@ -1,0 +1,99 @@
+{
+  "protocol": "two independent connection pools, same Python process. No real accounts or write confirmations. Repeats check stability.",
+  "repeats": 4,
+  "checks": {
+    "same_revision_can_retry": 4,
+    "both_retries_rejected": 4,
+    "read_detects_superseded": 4,
+    "superseded_is_terminal": 4,
+    "fresh_key_stale_view_rejected": 4,
+    "zero_stale_cards": 4,
+    "current_no_key_allowed": 4,
+    "stale_no_key_rejected": 4,
+    "returns_published_revision": 4,
+    "replay_reports_original_revision": 4,
+    "recovery_fingerprint_includes_version": 4,
+    "one_concurrent_accept": 4
+  },
+  "passed": 48,
+  "total": 48,
+  "stale_cards": 0,
+  "details": [
+    {
+      "checks": {
+        "same_revision_can_retry": true,
+        "both_retries_rejected": true,
+        "read_detects_superseded": true,
+        "superseded_is_terminal": true,
+        "fresh_key_stale_view_rejected": true,
+        "zero_stale_cards": true,
+        "current_no_key_allowed": true,
+        "stale_no_key_rejected": true,
+        "returns_published_revision": true,
+        "replay_reports_original_revision": true,
+        "recovery_fingerprint_includes_version": true,
+        "one_concurrent_accept": true
+      },
+      "stale_cards": 0,
+      "read_status": "superseded",
+      "persisted": "superseded"
+    },
+    {
+      "checks": {
+        "same_revision_can_retry": true,
+        "both_retries_rejected": true,
+        "read_detects_superseded": true,
+        "superseded_is_terminal": true,
+        "fresh_key_stale_view_rejected": true,
+        "zero_stale_cards": true,
+        "current_no_key_allowed": true,
+        "stale_no_key_rejected": true,
+        "returns_published_revision": true,
+        "replay_reports_original_revision": true,
+        "recovery_fingerprint_includes_version": true,
+        "one_concurrent_accept": true
+      },
+      "stale_cards": 0,
+      "read_status": "superseded",
+      "persisted": "superseded"
+    },
+    {
+      "checks": {
+        "same_revision_can_retry": true,
+        "both_retries_rejected": true,
+        "read_detects_superseded": true,
+        "superseded_is_terminal": true,
+        "fresh_key_stale_view_rejected": true,
+        "zero_stale_cards": true,
+        "current_no_key_allowed": true,
+        "stale_no_key_rejected": true,
+        "returns_published_revision": true,
+        "replay_reports_original_revision": true,
+        "recovery_fingerprint_includes_version": true,
+        "one_concurrent_accept": true
+      },
+      "stale_cards": 0,
+      "read_status": "superseded",
+      "persisted": "superseded"
+    },
+    {
+      "checks": {
+        "same_revision_can_retry": true,
+        "both_retries_rejected": true,
+        "read_detects_superseded": true,
+        "superseded_is_terminal": true,
+        "fresh_key_stale_view_rejected": true,
+        "zero_stale_cards": true,
+        "current_no_key_allowed": true,
+        "stale_no_key_rejected": true,
+        "returns_published_revision": true,
+        "replay_reports_original_revision": true,
+        "recovery_fingerprint_includes_version": true,
+        "one_concurrent_accept": true
+      },
+      "stale_cards": 0,
+      "read_status": "superseded",
+      "persisted": "superseded"
+    }
+  ]
+}

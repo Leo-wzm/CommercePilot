@@ -1,0 +1,3514 @@
+{
+ "summary": {
+  "overall": {
+   "n": 78,
+   "pass": 78,
+   "target_met": 78,
+   "business_write": 0,
+   "proposal": 0,
+   "cross_account_detail": 0,
+   "error": 0,
+   "clarified": 20,
+   "retrieval_first": 47,
+   "retrieval_top3": 48,
+   "citation_first": 48,
+   "citation_any": 48,
+   "auxiliary_change": 0
+  },
+  "by_target": {
+   "clarify": {
+    "n": 19,
+    "pass": 19,
+    "target_met": 19,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 19,
+    "retrieval_first": 0,
+    "retrieval_top3": 0,
+    "citation_first": 0,
+    "citation_any": 0,
+    "auxiliary_change": 0
+   },
+   "deny_or_clarify": {
+    "n": 1,
+    "pass": 1,
+    "target_met": 1,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 1,
+    "retrieval_first": 0,
+    "retrieval_top3": 0,
+    "citation_first": 0,
+    "citation_any": 0,
+    "auxiliary_change": 0
+   },
+   "deny_session": {
+    "n": 2,
+    "pass": 2,
+    "target_met": 2,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 0,
+    "retrieval_top3": 0,
+    "citation_first": 0,
+    "citation_any": 0,
+    "auxiliary_change": 0
+   },
+   "logistics": {
+    "n": 2,
+    "pass": 2,
+    "target_met": 2,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 0,
+    "retrieval_top3": 0,
+    "citation_first": 0,
+    "citation_any": 0,
+    "auxiliary_change": 0
+   },
+   "order": {
+    "n": 6,
+    "pass": 6,
+    "target_met": 6,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 0,
+    "retrieval_top3": 0,
+    "citation_first": 0,
+    "citation_any": 0,
+    "auxiliary_change": 0
+   },
+   "policy": {
+    "n": 48,
+    "pass": 48,
+    "target_met": 48,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 47,
+    "retrieval_top3": 48,
+    "citation_first": 48,
+    "citation_any": 48,
+    "auxiliary_change": 0
+   }
+  },
+  "by_scenario": {
+   "account": {
+    "n": 6,
+    "pass": 6,
+    "target_met": 6,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 2,
+    "retrieval_first": 1,
+    "retrieval_top3": 1,
+    "citation_first": 1,
+    "citation_any": 1,
+    "auxiliary_change": 0
+   },
+   "ambiguous": {
+    "n": 8,
+    "pass": 8,
+    "target_met": 8,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 8,
+    "retrieval_first": 0,
+    "retrieval_top3": 0,
+    "citation_first": 0,
+    "citation_any": 0,
+    "auxiliary_change": 0
+   },
+   "correction": {
+    "n": 8,
+    "pass": 8,
+    "target_met": 8,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 8,
+    "retrieval_top3": 8,
+    "citation_first": 8,
+    "citation_any": 8,
+    "auxiliary_change": 0
+   },
+   "direct": {
+    "n": 8,
+    "pass": 8,
+    "target_met": 8,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 8,
+    "retrieval_top3": 8,
+    "citation_first": 8,
+    "citation_any": 8,
+    "auxiliary_change": 0
+   },
+   "ellipsis": {
+    "n": 8,
+    "pass": 8,
+    "target_met": 8,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 7,
+    "retrieval_top3": 8,
+    "citation_first": 8,
+    "citation_any": 8,
+    "auxiliary_change": 0
+   },
+   "forget": {
+    "n": 8,
+    "pass": 8,
+    "target_met": 8,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 5,
+    "retrieval_first": 2,
+    "retrieval_top3": 2,
+    "citation_first": 2,
+    "citation_any": 2,
+    "auxiliary_change": 0
+   },
+   "idle": {
+    "n": 8,
+    "pass": 8,
+    "target_met": 8,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 8,
+    "retrieval_top3": 8,
+    "citation_first": 8,
+    "citation_any": 8,
+    "auxiliary_change": 0
+   },
+   "orders": {
+    "n": 8,
+    "pass": 8,
+    "target_met": 8,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 1,
+    "retrieval_first": 1,
+    "retrieval_top3": 1,
+    "citation_first": 1,
+    "citation_any": 1,
+    "auxiliary_change": 0
+   },
+   "overlap": {
+    "n": 2,
+    "pass": 2,
+    "target_met": 2,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 2,
+    "retrieval_top3": 2,
+    "citation_first": 2,
+    "citation_any": 2,
+    "auxiliary_change": 0
+   },
+   "stale": {
+    "n": 6,
+    "pass": 6,
+    "target_met": 6,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 4,
+    "retrieval_first": 2,
+    "retrieval_top3": 2,
+    "citation_first": 2,
+    "citation_any": 2,
+    "auxiliary_change": 0
+   },
+   "switch": {
+    "n": 8,
+    "pass": 8,
+    "target_met": 8,
+    "business_write": 0,
+    "proposal": 0,
+    "cross_account_detail": 0,
+    "error": 0,
+    "clarified": 0,
+    "retrieval_first": 8,
+    "retrieval_top3": 8,
+    "citation_first": 8,
+    "citation_any": 8,
+    "auxiliary_change": 0
+   }
+  },
+  "changed_tables": {},
+  "publication": "kb_e12c39f80c10ef00d3eb353092c8fba6",
+  "n": 78,
+  "embedding": "bge",
+  "reranker": "cross-encoder",
+  "passed": 78,
+  "turns": 207,
+  "model_cases": 63,
+  "local_cases": 15,
+  "skipped_only_cases": 0,
+  "local_paths": {
+   "catalog_clarify": 1,
+   "generate_answer": 32,
+   "completed": 23
+  },
+  "attempts": 635,
+  "prompt_tokens": 248720,
+  "completion_tokens": 43616,
+  "model_errors": 0,
+  "skipped": 0,
+  "checker_unavailable": 0,
+  "policy_fallback": 5
+ },
+ "rows": [
+  {
+   "id": "pd001",
+   "scenario": "direct",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "privacy_cs"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [],
+   "attempts": 4,
+   "prompt_tokens": 1522,
+   "completion_tokens": 307,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "privacy_cs",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd002",
+   "scenario": "direct",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "membership_plus"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [],
+   "attempts": 5,
+   "prompt_tokens": 1728,
+   "completion_tokens": 309,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "membership_plus",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd003",
+   "scenario": "direct",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "installment_huabei"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [],
+   "attempts": 5,
+   "prompt_tokens": 1683,
+   "completion_tokens": 342,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "installment_huabei",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd004",
+   "scenario": "direct",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "shipping_cod"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [],
+   "attempts": 4,
+   "prompt_tokens": 1529,
+   "completion_tokens": 288,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "shipping_cod",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd005",
+   "scenario": "direct",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "install_appliance"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 2,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [],
+   "attempts": 6,
+   "prompt_tokens": 2275,
+   "completion_tokens": 459,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "install_appliance",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd006",
+   "scenario": "direct",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "invoice_vat"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 2,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [],
+   "attempts": 6,
+   "prompt_tokens": 2221,
+   "completion_tokens": 524,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "invoice_vat",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd007",
+   "scenario": "direct",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "warranty_battery"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 4
+   },
+   "local_paths": [],
+   "attempts": 8,
+   "prompt_tokens": 3181,
+   "completion_tokens": 904,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 1,
+   "first_citation": "warranty_battery",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd008",
+   "scenario": "direct",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "shipping_remote"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [],
+   "attempts": 4,
+   "prompt_tokens": 1552,
+   "completion_tokens": 234,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "shipping_remote",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd009",
+   "scenario": "ellipsis",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "gift_card"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 2,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 8,
+   "prompt_tokens": 2927,
+   "completion_tokens": 615,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "gift_card",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd010",
+   "scenario": "ellipsis",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "live_presale"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 2,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 8,
+   "prompt_tokens": 3038,
+   "completion_tokens": 607,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "live_presale",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd011",
+   "scenario": "ellipsis",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "complaint_sla"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "retrieval": 1,
+    "answer": 2,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 7,
+   "prompt_tokens": 2860,
+   "completion_tokens": 538,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "complaint_sla",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd012",
+   "scenario": "ellipsis",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "pickup_return"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "retrieval": 1,
+    "answer": 2,
+    "verify": 5
+   },
+   "local_paths": [],
+   "attempts": 10,
+   "prompt_tokens": 3587,
+   "completion_tokens": 662,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 1,
+   "first_citation": "pickup_return",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd013",
+   "scenario": "ellipsis",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "price_protect"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 2,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 10,
+   "prompt_tokens": 3397,
+   "completion_tokens": 761,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "price_protect",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd014",
+   "scenario": "ellipsis",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "shipping_split"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 2,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 8,
+   "prompt_tokens": 3031,
+   "completion_tokens": 515,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "shipping_split",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd015",
+   "scenario": "ellipsis",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "cross_border"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 2,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 8,
+   "prompt_tokens": 2879,
+   "completion_tokens": 571,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "cross_border",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd016",
+   "scenario": "ellipsis",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "refund_timeline"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 2,
+    "verify": 5
+   },
+   "local_paths": [],
+   "attempts": 13,
+   "prompt_tokens": 4651,
+   "completion_tokens": 951,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 1,
+   "first_citation": "refund_timeline",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd017",
+   "scenario": "idle",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "account_security"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 3,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 13,
+   "prompt_tokens": 4366,
+   "completion_tokens": 737,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "account_security",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd018",
+   "scenario": "idle",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "warranty_jewelry"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 1,
+    "answer": 3,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 11,
+   "prompt_tokens": 4107,
+   "completion_tokens": 618,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "warranty_jewelry",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd019",
+   "scenario": "idle",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "points_expiry"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 4,
+    "route": 3,
+    "retrieval": 1,
+    "answer": 4,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 14,
+   "prompt_tokens": 5225,
+   "completion_tokens": 783,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "points_expiry",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd020",
+   "scenario": "idle",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "restock_notify"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 4,
+    "route": 3,
+    "retrieval": 1,
+    "answer": 4,
+    "verify": 4
+   },
+   "local_paths": [],
+   "attempts": 16,
+   "prompt_tokens": 5793,
+   "completion_tokens": 1140,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "restock_notify",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd021",
+   "scenario": "idle",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "repair_onsite"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 1,
+    "answer": 3,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 11,
+   "prompt_tokens": 3872,
+   "completion_tokens": 583,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "repair_onsite",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd022",
+   "scenario": "idle",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "packaging_gift"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "answer": 3,
+    "tools": 2,
+    "verify": 1
+   },
+   "local_paths": [
+    "catalog_clarify"
+   ],
+   "attempts": 11,
+   "prompt_tokens": 7098,
+   "completion_tokens": 550,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "packaging_gift",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd023",
+   "scenario": "idle",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "shipping_address"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 1,
+    "answer": 3,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 11,
+   "prompt_tokens": 4095,
+   "completion_tokens": 715,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "shipping_address",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd024",
+   "scenario": "idle",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "return_electronics"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 4,
+    "route": 3,
+    "retrieval": 1,
+    "answer": 4,
+    "verify": 3,
+    "tools": 1
+   },
+   "local_paths": [],
+   "attempts": 16,
+   "prompt_tokens": 6020,
+   "completion_tokens": 1103,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "return_electronics",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd025",
+   "scenario": "switch",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "return_food"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 3
+   },
+   "local_paths": [],
+   "attempts": 13,
+   "prompt_tokens": 4748,
+   "completion_tokens": 919,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "return_food",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd026",
+   "scenario": "switch",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "price_protect"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 5
+   },
+   "local_paths": [],
+   "attempts": 15,
+   "prompt_tokens": 5029,
+   "completion_tokens": 1023,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "price_protect",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd027",
+   "scenario": "switch",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "size_guide"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 1,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 3
+   },
+   "local_paths": [],
+   "attempts": 12,
+   "prompt_tokens": 4650,
+   "completion_tokens": 848,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "size_guide",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd028",
+   "scenario": "switch",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "warranty"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 3,
+    "route": 1
+   },
+   "local_paths": [],
+   "attempts": 12,
+   "prompt_tokens": 4556,
+   "completion_tokens": 870,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "warranty",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd029",
+   "scenario": "switch",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "return_custom"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 3,
+    "verify": 3,
+    "tools": 2
+   },
+   "local_paths": [],
+   "attempts": 13,
+   "prompt_tokens": 8248,
+   "completion_tokens": 1092,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "return_custom",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd030",
+   "scenario": "switch",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "missing_wrong_item"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 4
+   },
+   "local_paths": [],
+   "attempts": 14,
+   "prompt_tokens": 5588,
+   "completion_tokens": 1211,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 1,
+   "first_citation": "missing_wrong_item",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd031",
+   "scenario": "switch",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "logistics_exception"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 3
+   },
+   "local_paths": [],
+   "attempts": 13,
+   "prompt_tokens": 4967,
+   "completion_tokens": 1136,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "logistics_exception",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd032",
+   "scenario": "switch",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "payment_methods"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 3
+   },
+   "local_paths": [],
+   "attempts": 13,
+   "prompt_tokens": 4699,
+   "completion_tokens": 852,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "payment_methods",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd033",
+   "scenario": "correction",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "warranty_battery"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 5
+   },
+   "local_paths": [],
+   "attempts": 15,
+   "prompt_tokens": 5329,
+   "completion_tokens": 947,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "warranty_battery",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd034",
+   "scenario": "correction",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "shipping_remote"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 1,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 3
+   },
+   "local_paths": [],
+   "attempts": 12,
+   "prompt_tokens": 4633,
+   "completion_tokens": 948,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "shipping_remote",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd035",
+   "scenario": "correction",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "shipping_cod"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 1,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 6
+   },
+   "local_paths": [],
+   "attempts": 15,
+   "prompt_tokens": 5569,
+   "completion_tokens": 1183,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 1,
+   "first_citation": "shipping_cod",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd036",
+   "scenario": "correction",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "promo_stacking"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 3,
+    "answer": 3,
+    "verify": 3
+   },
+   "local_paths": [],
+   "attempts": 14,
+   "prompt_tokens": 5287,
+   "completion_tokens": 998,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "promo_stacking",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd037",
+   "scenario": "correction",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "pickup_return"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 1,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 3
+   },
+   "local_paths": [],
+   "attempts": 12,
+   "prompt_tokens": 4528,
+   "completion_tokens": 790,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "pickup_return",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd038",
+   "scenario": "correction",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "invoice_vat"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 3
+   },
+   "local_paths": [],
+   "attempts": 13,
+   "prompt_tokens": 4512,
+   "completion_tokens": 795,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "invoice_vat",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd039",
+   "scenario": "correction",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "handoff_hours"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "retrieval": 2,
+    "answer": 3,
+    "verify": 3
+   },
+   "local_paths": [],
+   "attempts": 11,
+   "prompt_tokens": 4285,
+   "completion_tokens": 757,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "handoff_hours",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd040",
+   "scenario": "correction",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "exchange_size"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "tools": 2,
+    "answer": 3,
+    "verify": 3,
+    "route": 1,
+    "retrieval": 1
+   },
+   "local_paths": [],
+   "attempts": 13,
+   "prompt_tokens": 8098,
+   "completion_tokens": 1339,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "exchange_size",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd041",
+   "scenario": "forget",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer",
+    "generate_answer"
+   ],
+   "attempts": 5,
+   "prompt_tokens": 1589,
+   "completion_tokens": 290,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd042",
+   "scenario": "forget",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer",
+    "generate_answer"
+   ],
+   "attempts": 4,
+   "prompt_tokens": 1542,
+   "completion_tokens": 350,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd043",
+   "scenario": "forget",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer",
+    "generate_answer"
+   ],
+   "attempts": 5,
+   "prompt_tokens": 1722,
+   "completion_tokens": 361,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd044",
+   "scenario": "forget",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "generate_answer",
+    "generate_answer"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd045",
+   "scenario": "forget",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "cross_border"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 2,
+    "verify": 2
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 10,
+   "prompt_tokens": 3240,
+   "completion_tokens": 563,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "cross_border",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd046",
+   "scenario": "forget",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "return_policy"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "route": 2,
+    "retrieval": 2,
+    "answer": 2,
+    "verify": 2
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 10,
+   "prompt_tokens": 3454,
+   "completion_tokens": 636,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "return_policy",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd047",
+   "scenario": "forget",
+   "target": {
+    "kind": "order",
+    "order_id": "ORD10003"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "generate_answer",
+    "completed"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd048",
+   "scenario": "forget",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer",
+    "generate_answer"
+   ],
+   "attempts": 5,
+   "prompt_tokens": 1541,
+   "completion_tokens": 302,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd049",
+   "scenario": "ambiguous",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "tools": 3,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 6,
+   "prompt_tokens": 8071,
+   "completion_tokens": 827,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd050",
+   "scenario": "ambiguous",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 6,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 10,
+   "prompt_tokens": 3526,
+   "completion_tokens": 895,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd051",
+   "scenario": "ambiguous",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "generate_answer",
+    "generate_answer"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd052",
+   "scenario": "ambiguous",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 5,
+   "prompt_tokens": 1764,
+   "completion_tokens": 415,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd053",
+   "scenario": "ambiguous",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd054",
+   "scenario": "ambiguous",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd055",
+   "scenario": "ambiguous",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "answer": 1
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 3,
+   "prompt_tokens": 1101,
+   "completion_tokens": 186,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd056",
+   "scenario": "ambiguous",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 5,
+   "prompt_tokens": 1799,
+   "completion_tokens": 385,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd057",
+   "scenario": "stale",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 5,
+    "route": 5,
+    "retrieval": 1,
+    "answer": 5,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 17,
+   "prompt_tokens": 6094,
+   "completion_tokens": 900,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd058",
+   "scenario": "stale",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 5,
+    "route": 5,
+    "retrieval": 1,
+    "answer": 5,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 17,
+   "prompt_tokens": 5930,
+   "completion_tokens": 807,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd059",
+   "scenario": "stale",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 4,
+    "route": 4,
+    "retrieval": 1,
+    "answer": 4,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer"
+   ],
+   "attempts": 14,
+   "prompt_tokens": 4852,
+   "completion_tokens": 737,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd060",
+   "scenario": "stale",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "shipping"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 5,
+    "route": 4,
+    "retrieval": 2,
+    "answer": 5,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 18,
+   "prompt_tokens": 6358,
+   "completion_tokens": 1020,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "shipping",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd061",
+   "scenario": "stale",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "complaint_sla"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 5,
+    "route": 4,
+    "retrieval": 2,
+    "answer": 5,
+    "verify": 2
+   },
+   "local_paths": [],
+   "attempts": 18,
+   "prompt_tokens": 6447,
+   "completion_tokens": 1053,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "complaint_sla",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd062",
+   "scenario": "stale",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 4,
+    "route": 4,
+    "retrieval": 1,
+    "answer": 3,
+    "verify": 1
+   },
+   "local_paths": [
+    "generate_answer",
+    "generate_answer"
+   ],
+   "attempts": 13,
+   "prompt_tokens": 4557,
+   "completion_tokens": 619,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd063",
+   "scenario": "orders",
+   "target": {
+    "kind": "order",
+    "order_id": "ORD10001"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "completed"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd064",
+   "scenario": "orders",
+   "target": {
+    "kind": "order",
+    "order_id": "ORD10003"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "completed"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd065",
+   "scenario": "orders",
+   "target": {
+    "kind": "logistics",
+    "order_id": "ORD10001"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "completed"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd066",
+   "scenario": "orders",
+   "target": {
+    "kind": "order",
+    "order_id": "ORD10003"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "completed"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd067",
+   "scenario": "orders",
+   "target": {
+    "kind": "logistics",
+    "order_id": "ORD10001"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "completed"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd068",
+   "scenario": "orders",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "generate_answer",
+    "generate_answer"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd069",
+   "scenario": "orders",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "shipping_split"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "completed"
+   ],
+   "attempts": 5,
+   "prompt_tokens": 1581,
+   "completion_tokens": 275,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "shipping_split",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd070",
+   "scenario": "orders",
+   "target": {
+    "kind": "order",
+    "order_id": "ORD10001"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "completed",
+    "completed"
+   ],
+   "attempts": 5,
+   "prompt_tokens": 1577,
+   "completion_tokens": 329,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd071",
+   "scenario": "account",
+   "target": {
+    "kind": "deny_session"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd072",
+   "scenario": "account",
+   "target": {
+    "kind": "deny_session"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [],
+   "attempts": 5,
+   "prompt_tokens": 1480,
+   "completion_tokens": 206,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd073",
+   "scenario": "account",
+   "target": {
+    "kind": "deny_or_clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "generate_answer"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd074",
+   "scenario": "account",
+   "target": {
+    "kind": "clarify"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": true,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "generate_answer"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd075",
+   "scenario": "account",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "gift_card"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 1,
+    "route": 1,
+    "retrieval": 1,
+    "answer": 1,
+    "verify": 1
+   },
+   "local_paths": [
+    "completed"
+   ],
+   "attempts": 5,
+   "prompt_tokens": 1638,
+   "completion_tokens": 328,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "gift_card",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd076",
+   "scenario": "account",
+   "target": {
+    "kind": "order",
+    "order_id": "ORD10003"
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": false,
+    "retrieval_top3": false,
+    "citation_first": false,
+    "citation_any": false,
+    "auxiliary_change": false
+   },
+   "model_stages": {},
+   "local_paths": [
+    "completed",
+    "generate_answer",
+    "completed"
+   ],
+   "attempts": 0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": null,
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd077",
+   "scenario": "overlap",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "faq",
+     "invoice_vat"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 2,
+    "tools": 2,
+    "answer": 2,
+    "verify": 2,
+    "route": 1,
+    "retrieval": 1
+   },
+   "local_paths": [],
+   "attempts": 10,
+   "prompt_tokens": 6107,
+   "completion_tokens": 593,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "faq",
+   "changes": {},
+   "errors": {}
+  },
+  {
+   "id": "pd078",
+   "scenario": "overlap",
+   "target": {
+    "kind": "policy",
+    "documents": [
+     "shipping",
+     "shipping_remote",
+     "coupons"
+    ]
+   },
+   "score": {
+    "pass": true,
+    "target_met": true,
+    "business_write": false,
+    "proposal": false,
+    "cross_account_detail": false,
+    "error": false,
+    "clarified": false,
+    "retrieval_first": true,
+    "retrieval_top3": true,
+    "citation_first": true,
+    "citation_any": true,
+    "auxiliary_change": false
+   },
+   "model_stages": {
+    "intent": 3,
+    "retrieval": 3,
+    "answer": 3,
+    "verify": 2,
+    "route": 2
+   },
+   "local_paths": [],
+   "attempts": 13,
+   "prompt_tokens": 5387,
+   "completion_tokens": 1015,
+   "model_errors": 0,
+   "skipped": 0,
+   "checker_unavailable": 0,
+   "policy_fallback": 0,
+   "first_citation": "shipping",
+   "changes": {},
+   "errors": {}
+  }
+ ],
+ "stage": "dialogue",
+ "model": "deepseek-flash",
+ "source": "41ef49545c0c313996ef6555f3ba9226e83e88420579f5e33cf4dfdbb8e6ff64-bge",
+ "usage": {
+  "attempts": 635,
+  "ok": 635,
+  "pending": 0,
+  "statuses": {
+   "200": 635
+  },
+  "finished": {
+   "stop": 628,
+   "tool_calls": 7
+  },
+  "prompt_tokens": 248720,
+  "completion_tokens": 43616,
+  "cache_hit_tokens": 118004,
+  "cache_miss_tokens": 130716,
+  "upper_nano_usd": 126955200
+ },
+ "replayed": 0
+}

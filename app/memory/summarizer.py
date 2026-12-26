@@ -1,43 +1,51 @@
-"""LLM-backed conversation summarisation."""
+"""Bounded local topic ledger. No recursive model summaries or external I/O."""
 
-from app.core.exceptions import LLMOutputError, LLMProviderError
-from app.prompts.summary import SUMMARY_SYSTEM, SUMMARY_USER
-from app.providers.base import LLMProvider
-from app.providers.fake import OfflineLLMProvider
-from app.providers.json_parser import extract_json_object
+from __future__ import annotations
+
+import json
+
+from app.core.task import orders_in
+from app.memory.subjects import BY_KEY, mentions
 from app.schemas.chat import ChatMessage
 
 
 class ConversationSummarizer:
-    def __init__(self, llm: LLMProvider) -> None:
-        self._llm = llm
+    """Store only controlled topic keys and counts as an audit digest.
+
+    The transcript stays in messages. This ledger is never a source of
+    authorization, order facts or policy text and is never fed to the model.
+    """
 
     async def summarize(self, messages: list[ChatMessage], *, previous_summary: str = "") -> str:
-        history = "\n".join(f"{m.role}: {m.content}" for m in messages[-16:])
-        fallback = (
-            previous_summary + "\n" + "\n".join(f"{m.role}: {m.content[:120]}" for m in messages)
-        )[-1800:]
-        if isinstance(self._llm, OfflineLLMProvider):
-            return fallback
         try:
-            response = await self._llm.generate(
-                [
-                    {"role": "system", "content": SUMMARY_SYSTEM},
-                    {
-                        "role": "user",
-                        "content": SUMMARY_USER.format(
-                            history="已有摘要：" + previous_summary + "\n新增历史：\n" + history
-                        ),
-                    },
-                ],
-                temperature=0.0,
-                max_tokens=256,
-                response_format={"type": "json_object"},
+            previous = json.loads(previous_summary)
+        except (ValueError, TypeError):
+            previous = None
+        if not isinstance(previous, dict) or previous.get("schema") != "topics-v1":
+            previous = {}
+        valid = set(BY_KEY) | {"order", "other"}
+        history = previous.get("recent", [])
+        keys = (
+            [k for k in history if isinstance(k, str) and k in valid][-8:]
+            if isinstance(history, list)
+            else []
+        )
+        covered = previous.get("user_turns", 0)
+        if type(covered) is not int or covered < 0:
+            covered = 0
+        for msg in messages[-16:]:
+            if msg.role != "user":
+                continue
+            covered += 1
+            subjects = mentions(msg.content)
+            keys.append(
+                "order"
+                if orders_in(msg.content)
+                else subjects[0]
+                if len(subjects) == 1
+                else "other"
             )
-            payload = extract_json_object(response.content)
-            summary = str(payload.get("summary") or "")[:1800]
-            if not summary:
-                raise LLMOutputError("summary is empty")
-            return summary
-        except (LLMProviderError, LLMOutputError) as exc:
-            raise LLMOutputError("summary unavailable; coverage must not advance") from exc
+        return json.dumps(
+            {"schema": "topics-v1", "user_turns": covered, "recent": keys[-8:]},
+            separators=(",", ":"),
+        )

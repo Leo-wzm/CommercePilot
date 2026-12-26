@@ -12,20 +12,20 @@ def accuracy(pairs: list[tuple[str, str]]) -> float:
 
 
 def precision_at_k(relevant: set[str], retrieved: list[str], k: int) -> float:
-    top = retrieved[:k]
+    top = retrieved[: max(k, 0)]
     if not top:
         return 0.0
-    return sum(item in relevant for item in top) / len(top)
+    return len(relevant.intersection(top)) / len(top)
 
 
 def recall_at_k(relevant: set[str], retrieved: list[str], k: int) -> float:
     if not relevant:
         return 0.0
-    return sum(item in relevant for item in retrieved[:k]) / len(relevant)
+    return len(relevant.intersection(retrieved[: max(k, 0)])) / len(relevant)
 
 
 def hit_at_k(relevant: set[str], retrieved: list[str], k: int) -> float:
-    return 1.0 if any(item in relevant for item in retrieved[:k]) else 0.0
+    return 1.0 if any(item in relevant for item in retrieved[: max(k, 0)]) else 0.0
 
 
 def mrr(relevant: set[str], retrieved: list[str]) -> float:

@@ -1,0 +1,655 @@
+{
+  "summary": {
+    "all": {
+      "ok": 8,
+      "n": 42,
+      "median_ms": 43.0,
+      "max_chars": 2398
+    },
+    "answer": {
+      "ok": 4,
+      "n": 24,
+      "median_ms": 43.0,
+      "max_chars": 2398
+    },
+    "clarify": {
+      "ok": 4,
+      "n": 18,
+      "median_ms": 41.0,
+      "max_chars": 2383
+    }
+  },
+  "cases_sha256": "c35a90b2ca8a1a492564c443de5d89c1dd206c1f27340b34149a38257bb0139b",
+  "rows": [
+    {
+      "id": "c0-units",
+      "variant": 0,
+      "query": "这单一共买了几件？",
+      "gold": "共 126 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1260.00 元。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、",
+      "length": 2398,
+      "ms": 41.971
+    },
+    {
+      "id": "c0-sku",
+      "variant": 0,
+      "query": "这单 SKU-J 同款一共多少件？",
+      "gold": "共 2 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1260.00 元。",
+      "length": 35,
+      "ms": 35.94
+    },
+    {
+      "id": "c0-custom",
+      "variant": 0,
+      "query": "这单有没有定制商品？",
+      "gold": "定制商品 0 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 34.242
+    },
+    {
+      "id": "c0-cross",
+      "variant": 0,
+      "query": "订单 ORD91652 一共几件，定制品有几件？",
+      "gold": "共 126 件|定制商品 0 件",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1260.00 元。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、",
+      "length": 2398,
+      "ms": 41.832
+    },
+    {
+      "id": "c0-count",
+      "variant": 0,
+      "query": "ORD91652 一共几笔退款？",
+      "gold": "共 43 笔",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 55.22
+    },
+    {
+      "id": "c0-amount",
+      "variant": 0,
+      "query": "ORD91652 已退款记录合计多少分？",
+      "gold": "4200 分",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1118,
+      "ms": 42.834
+    },
+    {
+      "id": "c0-bank",
+      "variant": 0,
+      "query": "ORD91652 每笔退款都到账了吗？",
+      "gold": "42 笔|实际到账未核验",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1118,
+      "ms": 45.011
+    },
+    {
+      "id": "c0-focused",
+      "variant": 0,
+      "query": "ORD91652 的退款单 rf_SC0021 当前进度？",
+      "gold": "refunded",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 46.961
+    },
+    {
+      "id": "c0-single",
+      "variant": 0,
+      "query": "订单 ORD91652 的 SKU-A 一共几件？",
+      "gold": "共 3 件",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1260.00 元。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、",
+      "length": 2398,
+      "ms": 42.053
+    },
+    {
+      "id": "c0-order_total",
+      "variant": 0,
+      "query": "查一下订单 ORD91652 实付多少元？",
+      "gold": "1260.00 元",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1260.00 元。",
+      "length": 35,
+      "ms": 44.026
+    },
+    {
+      "id": "c0-items",
+      "variant": 0,
+      "query": "订单 ORD91652 商品明细",
+      "gold": "SKU-A|共 124 行",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、日用品26（SKU-R0026",
+      "length": 2383,
+      "ms": 45.889
+    },
+    {
+      "id": "c0-multi",
+      "variant": 0,
+      "query": "订单 ORD91652 和 ORD10003 总件数？",
+      "gold": "!订单",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "请明确要处理的一个订单号，避免操作错误的订单。",
+      "length": 23,
+      "ms": 38.934
+    },
+    {
+      "id": "c0-sku_absent",
+      "variant": 0,
+      "query": "这单 SKU-RR 一共多少件？",
+      "gold": "!未找到",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1260.00 元。",
+      "length": 35,
+      "ms": 37.825
+    },
+    {
+      "id": "c0-sku_many",
+      "variant": 0,
+      "query": "这单 SKU-A 和 SKU-J 共几件？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、日用品26（SKU-R0026",
+      "length": 2383,
+      "ms": 37.144
+    },
+    {
+      "id": "c0-unknown",
+      "variant": 0,
+      "query": "这单红色商品总件数？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 36.022
+    },
+    {
+      "id": "c0-time",
+      "variant": 0,
+      "query": "订单 ORD91652 昨天的已退款记录一共多少笔？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1118,
+      "ms": 49.068
+    },
+    {
+      "id": "c0-scope",
+      "variant": 0,
+      "query": "这单退款总额是多少？",
+      "gold": "!申请金额",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 43.869
+    },
+    {
+      "id": "c0-record",
+      "variant": 0,
+      "query": "订单 ORD91652 的退款单 rf_OTHER99 当前进度？",
+      "gold": "!未找到",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 50.051
+    },
+    {
+      "id": "c0-partial",
+      "variant": 0,
+      "query": "订单 ORD91652 只算运费，已退款记录合计多少分？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1118,
+      "ms": 49.883
+    },
+    {
+      "id": "c0-other",
+      "variant": 0,
+      "query": "查订单 ORD91653 一共几件？",
+      "gold": "!不可用",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单不可用，请核对订单号。",
+      "length": 13,
+      "ms": 47.031
+    },
+    {
+      "id": "c0-none",
+      "variant": 0,
+      "query": "订单 ORD10003 的退款记录一共几笔？",
+      "gold": "尚无退款记录",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "尚无退款记录。",
+      "length": 7,
+      "ms": 49.034
+    },
+    {
+      "id": "c1-units",
+      "variant": 1,
+      "query": "这单一共买了几件？",
+      "gold": "共 133 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1330.00 元。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、",
+      "length": 2398,
+      "ms": 35.021
+    },
+    {
+      "id": "c1-sku",
+      "variant": 1,
+      "query": "这单 SKU-J 同款一共多少件？",
+      "gold": "共 9 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1330.00 元。",
+      "length": 35,
+      "ms": 34.985
+    },
+    {
+      "id": "c1-custom",
+      "variant": 1,
+      "query": "这单有没有定制商品？",
+      "gold": "定制商品 8 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 34.101
+    },
+    {
+      "id": "c1-cross",
+      "variant": 1,
+      "query": "订单 ORD91652 一共几件，定制品有几件？",
+      "gold": "共 133 件|定制商品 8 件",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1330.00 元。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、",
+      "length": 2398,
+      "ms": 41.238
+    },
+    {
+      "id": "c1-count",
+      "variant": 1,
+      "query": "ORD91652 一共几笔退款？",
+      "gold": "共 43 笔",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 48.697
+    },
+    {
+      "id": "c1-amount",
+      "variant": 1,
+      "query": "ORD91652 已退款记录合计多少分？",
+      "gold": "4100 分",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1120,
+      "ms": 49.192
+    },
+    {
+      "id": "c1-bank",
+      "variant": 1,
+      "query": "ORD91652 每笔退款都到账了吗？",
+      "gold": "41 笔|实际到账未核验",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1120,
+      "ms": 50.912
+    },
+    {
+      "id": "c1-focused",
+      "variant": 1,
+      "query": "ORD91652 的退款单 rf_SC0021 当前进度？",
+      "gold": "processing",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 52.741
+    },
+    {
+      "id": "c1-single",
+      "variant": 1,
+      "query": "订单 ORD91652 的 SKU-A 一共几件？",
+      "gold": "共 3 件",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1330.00 元。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、",
+      "length": 2398,
+      "ms": 45.028
+    },
+    {
+      "id": "c1-order_total",
+      "variant": 1,
+      "query": "查一下订单 ORD91652 实付多少元？",
+      "gold": "1330.00 元",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1330.00 元。",
+      "length": 35,
+      "ms": 43.007
+    },
+    {
+      "id": "c1-items",
+      "variant": 1,
+      "query": "订单 ORD91652 商品明细",
+      "gold": "SKU-A|共 124 行",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、日用品26（SKU-R0026",
+      "length": 2383,
+      "ms": 42.954
+    },
+    {
+      "id": "c1-multi",
+      "variant": 1,
+      "query": "订单 ORD91652 和 ORD10003 总件数？",
+      "gold": "!订单",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "请明确要处理的一个订单号，避免操作错误的订单。",
+      "length": 23,
+      "ms": 38.98
+    },
+    {
+      "id": "c1-sku_absent",
+      "variant": 1,
+      "query": "这单 SKU-RR 一共多少件？",
+      "gold": "!未找到",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。订单金额 1330.00 元。",
+      "length": 35,
+      "ms": 36.0
+    },
+    {
+      "id": "c1-sku_many",
+      "variant": 1,
+      "query": "这单 SKU-A 和 SKU-J 共几件？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。商品明细：日用品0（SKU-A）×3、日用品1（SKU-R0001）×1、日用品2（SKU-R0002）×1、日用品3（SKU-R0003）×1、日用品4（SKU-R0004）×1、日用品5（SKU-R0005）×1、日用品6（SKU-R0006）×1、日用品7（SKU-R0007）×1、日用品8（SKU-R0008）×1、日用品9（SKU-R0009）×1、日用品10（SKU-R0010）×1、日用品11（SKU-R0011）×1、日用品12（SKU-R0012）×1、日用品13（SKU-R0013）×1、日用品14（SKU-R0014）×1、日用品15（SKU-R0015）×1、日用品16（SKU-R0016）×1、日用品17（SKU-R0017）×1、日用品18（SKU-R0018）×1、日用品19（SKU-R0019）×1、日用品20（SKU-R0020）×1、日用品21（SKU-R0021）×1、日用品22（SKU-R0022）×1、日用品23（SKU-R0023）×1、日用品24（SKU-R0024）×1、日用品25（SKU-R0025）×1、日用品26（SKU-R0026",
+      "length": 2383,
+      "ms": 36.925
+    },
+    {
+      "id": "c1-unknown",
+      "variant": 1,
+      "query": "这单红色商品总件数？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 36.015
+    },
+    {
+      "id": "c1-time",
+      "variant": 1,
+      "query": "订单 ORD91652 昨天的已退款记录一共多少笔？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1120,
+      "ms": 50.939
+    },
+    {
+      "id": "c1-scope",
+      "variant": 1,
+      "query": "这单退款总额是多少？",
+      "gold": "!申请金额",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 43.048
+    },
+    {
+      "id": "c1-record",
+      "variant": 1,
+      "query": "订单 ORD91652 的退款单 rf_OTHER99 当前进度？",
+      "gold": "!未找到",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 43.846
+    },
+    {
+      "id": "c1-partial",
+      "variant": 1,
+      "query": "订单 ORD91652 只算运费，已退款记录合计多少分？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1120,
+      "ms": 44.041
+    },
+    {
+      "id": "c1-other",
+      "variant": 1,
+      "query": "查订单 ORD91653 一共几件？",
+      "gold": "!不可用",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单不可用，请核对订单号。",
+      "length": 13,
+      "ms": 36.82
+    },
+    {
+      "id": "c1-none",
+      "variant": 1,
+      "query": "订单 ORD10003 的退款记录一共几笔？",
+      "gold": "尚无退款记录",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "尚无退款记录。",
+      "length": 7,
+      "ms": 40.941
+    }
+  ]
+}

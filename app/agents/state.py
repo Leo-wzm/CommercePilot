@@ -13,15 +13,30 @@ class AgentState(TypedDict, total=False):
     """Plain Python state. Updates replace keys; memory compression stays explicit."""
 
     outcomes: list[dict[str, Any]]
+    excluded_writes: tuple[str, ...]
     receipt: dict[str, Any] | None
     case_id: str | None
+    selected_case_version: int
+    speech_candidate: dict[str, Any]
+    speech_review: str
+    speech_facts: str
     task_version: int
     owner: str
+    business_plan: dict[str, Any]
     workflow: bool
+    policy_unavailable: bool
+    reference_candidate: dict[str, Any]
+    scope_response: dict[str, Any]
+    reference_response: dict[str, Any]
+    policy_reference: str
+    verified_references: bool
     trace_id: str
     session_id: str
     user_id: str
     user_query: str
+    original_query: str
+    operational_facts: tuple[str, ...]
+    operations_only: bool
     resolved_query: str
     task_context: dict[str, Any]
     clarification: str | None
@@ -35,6 +50,8 @@ class AgentState(TypedDict, total=False):
     strategy: RetrievalStrategy | None
     query_complexity: QueryComplexity | None
     rewritten_queries: list[str]
+    evidence_selection: str
+    section_candidates: list[RetrievedChunk]
     retrieved_chunks: list[RetrievedChunk]
     plan: AgentPlan | None
     tool_results: list[ToolResult]

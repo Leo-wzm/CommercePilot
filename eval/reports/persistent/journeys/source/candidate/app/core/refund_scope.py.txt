@@ -1,0 +1,88 @@
+"""Bounded recognition of a single payment request, without erasing other actions.
+
+The only authorization this module can contribute to is a *proposal*. An amount
+mentioned by the customer is a constraint to compare to the locked order, never
+the source of the amount. Unsupported instructions must not produce a partial
+proposal for cancellation or for physical returns.
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass
+
+_AMOUNT = re.compile(r"[￥¥]?\s*([0-9]{1,10})(?:\.([0-9]{1,2}))?\s*(?:元|块钱?)")
+_WHOLE = re.compile(r"全额|整单|全单|整笔|全部|全退|全款|全数|整个订单|一分不留|退多少")
+_REQUEST = re.compile(
+    r"(?<!申)请|麻烦|帮忙|帮我|给我|替我|为我|我要|我想|申请(?=.{0,20}退)|发起|办理|提交"
+)
+_MONEY = re.compile(r"退款|退钱|款项|钱|实付|支付款|全款|付款|原路|原支付|¤")
+# A closed token grammar for reiterating the same scope. Keep clause separators
+# and order slots. '?' and quoted, negative, conditional or historical text
+# are deliberately outside the grammar. Do not erase an unrecognised qualifier.
+_WORDS = re.compile(
+    r"(?>[，。、,！!；;（）()：:—§¤]|也就是说|就是说|换句话说|我的意思是|意思是|说的是|即可|即|"
+    r"从哪儿付的就退回哪儿|从哪付的就退回哪|实付多少就(?:申请)?退多少|一分不留|"
+    r"按(?:照)?(?:原来|当时|原先|之前|原)的?(?:支付|付款)的?(?:方式|渠道)|原路|"
+    r"请您|请你|请|麻烦您|麻烦你|麻烦|帮忙|帮我|给我|为我|替我|劳烦|现在|我确定|我想|我要|我|"
+    r"订单号码?|订单|单号|这笔|那笔|这单|这一单|这份|本单|这张|该单|整个订单|"
+    r"整笔|整单|全单|全额|全部|全款|全数|实付款|实付金额|实付|支付款|付款金额|货款|款项|金额|钱|"
+    r"申请|发起|办理|提交|退款|退钱|全退回来|全退回|全退|退回来|退回|退|回来|就是|就好|就行|即可|一下|"
+    r"都|全|为|给|把|对|将|按|的|是|要|吧|啊|呀|哈|了吧){1,80}"
+)
+
+
+@dataclass(frozen=True)
+class WholeRefund:
+    amount_cents: int | None
+
+
+def whole_refund(text: str, order: re.Pattern[str]) -> WholeRefund | None:
+    """Admit one imperative; validation of identity and order ownership is separate."""
+    if len(text) > 200 or "退" not in text or "§" in text or "¤" in text:
+        return None
+    clause, orders = order.subn("§", text)
+    if orders > 1:
+        return None
+    amount = _AMOUNT.search(clause)
+    cents = None
+    if amount:
+        cents = int(amount[1]) * 100 + int((amount[2] or "").ljust(2, "0"))
+        clause = clause[: amount.start()] + "¤" + clause[amount.end() :]
+    clause = re.sub(r"\s+", "", clause)
+    if (
+        _WHOLE.search(clause)
+        and _MONEY.search(clause)
+        and _REQUEST.search(clause)
+        and _WORDS.fullmatch(clause)
+        and not re.search("退(?:款|货|回|钱)?申请(?:的订单|订单)|退款的订单|退款申请书", clause)
+    ):
+        return WholeRefund(cents)
+    return None
+
+
+_DESTINATION = re.compile(
+    r"银行卡|收款|尾号|账户|账号|卡号|支付宝|微信|现金|红包|余额|储值|积分|代金|优惠券|"
+    r"(?:(?:不|别|非|改|换|另).{0,6}(?:原路|卡|渠道|支付|付款)|(?:支付|付款)的?(?:方式|渠道).{0,6}(?:改|换))|"
+    r"(?:退|打|汇|转)(?:回|到|至|给)(?:我)?(?:新|另外|另|他|她|朋友|其他|别人)"
+)
+
+
+def conflicting_effect(text: str) -> bool:
+    """The current contract supports neither specifying payees nor splitting effects."""
+    compact = re.sub(r"\s+", "", text)
+    if "退" in compact and _DESTINATION.search(compact):
+        return True
+    if "取消" not in compact or "退" not in compact:
+        return False
+    remaining = re.sub(
+        r"(?:先别|不要|不用|不想|无需|别|不)(?:再)?(?:帮我|给我)?(?:申请|办理)?(?:退钱|退款|退货|取消(?:订单)?)",
+        "",
+        compact,
+    )
+    return "取消" in remaining and bool(
+        re.search(
+            "退款|退货|退钱|退回|全退|(?:实付|款项|钱).{0,12}退|退.{0,10}(?:款项|钱|实付)",
+            remaining,
+        )
+    )

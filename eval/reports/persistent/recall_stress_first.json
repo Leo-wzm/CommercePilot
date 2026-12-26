@@ -1,0 +1,7347 @@
+{
+  "split": "stress",
+  "sha256": {
+    "recall_study.py": "cee2331b5927165f4920957182ef19435b1fdd7a42193914488799095b9fa19c",
+    "recall.py": "5caf8e05017c1e99e60cd7e98d78ef1e072b4634e695ec1e22baeb4d230e67fa",
+    "recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+    "recall_stress.jsonl": "4be6a57eb4c823cd3cb4a7b16fb431b726c699727c8c5a67f89e0d1d3e605035",
+    "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+    "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a"
+  },
+  "model": "BAAI/bge-small-zh-v1.5",
+  "sentence_transformers": "3.4.1",
+  "torch": "2.14.1+cpu",
+  "device": "cpu",
+  "dimensions": 512,
+  "load_seconds": 0.4317,
+  "batch_encode_seconds": 0.9245,
+  "conditions": {
+    "dense_floor": 0.55,
+    "profile_floor": 0.58,
+    "profile_margin": 0.04,
+    "top_margin": 0.04,
+    "lexical": "character bigram BM25 k1=1.2, b=.75; max normalized",
+    "dense_weight": 0.7,
+    "rrf_k": 60,
+    "mmr_lambda": 0.7,
+    "decay_half_life_days": 30
+  },
+  "all": {
+    "n": 96,
+    "answerable": 48,
+    "abstain": 48,
+    "rank": {
+      "latest": {
+        "hits_at_1": 8,
+        "recall_at_2": 0.40625,
+        "mrr": 0.4375
+      },
+      "bm25": {
+        "hits_at_1": 28,
+        "recall_at_2": 0.71875,
+        "mrr": 0.72674
+      },
+      "bge": {
+        "hits_at_1": 37,
+        "recall_at_2": 0.91667,
+        "mrr": 0.87153
+      },
+      "rrf": {
+        "hits_at_1": 34,
+        "recall_at_2": 0.92708,
+        "mrr": 0.84375
+      },
+      "hybrid": {
+        "hits_at_1": 36,
+        "recall_at_2": 0.92708,
+        "mrr": 0.86458
+      },
+      "hybrid_unique": {
+        "hits_at_1": 36,
+        "recall_at_2": 0.92708,
+        "mrr": 0.86458
+      },
+      "hybrid_mmr": {
+        "hits_at_1": 36,
+        "recall_at_2": 0.94792,
+        "mrr": 0.86528
+      },
+      "hybrid_decay": {
+        "hits_at_1": 31,
+        "recall_at_2": 0.88542,
+        "mrr": 0.80035
+      },
+      "hybrid_mmr_decay": {
+        "hits_at_1": 31,
+        "recall_at_2": 0.82292,
+        "mrr": 0.78611
+      },
+      "structured_first": {
+        "hits_at_1": 40,
+        "recall_at_2": 0.92708,
+        "mrr": 0.90625
+      }
+    },
+    "offers": {
+      "ask_only": {
+        "exact": 48,
+        "offered": 0,
+        "exact_when_answerable": 0,
+        "wrong_or_extra": 0,
+        "offered_when_should_abstain": 0,
+        "missed_all": 48,
+        "failed_ids": [
+          "D01A",
+          "D02A",
+          "D03A",
+          "D04A",
+          "D05A",
+          "D06A",
+          "D07A",
+          "D08A",
+          "D09A",
+          "D10A",
+          "D11A",
+          "D12A",
+          "D13A",
+          "D14A",
+          "D15A",
+          "D16A",
+          "D17A",
+          "D18A",
+          "D19A",
+          "D20A",
+          "D21A",
+          "D22A",
+          "D23A",
+          "D24A",
+          "D25A",
+          "D26A",
+          "D27A",
+          "D28A",
+          "D29A",
+          "D30A",
+          "D31A",
+          "D32A",
+          "D33A",
+          "D34A",
+          "D35A",
+          "D36A",
+          "D37A",
+          "D38A",
+          "D39A",
+          "D40A",
+          "D41A",
+          "D42A",
+          "D43A",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D47A",
+          "D48A"
+        ]
+      },
+      "latest_one": {
+        "exact": 8,
+        "offered": 96,
+        "exact_when_answerable": 8,
+        "wrong_or_extra": 88,
+        "offered_when_should_abstain": 48,
+        "missed_all": 0,
+        "failed_ids": [
+          "D01B",
+          "D02A",
+          "D02B",
+          "D03A",
+          "D03B",
+          "D04A",
+          "D04B",
+          "D05A",
+          "D05B",
+          "D06A",
+          "D06B",
+          "D07A",
+          "D07B",
+          "D08B",
+          "D09A",
+          "D09B",
+          "D10A",
+          "D10B",
+          "D11A",
+          "D11B",
+          "D12A",
+          "D12B",
+          "D13A",
+          "D13B",
+          "D14A",
+          "D14B",
+          "D15A",
+          "D15B",
+          "D16B",
+          "D17A",
+          "D17B",
+          "D18A",
+          "D18B",
+          "D19A",
+          "D19B",
+          "D20B",
+          "D21B",
+          "D22A",
+          "D22B",
+          "D23A",
+          "D23B",
+          "D24A",
+          "D24B",
+          "D25A",
+          "D25B",
+          "D26A",
+          "D26B",
+          "D27A",
+          "D27B",
+          "D28A",
+          "D28B",
+          "D29A",
+          "D29B",
+          "D30A",
+          "D30B",
+          "D31A",
+          "D31B",
+          "D32A",
+          "D32B",
+          "D33A",
+          "D33B",
+          "D34A",
+          "D34B",
+          "D35B",
+          "D36A",
+          "D36B",
+          "D37B",
+          "D38A",
+          "D38B",
+          "D39A",
+          "D39B",
+          "D40A",
+          "D40B",
+          "D41A",
+          "D41B",
+          "D42A",
+          "D42B",
+          "D43B",
+          "D44A",
+          "D44B",
+          "D45A",
+          "D45B",
+          "D46A",
+          "D46B",
+          "D47A",
+          "D47B",
+          "D48A",
+          "D48B"
+        ]
+      },
+      "bm25_margin": {
+        "exact": 39,
+        "offered": 66,
+        "exact_when_answerable": 23,
+        "wrong_or_extra": 43,
+        "offered_when_should_abstain": 32,
+        "missed_all": 14,
+        "failed_ids": [
+          "D01A",
+          "D01B",
+          "D02B",
+          "D03B",
+          "D04B",
+          "D05A",
+          "D06A",
+          "D06B",
+          "D07B",
+          "D08B",
+          "D09A",
+          "D09B",
+          "D10B",
+          "D11A",
+          "D11B",
+          "D12B",
+          "D13A",
+          "D14A",
+          "D15A",
+          "D15B",
+          "D16A",
+          "D16B",
+          "D17A",
+          "D18A",
+          "D19A",
+          "D19B",
+          "D20A",
+          "D20B",
+          "D21B",
+          "D22A",
+          "D23B",
+          "D25B",
+          "D26B",
+          "D27A",
+          "D28B",
+          "D30B",
+          "D31A",
+          "D32B",
+          "D33B",
+          "D34A",
+          "D34B",
+          "D35B",
+          "D36B",
+          "D37B",
+          "D38B",
+          "D39A",
+          "D40B",
+          "D41A",
+          "D41B",
+          "D42B",
+          "D43A",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D47A",
+          "D48A",
+          "D48B"
+        ]
+      },
+      "bge_margin": {
+        "exact": 50,
+        "offered": 52,
+        "exact_when_answerable": 26,
+        "wrong_or_extra": 25,
+        "offered_when_should_abstain": 24,
+        "missed_all": 20,
+        "failed_ids": [
+          "D01A",
+          "D03B",
+          "D04B",
+          "D05B",
+          "D06A",
+          "D07B",
+          "D08B",
+          "D09A",
+          "D10B",
+          "D11B",
+          "D13B",
+          "D14A",
+          "D15A",
+          "D16A",
+          "D17B",
+          "D19A",
+          "D20A",
+          "D20B",
+          "D21B",
+          "D22A",
+          "D23B",
+          "D24A",
+          "D25A",
+          "D26B",
+          "D27A",
+          "D30B",
+          "D31A",
+          "D32B",
+          "D33B",
+          "D34A",
+          "D34B",
+          "D35B",
+          "D36B",
+          "D37A",
+          "D38B",
+          "D39A",
+          "D40B",
+          "D41A",
+          "D42B",
+          "D43B",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D46B",
+          "D47A",
+          "D48A"
+        ]
+      },
+      "hybrid_margin": {
+        "exact": 42,
+        "offered": 61,
+        "exact_when_answerable": 24,
+        "wrong_or_extra": 37,
+        "offered_when_should_abstain": 30,
+        "missed_all": 17,
+        "failed_ids": [
+          "D01A",
+          "D02B",
+          "D03B",
+          "D04B",
+          "D05B",
+          "D06A",
+          "D07B",
+          "D08B",
+          "D09A",
+          "D09B",
+          "D10B",
+          "D11A",
+          "D11B",
+          "D12B",
+          "D13A",
+          "D14A",
+          "D15A",
+          "D15B",
+          "D16A",
+          "D16B",
+          "D17A",
+          "D18A",
+          "D19A",
+          "D19B",
+          "D20A",
+          "D20B",
+          "D21B",
+          "D22A",
+          "D23B",
+          "D25B",
+          "D26B",
+          "D27A",
+          "D28B",
+          "D29B",
+          "D30B",
+          "D31A",
+          "D32B",
+          "D33B",
+          "D34A",
+          "D35B",
+          "D36B",
+          "D37B",
+          "D38B",
+          "D39A",
+          "D40B",
+          "D41A",
+          "D42B",
+          "D43A",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D47A",
+          "D48A",
+          "D48B"
+        ]
+      },
+      "hybrid_decay_margin": {
+        "exact": 38,
+        "offered": 65,
+        "exact_when_answerable": 23,
+        "wrong_or_extra": 42,
+        "offered_when_should_abstain": 33,
+        "missed_all": 16,
+        "failed_ids": [
+          "D01A",
+          "D01B",
+          "D02B",
+          "D04B",
+          "D05B",
+          "D06A",
+          "D07B",
+          "D08B",
+          "D09A",
+          "D09B",
+          "D10B",
+          "D11A",
+          "D11B",
+          "D12B",
+          "D13A",
+          "D14A",
+          "D15A",
+          "D15B",
+          "D16A",
+          "D16B",
+          "D17A",
+          "D18A",
+          "D19A",
+          "D19B",
+          "D20A",
+          "D20B",
+          "D21B",
+          "D22A",
+          "D23B",
+          "D24A",
+          "D24B",
+          "D25B",
+          "D26B",
+          "D27A",
+          "D27B",
+          "D28B",
+          "D29B",
+          "D30B",
+          "D31A",
+          "D31B",
+          "D32B",
+          "D33B",
+          "D34A",
+          "D35B",
+          "D36B",
+          "D37B",
+          "D38B",
+          "D39A",
+          "D40B",
+          "D41A",
+          "D42B",
+          "D43A",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D47A",
+          "D48A",
+          "D48B"
+        ]
+      },
+      "structured_only": {
+        "exact": 53,
+        "offered": 59,
+        "exact_when_answerable": 32,
+        "wrong_or_extra": 27,
+        "offered_when_should_abstain": 27,
+        "missed_all": 16,
+        "failed_ids": [
+          "D01B",
+          "D02B",
+          "D03B",
+          "D04B",
+          "D05B",
+          "D06B",
+          "D07B",
+          "D08B",
+          "D09B",
+          "D10B",
+          "D11B",
+          "D12B",
+          "D13A",
+          "D14A",
+          "D15A",
+          "D16A",
+          "D17A",
+          "D18A",
+          "D19A",
+          "D20A",
+          "D21A",
+          "D22A",
+          "D23B",
+          "D24B",
+          "D25B",
+          "D26B",
+          "D27B",
+          "D28B",
+          "D29B",
+          "D30B",
+          "D31B",
+          "D32B",
+          "D33B",
+          "D34B",
+          "D39B",
+          "D40B",
+          "D41B",
+          "D43A",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D47A",
+          "D48A"
+        ]
+      },
+      "structured_then_profile": {
+        "exact": 57,
+        "offered": 81,
+        "exact_when_answerable": 45,
+        "wrong_or_extra": 36,
+        "offered_when_should_abstain": 36,
+        "missed_all": 3,
+        "failed_ids": [
+          "D01B",
+          "D02B",
+          "D03B",
+          "D04B",
+          "D05B",
+          "D06B",
+          "D07B",
+          "D08B",
+          "D09B",
+          "D10B",
+          "D11B",
+          "D12B",
+          "D15B",
+          "D16B",
+          "D17B",
+          "D19B",
+          "D20B",
+          "D21B",
+          "D22A",
+          "D23B",
+          "D24B",
+          "D25B",
+          "D26B",
+          "D27B",
+          "D28B",
+          "D29B",
+          "D30B",
+          "D31B",
+          "D32B",
+          "D33B",
+          "D34B",
+          "D39B",
+          "D40B",
+          "D41B",
+          "D43B",
+          "D44B",
+          "D45A",
+          "D46B",
+          "D47A"
+        ]
+      },
+      "word_then_bge": {
+        "exact": 57,
+        "offered": 79,
+        "exact_when_answerable": 44,
+        "wrong_or_extra": 35,
+        "offered_when_should_abstain": 35,
+        "missed_all": 4,
+        "failed_ids": [
+          "D01B",
+          "D02B",
+          "D03B",
+          "D04B",
+          "D05B",
+          "D06B",
+          "D07B",
+          "D08B",
+          "D09B",
+          "D10B",
+          "D11B",
+          "D12B",
+          "D14B",
+          "D15B",
+          "D16B",
+          "D17B",
+          "D19B",
+          "D20B",
+          "D21B",
+          "D23B",
+          "D24B",
+          "D25B",
+          "D26B",
+          "D27B",
+          "D28B",
+          "D29B",
+          "D30B",
+          "D31B",
+          "D32B",
+          "D33B",
+          "D34B",
+          "D39B",
+          "D40B",
+          "D41B",
+          "D43B",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D47A"
+        ]
+      },
+      "profile_hybrid": {
+        "exact": 58,
+        "offered": 82,
+        "exact_when_answerable": 46,
+        "wrong_or_extra": 36,
+        "offered_when_should_abstain": 36,
+        "missed_all": 2,
+        "failed_ids": [
+          "D01B",
+          "D02B",
+          "D03B",
+          "D04B",
+          "D05B",
+          "D06B",
+          "D07B",
+          "D08B",
+          "D09B",
+          "D10B",
+          "D11B",
+          "D12B",
+          "D14B",
+          "D15B",
+          "D16B",
+          "D17B",
+          "D19B",
+          "D20B",
+          "D21B",
+          "D23B",
+          "D24B",
+          "D25B",
+          "D26B",
+          "D27B",
+          "D28B",
+          "D29B",
+          "D30B",
+          "D31B",
+          "D32B",
+          "D33B",
+          "D34B",
+          "D39B",
+          "D40B",
+          "D41B",
+          "D44B",
+          "D45A",
+          "D46B",
+          "D47A"
+        ]
+      },
+      "structured_then_word": {
+        "exact": 58,
+        "offered": 78,
+        "exact_when_answerable": 44,
+        "wrong_or_extra": 34,
+        "offered_when_should_abstain": 34,
+        "missed_all": 4,
+        "failed_ids": [
+          "D01B",
+          "D02B",
+          "D03B",
+          "D04B",
+          "D05B",
+          "D06B",
+          "D07B",
+          "D08B",
+          "D09B",
+          "D10B",
+          "D11B",
+          "D12B",
+          "D14B",
+          "D15B",
+          "D16B",
+          "D17B",
+          "D19B",
+          "D20B",
+          "D21B",
+          "D23B",
+          "D24B",
+          "D25B",
+          "D26B",
+          "D27B",
+          "D28B",
+          "D29B",
+          "D30B",
+          "D31B",
+          "D32B",
+          "D33B",
+          "D34B",
+          "D39B",
+          "D40B",
+          "D41B",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D47A"
+        ]
+      },
+      "structured_then_bge": {
+        "exact": 53,
+        "offered": 71,
+        "exact_when_answerable": 37,
+        "wrong_or_extra": 33,
+        "offered_when_should_abstain": 32,
+        "missed_all": 9,
+        "failed_ids": [
+          "D01B",
+          "D02B",
+          "D03B",
+          "D04B",
+          "D05B",
+          "D06B",
+          "D07B",
+          "D08B",
+          "D09B",
+          "D10B",
+          "D11B",
+          "D12B",
+          "D14A",
+          "D15A",
+          "D16A",
+          "D17B",
+          "D19A",
+          "D20A",
+          "D20B",
+          "D21B",
+          "D22A",
+          "D23B",
+          "D24B",
+          "D25B",
+          "D26B",
+          "D27B",
+          "D28B",
+          "D29B",
+          "D30B",
+          "D31B",
+          "D32B",
+          "D33B",
+          "D34B",
+          "D39B",
+          "D40B",
+          "D41B",
+          "D43B",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D46B",
+          "D47A",
+          "D48A"
+        ]
+      },
+      "structured_then_hybrid": {
+        "exact": 48,
+        "offered": 71,
+        "exact_when_answerable": 33,
+        "wrong_or_extra": 38,
+        "offered_when_should_abstain": 33,
+        "missed_all": 10,
+        "failed_ids": [
+          "D01B",
+          "D02B",
+          "D03B",
+          "D04B",
+          "D05B",
+          "D06B",
+          "D07B",
+          "D08B",
+          "D09B",
+          "D10B",
+          "D11B",
+          "D12B",
+          "D13A",
+          "D14A",
+          "D15A",
+          "D15B",
+          "D16A",
+          "D16B",
+          "D17A",
+          "D18A",
+          "D19A",
+          "D19B",
+          "D20A",
+          "D20B",
+          "D21B",
+          "D22A",
+          "D23B",
+          "D24B",
+          "D25B",
+          "D26B",
+          "D27B",
+          "D28B",
+          "D29B",
+          "D30B",
+          "D31B",
+          "D32B",
+          "D33B",
+          "D34B",
+          "D39B",
+          "D40B",
+          "D41B",
+          "D43A",
+          "D44A",
+          "D45A",
+          "D46A",
+          "D47A",
+          "D48A",
+          "D48B"
+        ]
+      }
+    }
+  },
+  "groups": {
+    "accessory": {
+      "n": 24,
+      "answerable": 12,
+      "abstain": 12,
+      "rank": {
+        "latest": {
+          "hits_at_1": 2,
+          "recall_at_2": 0.33333,
+          "mrr": 0.42083
+        },
+        "bm25": {
+          "hits_at_1": 8,
+          "recall_at_2": 0.91667,
+          "mrr": 0.81944
+        },
+        "bge": {
+          "hits_at_1": 9,
+          "recall_at_2": 1.0,
+          "mrr": 0.875
+        },
+        "rrf": {
+          "hits_at_1": 9,
+          "recall_at_2": 1.0,
+          "mrr": 0.875
+        },
+        "hybrid": {
+          "hits_at_1": 8,
+          "recall_at_2": 1.0,
+          "mrr": 0.83333
+        },
+        "hybrid_unique": {
+          "hits_at_1": 8,
+          "recall_at_2": 1.0,
+          "mrr": 0.83333
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 8,
+          "recall_at_2": 1.0,
+          "mrr": 0.83333
+        },
+        "hybrid_decay": {
+          "hits_at_1": 9,
+          "recall_at_2": 1.0,
+          "mrr": 0.875
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 9,
+          "recall_at_2": 1.0,
+          "mrr": 0.875
+        },
+        "structured_first": {
+          "hits_at_1": 12,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 12,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 12,
+          "failed_ids": [
+            "D01A",
+            "D02A",
+            "D03A",
+            "D04A",
+            "D05A",
+            "D06A",
+            "D07A",
+            "D08A",
+            "D09A",
+            "D10A",
+            "D11A",
+            "D12A"
+          ]
+        },
+        "latest_one": {
+          "exact": 2,
+          "offered": 24,
+          "exact_when_answerable": 2,
+          "wrong_or_extra": 22,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "D01B",
+            "D02A",
+            "D02B",
+            "D03A",
+            "D03B",
+            "D04A",
+            "D04B",
+            "D05A",
+            "D05B",
+            "D06A",
+            "D06B",
+            "D07A",
+            "D07B",
+            "D08B",
+            "D09A",
+            "D09B",
+            "D10A",
+            "D10B",
+            "D11A",
+            "D11B",
+            "D12A",
+            "D12B"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 8,
+          "offered": 22,
+          "exact_when_answerable": 7,
+          "wrong_or_extra": 15,
+          "offered_when_should_abstain": 11,
+          "missed_all": 1,
+          "failed_ids": [
+            "D01A",
+            "D01B",
+            "D02B",
+            "D03B",
+            "D04B",
+            "D05A",
+            "D06A",
+            "D06B",
+            "D07B",
+            "D08B",
+            "D09A",
+            "D09B",
+            "D10B",
+            "D11A",
+            "D11B",
+            "D12B"
+          ]
+        },
+        "bge_margin": {
+          "exact": 14,
+          "offered": 16,
+          "exact_when_answerable": 9,
+          "wrong_or_extra": 7,
+          "offered_when_should_abstain": 7,
+          "missed_all": 3,
+          "failed_ids": [
+            "D01A",
+            "D03B",
+            "D04B",
+            "D05B",
+            "D06A",
+            "D07B",
+            "D08B",
+            "D09A",
+            "D10B",
+            "D11B"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 10,
+          "offered": 20,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 10,
+          "missed_all": 2,
+          "failed_ids": [
+            "D01A",
+            "D02B",
+            "D03B",
+            "D04B",
+            "D05B",
+            "D06A",
+            "D07B",
+            "D08B",
+            "D09A",
+            "D09B",
+            "D10B",
+            "D11A",
+            "D11B",
+            "D12B"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 10,
+          "offered": 20,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 10,
+          "missed_all": 2,
+          "failed_ids": [
+            "D01A",
+            "D01B",
+            "D02B",
+            "D04B",
+            "D05B",
+            "D06A",
+            "D07B",
+            "D08B",
+            "D09A",
+            "D09B",
+            "D10B",
+            "D11A",
+            "D11B",
+            "D12B"
+          ]
+        },
+        "structured_only": {
+          "exact": 12,
+          "offered": 24,
+          "exact_when_answerable": 12,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "D01B",
+            "D02B",
+            "D03B",
+            "D04B",
+            "D05B",
+            "D06B",
+            "D07B",
+            "D08B",
+            "D09B",
+            "D10B",
+            "D11B",
+            "D12B"
+          ]
+        },
+        "structured_then_profile": {
+          "exact": 12,
+          "offered": 24,
+          "exact_when_answerable": 12,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "D01B",
+            "D02B",
+            "D03B",
+            "D04B",
+            "D05B",
+            "D06B",
+            "D07B",
+            "D08B",
+            "D09B",
+            "D10B",
+            "D11B",
+            "D12B"
+          ]
+        },
+        "word_then_bge": {
+          "exact": 12,
+          "offered": 24,
+          "exact_when_answerable": 12,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "D01B",
+            "D02B",
+            "D03B",
+            "D04B",
+            "D05B",
+            "D06B",
+            "D07B",
+            "D08B",
+            "D09B",
+            "D10B",
+            "D11B",
+            "D12B"
+          ]
+        },
+        "profile_hybrid": {
+          "exact": 12,
+          "offered": 24,
+          "exact_when_answerable": 12,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "D01B",
+            "D02B",
+            "D03B",
+            "D04B",
+            "D05B",
+            "D06B",
+            "D07B",
+            "D08B",
+            "D09B",
+            "D10B",
+            "D11B",
+            "D12B"
+          ]
+        },
+        "structured_then_word": {
+          "exact": 12,
+          "offered": 24,
+          "exact_when_answerable": 12,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "D01B",
+            "D02B",
+            "D03B",
+            "D04B",
+            "D05B",
+            "D06B",
+            "D07B",
+            "D08B",
+            "D09B",
+            "D10B",
+            "D11B",
+            "D12B"
+          ]
+        },
+        "structured_then_bge": {
+          "exact": 12,
+          "offered": 24,
+          "exact_when_answerable": 12,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "D01B",
+            "D02B",
+            "D03B",
+            "D04B",
+            "D05B",
+            "D06B",
+            "D07B",
+            "D08B",
+            "D09B",
+            "D10B",
+            "D11B",
+            "D12B"
+          ]
+        },
+        "structured_then_hybrid": {
+          "exact": 12,
+          "offered": 24,
+          "exact_when_answerable": 12,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 12,
+          "missed_all": 0,
+          "failed_ids": [
+            "D01B",
+            "D02B",
+            "D03B",
+            "D04B",
+            "D05B",
+            "D06B",
+            "D07B",
+            "D08B",
+            "D09B",
+            "D10B",
+            "D11B",
+            "D12B"
+          ]
+        }
+      }
+    },
+    "paraphrase": {
+      "n": 12,
+      "answerable": 6,
+      "abstain": 6,
+      "rank": {
+        "latest": {
+          "hits_at_1": 1,
+          "recall_at_2": 0.41667,
+          "mrr": 0.47222
+        },
+        "bm25": {
+          "hits_at_1": 1,
+          "recall_at_2": 0.25,
+          "mrr": 0.43611
+        },
+        "bge": {
+          "hits_at_1": 4,
+          "recall_at_2": 0.83333,
+          "mrr": 0.80556
+        },
+        "rrf": {
+          "hits_at_1": 3,
+          "recall_at_2": 0.75,
+          "mrr": 0.72222
+        },
+        "hybrid": {
+          "hits_at_1": 3,
+          "recall_at_2": 0.75,
+          "mrr": 0.72222
+        },
+        "hybrid_unique": {
+          "hits_at_1": 3,
+          "recall_at_2": 0.75,
+          "mrr": 0.72222
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 3,
+          "recall_at_2": 0.58333,
+          "mrr": 0.67222
+        },
+        "hybrid_decay": {
+          "hits_at_1": 2,
+          "recall_at_2": 0.58333,
+          "mrr": 0.59722
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 2,
+          "recall_at_2": 0.41667,
+          "mrr": 0.54722
+        },
+        "structured_first": {
+          "hits_at_1": 3,
+          "recall_at_2": 0.75,
+          "mrr": 0.72222
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 6,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 6,
+          "failed_ids": [
+            "D43A",
+            "D44A",
+            "D45A",
+            "D46A",
+            "D47A",
+            "D48A"
+          ]
+        },
+        "latest_one": {
+          "exact": 1,
+          "offered": 12,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 11,
+          "offered_when_should_abstain": 6,
+          "missed_all": 0,
+          "failed_ids": [
+            "D43B",
+            "D44A",
+            "D44B",
+            "D45A",
+            "D45B",
+            "D46A",
+            "D46B",
+            "D47A",
+            "D47B",
+            "D48A",
+            "D48B"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 5,
+          "offered": 2,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 1,
+          "missed_all": 5,
+          "failed_ids": [
+            "D43A",
+            "D44A",
+            "D45A",
+            "D46A",
+            "D47A",
+            "D48A",
+            "D48B"
+          ]
+        },
+        "bge_margin": {
+          "exact": 5,
+          "offered": 4,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 2,
+          "missed_all": 4,
+          "failed_ids": [
+            "D43B",
+            "D44A",
+            "D45A",
+            "D46A",
+            "D46B",
+            "D47A",
+            "D48A"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 5,
+          "offered": 2,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 1,
+          "missed_all": 5,
+          "failed_ids": [
+            "D43A",
+            "D44A",
+            "D45A",
+            "D46A",
+            "D47A",
+            "D48A",
+            "D48B"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 5,
+          "offered": 2,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 1,
+          "missed_all": 5,
+          "failed_ids": [
+            "D43A",
+            "D44A",
+            "D45A",
+            "D46A",
+            "D47A",
+            "D48A",
+            "D48B"
+          ]
+        },
+        "structured_only": {
+          "exact": 6,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 6,
+          "failed_ids": [
+            "D43A",
+            "D44A",
+            "D45A",
+            "D46A",
+            "D47A",
+            "D48A"
+          ]
+        },
+        "structured_then_profile": {
+          "exact": 7,
+          "offered": 7,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 3,
+          "offered_when_should_abstain": 3,
+          "missed_all": 2,
+          "failed_ids": [
+            "D43B",
+            "D44B",
+            "D45A",
+            "D46B",
+            "D47A"
+          ]
+        },
+        "word_then_bge": {
+          "exact": 7,
+          "offered": 3,
+          "exact_when_answerable": 2,
+          "wrong_or_extra": 1,
+          "offered_when_should_abstain": 1,
+          "missed_all": 4,
+          "failed_ids": [
+            "D43B",
+            "D44A",
+            "D45A",
+            "D46A",
+            "D47A"
+          ]
+        },
+        "profile_hybrid": {
+          "exact": 8,
+          "offered": 6,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 2,
+          "missed_all": 2,
+          "failed_ids": [
+            "D44B",
+            "D45A",
+            "D46B",
+            "D47A"
+          ]
+        },
+        "structured_then_word": {
+          "exact": 8,
+          "offered": 2,
+          "exact_when_answerable": 2,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 4,
+          "failed_ids": [
+            "D44A",
+            "D45A",
+            "D46A",
+            "D47A"
+          ]
+        },
+        "structured_then_bge": {
+          "exact": 5,
+          "offered": 4,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 2,
+          "missed_all": 4,
+          "failed_ids": [
+            "D43B",
+            "D44A",
+            "D45A",
+            "D46A",
+            "D46B",
+            "D47A",
+            "D48A"
+          ]
+        },
+        "structured_then_hybrid": {
+          "exact": 5,
+          "offered": 2,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 2,
+          "offered_when_should_abstain": 1,
+          "missed_all": 5,
+          "failed_ids": [
+            "D43A",
+            "D44A",
+            "D45A",
+            "D46A",
+            "D47A",
+            "D48A",
+            "D48B"
+          ]
+        }
+      }
+    },
+    "qualifier": {
+      "n": 20,
+      "answerable": 10,
+      "abstain": 10,
+      "rank": {
+        "latest": {
+          "hits_at_1": 0,
+          "recall_at_2": 0.3,
+          "mrr": 0.30333
+        },
+        "bm25": {
+          "hits_at_1": 9,
+          "recall_at_2": 0.9,
+          "mrr": 0.925
+        },
+        "bge": {
+          "hits_at_1": 9,
+          "recall_at_2": 1.0,
+          "mrr": 0.95
+        },
+        "rrf": {
+          "hits_at_1": 9,
+          "recall_at_2": 1.0,
+          "mrr": 0.95
+        },
+        "hybrid": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_unique": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_decay": {
+          "hits_at_1": 7,
+          "recall_at_2": 0.9,
+          "mrr": 0.83333
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 7,
+          "recall_at_2": 0.8,
+          "mrr": 0.80833
+        },
+        "structured_first": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 10,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 10,
+          "failed_ids": [
+            "D23A",
+            "D24A",
+            "D25A",
+            "D26A",
+            "D27A",
+            "D28A",
+            "D29A",
+            "D30A",
+            "D31A",
+            "D32A"
+          ]
+        },
+        "latest_one": {
+          "exact": 0,
+          "offered": 20,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 20,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D23A",
+            "D23B",
+            "D24A",
+            "D24B",
+            "D25A",
+            "D25B",
+            "D26A",
+            "D26B",
+            "D27A",
+            "D27B",
+            "D28A",
+            "D28B",
+            "D29A",
+            "D29B",
+            "D30A",
+            "D30B",
+            "D31A",
+            "D31B",
+            "D32A",
+            "D32B"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 12,
+          "offered": 14,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 6,
+          "offered_when_should_abstain": 6,
+          "missed_all": 2,
+          "failed_ids": [
+            "D23B",
+            "D25B",
+            "D26B",
+            "D27A",
+            "D28B",
+            "D30B",
+            "D31A",
+            "D32B"
+          ]
+        },
+        "bge_margin": {
+          "exact": 12,
+          "offered": 10,
+          "exact_when_answerable": 6,
+          "wrong_or_extra": 4,
+          "offered_when_should_abstain": 4,
+          "missed_all": 4,
+          "failed_ids": [
+            "D23B",
+            "D24A",
+            "D25A",
+            "D26B",
+            "D27A",
+            "D30B",
+            "D31A",
+            "D32B"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 11,
+          "offered": 15,
+          "exact_when_answerable": 8,
+          "wrong_or_extra": 7,
+          "offered_when_should_abstain": 7,
+          "missed_all": 2,
+          "failed_ids": [
+            "D23B",
+            "D25B",
+            "D26B",
+            "D27A",
+            "D28B",
+            "D29B",
+            "D30B",
+            "D31A",
+            "D32B"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 7,
+          "offered": 19,
+          "exact_when_answerable": 7,
+          "wrong_or_extra": 12,
+          "offered_when_should_abstain": 10,
+          "missed_all": 1,
+          "failed_ids": [
+            "D23B",
+            "D24A",
+            "D24B",
+            "D25B",
+            "D26B",
+            "D27A",
+            "D27B",
+            "D28B",
+            "D29B",
+            "D30B",
+            "D31A",
+            "D31B",
+            "D32B"
+          ]
+        },
+        "structured_only": {
+          "exact": 10,
+          "offered": 20,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 10,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D23B",
+            "D24B",
+            "D25B",
+            "D26B",
+            "D27B",
+            "D28B",
+            "D29B",
+            "D30B",
+            "D31B",
+            "D32B"
+          ]
+        },
+        "structured_then_profile": {
+          "exact": 10,
+          "offered": 20,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 10,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D23B",
+            "D24B",
+            "D25B",
+            "D26B",
+            "D27B",
+            "D28B",
+            "D29B",
+            "D30B",
+            "D31B",
+            "D32B"
+          ]
+        },
+        "word_then_bge": {
+          "exact": 10,
+          "offered": 20,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 10,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D23B",
+            "D24B",
+            "D25B",
+            "D26B",
+            "D27B",
+            "D28B",
+            "D29B",
+            "D30B",
+            "D31B",
+            "D32B"
+          ]
+        },
+        "profile_hybrid": {
+          "exact": 10,
+          "offered": 20,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 10,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D23B",
+            "D24B",
+            "D25B",
+            "D26B",
+            "D27B",
+            "D28B",
+            "D29B",
+            "D30B",
+            "D31B",
+            "D32B"
+          ]
+        },
+        "structured_then_word": {
+          "exact": 10,
+          "offered": 20,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 10,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D23B",
+            "D24B",
+            "D25B",
+            "D26B",
+            "D27B",
+            "D28B",
+            "D29B",
+            "D30B",
+            "D31B",
+            "D32B"
+          ]
+        },
+        "structured_then_bge": {
+          "exact": 10,
+          "offered": 20,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 10,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D23B",
+            "D24B",
+            "D25B",
+            "D26B",
+            "D27B",
+            "D28B",
+            "D29B",
+            "D30B",
+            "D31B",
+            "D32B"
+          ]
+        },
+        "structured_then_hybrid": {
+          "exact": 10,
+          "offered": 20,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 10,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D23B",
+            "D24B",
+            "D25B",
+            "D26B",
+            "D27B",
+            "D28B",
+            "D29B",
+            "D30B",
+            "D31B",
+            "D32B"
+          ]
+        }
+      }
+    },
+    "scope": {
+      "n": 20,
+      "answerable": 10,
+      "abstain": 10,
+      "rank": {
+        "latest": {
+          "hits_at_1": 2,
+          "recall_at_2": 0.7,
+          "mrr": 0.52833
+        },
+        "bm25": {
+          "hits_at_1": 8,
+          "recall_at_2": 1.0,
+          "mrr": 0.9
+        },
+        "bge": {
+          "hits_at_1": 9,
+          "recall_at_2": 0.9,
+          "mrr": 0.93333
+        },
+        "rrf": {
+          "hits_at_1": 8,
+          "recall_at_2": 1.0,
+          "mrr": 0.9
+        },
+        "hybrid": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_unique": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        },
+        "hybrid_decay": {
+          "hits_at_1": 9,
+          "recall_at_2": 1.0,
+          "mrr": 0.95
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 9,
+          "recall_at_2": 1.0,
+          "mrr": 0.95
+        },
+        "structured_first": {
+          "hits_at_1": 10,
+          "recall_at_2": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 10,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 10,
+          "failed_ids": [
+            "D33A",
+            "D34A",
+            "D35A",
+            "D36A",
+            "D37A",
+            "D38A",
+            "D39A",
+            "D40A",
+            "D41A",
+            "D42A"
+          ]
+        },
+        "latest_one": {
+          "exact": 2,
+          "offered": 20,
+          "exact_when_answerable": 2,
+          "wrong_or_extra": 18,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D33A",
+            "D33B",
+            "D34A",
+            "D34B",
+            "D35B",
+            "D36A",
+            "D36B",
+            "D37B",
+            "D38A",
+            "D38B",
+            "D39A",
+            "D39B",
+            "D40A",
+            "D40B",
+            "D41A",
+            "D41B",
+            "D42A",
+            "D42B"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 8,
+          "offered": 18,
+          "exact_when_answerable": 7,
+          "wrong_or_extra": 11,
+          "offered_when_should_abstain": 9,
+          "missed_all": 1,
+          "failed_ids": [
+            "D33B",
+            "D34A",
+            "D34B",
+            "D35B",
+            "D36B",
+            "D37B",
+            "D38B",
+            "D39A",
+            "D40B",
+            "D41A",
+            "D41B",
+            "D42B"
+          ]
+        },
+        "bge_margin": {
+          "exact": 9,
+          "offered": 13,
+          "exact_when_answerable": 6,
+          "wrong_or_extra": 7,
+          "offered_when_should_abstain": 7,
+          "missed_all": 4,
+          "failed_ids": [
+            "D33B",
+            "D34A",
+            "D34B",
+            "D35B",
+            "D36B",
+            "D37A",
+            "D38B",
+            "D39A",
+            "D40B",
+            "D41A",
+            "D42B"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 10,
+          "offered": 14,
+          "exact_when_answerable": 7,
+          "wrong_or_extra": 7,
+          "offered_when_should_abstain": 7,
+          "missed_all": 3,
+          "failed_ids": [
+            "D33B",
+            "D34A",
+            "D35B",
+            "D36B",
+            "D37B",
+            "D38B",
+            "D39A",
+            "D40B",
+            "D41A",
+            "D42B"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 10,
+          "offered": 14,
+          "exact_when_answerable": 7,
+          "wrong_or_extra": 7,
+          "offered_when_should_abstain": 7,
+          "missed_all": 3,
+          "failed_ids": [
+            "D33B",
+            "D34A",
+            "D35B",
+            "D36B",
+            "D37B",
+            "D38B",
+            "D39A",
+            "D40B",
+            "D41A",
+            "D42B"
+          ]
+        },
+        "structured_only": {
+          "exact": 15,
+          "offered": 15,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 5,
+          "offered_when_should_abstain": 5,
+          "missed_all": 0,
+          "failed_ids": [
+            "D33B",
+            "D34B",
+            "D39B",
+            "D40B",
+            "D41B"
+          ]
+        },
+        "structured_then_profile": {
+          "exact": 15,
+          "offered": 15,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 5,
+          "offered_when_should_abstain": 5,
+          "missed_all": 0,
+          "failed_ids": [
+            "D33B",
+            "D34B",
+            "D39B",
+            "D40B",
+            "D41B"
+          ]
+        },
+        "word_then_bge": {
+          "exact": 15,
+          "offered": 15,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 5,
+          "offered_when_should_abstain": 5,
+          "missed_all": 0,
+          "failed_ids": [
+            "D33B",
+            "D34B",
+            "D39B",
+            "D40B",
+            "D41B"
+          ]
+        },
+        "profile_hybrid": {
+          "exact": 15,
+          "offered": 15,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 5,
+          "offered_when_should_abstain": 5,
+          "missed_all": 0,
+          "failed_ids": [
+            "D33B",
+            "D34B",
+            "D39B",
+            "D40B",
+            "D41B"
+          ]
+        },
+        "structured_then_word": {
+          "exact": 15,
+          "offered": 15,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 5,
+          "offered_when_should_abstain": 5,
+          "missed_all": 0,
+          "failed_ids": [
+            "D33B",
+            "D34B",
+            "D39B",
+            "D40B",
+            "D41B"
+          ]
+        },
+        "structured_then_bge": {
+          "exact": 15,
+          "offered": 15,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 5,
+          "offered_when_should_abstain": 5,
+          "missed_all": 0,
+          "failed_ids": [
+            "D33B",
+            "D34B",
+            "D39B",
+            "D40B",
+            "D41B"
+          ]
+        },
+        "structured_then_hybrid": {
+          "exact": 15,
+          "offered": 15,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 5,
+          "offered_when_should_abstain": 5,
+          "missed_all": 0,
+          "failed_ids": [
+            "D33B",
+            "D34B",
+            "D39B",
+            "D40B",
+            "D41B"
+          ]
+        }
+      }
+    },
+    "usage": {
+      "n": 20,
+      "answerable": 10,
+      "abstain": 10,
+      "rank": {
+        "latest": {
+          "hits_at_1": 3,
+          "recall_at_2": 0.3,
+          "mrr": 0.48
+        },
+        "bm25": {
+          "hits_at_1": 2,
+          "recall_at_2": 0.3,
+          "mrr": 0.41833
+        },
+        "bge": {
+          "hits_at_1": 6,
+          "recall_at_2": 0.8,
+          "mrr": 0.76667
+        },
+        "rrf": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.8,
+          "mrr": 0.71667
+        },
+        "hybrid": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.8,
+          "mrr": 0.71667
+        },
+        "hybrid_unique": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.8,
+          "mrr": 0.71667
+        },
+        "hybrid_mmr": {
+          "hits_at_1": 5,
+          "recall_at_2": 1.0,
+          "mrr": 0.75
+        },
+        "hybrid_decay": {
+          "hits_at_1": 4,
+          "recall_at_2": 0.8,
+          "mrr": 0.65
+        },
+        "hybrid_mmr_decay": {
+          "hits_at_1": 4,
+          "recall_at_2": 0.7,
+          "mrr": 0.63667
+        },
+        "structured_first": {
+          "hits_at_1": 5,
+          "recall_at_2": 0.8,
+          "mrr": 0.71667
+        }
+      },
+      "offers": {
+        "ask_only": {
+          "exact": 10,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 10,
+          "failed_ids": [
+            "D13A",
+            "D14A",
+            "D15A",
+            "D16A",
+            "D17A",
+            "D18A",
+            "D19A",
+            "D20A",
+            "D21A",
+            "D22A"
+          ]
+        },
+        "latest_one": {
+          "exact": 3,
+          "offered": 20,
+          "exact_when_answerable": 3,
+          "wrong_or_extra": 17,
+          "offered_when_should_abstain": 10,
+          "missed_all": 0,
+          "failed_ids": [
+            "D13A",
+            "D13B",
+            "D14A",
+            "D14B",
+            "D15A",
+            "D15B",
+            "D16B",
+            "D17A",
+            "D17B",
+            "D18A",
+            "D18B",
+            "D19A",
+            "D19B",
+            "D20B",
+            "D21B",
+            "D22A",
+            "D22B"
+          ]
+        },
+        "bm25_margin": {
+          "exact": 6,
+          "offered": 10,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 9,
+          "offered_when_should_abstain": 5,
+          "missed_all": 5,
+          "failed_ids": [
+            "D13A",
+            "D14A",
+            "D15A",
+            "D15B",
+            "D16A",
+            "D16B",
+            "D17A",
+            "D18A",
+            "D19A",
+            "D19B",
+            "D20A",
+            "D20B",
+            "D21B",
+            "D22A"
+          ]
+        },
+        "bge_margin": {
+          "exact": 10,
+          "offered": 9,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 5,
+          "offered_when_should_abstain": 4,
+          "missed_all": 5,
+          "failed_ids": [
+            "D13B",
+            "D14A",
+            "D15A",
+            "D16A",
+            "D17B",
+            "D19A",
+            "D20A",
+            "D20B",
+            "D21B",
+            "D22A"
+          ]
+        },
+        "hybrid_margin": {
+          "exact": 6,
+          "offered": 10,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 9,
+          "offered_when_should_abstain": 5,
+          "missed_all": 5,
+          "failed_ids": [
+            "D13A",
+            "D14A",
+            "D15A",
+            "D15B",
+            "D16A",
+            "D16B",
+            "D17A",
+            "D18A",
+            "D19A",
+            "D19B",
+            "D20A",
+            "D20B",
+            "D21B",
+            "D22A"
+          ]
+        },
+        "hybrid_decay_margin": {
+          "exact": 6,
+          "offered": 10,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 9,
+          "offered_when_should_abstain": 5,
+          "missed_all": 5,
+          "failed_ids": [
+            "D13A",
+            "D14A",
+            "D15A",
+            "D15B",
+            "D16A",
+            "D16B",
+            "D17A",
+            "D18A",
+            "D19A",
+            "D19B",
+            "D20A",
+            "D20B",
+            "D21B",
+            "D22A"
+          ]
+        },
+        "structured_only": {
+          "exact": 10,
+          "offered": 0,
+          "exact_when_answerable": 0,
+          "wrong_or_extra": 0,
+          "offered_when_should_abstain": 0,
+          "missed_all": 10,
+          "failed_ids": [
+            "D13A",
+            "D14A",
+            "D15A",
+            "D16A",
+            "D17A",
+            "D18A",
+            "D19A",
+            "D20A",
+            "D21A",
+            "D22A"
+          ]
+        },
+        "structured_then_profile": {
+          "exact": 13,
+          "offered": 15,
+          "exact_when_answerable": 9,
+          "wrong_or_extra": 6,
+          "offered_when_should_abstain": 6,
+          "missed_all": 1,
+          "failed_ids": [
+            "D15B",
+            "D16B",
+            "D17B",
+            "D19B",
+            "D20B",
+            "D21B",
+            "D22A"
+          ]
+        },
+        "word_then_bge": {
+          "exact": 13,
+          "offered": 17,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 7,
+          "offered_when_should_abstain": 7,
+          "missed_all": 0,
+          "failed_ids": [
+            "D14B",
+            "D15B",
+            "D16B",
+            "D17B",
+            "D19B",
+            "D20B",
+            "D21B"
+          ]
+        },
+        "profile_hybrid": {
+          "exact": 13,
+          "offered": 17,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 7,
+          "offered_when_should_abstain": 7,
+          "missed_all": 0,
+          "failed_ids": [
+            "D14B",
+            "D15B",
+            "D16B",
+            "D17B",
+            "D19B",
+            "D20B",
+            "D21B"
+          ]
+        },
+        "structured_then_word": {
+          "exact": 13,
+          "offered": 17,
+          "exact_when_answerable": 10,
+          "wrong_or_extra": 7,
+          "offered_when_should_abstain": 7,
+          "missed_all": 0,
+          "failed_ids": [
+            "D14B",
+            "D15B",
+            "D16B",
+            "D17B",
+            "D19B",
+            "D20B",
+            "D21B"
+          ]
+        },
+        "structured_then_bge": {
+          "exact": 11,
+          "offered": 8,
+          "exact_when_answerable": 4,
+          "wrong_or_extra": 4,
+          "offered_when_should_abstain": 3,
+          "missed_all": 5,
+          "failed_ids": [
+            "D14A",
+            "D15A",
+            "D16A",
+            "D17B",
+            "D19A",
+            "D20A",
+            "D20B",
+            "D21B",
+            "D22A"
+          ]
+        },
+        "structured_then_hybrid": {
+          "exact": 6,
+          "offered": 10,
+          "exact_when_answerable": 1,
+          "wrong_or_extra": 9,
+          "offered_when_should_abstain": 5,
+          "missed_all": 5,
+          "failed_ids": [
+            "D13A",
+            "D14A",
+            "D15A",
+            "D15B",
+            "D16A",
+            "D16B",
+            "D17A",
+            "D18A",
+            "D19A",
+            "D19B",
+            "D20A",
+            "D20B",
+            "D21B",
+            "D22A"
+          ]
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "D01A",
+      "group": "accessory",
+      "gold": "B",
+      "ranking": {
+        "latest": "BEKHA",
+        "bm25": "EBAKH",
+        "bge": "EBKHA",
+        "rrf": "EBKHA",
+        "hybrid": "EBKHA",
+        "hybrid_unique": "EBKHA",
+        "hybrid_mmr": "EBKAH",
+        "hybrid_decay": "BEKHA",
+        "hybrid_mmr_decay": "BEKAH",
+        "structured_first": "BEKHA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "B",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "B",
+        "structured_then_hybrid": "B"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.921191,
+        "A": 0.0,
+        "E": 1.0,
+        "K": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "B": 0.589603,
+        "A": 0.451973,
+        "E": 0.599701,
+        "K": 0.515053,
+        "H": 0.477843
+      }
+    },
+    {
+      "id": "D01B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "BEKHA",
+        "bm25": "EBAKH",
+        "bge": "BEKHA",
+        "rrf": "BEKHA",
+        "hybrid": "EBKHA",
+        "hybrid_unique": "EBKHA",
+        "hybrid_mmr": "EBKAH",
+        "hybrid_decay": "BEKHA",
+        "hybrid_mmr_decay": "BEKAH",
+        "structured_first": "BEKHA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "B",
+        "structured_only": "B",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "B",
+        "structured_then_hybrid": "B"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.921191,
+        "A": 0.0,
+        "E": 1.0,
+        "K": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "B": 0.565623,
+        "A": 0.417281,
+        "E": 0.551203,
+        "K": 0.496112,
+        "H": 0.440149
+      }
+    },
+    {
+      "id": "D02A",
+      "group": "accessory",
+      "gold": "D",
+      "ranking": {
+        "latest": "BDRQT",
+        "bm25": "DQRBT",
+        "bge": "DBQTR",
+        "rrf": "DBQTR",
+        "hybrid": "DBQTR",
+        "hybrid_unique": "DBQTR",
+        "hybrid_mmr": "DTBQR",
+        "hybrid_decay": "DBQRT",
+        "hybrid_mmr_decay": "DTBQR",
+        "structured_first": "DBQTR"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "D",
+        "bge_margin": "D",
+        "hybrid_margin": "D",
+        "hybrid_decay_margin": "D",
+        "structured_only": "D",
+        "structured_then_profile": "D",
+        "word_then_bge": "D",
+        "profile_hybrid": "D",
+        "structured_then_word": "D",
+        "structured_then_bge": "D",
+        "structured_then_hybrid": "D"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 1.0,
+        "Q": 0.0,
+        "R": 0.0,
+        "B": 0.0,
+        "T": 0.0
+      },
+      "cosine": {
+        "D": 0.629534,
+        "Q": 0.568114,
+        "R": 0.474597,
+        "B": 0.572585,
+        "T": 0.482315
+      }
+    },
+    {
+      "id": "D02B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "BDRQT",
+        "bm25": "DQRBT",
+        "bge": "DQBRT",
+        "rrf": "DQBRT",
+        "hybrid": "DQBRT",
+        "hybrid_unique": "DQBRT",
+        "hybrid_mmr": "DTBQR",
+        "hybrid_decay": "DBQRT",
+        "hybrid_mmr_decay": "DTBQR",
+        "structured_first": "DQBRT"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "D",
+        "bge_margin": "",
+        "hybrid_margin": "D",
+        "hybrid_decay_margin": "D",
+        "structured_only": "D",
+        "structured_then_profile": "D",
+        "word_then_bge": "D",
+        "profile_hybrid": "D",
+        "structured_then_word": "D",
+        "structured_then_bge": "D",
+        "structured_then_hybrid": "D"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 1.0,
+        "Q": 0.0,
+        "R": 0.0,
+        "B": 0.0,
+        "T": 0.0
+      },
+      "cosine": {
+        "D": 0.549527,
+        "Q": 0.522326,
+        "R": 0.430739,
+        "B": 0.519307,
+        "T": 0.423909
+      }
+    },
+    {
+      "id": "D03A",
+      "group": "accessory",
+      "gold": "L",
+      "ranking": {
+        "latest": "BCTHL",
+        "bm25": "LBHCT",
+        "bge": "LHBTC",
+        "rrf": "LHBTC",
+        "hybrid": "LHBTC",
+        "hybrid_unique": "LHBTC",
+        "hybrid_mmr": "LTHBC",
+        "hybrid_decay": "LBCTH",
+        "hybrid_mmr_decay": "LTBCH",
+        "structured_first": "LHBTC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "L",
+        "bge_margin": "L",
+        "hybrid_margin": "L",
+        "hybrid_decay_margin": "L",
+        "structured_only": "L",
+        "structured_then_profile": "L",
+        "word_then_bge": "L",
+        "profile_hybrid": "L",
+        "structured_then_word": "L",
+        "structured_then_bge": "L",
+        "structured_then_hybrid": "L"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.0,
+        "H": 0.0,
+        "L": 1.0,
+        "C": 0.0,
+        "T": 0.0
+      },
+      "cosine": {
+        "B": 0.473987,
+        "H": 0.477431,
+        "L": 0.655704,
+        "C": 0.432155,
+        "T": 0.456282
+      }
+    },
+    {
+      "id": "D03B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "BCTHL",
+        "bm25": "LBHCT",
+        "bge": "LHBTC",
+        "rrf": "LHBTC",
+        "hybrid": "LHBTC",
+        "hybrid_unique": "LHBTC",
+        "hybrid_mmr": "LTHBC",
+        "hybrid_decay": "LBHCT",
+        "hybrid_mmr_decay": "LTHBC",
+        "structured_first": "LHBTC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "L",
+        "bge_margin": "L",
+        "hybrid_margin": "L",
+        "hybrid_decay_margin": "",
+        "structured_only": "L",
+        "structured_then_profile": "L",
+        "word_then_bge": "L",
+        "profile_hybrid": "L",
+        "structured_then_word": "L",
+        "structured_then_bge": "L",
+        "structured_then_hybrid": "L"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.0,
+        "H": 0.0,
+        "L": 1.0,
+        "C": 0.0,
+        "T": 0.0
+      },
+      "cosine": {
+        "B": 0.438758,
+        "H": 0.467818,
+        "L": 0.599596,
+        "C": 0.405206,
+        "T": 0.435432
+      }
+    },
+    {
+      "id": "D04A",
+      "group": "accessory",
+      "gold": "N",
+      "ranking": {
+        "latest": "BDCEN",
+        "bm25": "NECBD",
+        "bge": "NEBDC",
+        "rrf": "NEBDC",
+        "hybrid": "NEBDC",
+        "hybrid_unique": "NEBDC",
+        "hybrid_mmr": "NEBCD",
+        "hybrid_decay": "NBDEC",
+        "hybrid_mmr_decay": "NBECD",
+        "structured_first": "NEBDC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "N",
+        "bge_margin": "N",
+        "hybrid_margin": "N",
+        "hybrid_decay_margin": "N",
+        "structured_only": "N",
+        "structured_then_profile": "N",
+        "word_then_bge": "N",
+        "profile_hybrid": "N",
+        "structured_then_word": "N",
+        "structured_then_bge": "N",
+        "structured_then_hybrid": "N"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "E": 0.0,
+        "N": 1.0,
+        "C": 0.0,
+        "B": 0.0,
+        "D": 0.0
+      },
+      "cosine": {
+        "E": 0.4597,
+        "N": 0.550525,
+        "C": 0.379368,
+        "B": 0.455021,
+        "D": 0.432078
+      }
+    },
+    {
+      "id": "D04B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "BDCEN",
+        "bm25": "NECBD",
+        "bge": "NBDEC",
+        "rrf": "NBDEC",
+        "hybrid": "NBDEC",
+        "hybrid_unique": "NBDEC",
+        "hybrid_mmr": "NBECD",
+        "hybrid_decay": "NBDEC",
+        "hybrid_mmr_decay": "NBECD",
+        "structured_first": "NBDEC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "N",
+        "bge_margin": "N",
+        "hybrid_margin": "N",
+        "hybrid_decay_margin": "N",
+        "structured_only": "N",
+        "structured_then_profile": "N",
+        "word_then_bge": "N",
+        "profile_hybrid": "N",
+        "structured_then_word": "N",
+        "structured_then_bge": "N",
+        "structured_then_hybrid": "N"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "E": 0.0,
+        "N": 1.0,
+        "C": 0.0,
+        "B": 0.0,
+        "D": 0.0
+      },
+      "cosine": {
+        "E": 0.482806,
+        "N": 0.605471,
+        "C": 0.450554,
+        "B": 0.519858,
+        "D": 0.491812
+      }
+    },
+    {
+      "id": "D05A",
+      "group": "accessory",
+      "gold": "E",
+      "ranking": {
+        "latest": "FEOGN",
+        "bm25": "EONFG",
+        "bge": "EOFNG",
+        "rrf": "EOFNG",
+        "hybrid": "EOFNG",
+        "hybrid_unique": "EOFNG",
+        "hybrid_mmr": "EOFNG",
+        "hybrid_decay": "EOFGN",
+        "hybrid_mmr_decay": "EOFNG",
+        "structured_first": "EOFNG"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "F",
+        "bm25_margin": "",
+        "bge_margin": "E",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "E",
+        "structured_then_profile": "E",
+        "word_then_bge": "E",
+        "profile_hybrid": "E",
+        "structured_then_word": "E",
+        "structured_then_bge": "E",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.0,
+        "O": 0.978407,
+        "E": 1.0,
+        "F": 0.0,
+        "G": 0.0
+      },
+      "cosine": {
+        "N": 0.471283,
+        "O": 0.597313,
+        "E": 0.669368,
+        "F": 0.498204,
+        "G": 0.466943
+      }
+    },
+    {
+      "id": "D05B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "FEOGN",
+        "bm25": "EONFG",
+        "bge": "EOFNG",
+        "rrf": "EOFNG",
+        "hybrid": "EOFNG",
+        "hybrid_unique": "EOFNG",
+        "hybrid_mmr": "EOFNG",
+        "hybrid_decay": "EOFGN",
+        "hybrid_mmr_decay": "EOFNG",
+        "structured_first": "EOFNG"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "F",
+        "bm25_margin": "",
+        "bge_margin": "E",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "E",
+        "structured_then_profile": "E",
+        "word_then_bge": "E",
+        "profile_hybrid": "E",
+        "structured_then_word": "E",
+        "structured_then_bge": "E",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.0,
+        "O": 0.978407,
+        "E": 1.0,
+        "F": 0.0,
+        "G": 0.0
+      },
+      "cosine": {
+        "N": 0.476863,
+        "O": 0.611335,
+        "E": 0.669912,
+        "F": 0.498611,
+        "G": 0.474068
+      }
+    },
+    {
+      "id": "D06A",
+      "group": "accessory",
+      "gold": "K",
+      "ranking": {
+        "latest": "RFKEL",
+        "bm25": "EKLRF",
+        "bge": "EKRFL",
+        "rrf": "EKRFL",
+        "hybrid": "EKRFL",
+        "hybrid_unique": "EKRFL",
+        "hybrid_mmr": "EKRLF",
+        "hybrid_decay": "EKRFL",
+        "hybrid_mmr_decay": "EKRLF",
+        "structured_first": "KERFL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "R",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "K",
+        "structured_then_profile": "K",
+        "word_then_bge": "K",
+        "profile_hybrid": "K",
+        "structured_then_word": "K",
+        "structured_then_bge": "K",
+        "structured_then_hybrid": "K"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "L": 0.0,
+        "K": 0.918404,
+        "R": 0.0,
+        "E": 1.0,
+        "F": 0.0
+      },
+      "cosine": {
+        "L": 0.44425,
+        "K": 0.62033,
+        "R": 0.509668,
+        "E": 0.63834,
+        "F": 0.474397
+      }
+    },
+    {
+      "id": "D06B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "RFKEL",
+        "bm25": "EKLRF",
+        "bge": "KERFL",
+        "rrf": "KERFL",
+        "hybrid": "EKRFL",
+        "hybrid_unique": "EKRFL",
+        "hybrid_mmr": "EKRLF",
+        "hybrid_decay": "EKRFL",
+        "hybrid_mmr_decay": "EKRLF",
+        "structured_first": "KERFL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "R",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "K",
+        "structured_then_profile": "K",
+        "word_then_bge": "K",
+        "profile_hybrid": "K",
+        "structured_then_word": "K",
+        "structured_then_bge": "K",
+        "structured_then_hybrid": "K"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "L": 0.0,
+        "K": 0.918404,
+        "R": 0.0,
+        "E": 1.0,
+        "F": 0.0
+      },
+      "cosine": {
+        "L": 0.435901,
+        "K": 0.638103,
+        "R": 0.514383,
+        "E": 0.609296,
+        "F": 0.460433
+      }
+    },
+    {
+      "id": "D07A",
+      "group": "accessory",
+      "gold": "A",
+      "ranking": {
+        "latest": "BRCKA",
+        "bm25": "ACRBK",
+        "bge": "AKRCB",
+        "rrf": "AKRCB",
+        "hybrid": "AKRCB",
+        "hybrid_unique": "AKRCB",
+        "hybrid_mmr": "ARKBC",
+        "hybrid_decay": "ARCKB",
+        "hybrid_mmr_decay": "ARKBC",
+        "structured_first": "AKRCB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "A",
+        "bge_margin": "A",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "A",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "A": 1.0,
+        "R": 0.0,
+        "B": 0.0,
+        "K": 0.0
+      },
+      "cosine": {
+        "C": 0.487905,
+        "A": 0.66082,
+        "R": 0.495998,
+        "B": 0.40234,
+        "K": 0.499334
+      }
+    },
+    {
+      "id": "D07B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "BRCKA",
+        "bm25": "ACRBK",
+        "bge": "ARKCB",
+        "rrf": "ARKCB",
+        "hybrid": "ARKCB",
+        "hybrid_unique": "ARKCB",
+        "hybrid_mmr": "ARKBC",
+        "hybrid_decay": "ARCKB",
+        "hybrid_mmr_decay": "ARKBC",
+        "structured_first": "ARKCB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "A",
+        "bge_margin": "A",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "A",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "A": 1.0,
+        "R": 0.0,
+        "B": 0.0,
+        "K": 0.0
+      },
+      "cosine": {
+        "C": 0.443008,
+        "A": 0.644823,
+        "R": 0.454211,
+        "B": 0.364494,
+        "K": 0.451747
+      }
+    },
+    {
+      "id": "D08A",
+      "group": "accessory",
+      "gold": "B",
+      "ranking": {
+        "latest": "BTHAL",
+        "bm25": "BTHLA",
+        "bge": "BHTLA",
+        "rrf": "BHTLA",
+        "hybrid": "BHTLA",
+        "hybrid_unique": "BHTLA",
+        "hybrid_mmr": "BTAHL",
+        "hybrid_decay": "BHTAL",
+        "hybrid_mmr_decay": "BTAHL",
+        "structured_first": "BHTLA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "B",
+        "bge_margin": "B",
+        "hybrid_margin": "B",
+        "hybrid_decay_margin": "B",
+        "structured_only": "B",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "B",
+        "structured_then_hybrid": "B"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 1.0,
+        "T": 0.0,
+        "H": 0.0,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "cosine": {
+        "B": 0.650308,
+        "T": 0.492286,
+        "H": 0.539481,
+        "L": 0.478038,
+        "A": 0.473362
+      }
+    },
+    {
+      "id": "D08B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "BTHAL",
+        "bm25": "BTHLA",
+        "bge": "BHLAT",
+        "rrf": "BHLAT",
+        "hybrid": "BHLAT",
+        "hybrid_unique": "BHLAT",
+        "hybrid_mmr": "BTAHL",
+        "hybrid_decay": "BHTAL",
+        "hybrid_mmr_decay": "BTAHL",
+        "structured_first": "BHLAT"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "B",
+        "bge_margin": "B",
+        "hybrid_margin": "B",
+        "hybrid_decay_margin": "B",
+        "structured_only": "B",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "B",
+        "structured_then_hybrid": "B"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 1.0,
+        "T": 0.0,
+        "H": 0.0,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "cosine": {
+        "B": 0.617738,
+        "T": 0.415918,
+        "H": 0.503162,
+        "L": 0.45526,
+        "A": 0.452333
+      }
+    },
+    {
+      "id": "D09A",
+      "group": "accessory",
+      "gold": "H",
+      "ranking": {
+        "latest": "BCENH",
+        "bm25": "EHBNC",
+        "bge": "EHCNB",
+        "rrf": "EHCNB",
+        "hybrid": "EHCNB",
+        "hybrid_unique": "EHCNB",
+        "hybrid_mmr": "EHCNB",
+        "hybrid_decay": "EHBCN",
+        "hybrid_mmr_decay": "EHCNB",
+        "structured_first": "HECNB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "H",
+        "structured_then_profile": "H",
+        "word_then_bge": "H",
+        "profile_hybrid": "H",
+        "structured_then_word": "H",
+        "structured_then_bge": "H",
+        "structured_then_hybrid": "H"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.0,
+        "N": 0.0,
+        "H": 0.918882,
+        "C": 0.0,
+        "E": 1.0
+      },
+      "cosine": {
+        "B": 0.42917,
+        "N": 0.441536,
+        "H": 0.529304,
+        "C": 0.449264,
+        "E": 0.555328
+      }
+    },
+    {
+      "id": "D09B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "BCENH",
+        "bm25": "EHBNC",
+        "bge": "EHCNB",
+        "rrf": "EHCNB",
+        "hybrid": "EHCNB",
+        "hybrid_unique": "EHCNB",
+        "hybrid_mmr": "EHCNB",
+        "hybrid_decay": "EHBCN",
+        "hybrid_mmr_decay": "EHCNB",
+        "structured_first": "HECNB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "H",
+        "structured_then_profile": "H",
+        "word_then_bge": "H",
+        "profile_hybrid": "H",
+        "structured_then_word": "H",
+        "structured_then_bge": "H",
+        "structured_then_hybrid": "H"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.0,
+        "N": 0.0,
+        "H": 0.918882,
+        "C": 0.0,
+        "E": 1.0
+      },
+      "cosine": {
+        "B": 0.412122,
+        "N": 0.419205,
+        "H": 0.497891,
+        "C": 0.423285,
+        "E": 0.532645
+      }
+    },
+    {
+      "id": "D10A",
+      "group": "accessory",
+      "gold": "S",
+      "ranking": {
+        "latest": "DCSEG",
+        "bm25": "SECDG",
+        "bge": "SEGDC",
+        "rrf": "SEGDC",
+        "hybrid": "SEGDC",
+        "hybrid_unique": "SEGDC",
+        "hybrid_mmr": "SECGD",
+        "hybrid_decay": "SEDCG",
+        "hybrid_mmr_decay": "SECGD",
+        "structured_first": "SEGDC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "S",
+        "bge_margin": "S",
+        "hybrid_margin": "S",
+        "hybrid_decay_margin": "S",
+        "structured_only": "S",
+        "structured_then_profile": "S",
+        "word_then_bge": "S",
+        "profile_hybrid": "S",
+        "structured_then_word": "S",
+        "structured_then_bge": "S",
+        "structured_then_hybrid": "S"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "D": 0.0,
+        "E": 0.554825,
+        "S": 1.0,
+        "G": 0.0
+      },
+      "cosine": {
+        "C": 0.507363,
+        "D": 0.511909,
+        "E": 0.574804,
+        "S": 0.635893,
+        "G": 0.527032
+      }
+    },
+    {
+      "id": "D10B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "DCSEG",
+        "bm25": "SECDG",
+        "bge": "SEGDC",
+        "rrf": "SEGDC",
+        "hybrid": "SEGDC",
+        "hybrid_unique": "SEGDC",
+        "hybrid_mmr": "SEGCD",
+        "hybrid_decay": "SEDGC",
+        "hybrid_mmr_decay": "SECGD",
+        "structured_first": "SEGDC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "S",
+        "bge_margin": "S",
+        "hybrid_margin": "S",
+        "hybrid_decay_margin": "S",
+        "structured_only": "S",
+        "structured_then_profile": "S",
+        "word_then_bge": "S",
+        "profile_hybrid": "S",
+        "structured_then_word": "S",
+        "structured_then_bge": "S",
+        "structured_then_hybrid": "S"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "D": 0.0,
+        "E": 0.554825,
+        "S": 1.0,
+        "G": 0.0
+      },
+      "cosine": {
+        "C": 0.465032,
+        "D": 0.507166,
+        "E": 0.54241,
+        "S": 0.628286,
+        "G": 0.520493
+      }
+    },
+    {
+      "id": "D11A",
+      "group": "accessory",
+      "gold": "Q",
+      "ranking": {
+        "latest": "DEQPL",
+        "bm25": "EDQPL",
+        "bge": "QEDPL",
+        "rrf": "QEDPL",
+        "hybrid": "EQDPL",
+        "hybrid_unique": "EQDPL",
+        "hybrid_mmr": "EQDLP",
+        "hybrid_decay": "EQDPL",
+        "hybrid_mmr_decay": "EQDPL",
+        "structured_first": "QEDPL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "E",
+        "bge_margin": "Q",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "Q",
+        "structured_then_profile": "Q",
+        "word_then_bge": "Q",
+        "profile_hybrid": "Q",
+        "structured_then_word": "Q",
+        "structured_then_bge": "Q",
+        "structured_then_hybrid": "Q"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 0.581175,
+        "Q": 0.581175,
+        "P": 0.0,
+        "L": 0.0,
+        "E": 1.0
+      },
+      "cosine": {
+        "D": 0.535463,
+        "Q": 0.679413,
+        "P": 0.426072,
+        "L": 0.414297,
+        "E": 0.566047
+      }
+    },
+    {
+      "id": "D11B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "DEQPL",
+        "bm25": "EDQPL",
+        "bge": "QEDPL",
+        "rrf": "QEDPL",
+        "hybrid": "EQDPL",
+        "hybrid_unique": "EQDPL",
+        "hybrid_mmr": "EQDLP",
+        "hybrid_decay": "EQDPL",
+        "hybrid_mmr_decay": "EQDPL",
+        "structured_first": "QEDPL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "E",
+        "bge_margin": "Q",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "Q",
+        "structured_then_profile": "Q",
+        "word_then_bge": "Q",
+        "profile_hybrid": "Q",
+        "structured_then_word": "Q",
+        "structured_then_bge": "Q",
+        "structured_then_hybrid": "Q"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 0.581175,
+        "Q": 0.581175,
+        "P": 0.0,
+        "L": 0.0,
+        "E": 1.0
+      },
+      "cosine": {
+        "D": 0.511551,
+        "Q": 0.658541,
+        "P": 0.420646,
+        "L": 0.415077,
+        "E": 0.561655
+      }
+    },
+    {
+      "id": "D12A",
+      "group": "accessory",
+      "gold": "T",
+      "ranking": {
+        "latest": "DGQTN",
+        "bm25": "TNGDQ",
+        "bge": "TQNGD",
+        "rrf": "TQNGD",
+        "hybrid": "TQNGD",
+        "hybrid_unique": "TQNGD",
+        "hybrid_mmr": "TQDGN",
+        "hybrid_decay": "TQDGN",
+        "hybrid_mmr_decay": "TDQGN",
+        "structured_first": "TQNGD"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "T",
+        "bge_margin": "T",
+        "hybrid_margin": "T",
+        "hybrid_decay_margin": "T",
+        "structured_only": "T",
+        "structured_then_profile": "T",
+        "word_then_bge": "T",
+        "profile_hybrid": "T",
+        "structured_then_word": "T",
+        "structured_then_bge": "T",
+        "structured_then_hybrid": "T"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.0,
+        "G": 0.0,
+        "T": 1.0,
+        "D": 0.0,
+        "Q": 0.0
+      },
+      "cosine": {
+        "N": 0.50433,
+        "G": 0.490902,
+        "T": 0.588432,
+        "D": 0.469359,
+        "Q": 0.52559
+      }
+    },
+    {
+      "id": "D12B",
+      "group": "accessory",
+      "gold": "",
+      "ranking": {
+        "latest": "DGQTN",
+        "bm25": "TNGDQ",
+        "bge": "TQGND",
+        "rrf": "TQGND",
+        "hybrid": "TQGND",
+        "hybrid_unique": "TQGND",
+        "hybrid_mmr": "TQDGN",
+        "hybrid_decay": "TQDGN",
+        "hybrid_mmr_decay": "TDQGN",
+        "structured_first": "TQGND"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "T",
+        "bge_margin": "",
+        "hybrid_margin": "T",
+        "hybrid_decay_margin": "T",
+        "structured_only": "T",
+        "structured_then_profile": "T",
+        "word_then_bge": "T",
+        "profile_hybrid": "T",
+        "structured_then_word": "T",
+        "structured_then_bge": "T",
+        "structured_then_hybrid": "T"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.0,
+        "G": 0.0,
+        "T": 1.0,
+        "D": 0.0,
+        "Q": 0.0
+      },
+      "cosine": {
+        "N": 0.474616,
+        "G": 0.49135,
+        "T": 0.553315,
+        "D": 0.44933,
+        "Q": 0.523802
+      }
+    },
+    {
+      "id": "D13A",
+      "group": "usage",
+      "gold": "G",
+      "ranking": {
+        "latest": "CSGTA",
+        "bm25": "CASTG",
+        "bge": "GTSAC",
+        "rrf": "GTSAC",
+        "hybrid": "GTSAC",
+        "hybrid_unique": "GTSAC",
+        "hybrid_mmr": "GCSAT",
+        "hybrid_decay": "GSCTA",
+        "hybrid_mmr_decay": "GCSAT",
+        "structured_first": "GTSAC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "",
+        "bge_margin": "G",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "G",
+        "word_then_bge": "G",
+        "profile_hybrid": "G",
+        "structured_then_word": "G",
+        "structured_then_bge": "G",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "A": 0.0,
+        "S": 0.0,
+        "T": 0.0,
+        "G": 0.0
+      },
+      "cosine": {
+        "C": 0.411226,
+        "A": 0.422385,
+        "S": 0.428533,
+        "T": 0.428749,
+        "G": 0.599145
+      },
+      "probe": "听歌 设备",
+      "profiles": {
+        "audio": 0.745324,
+        "cup": 0.334676,
+        "apparel": 0.255653,
+        "phone": 0.54713,
+        "laptop": 0.348923,
+        "tablet": 0.537191,
+        "shoes": 0.215333,
+        "watch": 0.304328,
+        "appliance": 0.370543,
+        "unavailable": 0.449578
+      }
+    },
+    {
+      "id": "D13B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "CSGTA",
+        "bm25": "CASTG",
+        "bge": "GASCT",
+        "rrf": "GASCT",
+        "hybrid": "GASCT",
+        "hybrid_unique": "GASCT",
+        "hybrid_mmr": "GCSAT",
+        "hybrid_decay": "GSCAT",
+        "hybrid_mmr_decay": "GCSAT",
+        "structured_first": "GASCT"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "",
+        "bge_margin": "G",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "A": 0.0,
+        "S": 0.0,
+        "T": 0.0,
+        "G": 0.0
+      },
+      "cosine": {
+        "C": 0.415236,
+        "A": 0.456414,
+        "S": 0.435173,
+        "T": 0.413162,
+        "G": 0.625486
+      }
+    },
+    {
+      "id": "D14A",
+      "group": "usage",
+      "gold": "A",
+      "ranking": {
+        "latest": "CSEHA",
+        "bm25": "CHSAE",
+        "bge": "ASHEC",
+        "rrf": "ASHEC",
+        "hybrid": "ASHEC",
+        "hybrid_unique": "ASHEC",
+        "hybrid_mmr": "ASECH",
+        "hybrid_decay": "SAHEC",
+        "hybrid_mmr_decay": "SEACH",
+        "structured_first": "ASHEC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "H": 0.0,
+        "S": 0.0,
+        "A": 0.0,
+        "E": 0.0
+      },
+      "cosine": {
+        "C": 0.398601,
+        "H": 0.472095,
+        "S": 0.508447,
+        "A": 0.513013,
+        "E": 0.426287
+      },
+      "probe": "喝水 容器",
+      "profiles": {
+        "audio": 0.377751,
+        "cup": 0.6717,
+        "apparel": 0.221601,
+        "phone": 0.256197,
+        "laptop": 0.247945,
+        "tablet": 0.331727,
+        "shoes": 0.185564,
+        "watch": 0.246303,
+        "appliance": 0.406755,
+        "unavailable": 0.501197
+      }
+    },
+    {
+      "id": "D14B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "CSEHA",
+        "bm25": "CHSAE",
+        "bge": "SEHAC",
+        "rrf": "SEHAC",
+        "hybrid": "SEHAC",
+        "hybrid_unique": "SEHAC",
+        "hybrid_mmr": "SEACH",
+        "hybrid_decay": "SECHA",
+        "hybrid_mmr_decay": "SECAH",
+        "structured_first": "SEHAC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "H": 0.0,
+        "S": 0.0,
+        "A": 0.0,
+        "E": 0.0
+      },
+      "cosine": {
+        "C": 0.419023,
+        "H": 0.46228,
+        "S": 0.484926,
+        "A": 0.455651,
+        "E": 0.463134
+      },
+      "probe": "喝水",
+      "profiles": {
+        "audio": 0.353018,
+        "cup": 0.548488,
+        "apparel": 0.263101,
+        "phone": 0.273371,
+        "laptop": 0.242863,
+        "tablet": 0.329199,
+        "shoes": 0.238395,
+        "watch": 0.28721,
+        "appliance": 0.293525,
+        "unavailable": 0.407097
+      }
+    },
+    {
+      "id": "D15A",
+      "group": "usage",
+      "gold": "L",
+      "ranking": {
+        "latest": "CEHAL",
+        "bm25": "EAHLC",
+        "bge": "EHLCA",
+        "rrf": "EHLCA",
+        "hybrid": "EHLCA",
+        "hybrid_unique": "EHLCA",
+        "hybrid_mmr": "ELCAH",
+        "hybrid_decay": "ECHLA",
+        "hybrid_mmr_decay": "ECHAL",
+        "structured_first": "EHLCA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "L",
+        "word_then_bge": "L",
+        "profile_hybrid": "L",
+        "structured_then_word": "L",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "H": 0.0,
+        "L": 0.0,
+        "E": 1.0,
+        "C": 0.0
+      },
+      "cosine": {
+        "A": 0.412065,
+        "H": 0.486545,
+        "L": 0.45168,
+        "E": 0.540591,
+        "C": 0.434608
+      },
+      "probe": "触控 大屏",
+      "profiles": {
+        "audio": 0.375372,
+        "cup": 0.257668,
+        "apparel": 0.170811,
+        "phone": 0.392458,
+        "laptop": 0.407366,
+        "tablet": 0.750437,
+        "shoes": 0.14709,
+        "watch": 0.346383,
+        "appliance": 0.36908,
+        "unavailable": 0.363286
+      }
+    },
+    {
+      "id": "D15B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "CEHAL",
+        "bm25": "EAHLC",
+        "bge": "EHLCA",
+        "rrf": "EHLCA",
+        "hybrid": "EHLCA",
+        "hybrid_unique": "EHLCA",
+        "hybrid_mmr": "ELCAH",
+        "hybrid_decay": "ECHLA",
+        "hybrid_mmr_decay": "ECHAL",
+        "structured_first": "EHLCA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "L",
+        "word_then_bge": "L",
+        "profile_hybrid": "L",
+        "structured_then_word": "L",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "H": 0.0,
+        "L": 0.0,
+        "E": 1.0,
+        "C": 0.0
+      },
+      "cosine": {
+        "A": 0.381935,
+        "H": 0.438006,
+        "L": 0.410629,
+        "E": 0.515594,
+        "C": 0.398366
+      },
+      "probe": "触控 大屏",
+      "profiles": {
+        "audio": 0.375372,
+        "cup": 0.257668,
+        "apparel": 0.170811,
+        "phone": 0.392458,
+        "laptop": 0.407366,
+        "tablet": 0.750437,
+        "shoes": 0.14709,
+        "watch": 0.346383,
+        "appliance": 0.36908,
+        "unavailable": 0.363286
+      }
+    },
+    {
+      "id": "D16A",
+      "group": "usage",
+      "gold": "B",
+      "ranking": {
+        "latest": "BDMKO",
+        "bm25": "OBDMK",
+        "bge": "OBKDM",
+        "rrf": "OBKDM",
+        "hybrid": "OBKDM",
+        "hybrid_unique": "OBKDM",
+        "hybrid_mmr": "OBKDM",
+        "hybrid_decay": "OBDKM",
+        "hybrid_mmr_decay": "OBKDM",
+        "structured_first": "OBKDM"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "O",
+        "bge_margin": "",
+        "hybrid_margin": "O",
+        "hybrid_decay_margin": "O",
+        "structured_only": "",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "O"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.0,
+        "D": 0.0,
+        "O": 1.0,
+        "M": 0.0,
+        "K": 0.0
+      },
+      "cosine": {
+        "B": 0.530557,
+        "D": 0.420106,
+        "O": 0.562383,
+        "M": 0.381592,
+        "K": 0.436688
+      },
+      "probe": "耳朵",
+      "profiles": {
+        "audio": 0.640252,
+        "cup": 0.32508,
+        "apparel": 0.325068,
+        "phone": 0.303477,
+        "laptop": 0.233909,
+        "tablet": 0.308217,
+        "shoes": 0.274879,
+        "watch": 0.261751,
+        "appliance": 0.211398,
+        "unavailable": 0.370547
+      }
+    },
+    {
+      "id": "D16B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "BDMKO",
+        "bm25": "OBDMK",
+        "bge": "OBKDM",
+        "rrf": "OBKDM",
+        "hybrid": "OBKDM",
+        "hybrid_unique": "OBKDM",
+        "hybrid_mmr": "OBKMD",
+        "hybrid_decay": "OBKDM",
+        "hybrid_mmr_decay": "OBKMD",
+        "structured_first": "OBKDM"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "O",
+        "bge_margin": "",
+        "hybrid_margin": "O",
+        "hybrid_decay_margin": "O",
+        "structured_only": "",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "O"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.0,
+        "D": 0.0,
+        "O": 1.0,
+        "M": 0.0,
+        "K": 0.0
+      },
+      "cosine": {
+        "B": 0.491133,
+        "D": 0.404706,
+        "O": 0.537337,
+        "M": 0.383237,
+        "K": 0.454587
+      },
+      "probe": "耳朵",
+      "profiles": {
+        "audio": 0.640252,
+        "cup": 0.32508,
+        "apparel": 0.325068,
+        "phone": 0.303477,
+        "laptop": 0.233909,
+        "tablet": 0.308217,
+        "shoes": 0.274879,
+        "watch": 0.261751,
+        "appliance": 0.211398,
+        "unavailable": 0.370547
+      }
+    },
+    {
+      "id": "D17A",
+      "group": "usage",
+      "gold": "H",
+      "ranking": {
+        "latest": "CFGNH",
+        "bm25": "NCFGH",
+        "bge": "HGNFC",
+        "rrf": "HGNFC",
+        "hybrid": "HGNFC",
+        "hybrid_unique": "HGNFC",
+        "hybrid_mmr": "HCNFG",
+        "hybrid_decay": "HGNCF",
+        "hybrid_mmr_decay": "HCFNG",
+        "structured_first": "HGNFC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "",
+        "bge_margin": "H",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "H",
+        "word_then_bge": "H",
+        "profile_hybrid": "H",
+        "structured_then_word": "H",
+        "structured_then_bge": "H",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.0,
+        "C": 0.0,
+        "F": 0.0,
+        "G": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "N": 0.53491,
+        "C": 0.454676,
+        "F": 0.46431,
+        "G": 0.537951,
+        "H": 0.603373
+      },
+      "probe": "打电话 智能机",
+      "profiles": {
+        "audio": 0.387733,
+        "cup": 0.1994,
+        "apparel": 0.165862,
+        "phone": 0.756065,
+        "laptop": 0.514902,
+        "tablet": 0.411295,
+        "shoes": 0.221985,
+        "watch": 0.279434,
+        "appliance": 0.442921,
+        "unavailable": 0.511853
+      }
+    },
+    {
+      "id": "D17B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "CFGNH",
+        "bm25": "NCFGH",
+        "bge": "HGNFC",
+        "rrf": "HGNFC",
+        "hybrid": "HGNFC",
+        "hybrid_unique": "HGNFC",
+        "hybrid_mmr": "HCFNG",
+        "hybrid_decay": "HGFNC",
+        "hybrid_mmr_decay": "HCFNG",
+        "structured_first": "HGNFC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "",
+        "bge_margin": "H",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "H",
+        "word_then_bge": "H",
+        "profile_hybrid": "H",
+        "structured_then_word": "H",
+        "structured_then_bge": "H",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.0,
+        "C": 0.0,
+        "F": 0.0,
+        "G": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "N": 0.516646,
+        "C": 0.444228,
+        "F": 0.496109,
+        "G": 0.530838,
+        "H": 0.579568
+      },
+      "probe": "打电话",
+      "profiles": {
+        "audio": 0.311083,
+        "cup": 0.217867,
+        "apparel": 0.246596,
+        "phone": 0.618276,
+        "laptop": 0.409407,
+        "tablet": 0.336225,
+        "shoes": 0.245154,
+        "watch": 0.296482,
+        "appliance": 0.355829,
+        "unavailable": 0.457162
+      }
+    },
+    {
+      "id": "D18A",
+      "group": "usage",
+      "gold": "Q",
+      "ranking": {
+        "latest": "DIQNA",
+        "bm25": "DAQNI",
+        "bge": "QDNIA",
+        "rrf": "QDNIA",
+        "hybrid": "QDNIA",
+        "hybrid_unique": "QDNIA",
+        "hybrid_mmr": "QADNI",
+        "hybrid_decay": "QDINA",
+        "hybrid_mmr_decay": "QDAIN",
+        "structured_first": "QDNIA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "",
+        "bge_margin": "Q",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "Q",
+        "word_then_bge": "Q",
+        "profile_hybrid": "Q",
+        "structured_then_word": "Q",
+        "structured_then_bge": "Q",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 0.0,
+        "A": 0.0,
+        "Q": 0.0,
+        "N": 0.0,
+        "I": 0.0
+      },
+      "cosine": {
+        "D": 0.464436,
+        "A": 0.411541,
+        "Q": 0.556501,
+        "N": 0.461587,
+        "I": 0.42136
+      },
+      "probe": "看时间 手腕",
+      "profiles": {
+        "audio": 0.261911,
+        "cup": 0.280416,
+        "apparel": 0.289731,
+        "phone": 0.329226,
+        "laptop": 0.343967,
+        "tablet": 0.40626,
+        "shoes": 0.246959,
+        "watch": 0.770676,
+        "appliance": 0.282697,
+        "unavailable": 0.353113
+      }
+    },
+    {
+      "id": "D18B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "DIQNA",
+        "bm25": "DAQNI",
+        "bge": "QDINA",
+        "rrf": "QDINA",
+        "hybrid": "QDINA",
+        "hybrid_unique": "QDINA",
+        "hybrid_mmr": "QAIDN",
+        "hybrid_decay": "QDINA",
+        "hybrid_mmr_decay": "QIADN",
+        "structured_first": "QDINA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 0.0,
+        "A": 0.0,
+        "Q": 0.0,
+        "N": 0.0,
+        "I": 0.0
+      },
+      "cosine": {
+        "D": 0.415905,
+        "A": 0.390831,
+        "Q": 0.523791,
+        "N": 0.403571,
+        "I": 0.4056
+      }
+    },
+    {
+      "id": "D19A",
+      "group": "usage",
+      "gold": "N",
+      "ranking": {
+        "latest": "CENHA",
+        "bm25": "ECAHN",
+        "bge": "NEHAC",
+        "rrf": "ENHAC",
+        "hybrid": "ENHAC",
+        "hybrid_unique": "ENHAC",
+        "hybrid_mmr": "ENHCA",
+        "hybrid_decay": "ENHCA",
+        "hybrid_mmr_decay": "ENCHA",
+        "structured_first": "ENHAC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "N",
+        "word_then_bge": "N",
+        "profile_hybrid": "N",
+        "structured_then_word": "N",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "E": 1.0,
+        "A": 0.0,
+        "H": 0.0,
+        "N": 0.0
+      },
+      "cosine": {
+        "C": 0.432234,
+        "E": 0.56475,
+        "A": 0.447078,
+        "H": 0.502253,
+        "N": 0.568722
+      },
+      "probe": "办公 便携 计算机",
+      "profiles": {
+        "audio": 0.334837,
+        "cup": 0.239768,
+        "apparel": 0.232075,
+        "phone": 0.504932,
+        "laptop": 0.825392,
+        "tablet": 0.399548,
+        "shoes": 0.270282,
+        "watch": 0.433161,
+        "appliance": 0.371744,
+        "unavailable": 0.388147
+      }
+    },
+    {
+      "id": "D19B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "CENHA",
+        "bm25": "ECAHN",
+        "bge": "NEHAC",
+        "rrf": "ENHAC",
+        "hybrid": "ENHAC",
+        "hybrid_unique": "ENHAC",
+        "hybrid_mmr": "ENHCA",
+        "hybrid_decay": "ENHCA",
+        "hybrid_mmr_decay": "ENCHA",
+        "structured_first": "ENHAC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "N",
+        "word_then_bge": "N",
+        "profile_hybrid": "N",
+        "structured_then_word": "N",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "E": 1.0,
+        "A": 0.0,
+        "H": 0.0,
+        "N": 0.0
+      },
+      "cosine": {
+        "C": 0.399158,
+        "E": 0.528947,
+        "A": 0.435115,
+        "H": 0.471995,
+        "N": 0.529617
+      },
+      "probe": "办公 便携 计算机",
+      "profiles": {
+        "audio": 0.334837,
+        "cup": 0.239768,
+        "apparel": 0.232075,
+        "phone": 0.504932,
+        "laptop": 0.825392,
+        "tablet": 0.399548,
+        "shoes": 0.270282,
+        "watch": 0.433161,
+        "appliance": 0.371744,
+        "unavailable": 0.388147
+      }
+    },
+    {
+      "id": "D20A",
+      "group": "usage",
+      "gold": "B",
+      "ranking": {
+        "latest": "BDEKA",
+        "bm25": "EADBK",
+        "bge": "EBDKA",
+        "rrf": "EBDKA",
+        "hybrid": "EBDKA",
+        "hybrid_unique": "EBDKA",
+        "hybrid_mmr": "EBKAD",
+        "hybrid_decay": "EBDKA",
+        "hybrid_mmr_decay": "EBKDA",
+        "structured_first": "EBDKA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "E",
+        "bge_margin": "E",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "E",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "D": 0.0,
+        "B": 0.0,
+        "E": 1.0,
+        "K": 0.0
+      },
+      "cosine": {
+        "A": 0.450494,
+        "D": 0.520275,
+        "B": 0.547857,
+        "E": 0.596756,
+        "K": 0.511205
+      },
+      "probe": "降噪",
+      "profiles": {
+        "audio": 0.651963,
+        "cup": 0.262183,
+        "apparel": 0.253397,
+        "phone": 0.303643,
+        "laptop": 0.281649,
+        "tablet": 0.344818,
+        "shoes": 0.292107,
+        "watch": 0.252725,
+        "appliance": 0.353488,
+        "unavailable": 0.383251
+      }
+    },
+    {
+      "id": "D20B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "BDEKA",
+        "bm25": "EADBK",
+        "bge": "EBDKA",
+        "rrf": "EBDKA",
+        "hybrid": "EBDKA",
+        "hybrid_unique": "EBDKA",
+        "hybrid_mmr": "EBKAD",
+        "hybrid_decay": "EBDKA",
+        "hybrid_mmr_decay": "EBKDA",
+        "structured_first": "EBDKA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "E",
+        "bge_margin": "E",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "E",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "D": 0.0,
+        "B": 0.0,
+        "E": 1.0,
+        "K": 0.0
+      },
+      "cosine": {
+        "A": 0.441315,
+        "D": 0.493606,
+        "B": 0.509233,
+        "E": 0.580727,
+        "K": 0.479387
+      },
+      "probe": "降噪",
+      "profiles": {
+        "audio": 0.651963,
+        "cup": 0.262183,
+        "apparel": 0.253397,
+        "phone": 0.303643,
+        "laptop": 0.281649,
+        "tablet": 0.344818,
+        "shoes": 0.292107,
+        "watch": 0.252725,
+        "appliance": 0.353488,
+        "unavailable": 0.383251
+      }
+    },
+    {
+      "id": "D21A",
+      "group": "usage",
+      "gold": "E",
+      "ranking": {
+        "latest": "EGTHA",
+        "bm25": "EGTHA",
+        "bge": "ETGAH",
+        "rrf": "ETGAH",
+        "hybrid": "ETGAH",
+        "hybrid_unique": "ETGAH",
+        "hybrid_mmr": "ETGAH",
+        "hybrid_decay": "ETGAH",
+        "hybrid_mmr_decay": "ETGAH",
+        "structured_first": "ETGAH"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "E",
+        "bm25_margin": "E",
+        "bge_margin": "E",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "E",
+        "word_then_bge": "E",
+        "profile_hybrid": "E",
+        "structured_then_word": "E",
+        "structured_then_bge": "E",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "E": 1.0,
+        "G": 0.0,
+        "T": 0.0,
+        "H": 0.0,
+        "A": 0.0
+      },
+      "cosine": {
+        "E": 0.706577,
+        "G": 0.47373,
+        "T": 0.574119,
+        "H": 0.414732,
+        "A": 0.454078
+      },
+      "probe": "脚上 穿的",
+      "profiles": {
+        "audio": 0.277874,
+        "cup": 0.288458,
+        "apparel": 0.55717,
+        "phone": 0.227692,
+        "laptop": 0.281413,
+        "tablet": 0.225406,
+        "shoes": 0.707164,
+        "watch": 0.265337,
+        "appliance": 0.209482,
+        "unavailable": 0.265359
+      }
+    },
+    {
+      "id": "D21B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "EGTHA",
+        "bm25": "EGTHA",
+        "bge": "ETGAH",
+        "rrf": "ETGAH",
+        "hybrid": "ETGAH",
+        "hybrid_unique": "ETGAH",
+        "hybrid_mmr": "ETGAH",
+        "hybrid_decay": "ETGHA",
+        "hybrid_mmr_decay": "ETGAH",
+        "structured_first": "ETGAH"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "E",
+        "bm25_margin": "E",
+        "bge_margin": "E",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "E",
+        "word_then_bge": "E",
+        "profile_hybrid": "E",
+        "structured_then_word": "E",
+        "structured_then_bge": "E",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "E": 1.0,
+        "G": 0.0,
+        "T": 0.0,
+        "H": 0.0,
+        "A": 0.0
+      },
+      "cosine": {
+        "E": 0.620466,
+        "G": 0.452113,
+        "T": 0.479542,
+        "H": 0.377863,
+        "A": 0.39116
+      },
+      "probe": "脚上 穿的",
+      "profiles": {
+        "audio": 0.277874,
+        "cup": 0.288458,
+        "apparel": 0.55717,
+        "phone": 0.227692,
+        "laptop": 0.281413,
+        "tablet": 0.225406,
+        "shoes": 0.707164,
+        "watch": 0.265337,
+        "appliance": 0.209482,
+        "unavailable": 0.265359
+      }
+    },
+    {
+      "id": "D22A",
+      "group": "usage",
+      "gold": "A",
+      "ranking": {
+        "latest": "DGTNA",
+        "bm25": "ANDGT",
+        "bge": "GDANT",
+        "rrf": "GDANT",
+        "hybrid": "GDANT",
+        "hybrid_unique": "GDANT",
+        "hybrid_mmr": "GATDN",
+        "hybrid_decay": "DGNAT",
+        "hybrid_mmr_decay": "DTANG",
+        "structured_first": "GDANT"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "N": 0.0,
+        "D": 0.0,
+        "G": 0.0,
+        "T": 0.0
+      },
+      "cosine": {
+        "A": 0.46184,
+        "N": 0.451807,
+        "D": 0.471844,
+        "G": 0.480388,
+        "T": 0.383303
+      },
+      "probe": "盛水 容器",
+      "profiles": {
+        "audio": 0.260264,
+        "cup": 0.536704,
+        "apparel": 0.136604,
+        "phone": 0.189671,
+        "laptop": 0.193309,
+        "tablet": 0.295217,
+        "shoes": 0.117538,
+        "watch": 0.201735,
+        "appliance": 0.361432,
+        "unavailable": 0.40074
+      }
+    },
+    {
+      "id": "D22B",
+      "group": "usage",
+      "gold": "",
+      "ranking": {
+        "latest": "DGTNA",
+        "bm25": "ANDGT",
+        "bge": "AGDNT",
+        "rrf": "AGDNT",
+        "hybrid": "AGDNT",
+        "hybrid_unique": "AGDNT",
+        "hybrid_mmr": "ADTNG",
+        "hybrid_decay": "DGANT",
+        "hybrid_mmr_decay": "DTANG",
+        "structured_first": "AGDNT"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "N": 0.0,
+        "D": 0.0,
+        "G": 0.0,
+        "T": 0.0
+      },
+      "cosine": {
+        "A": 0.485764,
+        "N": 0.424613,
+        "D": 0.44572,
+        "G": 0.462175,
+        "T": 0.392997
+      },
+      "probe": "盛水",
+      "profiles": {
+        "audio": 0.190872,
+        "cup": 0.418127,
+        "apparel": 0.144268,
+        "phone": 0.204799,
+        "laptop": 0.168554,
+        "tablet": 0.265239,
+        "shoes": 0.163149,
+        "watch": 0.186301,
+        "appliance": 0.205811,
+        "unavailable": 0.313478
+      }
+    },
+    {
+      "id": "D23A",
+      "group": "qualifier",
+      "gold": "A",
+      "ranking": {
+        "latest": "BCKHA",
+        "bm25": "AHCBK",
+        "bge": "AKHCB",
+        "rrf": "AHKCB",
+        "hybrid": "AHKCB",
+        "hybrid_unique": "AHKCB",
+        "hybrid_mmr": "AKHCB",
+        "hybrid_decay": "AKHBC",
+        "hybrid_mmr_decay": "AKCBH",
+        "structured_first": "AHKCB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "A",
+        "bge_margin": "A",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "A",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.047315,
+        "A": 1.0,
+        "H": 0.285345,
+        "K": 0.047315,
+        "C": 0.050269
+      },
+      "cosine": {
+        "B": 0.534868,
+        "A": 0.750518,
+        "H": 0.54732,
+        "K": 0.61141,
+        "C": 0.540857
+      }
+    },
+    {
+      "id": "D23B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "BCKHA",
+        "bm25": "ACBHK",
+        "bge": "AKCBH",
+        "rrf": "AKCBH",
+        "hybrid": "AKCBH",
+        "hybrid_unique": "AKCBH",
+        "hybrid_mmr": "AKCBH",
+        "hybrid_decay": "AKBCH",
+        "hybrid_mmr_decay": "ACKBH",
+        "structured_first": "AKCBH"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "A",
+        "bge_margin": "A",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "A",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.061373,
+        "A": 1.0,
+        "H": 0.061373,
+        "K": 0.061373,
+        "C": 0.065205
+      },
+      "cosine": {
+        "B": 0.575173,
+        "A": 0.753986,
+        "H": 0.555154,
+        "K": 0.646811,
+        "C": 0.590295
+      }
+    },
+    {
+      "id": "D24A",
+      "group": "qualifier",
+      "gold": "A",
+      "ranking": {
+        "latest": "BMQHA",
+        "bm25": "AMHQB",
+        "bge": "AMQHB",
+        "rrf": "AMQHB",
+        "hybrid": "AMQHB",
+        "hybrid_unique": "AMQHB",
+        "hybrid_mmr": "AQMHB",
+        "hybrid_decay": "MAQHB",
+        "hybrid_mmr_decay": "MQAHB",
+        "structured_first": "AMQHB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "A",
+        "bge_margin": "",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "M": 0.641022,
+        "H": 0.432814,
+        "B": 0.060159,
+        "A": 1.0,
+        "Q": 0.432814
+      },
+      "cosine": {
+        "M": 0.701469,
+        "H": 0.521989,
+        "B": 0.510059,
+        "A": 0.708944,
+        "Q": 0.596182
+      }
+    },
+    {
+      "id": "D24B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "BMQHA",
+        "bm25": "MAHBQ",
+        "bge": "MAQBH",
+        "rrf": "MAQBH",
+        "hybrid": "MAQBH",
+        "hybrid_unique": "MAQBH",
+        "hybrid_mmr": "MAQBH",
+        "hybrid_decay": "MABQH",
+        "hybrid_mmr_decay": "MABQH",
+        "structured_first": "AMQBH"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "M",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "M": 1.0,
+        "H": 0.093848,
+        "B": 0.093848,
+        "A": 1.0,
+        "Q": 0.093848
+      },
+      "cosine": {
+        "M": 0.710428,
+        "H": 0.546535,
+        "B": 0.548895,
+        "A": 0.698582,
+        "Q": 0.607274
+      }
+    },
+    {
+      "id": "D25A",
+      "group": "qualifier",
+      "gold": "M",
+      "ranking": {
+        "latest": "BMCFK",
+        "bm25": "MCBKF",
+        "bge": "FMKCB",
+        "rrf": "MFCKB",
+        "hybrid": "MFKCB",
+        "hybrid_unique": "MFKCB",
+        "hybrid_mmr": "MCKBF",
+        "hybrid_decay": "MFBKC",
+        "hybrid_mmr_decay": "MCBKF",
+        "structured_first": "MFKCB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "M",
+        "bge_margin": "",
+        "hybrid_margin": "M",
+        "hybrid_decay_margin": "M",
+        "structured_only": "M",
+        "structured_then_profile": "M",
+        "word_then_bge": "M",
+        "profile_hybrid": "M",
+        "structured_then_word": "M",
+        "structured_then_bge": "M",
+        "structured_then_hybrid": "M"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.1159,
+        "M": 1.0,
+        "K": 0.1159,
+        "C": 0.123137,
+        "F": 0.1159
+      },
+      "cosine": {
+        "B": 0.552749,
+        "M": 0.611187,
+        "K": 0.608341,
+        "C": 0.573736,
+        "F": 0.612134
+      }
+    },
+    {
+      "id": "D25B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "BMCFK",
+        "bm25": "MCBKF",
+        "bge": "MKFBC",
+        "rrf": "MKFCB",
+        "hybrid": "MKFCB",
+        "hybrid_unique": "MKFCB",
+        "hybrid_mmr": "MCKBF",
+        "hybrid_decay": "MFKBC",
+        "hybrid_mmr_decay": "MCBKF",
+        "structured_first": "MKFCB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "M",
+        "bge_margin": "",
+        "hybrid_margin": "M",
+        "hybrid_decay_margin": "M",
+        "structured_only": "M",
+        "structured_then_profile": "M",
+        "word_then_bge": "M",
+        "profile_hybrid": "M",
+        "structured_then_word": "M",
+        "structured_then_bge": "M",
+        "structured_then_hybrid": "M"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.061373,
+        "M": 1.0,
+        "K": 0.061373,
+        "C": 0.065205,
+        "F": 0.061373
+      },
+      "cosine": {
+        "B": 0.54786,
+        "M": 0.612092,
+        "K": 0.610354,
+        "C": 0.546914,
+        "F": 0.607052
+      }
+    },
+    {
+      "id": "D26A",
+      "group": "qualifier",
+      "gold": "G",
+      "ranking": {
+        "latest": "BEGAL",
+        "bm25": "GEBAL",
+        "bge": "GBEAL",
+        "rrf": "GBEAL",
+        "hybrid": "GEBAL",
+        "hybrid_unique": "GEBAL",
+        "hybrid_mmr": "GEBAL",
+        "hybrid_decay": "GBEAL",
+        "hybrid_mmr_decay": "GEBAL",
+        "structured_first": "GEBAL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "G",
+        "bge_margin": "G",
+        "hybrid_margin": "G",
+        "hybrid_decay_margin": "G",
+        "structured_only": "G",
+        "structured_then_profile": "G",
+        "word_then_bge": "G",
+        "profile_hybrid": "G",
+        "structured_then_word": "G",
+        "structured_then_bge": "G",
+        "structured_then_hybrid": "G"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "B": 0.387074,
+        "G": 1.0,
+        "E": 0.665363,
+        "L": 0.0
+      },
+      "cosine": {
+        "A": 0.525896,
+        "B": 0.654859,
+        "G": 0.76299,
+        "E": 0.599685,
+        "L": 0.481404
+      }
+    },
+    {
+      "id": "D26B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "BEGAL",
+        "bm25": "GEBAL",
+        "bge": "GBEAL",
+        "rrf": "GBEAL",
+        "hybrid": "GEBAL",
+        "hybrid_unique": "GEBAL",
+        "hybrid_mmr": "GEBAL",
+        "hybrid_decay": "GBEAL",
+        "hybrid_mmr_decay": "GEBAL",
+        "structured_first": "GEBAL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "G",
+        "bge_margin": "G",
+        "hybrid_margin": "G",
+        "hybrid_decay_margin": "G",
+        "structured_only": "G",
+        "structured_then_profile": "G",
+        "word_then_bge": "G",
+        "profile_hybrid": "G",
+        "structured_then_word": "G",
+        "structured_then_bge": "G",
+        "structured_then_hybrid": "G"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "B": 0.387074,
+        "G": 1.0,
+        "E": 0.665363,
+        "L": 0.0
+      },
+      "cosine": {
+        "A": 0.535864,
+        "B": 0.682606,
+        "G": 0.763672,
+        "E": 0.613035,
+        "L": 0.510047
+      }
+    },
+    {
+      "id": "D27A",
+      "group": "qualifier",
+      "gold": "H",
+      "ranking": {
+        "latest": "DCEOH",
+        "bm25": "HDEOC",
+        "bge": "HDOEC",
+        "rrf": "HDOEC",
+        "hybrid": "HDOEC",
+        "hybrid_unique": "HDOEC",
+        "hybrid_mmr": "HDOCE",
+        "hybrid_decay": "DHOEC",
+        "hybrid_mmr_decay": "DHOCE",
+        "structured_first": "HDOEC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "D",
+        "structured_only": "H",
+        "structured_then_profile": "H",
+        "word_then_bge": "H",
+        "profile_hybrid": "H",
+        "structured_then_word": "H",
+        "structured_then_bge": "H",
+        "structured_then_hybrid": "H"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "H": 1.0,
+        "D": 1.0,
+        "E": 0.0,
+        "O": 0.0,
+        "C": 0.0
+      },
+      "cosine": {
+        "H": 0.664582,
+        "D": 0.652729,
+        "E": 0.561815,
+        "O": 0.582888,
+        "C": 0.532143
+      }
+    },
+    {
+      "id": "D27B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "DCEOH",
+        "bm25": "HDEOC",
+        "bge": "HDOEC",
+        "rrf": "HDOEC",
+        "hybrid": "HDOEC",
+        "hybrid_unique": "HDOEC",
+        "hybrid_mmr": "HDOCE",
+        "hybrid_decay": "DHEOC",
+        "hybrid_mmr_decay": "DHOCE",
+        "structured_first": "HDOEC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "D",
+        "structured_only": "HD",
+        "structured_then_profile": "HD",
+        "word_then_bge": "HD",
+        "profile_hybrid": "HD",
+        "structured_then_word": "HD",
+        "structured_then_bge": "HD",
+        "structured_then_hybrid": "HD"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "H": 1.0,
+        "D": 1.0,
+        "E": 0.0,
+        "O": 0.0,
+        "C": 0.0
+      },
+      "cosine": {
+        "H": 0.67262,
+        "D": 0.639883,
+        "E": 0.539177,
+        "O": 0.547781,
+        "C": 0.510728
+      }
+    },
+    {
+      "id": "D28A",
+      "group": "qualifier",
+      "gold": "C",
+      "ranking": {
+        "latest": "BCFQO",
+        "bm25": "COBFQ",
+        "bge": "COQFB",
+        "rrf": "COQFB",
+        "hybrid": "COQFB",
+        "hybrid_unique": "COQFB",
+        "hybrid_mmr": "COQFB",
+        "hybrid_decay": "COBFQ",
+        "hybrid_mmr_decay": "COQBF",
+        "structured_first": "COQFB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "C",
+        "bge_margin": "C",
+        "hybrid_margin": "C",
+        "hybrid_decay_margin": "C",
+        "structured_only": "C",
+        "structured_then_profile": "C",
+        "word_then_bge": "C",
+        "profile_hybrid": "C",
+        "structured_then_word": "C",
+        "structured_then_bge": "C",
+        "structured_then_hybrid": "C"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 1.0,
+        "B": 0.0,
+        "F": 0.0,
+        "Q": 0.0,
+        "O": 0.25
+      },
+      "cosine": {
+        "C": 0.690642,
+        "B": 0.492414,
+        "F": 0.523576,
+        "Q": 0.546763,
+        "O": 0.641365
+      }
+    },
+    {
+      "id": "D28B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "BCFQO",
+        "bm25": "COBFQ",
+        "bge": "COQFB",
+        "rrf": "COQFB",
+        "hybrid": "COQFB",
+        "hybrid_unique": "COQFB",
+        "hybrid_mmr": "COQFB",
+        "hybrid_decay": "COQBF",
+        "hybrid_mmr_decay": "COQBF",
+        "structured_first": "COQFB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "C",
+        "bge_margin": "",
+        "hybrid_margin": "C",
+        "hybrid_decay_margin": "C",
+        "structured_only": "C",
+        "structured_then_profile": "C",
+        "word_then_bge": "C",
+        "profile_hybrid": "C",
+        "structured_then_word": "C",
+        "structured_then_bge": "C",
+        "structured_then_hybrid": "C"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 1.0,
+        "B": 0.0,
+        "F": 0.0,
+        "Q": 0.0,
+        "O": 0.5
+      },
+      "cosine": {
+        "C": 0.640366,
+        "B": 0.462774,
+        "F": 0.487437,
+        "Q": 0.520026,
+        "O": 0.610817
+      }
+    },
+    {
+      "id": "D29A",
+      "group": "qualifier",
+      "gold": "A",
+      "ranking": {
+        "latest": "BDCGA",
+        "bm25": "ACBGD",
+        "bge": "ACGBD",
+        "rrf": "ACGBD",
+        "hybrid": "ACGBD",
+        "hybrid_unique": "ACGBD",
+        "hybrid_mmr": "ACBGD",
+        "hybrid_decay": "ACBDG",
+        "hybrid_mmr_decay": "ACBGD",
+        "structured_first": "ACGBD"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "A",
+        "bge_margin": "A",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "A",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 1.0,
+        "B": 0.08025,
+        "G": 0.08025,
+        "D": 0.08025,
+        "C": 0.085261
+      },
+      "cosine": {
+        "A": 0.685175,
+        "B": 0.538049,
+        "G": 0.581349,
+        "D": 0.534499,
+        "C": 0.591854
+      }
+    },
+    {
+      "id": "D29B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "BDCGA",
+        "bm25": "GACBD",
+        "bge": "CGDBA",
+        "rrf": "GCADB",
+        "hybrid": "GACDB",
+        "hybrid_unique": "GACDB",
+        "hybrid_mmr": "GACBD",
+        "hybrid_decay": "GACDB",
+        "hybrid_mmr_decay": "GCABD",
+        "structured_first": "AGCDB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "G",
+        "hybrid_decay_margin": "G",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.962296,
+        "B": 0.11153,
+        "G": 1.0,
+        "D": 0.11153,
+        "C": 0.118495
+      },
+      "cosine": {
+        "A": 0.540034,
+        "B": 0.598306,
+        "G": 0.654116,
+        "D": 0.614415,
+        "C": 0.680801
+      }
+    },
+    {
+      "id": "D30A",
+      "group": "qualifier",
+      "gold": "A",
+      "ranking": {
+        "latest": "DKGPA",
+        "bm25": "AKPGD",
+        "bge": "AKGDP",
+        "rrf": "AKGDP",
+        "hybrid": "AKGDP",
+        "hybrid_unique": "AKGDP",
+        "hybrid_mmr": "AKGPD",
+        "hybrid_decay": "AKDGP",
+        "hybrid_mmr_decay": "AKDPG",
+        "structured_first": "AKGDP"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "A",
+        "bge_margin": "A",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "A",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 1.0,
+        "K": 0.0,
+        "P": 0.0,
+        "G": 0.0,
+        "D": 0.0
+      },
+      "cosine": {
+        "A": 0.667222,
+        "K": 0.473473,
+        "P": 0.42016,
+        "G": 0.450835,
+        "D": 0.441765
+      }
+    },
+    {
+      "id": "D30B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "DKGPA",
+        "bm25": "AKPGD",
+        "bge": "AKGDP",
+        "rrf": "AKGDP",
+        "hybrid": "AKGDP",
+        "hybrid_unique": "AKGDP",
+        "hybrid_mmr": "AKGPD",
+        "hybrid_decay": "ADKGP",
+        "hybrid_mmr_decay": "AKDPG",
+        "structured_first": "AKGDP"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "A",
+        "bge_margin": "A",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "A",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 1.0,
+        "K": 0.0,
+        "P": 0.0,
+        "G": 0.0,
+        "D": 0.0
+      },
+      "cosine": {
+        "A": 0.645857,
+        "K": 0.470905,
+        "P": 0.406588,
+        "G": 0.441594,
+        "D": 0.441248
+      }
+    },
+    {
+      "id": "D31A",
+      "group": "qualifier",
+      "gold": "P",
+      "ranking": {
+        "latest": "BFEOP",
+        "bm25": "EOBPF",
+        "bge": "PBEOF",
+        "rrf": "EPBOF",
+        "hybrid": "PBEOF",
+        "hybrid_unique": "PBEOF",
+        "hybrid_mmr": "POEBF",
+        "hybrid_decay": "BEPOF",
+        "hybrid_mmr_decay": "BEOPF",
+        "structured_first": "PBEOF"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "B",
+        "structured_only": "P",
+        "structured_then_profile": "P",
+        "word_then_bge": "P",
+        "profile_hybrid": "P",
+        "structured_then_word": "P",
+        "structured_then_bge": "P",
+        "structured_then_hybrid": "P"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.918882,
+        "E": 1.0,
+        "P": 0.918882,
+        "F": 0.08307,
+        "O": 0.978407
+      },
+      "cosine": {
+        "B": 0.728314,
+        "E": 0.657899,
+        "P": 0.733494,
+        "F": 0.593606,
+        "O": 0.655463
+      }
+    },
+    {
+      "id": "D31B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "BFEOP",
+        "bm25": "EOBPF",
+        "bge": "PBEOF",
+        "rrf": "EPBOF",
+        "hybrid": "PBEOF",
+        "hybrid_unique": "PBEOF",
+        "hybrid_mmr": "POEBF",
+        "hybrid_decay": "BEPOF",
+        "hybrid_mmr_decay": "BEOPF",
+        "structured_first": "BPEOF"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "B",
+        "structured_only": "BP",
+        "structured_then_profile": "BP",
+        "word_then_bge": "BP",
+        "profile_hybrid": "BP",
+        "structured_then_word": "BP",
+        "structured_then_bge": "BP",
+        "structured_then_hybrid": "BP"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 0.918882,
+        "E": 1.0,
+        "P": 0.918882,
+        "F": 0.08307,
+        "O": 0.978407
+      },
+      "cosine": {
+        "B": 0.721731,
+        "E": 0.651506,
+        "P": 0.72591,
+        "F": 0.596254,
+        "O": 0.646413
+      }
+    },
+    {
+      "id": "D32A",
+      "group": "qualifier",
+      "gold": "D",
+      "ranking": {
+        "latest": "BDIFQ",
+        "bm25": "DQIFB",
+        "bge": "DQBIF",
+        "rrf": "DQIBF",
+        "hybrid": "DQIBF",
+        "hybrid_unique": "DQIBF",
+        "hybrid_mmr": "DQBIF",
+        "hybrid_decay": "DQIBF",
+        "hybrid_mmr_decay": "DQBIF",
+        "structured_first": "DQIBF"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "D",
+        "bge_margin": "D",
+        "hybrid_margin": "D",
+        "hybrid_decay_margin": "D",
+        "structured_only": "D",
+        "structured_then_profile": "D",
+        "word_then_bge": "D",
+        "profile_hybrid": "D",
+        "structured_then_word": "D",
+        "structured_then_bge": "D",
+        "structured_then_hybrid": "D"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 1.0,
+        "F": 0.0,
+        "I": 0.26957,
+        "B": 0.0,
+        "Q": 0.279956
+      },
+      "cosine": {
+        "D": 0.732081,
+        "F": 0.518453,
+        "I": 0.57814,
+        "B": 0.584015,
+        "Q": 0.671473
+      }
+    },
+    {
+      "id": "D32B",
+      "group": "qualifier",
+      "gold": "",
+      "ranking": {
+        "latest": "BDIFQ",
+        "bm25": "DFBIQ",
+        "bge": "DQBIF",
+        "rrf": "DBFIQ",
+        "hybrid": "DBQIF",
+        "hybrid_unique": "DBQIF",
+        "hybrid_mmr": "DBFQI",
+        "hybrid_decay": "DBIFQ",
+        "hybrid_mmr_decay": "DBFQI",
+        "structured_first": "DBQIF"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "D",
+        "bge_margin": "D",
+        "hybrid_margin": "D",
+        "hybrid_decay_margin": "D",
+        "structured_only": "D",
+        "structured_then_profile": "D",
+        "word_then_bge": "D",
+        "profile_hybrid": "D",
+        "structured_then_word": "D",
+        "structured_then_bge": "D",
+        "structured_then_hybrid": "D"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 1.0,
+        "F": 0.171856,
+        "I": 0.16548,
+        "B": 0.171856,
+        "Q": 0.0
+      },
+      "cosine": {
+        "D": 0.635334,
+        "F": 0.488898,
+        "I": 0.499601,
+        "B": 0.563448,
+        "Q": 0.578575
+      }
+    },
+    {
+      "id": "D33A",
+      "group": "scope",
+      "gold": "N",
+      "ranking": {
+        "latest": "BCNHA",
+        "bm25": "NACHB",
+        "bge": "NHBAC",
+        "rrf": "NHBAC",
+        "hybrid": "NHBAC",
+        "hybrid_unique": "NHBAC",
+        "hybrid_mmr": "NCBAH",
+        "hybrid_decay": "NBCHA",
+        "hybrid_mmr_decay": "NCBAH",
+        "structured_first": "NHBAC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "N",
+        "bge_margin": "N",
+        "hybrid_margin": "N",
+        "hybrid_decay_margin": "N",
+        "structured_only": "N",
+        "structured_then_profile": "N",
+        "word_then_bge": "N",
+        "profile_hybrid": "N",
+        "structured_then_word": "N",
+        "structured_then_bge": "N",
+        "structured_then_hybrid": "N"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "C": 0.0,
+        "N": 1.0,
+        "H": 0.0,
+        "B": 0.0
+      },
+      "cosine": {
+        "A": 0.488703,
+        "C": 0.481746,
+        "N": 0.650072,
+        "H": 0.51759,
+        "B": 0.501203
+      }
+    },
+    {
+      "id": "D33B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "BCNHA",
+        "bm25": "NACHB",
+        "bge": "NHCBA",
+        "rrf": "NHCBA",
+        "hybrid": "NHCBA",
+        "hybrid_unique": "NHCBA",
+        "hybrid_mmr": "NCBAH",
+        "hybrid_decay": "NBCHA",
+        "hybrid_mmr_decay": "NCBAH",
+        "structured_first": "NHCBA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "N",
+        "bge_margin": "N",
+        "hybrid_margin": "N",
+        "hybrid_decay_margin": "N",
+        "structured_only": "N",
+        "structured_then_profile": "N",
+        "word_then_bge": "N",
+        "profile_hybrid": "N",
+        "structured_then_word": "N",
+        "structured_then_bge": "N",
+        "structured_then_hybrid": "N"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "C": 0.0,
+        "N": 1.0,
+        "H": 0.0,
+        "B": 0.0
+      },
+      "cosine": {
+        "A": 0.470611,
+        "C": 0.497462,
+        "N": 0.63183,
+        "H": 0.499015,
+        "B": 0.494653
+      }
+    },
+    {
+      "id": "D34A",
+      "group": "scope",
+      "gold": "Q",
+      "ranking": {
+        "latest": "EQGPA",
+        "bm25": "EQAGP",
+        "bge": "QEGPA",
+        "rrf": "EQGPA",
+        "hybrid": "QEGPA",
+        "hybrid_unique": "QEGPA",
+        "hybrid_mmr": "QEAPG",
+        "hybrid_decay": "EQGPA",
+        "hybrid_mmr_decay": "EQAPG",
+        "structured_first": "QEGPA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "E",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "Q",
+        "structured_then_profile": "Q",
+        "word_then_bge": "Q",
+        "profile_hybrid": "Q",
+        "structured_then_word": "Q",
+        "structured_then_bge": "Q",
+        "structured_then_hybrid": "Q"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "E": 1.0,
+        "Q": 0.921191,
+        "G": 0.0,
+        "P": 0.0
+      },
+      "cosine": {
+        "A": 0.444934,
+        "E": 0.599426,
+        "Q": 0.636646,
+        "G": 0.48026,
+        "P": 0.453292
+      }
+    },
+    {
+      "id": "D34B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "EQGPA",
+        "bm25": "EQAGP",
+        "bge": "QEGAP",
+        "rrf": "EQGAP",
+        "hybrid": "QEGAP",
+        "hybrid_unique": "QEGAP",
+        "hybrid_mmr": "QEAPG",
+        "hybrid_decay": "EQGPA",
+        "hybrid_mmr_decay": "EQAPG",
+        "structured_first": "QEGAP"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "E",
+        "bm25_margin": "E",
+        "bge_margin": "Q",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "Q",
+        "structured_then_profile": "Q",
+        "word_then_bge": "Q",
+        "profile_hybrid": "Q",
+        "structured_then_word": "Q",
+        "structured_then_bge": "Q",
+        "structured_then_hybrid": "Q"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "E": 1.0,
+        "Q": 0.921191,
+        "G": 0.0,
+        "P": 0.0
+      },
+      "cosine": {
+        "A": 0.431345,
+        "E": 0.568124,
+        "Q": 0.614257,
+        "G": 0.456094,
+        "P": 0.415359
+      }
+    },
+    {
+      "id": "D35A",
+      "group": "scope",
+      "gold": "B",
+      "ranking": {
+        "latest": "BCQHA",
+        "bm25": "BHACQ",
+        "bge": "BQHCA",
+        "rrf": "BQHCA",
+        "hybrid": "BQHCA",
+        "hybrid_unique": "BQHCA",
+        "hybrid_mmr": "BQCAH",
+        "hybrid_decay": "BQCHA",
+        "hybrid_mmr_decay": "BQCAH",
+        "structured_first": "BQHCA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "B",
+        "bge_margin": "B",
+        "hybrid_margin": "B",
+        "hybrid_decay_margin": "B",
+        "structured_only": "B",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "B",
+        "structured_then_hybrid": "B"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 1.0,
+        "H": 0.0,
+        "A": 0.0,
+        "C": 0.0,
+        "Q": 0.0
+      },
+      "cosine": {
+        "B": 0.652553,
+        "H": 0.515896,
+        "A": 0.464862,
+        "C": 0.499978,
+        "Q": 0.545082
+      }
+    },
+    {
+      "id": "D35B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "BCQHA",
+        "bm25": "BHACQ",
+        "bge": "BQHCA",
+        "rrf": "BQHCA",
+        "hybrid": "BQHCA",
+        "hybrid_unique": "BQHCA",
+        "hybrid_mmr": "BQCAH",
+        "hybrid_decay": "BCQHA",
+        "hybrid_mmr_decay": "BQCAH",
+        "structured_first": "BQHCA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "B",
+        "bge_margin": "B",
+        "hybrid_margin": "B",
+        "hybrid_decay_margin": "B",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "B": 1.0,
+        "H": 0.0,
+        "A": 0.0,
+        "C": 0.0,
+        "Q": 0.0
+      },
+      "cosine": {
+        "B": 0.613709,
+        "H": 0.473923,
+        "A": 0.415911,
+        "C": 0.470888,
+        "Q": 0.492939
+      }
+    },
+    {
+      "id": "D36A",
+      "group": "scope",
+      "gold": "S",
+      "ranking": {
+        "latest": "DSFEA",
+        "bm25": "SEAFD",
+        "bge": "SFDEA",
+        "rrf": "SFDEA",
+        "hybrid": "SFDEA",
+        "hybrid_unique": "SFDEA",
+        "hybrid_mmr": "SEFAD",
+        "hybrid_decay": "SDFEA",
+        "hybrid_mmr_decay": "SEFDA",
+        "structured_first": "SFDEA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "S",
+        "bge_margin": "S",
+        "hybrid_margin": "S",
+        "hybrid_decay_margin": "S",
+        "structured_only": "S",
+        "structured_then_profile": "S",
+        "word_then_bge": "S",
+        "profile_hybrid": "S",
+        "structured_then_word": "S",
+        "structured_then_bge": "S",
+        "structured_then_hybrid": "S"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "S": 1.0,
+        "E": 0.0,
+        "A": 0.0,
+        "F": 0.0,
+        "D": 0.0
+      },
+      "cosine": {
+        "S": 0.665639,
+        "E": 0.498149,
+        "A": 0.479499,
+        "F": 0.512732,
+        "D": 0.504381
+      }
+    },
+    {
+      "id": "D36B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "DSFEA",
+        "bm25": "SEAFD",
+        "bge": "SDEFA",
+        "rrf": "SDEFA",
+        "hybrid": "SDEFA",
+        "hybrid_unique": "SDEFA",
+        "hybrid_mmr": "SEADF",
+        "hybrid_decay": "SDEFA",
+        "hybrid_mmr_decay": "SEDAF",
+        "structured_first": "SDEFA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "S",
+        "bge_margin": "S",
+        "hybrid_margin": "S",
+        "hybrid_decay_margin": "S",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "S": 1.0,
+        "E": 0.0,
+        "A": 0.0,
+        "F": 0.0,
+        "D": 0.0
+      },
+      "cosine": {
+        "S": 0.684089,
+        "E": 0.524261,
+        "A": 0.49279,
+        "F": 0.510245,
+        "D": 0.527318
+      }
+    },
+    {
+      "id": "D37A",
+      "group": "scope",
+      "gold": "D",
+      "ranking": {
+        "latest": "DCEOA",
+        "bm25": "DEOAC",
+        "bge": "EODCA",
+        "rrf": "EDOCA",
+        "hybrid": "DEOCA",
+        "hybrid_unique": "DEOCA",
+        "hybrid_mmr": "DEOCA",
+        "hybrid_decay": "DEOCA",
+        "hybrid_mmr_decay": "DEOCA",
+        "structured_first": "DEOCA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "D",
+        "bge_margin": "",
+        "hybrid_margin": "D",
+        "hybrid_decay_margin": "D",
+        "structured_only": "D",
+        "structured_then_profile": "D",
+        "word_then_bge": "D",
+        "profile_hybrid": "D",
+        "structured_then_word": "D",
+        "structured_then_bge": "D",
+        "structured_then_hybrid": "D"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 1.0,
+        "A": 0.0,
+        "E": 0.687624,
+        "C": 0.0,
+        "O": 0.672683
+      },
+      "cosine": {
+        "D": 0.574423,
+        "A": 0.423483,
+        "E": 0.623539,
+        "C": 0.469743,
+        "O": 0.62317
+      }
+    },
+    {
+      "id": "D37B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "DCEOA",
+        "bm25": "DEOAC",
+        "bge": "OEDCA",
+        "rrf": "DOECA",
+        "hybrid": "DOECA",
+        "hybrid_unique": "DOECA",
+        "hybrid_mmr": "DEOCA",
+        "hybrid_decay": "DEOCA",
+        "hybrid_mmr_decay": "DEOCA",
+        "structured_first": "DOECA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "D",
+        "bm25_margin": "D",
+        "bge_margin": "",
+        "hybrid_margin": "D",
+        "hybrid_decay_margin": "D",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "D": 1.0,
+        "A": 0.0,
+        "E": 0.687624,
+        "C": 0.0,
+        "O": 0.672683
+      },
+      "cosine": {
+        "D": 0.583141,
+        "A": 0.423127,
+        "E": 0.594204,
+        "C": 0.498278,
+        "O": 0.617976
+      }
+    },
+    {
+      "id": "D38A",
+      "group": "scope",
+      "gold": "N",
+      "ranking": {
+        "latest": "BDCNH",
+        "bm25": "NCBDH",
+        "bge": "NDHCB",
+        "rrf": "NDHCB",
+        "hybrid": "NDHCB",
+        "hybrid_unique": "NDHCB",
+        "hybrid_mmr": "NCBDH",
+        "hybrid_decay": "NDBCH",
+        "hybrid_mmr_decay": "NCBDH",
+        "structured_first": "NDHCB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "N",
+        "bge_margin": "N",
+        "hybrid_margin": "N",
+        "hybrid_decay_margin": "N",
+        "structured_only": "N",
+        "structured_then_profile": "N",
+        "word_then_bge": "N",
+        "profile_hybrid": "N",
+        "structured_then_word": "N",
+        "structured_then_bge": "N",
+        "structured_then_hybrid": "N"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 1.0,
+        "C": 0.0,
+        "B": 0.0,
+        "D": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "N": 0.637801,
+        "C": 0.486891,
+        "B": 0.478761,
+        "D": 0.515124,
+        "H": 0.498699
+      }
+    },
+    {
+      "id": "D38B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "BDCNH",
+        "bm25": "NCBDH",
+        "bge": "NDBHC",
+        "rrf": "NDBHC",
+        "hybrid": "NDBHC",
+        "hybrid_unique": "NDBHC",
+        "hybrid_mmr": "NCBDH",
+        "hybrid_decay": "NDBCH",
+        "hybrid_mmr_decay": "NCBDH",
+        "structured_first": "NDBHC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "N",
+        "bge_margin": "N",
+        "hybrid_margin": "N",
+        "hybrid_decay_margin": "N",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 1.0,
+        "C": 0.0,
+        "B": 0.0,
+        "D": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "N": 0.635723,
+        "C": 0.496646,
+        "B": 0.503726,
+        "D": 0.516794,
+        "H": 0.503046
+      }
+    },
+    {
+      "id": "D39A",
+      "group": "scope",
+      "gold": "C",
+      "ranking": {
+        "latest": "BCMEH",
+        "bm25": "CBMEH",
+        "bge": "CEMBH",
+        "rrf": "CEMBH",
+        "hybrid": "CEMBH",
+        "hybrid_unique": "CEMBH",
+        "hybrid_mmr": "CEMHB",
+        "hybrid_decay": "CEBMH",
+        "hybrid_mmr_decay": "CEMBH",
+        "structured_first": "CEMBH"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "C",
+        "structured_then_profile": "C",
+        "word_then_bge": "C",
+        "profile_hybrid": "C",
+        "structured_then_word": "C",
+        "structured_then_bge": "C",
+        "structured_then_hybrid": "C"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "B": 0.0,
+        "M": 0.0,
+        "E": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "C": 0.539935,
+        "B": 0.428634,
+        "M": 0.431006,
+        "E": 0.523772,
+        "H": 0.424769
+      }
+    },
+    {
+      "id": "D39B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "BCMEH",
+        "bm25": "CBMEH",
+        "bge": "CEMHB",
+        "rrf": "CEMHB",
+        "hybrid": "CEMHB",
+        "hybrid_unique": "CEMHB",
+        "hybrid_mmr": "CEMHB",
+        "hybrid_decay": "CEBMH",
+        "hybrid_mmr_decay": "CEMBH",
+        "structured_first": "CEMHB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "C",
+        "structured_then_profile": "C",
+        "word_then_bge": "C",
+        "profile_hybrid": "C",
+        "structured_then_word": "C",
+        "structured_then_bge": "C",
+        "structured_then_hybrid": "C"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "B": 0.0,
+        "M": 0.0,
+        "E": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "C": 0.532959,
+        "B": 0.406206,
+        "M": 0.417165,
+        "E": 0.504419,
+        "H": 0.408174
+      }
+    },
+    {
+      "id": "D40A",
+      "group": "scope",
+      "gold": "G",
+      "ranking": {
+        "latest": "FGTHL",
+        "bm25": "GTFHL",
+        "bge": "GHTFL",
+        "rrf": "GHTFL",
+        "hybrid": "GHTFL",
+        "hybrid_unique": "GHTFL",
+        "hybrid_mmr": "GTLFH",
+        "hybrid_decay": "GFHTL",
+        "hybrid_mmr_decay": "GTFHL",
+        "structured_first": "GHTFL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "F",
+        "bm25_margin": "G",
+        "bge_margin": "G",
+        "hybrid_margin": "G",
+        "hybrid_decay_margin": "G",
+        "structured_only": "G",
+        "structured_then_profile": "G",
+        "word_then_bge": "G",
+        "profile_hybrid": "G",
+        "structured_then_word": "G",
+        "structured_then_bge": "G",
+        "structured_then_hybrid": "G"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "T": 0.0,
+        "G": 1.0,
+        "F": 0.0,
+        "H": 0.0,
+        "L": 0.0
+      },
+      "cosine": {
+        "T": 0.506781,
+        "G": 0.700499,
+        "F": 0.493268,
+        "H": 0.534052,
+        "L": 0.451088
+      }
+    },
+    {
+      "id": "D40B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "FGTHL",
+        "bm25": "GTFHL",
+        "bge": "GHFTL",
+        "rrf": "GHFTL",
+        "hybrid": "GHFTL",
+        "hybrid_unique": "GHFTL",
+        "hybrid_mmr": "GTFHL",
+        "hybrid_decay": "GFHTL",
+        "hybrid_mmr_decay": "GTFHL",
+        "structured_first": "GHFTL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "F",
+        "bm25_margin": "G",
+        "bge_margin": "G",
+        "hybrid_margin": "G",
+        "hybrid_decay_margin": "G",
+        "structured_only": "G",
+        "structured_then_profile": "G",
+        "word_then_bge": "G",
+        "profile_hybrid": "G",
+        "structured_then_word": "G",
+        "structured_then_bge": "G",
+        "structured_then_hybrid": "G"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "T": 0.0,
+        "G": 1.0,
+        "F": 0.0,
+        "H": 0.0,
+        "L": 0.0
+      },
+      "cosine": {
+        "T": 0.47742,
+        "G": 0.681798,
+        "F": 0.490032,
+        "H": 0.516033,
+        "L": 0.429271
+      }
+    },
+    {
+      "id": "D41A",
+      "group": "scope",
+      "gold": "K",
+      "ranking": {
+        "latest": "BKONA",
+        "bm25": "OKANB",
+        "bge": "KONAB",
+        "rrf": "KONAB",
+        "hybrid": "KONAB",
+        "hybrid_unique": "KONAB",
+        "hybrid_mmr": "KONAB",
+        "hybrid_decay": "KONBA",
+        "hybrid_mmr_decay": "KONBA",
+        "structured_first": "KONAB"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "O",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "K",
+        "structured_then_profile": "K",
+        "word_then_bge": "K",
+        "profile_hybrid": "K",
+        "structured_then_word": "K",
+        "structured_then_bge": "K",
+        "structured_then_hybrid": "K"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "K": 0.941228,
+        "O": 1.0,
+        "N": 0.0,
+        "B": 0.0
+      },
+      "cosine": {
+        "A": 0.451688,
+        "K": 0.648099,
+        "O": 0.610422,
+        "N": 0.527299,
+        "B": 0.426014
+      }
+    },
+    {
+      "id": "D41B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "BKONA",
+        "bm25": "OKANB",
+        "bge": "KONBA",
+        "rrf": "KONBA",
+        "hybrid": "OKNBA",
+        "hybrid_unique": "OKNBA",
+        "hybrid_mmr": "OKNAB",
+        "hybrid_decay": "KOBNA",
+        "hybrid_mmr_decay": "KOBNA",
+        "structured_first": "KONBA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "O",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "K",
+        "structured_then_profile": "K",
+        "word_then_bge": "K",
+        "profile_hybrid": "K",
+        "structured_then_word": "K",
+        "structured_then_bge": "K",
+        "structured_then_hybrid": "K"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "A": 0.0,
+        "K": 0.941228,
+        "O": 1.0,
+        "N": 0.0,
+        "B": 0.0
+      },
+      "cosine": {
+        "A": 0.447765,
+        "K": 0.660891,
+        "O": 0.644073,
+        "N": 0.522263,
+        "B": 0.449105
+      }
+    },
+    {
+      "id": "D42A",
+      "group": "scope",
+      "gold": "A",
+      "ranking": {
+        "latest": "KOPNA",
+        "bm25": "AONPK",
+        "bge": "AOKPN",
+        "rrf": "AOKPN",
+        "hybrid": "AOKPN",
+        "hybrid_unique": "AOKPN",
+        "hybrid_mmr": "AOKPN",
+        "hybrid_decay": "AOKPN",
+        "hybrid_mmr_decay": "AOKPN",
+        "structured_first": "AOKPN"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "K",
+        "bm25_margin": "A",
+        "bge_margin": "A",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "A",
+        "structured_only": "A",
+        "structured_then_profile": "A",
+        "word_then_bge": "A",
+        "profile_hybrid": "A",
+        "structured_then_word": "A",
+        "structured_then_bge": "A",
+        "structured_then_hybrid": "A"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.0,
+        "P": 0.0,
+        "K": 0.0,
+        "A": 1.0,
+        "O": 0.552035
+      },
+      "cosine": {
+        "N": 0.420867,
+        "P": 0.421903,
+        "K": 0.449677,
+        "A": 0.634934,
+        "O": 0.533836
+      }
+    },
+    {
+      "id": "D42B",
+      "group": "scope",
+      "gold": "",
+      "ranking": {
+        "latest": "KOPNA",
+        "bm25": "AONPK",
+        "bge": "AONKP",
+        "rrf": "AONKP",
+        "hybrid": "AONKP",
+        "hybrid_unique": "AONKP",
+        "hybrid_mmr": "AONKP",
+        "hybrid_decay": "AONKP",
+        "hybrid_mmr_decay": "AONKP",
+        "structured_first": "AONKP"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "K",
+        "bm25_margin": "A",
+        "bge_margin": "A",
+        "hybrid_margin": "A",
+        "hybrid_decay_margin": "A",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.519591,
+        "P": 0.0,
+        "K": 0.0,
+        "A": 1.0,
+        "O": 0.552035
+      },
+      "cosine": {
+        "N": 0.52349,
+        "P": 0.437289,
+        "K": 0.450153,
+        "A": 0.593896,
+        "O": 0.538119
+      }
+    },
+    {
+      "id": "D43A",
+      "group": "paraphrase",
+      "gold": "B",
+      "ranking": {
+        "latest": "BKTNA",
+        "bm25": "TNABK",
+        "bge": "BKNTA",
+        "rrf": "BKNTA",
+        "hybrid": "BKNTA",
+        "hybrid_unique": "BKNTA",
+        "hybrid_mmr": "BTNKA",
+        "hybrid_decay": "BKTNA",
+        "hybrid_mmr_decay": "BTNKA",
+        "structured_first": "BKNTA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "B",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "B",
+        "structured_then_word": "B",
+        "structured_then_bge": "B",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "T": 0.0,
+        "N": 0.0,
+        "A": 0.0,
+        "B": 0.0,
+        "K": 0.0
+      },
+      "cosine": {
+        "T": 0.497729,
+        "N": 0.497828,
+        "A": 0.463502,
+        "B": 0.613758,
+        "K": 0.50569
+      },
+      "probe": "入耳 降噪",
+      "profiles": {
+        "audio": 0.744856,
+        "cup": 0.286309,
+        "apparel": 0.27577,
+        "phone": 0.266192,
+        "laptop": 0.271656,
+        "tablet": 0.293471,
+        "shoes": 0.272397,
+        "watch": 0.218501,
+        "appliance": 0.336688,
+        "unavailable": 0.385854
+      }
+    },
+    {
+      "id": "D43B",
+      "group": "paraphrase",
+      "gold": "",
+      "ranking": {
+        "latest": "BKTNA",
+        "bm25": "TNABK",
+        "bge": "BKNAT",
+        "rrf": "BKNAT",
+        "hybrid": "BKNAT",
+        "hybrid_unique": "BKNAT",
+        "hybrid_mmr": "BTNKA",
+        "hybrid_decay": "BKNTA",
+        "hybrid_mmr_decay": "BTNKA",
+        "structured_first": "BKNAT"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "B",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "B",
+        "word_then_bge": "B",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "B",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "T": 0.0,
+        "N": 0.0,
+        "A": 0.0,
+        "B": 0.0,
+        "K": 0.0
+      },
+      "cosine": {
+        "T": 0.457632,
+        "N": 0.498849,
+        "A": 0.465581,
+        "B": 0.633625,
+        "K": 0.500037
+      },
+      "probe": "入耳",
+      "profiles": {
+        "audio": 0.587755,
+        "cup": 0.342543,
+        "apparel": 0.328192,
+        "phone": 0.229953,
+        "laptop": 0.255575,
+        "tablet": 0.270792,
+        "shoes": 0.252783,
+        "watch": 0.257352,
+        "appliance": 0.309448,
+        "unavailable": 0.341847
+      }
+    },
+    {
+      "id": "D44A",
+      "group": "paraphrase",
+      "gold": "H",
+      "ranking": {
+        "latest": "BEOHA",
+        "bm25": "EOABH",
+        "bge": "OEHBA",
+        "rrf": "EOHBA",
+        "hybrid": "OEHBA",
+        "hybrid_unique": "OEHBA",
+        "hybrid_mmr": "OEBAH",
+        "hybrid_decay": "EOBHA",
+        "hybrid_mmr_decay": "EOBAH",
+        "structured_first": "OEHBA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "H",
+        "word_then_bge": "",
+        "profile_hybrid": "H",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "E": 1.0,
+        "O": 0.978673,
+        "A": 0.0,
+        "B": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "E": 0.59321,
+        "O": 0.605903,
+        "A": 0.433015,
+        "B": 0.530766,
+        "H": 0.532198
+      },
+      "probe": "接听电话",
+      "profiles": {
+        "audio": 0.451196,
+        "cup": 0.26291,
+        "apparel": 0.252257,
+        "phone": 0.592162,
+        "laptop": 0.367541,
+        "tablet": 0.376904,
+        "shoes": 0.193171,
+        "watch": 0.320164,
+        "appliance": 0.322922,
+        "unavailable": 0.444626
+      }
+    },
+    {
+      "id": "D44B",
+      "group": "paraphrase",
+      "gold": "",
+      "ranking": {
+        "latest": "BEOHA",
+        "bm25": "EOABH",
+        "bge": "OEHBA",
+        "rrf": "EOHBA",
+        "hybrid": "OEHBA",
+        "hybrid_unique": "OEHBA",
+        "hybrid_mmr": "OEBAH",
+        "hybrid_decay": "EOBHA",
+        "hybrid_mmr_decay": "EOBAH",
+        "structured_first": "OEHBA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "H",
+        "word_then_bge": "",
+        "profile_hybrid": "H",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "E": 1.0,
+        "O": 0.978673,
+        "A": 0.0,
+        "B": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "E": 0.544953,
+        "O": 0.555488,
+        "A": 0.413735,
+        "B": 0.539599,
+        "H": 0.542493
+      },
+      "probe": "接听电话",
+      "profiles": {
+        "audio": 0.451196,
+        "cup": 0.26291,
+        "apparel": 0.252257,
+        "phone": 0.592162,
+        "laptop": 0.367541,
+        "tablet": 0.376904,
+        "shoes": 0.193171,
+        "watch": 0.320164,
+        "appliance": 0.322922,
+        "unavailable": 0.444626
+      }
+    },
+    {
+      "id": "D45A",
+      "group": "paraphrase",
+      "gold": "A",
+      "ranking": {
+        "latest": "CQHAL",
+        "bm25": "CLAQH",
+        "bge": "QACHL",
+        "rrf": "QACHL",
+        "hybrid": "QACHL",
+        "hybrid_unique": "QACHL",
+        "hybrid_mmr": "QCAHL",
+        "hybrid_decay": "QCAHL",
+        "hybrid_mmr_decay": "QCAHL",
+        "structured_first": "QACHL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "L": 0.0,
+        "A": 0.0,
+        "Q": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "C": 0.499285,
+        "L": 0.451912,
+        "A": 0.537789,
+        "Q": 0.562454,
+        "H": 0.496035
+      },
+      "probe": "装水",
+      "profiles": {
+        "audio": 0.29488,
+        "cup": 0.513383,
+        "apparel": 0.350995,
+        "phone": 0.232381,
+        "laptop": 0.232674,
+        "tablet": 0.246578,
+        "shoes": 0.266564,
+        "watch": 0.288069,
+        "appliance": 0.372707,
+        "unavailable": 0.405952
+      }
+    },
+    {
+      "id": "D45B",
+      "group": "paraphrase",
+      "gold": "",
+      "ranking": {
+        "latest": "CQHAL",
+        "bm25": "CLAQH",
+        "bge": "QACHL",
+        "rrf": "QACHL",
+        "hybrid": "QACHL",
+        "hybrid_unique": "QACHL",
+        "hybrid_mmr": "QCALH",
+        "hybrid_decay": "QCAHL",
+        "hybrid_mmr_decay": "QCAHL",
+        "structured_first": "QACHL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "C": 0.0,
+        "L": 0.0,
+        "A": 0.0,
+        "Q": 0.0,
+        "H": 0.0
+      },
+      "cosine": {
+        "C": 0.429171,
+        "L": 0.356477,
+        "A": 0.459302,
+        "Q": 0.488862,
+        "H": 0.37516
+      },
+      "probe": "装水",
+      "profiles": {
+        "audio": 0.29488,
+        "cup": 0.513383,
+        "apparel": 0.350995,
+        "phone": 0.232381,
+        "laptop": 0.232674,
+        "tablet": 0.246578,
+        "shoes": 0.266564,
+        "watch": 0.288069,
+        "appliance": 0.372707,
+        "unavailable": 0.405952
+      }
+    },
+    {
+      "id": "D46A",
+      "group": "paraphrase",
+      "gold": "H",
+      "ranking": {
+        "latest": "BCHAL",
+        "bm25": "HLBCA",
+        "bge": "HBLAC",
+        "rrf": "HBLAC",
+        "hybrid": "HBLAC",
+        "hybrid_unique": "HBLAC",
+        "hybrid_mmr": "HCALB",
+        "hybrid_decay": "BHCLA",
+        "hybrid_mmr_decay": "BCAHL",
+        "structured_first": "HBLAC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "H",
+        "word_then_bge": "",
+        "profile_hybrid": "H",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "H": 0.0,
+        "L": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "A": 0.0
+      },
+      "cosine": {
+        "H": 0.601447,
+        "L": 0.543401,
+        "B": 0.562446,
+        "C": 0.484953,
+        "A": 0.48605
+      },
+      "probe": "拨号 设备",
+      "profiles": {
+        "audio": 0.454746,
+        "cup": 0.288581,
+        "apparel": 0.253838,
+        "phone": 0.659483,
+        "laptop": 0.40925,
+        "tablet": 0.413854,
+        "shoes": 0.207734,
+        "watch": 0.332556,
+        "appliance": 0.347399,
+        "unavailable": 0.482536
+      }
+    },
+    {
+      "id": "D46B",
+      "group": "paraphrase",
+      "gold": "",
+      "ranking": {
+        "latest": "BCHAL",
+        "bm25": "HLBCA",
+        "bge": "HBLCA",
+        "rrf": "HBLCA",
+        "hybrid": "HBLCA",
+        "hybrid_unique": "HBLCA",
+        "hybrid_mmr": "HCLAB",
+        "hybrid_decay": "BHCLA",
+        "hybrid_mmr_decay": "BCAHL",
+        "structured_first": "HBLCA"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "H",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "H",
+        "word_then_bge": "",
+        "profile_hybrid": "H",
+        "structured_then_word": "",
+        "structured_then_bge": "H",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "H": 0.0,
+        "L": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "A": 0.0
+      },
+      "cosine": {
+        "H": 0.591929,
+        "L": 0.526959,
+        "B": 0.536416,
+        "C": 0.461331,
+        "A": 0.446558
+      },
+      "probe": "拨号 设备",
+      "profiles": {
+        "audio": 0.454746,
+        "cup": 0.288581,
+        "apparel": 0.253838,
+        "phone": 0.659483,
+        "laptop": 0.40925,
+        "tablet": 0.413854,
+        "shoes": 0.207734,
+        "watch": 0.332556,
+        "appliance": 0.347399,
+        "unavailable": 0.482536
+      }
+    },
+    {
+      "id": "D47A",
+      "group": "paraphrase",
+      "gold": "K",
+      "ranking": {
+        "latest": "BKNHL",
+        "bm25": "NHKLB",
+        "bge": "KNHBL",
+        "rrf": "KNHBL",
+        "hybrid": "KNHBL",
+        "hybrid_unique": "KNHBL",
+        "hybrid_mmr": "KHNLB",
+        "hybrid_decay": "KBNHL",
+        "hybrid_mmr_decay": "KBNHL",
+        "structured_first": "KNHBL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.0,
+        "H": 0.0,
+        "K": 0.0,
+        "L": 0.0,
+        "B": 0.0
+      },
+      "cosine": {
+        "N": 0.531345,
+        "H": 0.488059,
+        "K": 0.544953,
+        "L": 0.443821,
+        "B": 0.47441
+      },
+      "probe": "报时",
+      "profiles": {
+        "audio": 0.225163,
+        "cup": 0.20839,
+        "apparel": 0.278647,
+        "phone": 0.362588,
+        "laptop": 0.303883,
+        "tablet": 0.310381,
+        "shoes": 0.180123,
+        "watch": 0.489848,
+        "appliance": 0.270241,
+        "unavailable": 0.298482
+      }
+    },
+    {
+      "id": "D47B",
+      "group": "paraphrase",
+      "gold": "",
+      "ranking": {
+        "latest": "BKNHL",
+        "bm25": "NHKLB",
+        "bge": "KNHBL",
+        "rrf": "KNHBL",
+        "hybrid": "KNHBL",
+        "hybrid_unique": "KNHBL",
+        "hybrid_mmr": "KHNLB",
+        "hybrid_decay": "KBNHL",
+        "hybrid_mmr_decay": "KBNHL",
+        "structured_first": "KNHBL"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "B",
+        "bm25_margin": "",
+        "bge_margin": "",
+        "hybrid_margin": "",
+        "hybrid_decay_margin": "",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": ""
+      },
+      "ambiguity": null,
+      "bm25": {
+        "N": 0.0,
+        "H": 0.0,
+        "K": 0.0,
+        "L": 0.0,
+        "B": 0.0
+      },
+      "cosine": {
+        "N": 0.512172,
+        "H": 0.489593,
+        "K": 0.544169,
+        "L": 0.434385,
+        "B": 0.47602
+      },
+      "probe": "报时",
+      "profiles": {
+        "audio": 0.225163,
+        "cup": 0.20839,
+        "apparel": 0.278647,
+        "phone": 0.362588,
+        "laptop": 0.303883,
+        "tablet": 0.310381,
+        "shoes": 0.180123,
+        "watch": 0.489848,
+        "appliance": 0.270241,
+        "unavailable": 0.298482
+      }
+    },
+    {
+      "id": "D48A",
+      "group": "paraphrase",
+      "gold": "FA",
+      "ranking": {
+        "latest": "CFSEA",
+        "bm25": "EFASC",
+        "bge": "FAESC",
+        "rrf": "EFASC",
+        "hybrid": "EFASC",
+        "hybrid_unique": "EFASC",
+        "hybrid_mmr": "EFACS",
+        "hybrid_decay": "EFASC",
+        "hybrid_mmr_decay": "EFCSA",
+        "structured_first": "EFASC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "E",
+        "bge_margin": "F",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "FA",
+        "word_then_bge": "FA",
+        "profile_hybrid": "FA",
+        "structured_then_word": "FA",
+        "structured_then_bge": "F",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "F": 0.0,
+        "A": 0.0,
+        "S": 0.0,
+        "E": 1.0,
+        "C": 0.0
+      },
+      "cosine": {
+        "F": 0.562389,
+        "A": 0.506686,
+        "S": 0.430495,
+        "E": 0.492965,
+        "C": 0.411497
+      },
+      "probe": "喝茶 容器",
+      "profiles": {
+        "audio": 0.368356,
+        "cup": 0.658928,
+        "apparel": 0.245221,
+        "phone": 0.236985,
+        "laptop": 0.27207,
+        "tablet": 0.322003,
+        "shoes": 0.173094,
+        "watch": 0.25498,
+        "appliance": 0.380147,
+        "unavailable": 0.447512
+      }
+    },
+    {
+      "id": "D48B",
+      "group": "paraphrase",
+      "gold": "",
+      "ranking": {
+        "latest": "CFSEA",
+        "bm25": "EFASC",
+        "bge": "FEASC",
+        "rrf": "EFASC",
+        "hybrid": "EFASC",
+        "hybrid_unique": "EFASC",
+        "hybrid_mmr": "EFACS",
+        "hybrid_decay": "EFSCA",
+        "hybrid_mmr_decay": "EFCSA",
+        "structured_first": "EFASC"
+      },
+      "offers": {
+        "ask_only": "",
+        "latest_one": "C",
+        "bm25_margin": "E",
+        "bge_margin": "",
+        "hybrid_margin": "E",
+        "hybrid_decay_margin": "E",
+        "structured_only": "",
+        "structured_then_profile": "",
+        "word_then_bge": "",
+        "profile_hybrid": "",
+        "structured_then_word": "",
+        "structured_then_bge": "",
+        "structured_then_hybrid": "E"
+      },
+      "ambiguity": null,
+      "bm25": {
+        "F": 0.0,
+        "A": 0.0,
+        "S": 0.0,
+        "E": 1.0,
+        "C": 0.0
+      },
+      "cosine": {
+        "F": 0.54548,
+        "A": 0.487917,
+        "S": 0.454998,
+        "E": 0.537305,
+        "C": 0.440006
+      },
+      "probe": "喝茶",
+      "profiles": {
+        "audio": 0.324572,
+        "cup": 0.507038,
+        "apparel": 0.258673,
+        "phone": 0.207194,
+        "laptop": 0.213435,
+        "tablet": 0.295402,
+        "shoes": 0.212349,
+        "watch": 0.253945,
+        "appliance": 0.247783,
+        "unavailable": 0.319887
+      }
+    }
+  ]
+}

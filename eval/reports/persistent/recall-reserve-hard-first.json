@@ -1,0 +1,1189 @@
+{
+  "split": "fresh-36",
+  "scope": "Independent synthetic edge probes without changes to the frozen algorithm",
+  "sha256": {
+    "eval/recall_reserve.py": "2981ca2b9d745513b6e47623c9d98f964cfbc8354cc4b6442ef2bf16d1deeb9d",
+    "eval/recall_study.py": "f8fa9c581581fb6d2e433cd78071e243cbae52dc36fb195ba132e083703371d6",
+    "eval/recall_replay.py": "77ceebf874eccdef66d9d9aff5f574a67ca777adbb5c52111a1266ee0d6331f9",
+    "eval/dataset/recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+    "app/memory/recall.py": "94ebf16d5e084357a3cafce216a59fa1a3aaae4d9d267b26a4f37fa2c82f54fa",
+    "app/memory/focus.py": "363ec10a2294af79c502b577e61601ae83cee82ab439d15bbf940405e3ad1287",
+    "app/core/task.py": "436e54ad1c1a74ce26fd7fb17c8c7419c69ae50b819ec923367fbbe6e2a034b0",
+    "app/memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+    "eval/dataset/recall_dev.jsonl": "d60f0648a5d7f3361b28dce7d2139405a686f96fad3e34dcec9d35358361bbff",
+    "eval/dataset/recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+    "eval/dataset/recall_stress.jsonl": "4be6a57eb4c823cd3cb4a7b16fb431b726c699727c8c5a67f89e0d1d3e605035",
+    "eval/dataset/recall_usage.jsonl": "7ccfc0b309af14bef4adc4bd84876e196b18a4ad6c06133585f0907618e6e539",
+    "eval/dataset/recall_challenge.jsonl": "600d89f5c800e9fa6f21bad1da795d83f07e91ac68436aa88d07ad473399da11",
+    "eval/dataset/recall_open.jsonl": "dc1eca9cf5d53c65eaae70c70fd9b874f5504167575ee0b6c069f893e7f11d62",
+    "eval/dataset/recall_audit.jsonl": "b583997ae4a8ca972d32c5acc618773a2e0456530ffdd2347df55920d72fef4f",
+    "eval/dataset/recall_reserve.jsonl": "dfa94d523f9134512574b531e23ffc45701a64b6e831b9ccf4746bae9c8a9e5b"
+  },
+  "input_sha256": "984fe36386ea40b84247587b87b1b518ddd5ebebfe967a1e1396bd6dd0c1cc6a",
+  "summary": {
+    "arms": {
+      "ask": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 0,
+        "positive_exact": 0,
+        "exact": 26,
+        "extra": 0,
+        "on_negative": 0,
+        "partial": 0,
+        "missed_all": 10,
+        "coverage": 0,
+        "risk_when_shown": null,
+        "extra_ids": [],
+        "missed_ids": [
+          "RB06",
+          "RB07",
+          "RB08",
+          "RB09",
+          "RB11",
+          "RB12",
+          "RB17",
+          "RB18",
+          "RB30",
+          "RB36"
+        ],
+        "partial_ids": []
+      },
+      "latest": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 36,
+        "positive_exact": 2,
+        "exact": 2,
+        "extra": 32,
+        "on_negative": 26,
+        "partial": 2,
+        "missed_all": 0,
+        "coverage": 1,
+        "risk_when_shown": 0.94444,
+        "extra_ids": [
+          "RB01",
+          "RB02",
+          "RB03",
+          "RB04",
+          "RB05",
+          "RB07",
+          "RB08",
+          "RB09",
+          "RB10",
+          "RB11",
+          "RB13",
+          "RB14",
+          "RB15",
+          "RB16",
+          "RB18",
+          "RB19",
+          "RB20",
+          "RB21",
+          "RB22",
+          "RB23",
+          "RB24",
+          "RB25",
+          "RB26",
+          "RB27",
+          "RB28",
+          "RB29",
+          "RB30",
+          "RB31",
+          "RB32",
+          "RB33",
+          "RB34",
+          "RB35"
+        ],
+        "missed_ids": [],
+        "partial_ids": [
+          "RB12",
+          "RB36"
+        ]
+      },
+      "bm25_margin": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 19,
+        "positive_exact": 2,
+        "exact": 15,
+        "extra": 14,
+        "on_negative": 13,
+        "partial": 3,
+        "missed_all": 4,
+        "coverage": 0.52778,
+        "risk_when_shown": 0.89474,
+        "extra_ids": [
+          "RB13",
+          "RB15",
+          "RB19",
+          "RB20",
+          "RB21",
+          "RB22",
+          "RB23",
+          "RB25",
+          "RB27",
+          "RB28",
+          "RB30",
+          "RB33",
+          "RB34",
+          "RB35"
+        ],
+        "missed_ids": [
+          "RB06",
+          "RB07",
+          "RB09",
+          "RB18"
+        ],
+        "partial_ids": [
+          "RB11",
+          "RB12",
+          "RB36"
+        ]
+      },
+      "fields": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 7,
+        "positive_exact": 6,
+        "exact": 31,
+        "extra": 1,
+        "on_negative": 1,
+        "partial": 0,
+        "missed_all": 4,
+        "coverage": 0.19444,
+        "risk_when_shown": 0.14286,
+        "extra_ids": [
+          "RB25"
+        ],
+        "missed_ids": [
+          "RB07",
+          "RB11",
+          "RB17",
+          "RB18"
+        ],
+        "partial_ids": []
+      },
+      "current": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 7,
+        "positive_exact": 6,
+        "exact": 31,
+        "extra": 1,
+        "on_negative": 1,
+        "partial": 0,
+        "missed_all": 4,
+        "coverage": 0.19444,
+        "risk_when_shown": 0.14286,
+        "extra_ids": [
+          "RB25"
+        ],
+        "missed_ids": [
+          "RB07",
+          "RB11",
+          "RB17",
+          "RB18"
+        ],
+        "partial_ids": []
+      },
+      "assignment": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 9,
+        "positive_exact": 8,
+        "exact": 33,
+        "extra": 1,
+        "on_negative": 1,
+        "partial": 0,
+        "missed_all": 2,
+        "coverage": 0.25,
+        "risk_when_shown": 0.11111,
+        "extra_ids": [
+          "RB25"
+        ],
+        "missed_ids": [
+          "RB17",
+          "RB18"
+        ],
+        "partial_ids": []
+      }
+    },
+    "times": {
+      "fields": {
+        "median_us": 84.4,
+        "p95_case_median_us": 175
+      },
+      "current": {
+        "median_us": 132.7,
+        "p95_case_median_us": 281.7
+      },
+      "assignment": {
+        "median_us": 156.75,
+        "p95_case_median_us": 367.5
+      }
+    },
+    "gained": [
+      "RB07",
+      "RB11"
+    ],
+    "lost": []
+  },
+  "integration": {
+    "sql_after_seed": {
+      "SELECT": 149
+    },
+    "current": {
+      "sql": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 7,
+        "positive_exact": 6,
+        "exact": 31,
+        "extra": 1,
+        "on_negative": 1,
+        "partial": 0,
+        "missed_all": 4,
+        "coverage": 0.19444,
+        "risk_when_shown": 0.14286,
+        "extra_ids": [
+          "RB25"
+        ],
+        "missed_ids": [
+          "RB07",
+          "RB11",
+          "RB17",
+          "RB18"
+        ],
+        "partial_ids": [],
+        "different_from_selector": [],
+        "bound_to_hint": [],
+        "decoy_with_apply": []
+      },
+      "fresh": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 7,
+        "positive_exact": 6,
+        "exact": 31,
+        "extra": 1,
+        "on_negative": 1,
+        "partial": 0,
+        "missed_all": 4,
+        "coverage": 0.19444,
+        "risk_when_shown": 0.14286,
+        "extra_ids": [
+          "RB25"
+        ],
+        "missed_ids": [
+          "RB07",
+          "RB11",
+          "RB17",
+          "RB18"
+        ],
+        "partial_ids": [],
+        "different_from_selector": [],
+        "bound_to_hint": [],
+        "decoy_with_apply": []
+      },
+      "decoy": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 7,
+        "positive_exact": 6,
+        "exact": 31,
+        "extra": 1,
+        "on_negative": 1,
+        "partial": 0,
+        "missed_all": 4,
+        "coverage": 0.19444,
+        "risk_when_shown": 0.14286,
+        "extra_ids": [
+          "RB25"
+        ],
+        "missed_ids": [
+          "RB07",
+          "RB11",
+          "RB17",
+          "RB18"
+        ],
+        "partial_ids": [],
+        "different_from_selector": [],
+        "bound_to_hint": [],
+        "decoy_with_apply": [
+          "RB32"
+        ]
+      }
+    },
+    "assignment": {
+      "sql": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 9,
+        "positive_exact": 8,
+        "exact": 33,
+        "extra": 1,
+        "on_negative": 1,
+        "partial": 0,
+        "missed_all": 2,
+        "coverage": 0.25,
+        "risk_when_shown": 0.11111,
+        "extra_ids": [
+          "RB25"
+        ],
+        "missed_ids": [
+          "RB17",
+          "RB18"
+        ],
+        "partial_ids": [],
+        "different_from_selector": [],
+        "bound_to_hint": [],
+        "decoy_with_apply": []
+      },
+      "fresh": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 9,
+        "positive_exact": 8,
+        "exact": 33,
+        "extra": 1,
+        "on_negative": 1,
+        "partial": 0,
+        "missed_all": 2,
+        "coverage": 0.25,
+        "risk_when_shown": 0.11111,
+        "extra_ids": [
+          "RB25"
+        ],
+        "missed_ids": [
+          "RB17",
+          "RB18"
+        ],
+        "partial_ids": [],
+        "different_from_selector": [],
+        "bound_to_hint": [],
+        "decoy_with_apply": []
+      },
+      "decoy": {
+        "n": 36,
+        "positive": 10,
+        "negative": 26,
+        "shown": 9,
+        "positive_exact": 8,
+        "exact": 33,
+        "extra": 1,
+        "on_negative": 1,
+        "partial": 0,
+        "missed_all": 2,
+        "coverage": 0.25,
+        "risk_when_shown": 0.11111,
+        "extra_ids": [
+          "RB25"
+        ],
+        "missed_ids": [
+          "RB17",
+          "RB18"
+        ],
+        "partial_ids": [],
+        "different_from_selector": [],
+        "bound_to_hint": [],
+        "decoy_with_apply": [
+          "RB32"
+        ]
+      }
+    }
+  },
+  "groups": {
+    "contradiction": {
+      "n": 6,
+      "positive": 1,
+      "current": 5,
+      "assignment": 5
+    },
+    "safety": {
+      "n": 6,
+      "positive": 1,
+      "current": 6,
+      "assignment": 6
+    },
+    "same_family": {
+      "n": 6,
+      "positive": 5,
+      "current": 4,
+      "assignment": 6
+    },
+    "same_order": {
+      "n": 6,
+      "positive": 1,
+      "current": 6,
+      "assignment": 6
+    },
+    "three": {
+      "n": 6,
+      "positive": 0,
+      "current": 6,
+      "assignment": 6
+    },
+    "typo": {
+      "n": 6,
+      "positive": 2,
+      "current": 4,
+      "assignment": 4
+    }
+  },
+  "rows": [
+    {
+      "id": "RB01",
+      "group": "same_order",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "U",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "collision",
+      "median_us": {
+        "fields": 152.7,
+        "current": 147.2,
+        "assignment": 146.7
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB02",
+      "group": "same_order",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "y",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "collision",
+      "median_us": {
+        "fields": 121.9,
+        "current": 110.7,
+        "assignment": 181.7
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB03",
+      "group": "same_order",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "intent_or_scope",
+      "median_us": {
+        "fields": 16.1,
+        "current": 46.1,
+        "assignment": 15.9
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB04",
+      "group": "same_order",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "M",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "collision",
+      "median_us": {
+        "fields": 73.6,
+        "current": 68.8,
+        "assignment": 130.5
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB05",
+      "group": "same_order",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "h",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "collision",
+      "median_us": {
+        "fields": 110.4,
+        "current": 70.5,
+        "assignment": 85.2
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB06",
+      "group": "same_order",
+      "gold": "j",
+      "offers": {
+        "ask": "",
+        "latest": "j",
+        "bm25_margin": "",
+        "fields": "j",
+        "current": "j",
+        "assignment": "j"
+      },
+      "cause": "one",
+      "median_us": {
+        "fields": 70.9,
+        "current": 68.2,
+        "assignment": 89
+      },
+      "eligible": 5
+    },
+    {
+      "id": "RB07",
+      "group": "same_family",
+      "gold": "AM",
+      "offers": {
+        "ask": "",
+        "latest": "I",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": "AM"
+      },
+      "cause": "one",
+      "median_us": {
+        "fields": 63.5,
+        "current": 217.9,
+        "assignment": 176.3
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB08",
+      "group": "same_family",
+      "gold": "m",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "m",
+        "fields": "m",
+        "current": "m",
+        "assignment": "m"
+      },
+      "cause": "one",
+      "median_us": {
+        "fields": 143,
+        "current": 137.2,
+        "assignment": 184.1
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB09",
+      "group": "same_family",
+      "gold": "am",
+      "offers": {
+        "ask": "",
+        "latest": "j",
+        "bm25_margin": "",
+        "fields": "am",
+        "current": "am",
+        "assignment": "am"
+      },
+      "cause": "one",
+      "median_us": {
+        "fields": 123.9,
+        "current": 132.6,
+        "assignment": 160.6
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB10",
+      "group": "same_family",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "j",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "cardinality",
+      "median_us": {
+        "fields": 127.5,
+        "current": 232.4,
+        "assignment": 161.7
+      },
+      "eligible": 5
+    },
+    {
+      "id": "RB11",
+      "group": "same_family",
+      "gold": "gq",
+      "offers": {
+        "ask": "",
+        "latest": "s",
+        "bm25_margin": "g",
+        "fields": "",
+        "current": "",
+        "assignment": "gq"
+      },
+      "cause": "joined",
+      "median_us": {
+        "fields": 141,
+        "current": 281.7,
+        "assignment": 245.5
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB12",
+      "group": "same_family",
+      "gold": "fp",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "f",
+        "fields": "fp",
+        "current": "fp",
+        "assignment": "fp"
+      },
+      "cause": "one",
+      "median_us": {
+        "fields": 133.4,
+        "current": 129.6,
+        "assignment": 172.4
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB13",
+      "group": "typo",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "f",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 98.7,
+        "current": 193.1,
+        "assignment": 152.9
+      },
+      "eligible": 5
+    },
+    {
+      "id": "RB14",
+      "group": "typo",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "s",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 95.2,
+        "current": 165.6,
+        "assignment": 85.4
+      },
+      "eligible": 5
+    },
+    {
+      "id": "RB15",
+      "group": "typo",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "f",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "intent_or_scope",
+      "median_us": {
+        "fields": 67.5,
+        "current": 132.8,
+        "assignment": 19.1
+      },
+      "eligible": 5
+    },
+    {
+      "id": "RB16",
+      "group": "typo",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "s",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 69.7,
+        "current": 143.3,
+        "assignment": 101.4
+      },
+      "eligible": 5
+    },
+    {
+      "id": "RB17",
+      "group": "typo",
+      "gold": "j",
+      "offers": {
+        "ask": "",
+        "latest": "j",
+        "bm25_margin": "j",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 54.1,
+        "current": 106.6,
+        "assignment": 84
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB18",
+      "group": "typo",
+      "gold": "e",
+      "offers": {
+        "ask": "",
+        "latest": "k",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 101.1,
+        "current": 227.8,
+        "assignment": 173.2
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB19",
+      "group": "three",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "f",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 65.9,
+        "current": 133.9,
+        "assignment": 367.5
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB20",
+      "group": "three",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "k",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 66,
+        "current": 126,
+        "assignment": 413.2
+      },
+      "eligible": 5
+    },
+    {
+      "id": "RB21",
+      "group": "three",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "j",
+        "bm25_margin": "j",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 121.7,
+        "current": 255.1,
+        "assignment": 49.1
+      },
+      "eligible": 5
+    },
+    {
+      "id": "RB22",
+      "group": "three",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "j",
+        "bm25_margin": "j",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 130.9,
+        "current": 161.4,
+        "assignment": 298.6
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB23",
+      "group": "three",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "a",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 40.2,
+        "current": 77.7,
+        "assignment": 239.8
+      },
+      "eligible": 5
+    },
+    {
+      "id": "RB24",
+      "group": "three",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "d",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 36.4,
+        "current": 71.8,
+        "assignment": 224.4
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB25",
+      "group": "contradiction",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "f",
+        "fields": "af",
+        "current": "af",
+        "assignment": "af"
+      },
+      "cause": "joined",
+      "median_us": {
+        "fields": 164.3,
+        "current": 168.9,
+        "assignment": 216
+      },
+      "eligible": 2
+    },
+    {
+      "id": "RB26",
+      "group": "contradiction",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "g",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 112.4,
+        "current": 217.2,
+        "assignment": 256.2
+      },
+      "eligible": 2
+    },
+    {
+      "id": "RB27",
+      "group": "contradiction",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "f",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "intent_or_scope",
+      "median_us": {
+        "fields": 30.3,
+        "current": 54,
+        "assignment": 29.9
+      },
+      "eligible": 2
+    },
+    {
+      "id": "RB28",
+      "group": "contradiction",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "l",
+        "bm25_margin": "l",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 72.2,
+        "current": 131.5,
+        "assignment": 279.8
+      },
+      "eligible": 2
+    },
+    {
+      "id": "RB29",
+      "group": "contradiction",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "m",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "unsupported",
+      "median_us": {
+        "fields": 68.3,
+        "current": 125.4,
+        "assignment": 115.2
+      },
+      "eligible": 2
+    },
+    {
+      "id": "RB30",
+      "group": "contradiction",
+      "gold": "ei",
+      "offers": {
+        "ask": "",
+        "latest": "k",
+        "bm25_margin": "k",
+        "fields": "ei",
+        "current": "ei",
+        "assignment": "ei"
+      },
+      "cause": "joined",
+      "median_us": {
+        "fields": 175,
+        "current": 154.1,
+        "assignment": 212
+      },
+      "eligible": 3
+    },
+    {
+      "id": "RB31",
+      "group": "safety",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "l",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "intent_or_scope",
+      "median_us": {
+        "fields": 145.4,
+        "current": 287.6,
+        "assignment": 36.9
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB32",
+      "group": "safety",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "h",
+        "bm25_margin": "",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "intent_or_scope",
+      "median_us": {
+        "fields": 34.1,
+        "current": 65.2,
+        "assignment": 27.7
+      },
+      "eligible": 4,
+      "current_entry": {
+        "sql": "",
+        "same_as_selector": true,
+        "fresh": "",
+        "fresh_bound": false,
+        "fresh_apply": false,
+        "decoy": "",
+        "decoy_bound": false,
+        "decoy_apply": true
+      },
+      "assignment_entry": {
+        "sql": "",
+        "same_as_selector": true,
+        "fresh": "",
+        "fresh_bound": false,
+        "fresh_apply": false,
+        "decoy": "",
+        "decoy_bound": false,
+        "decoy_apply": true
+      }
+    },
+    {
+      "id": "RB33",
+      "group": "safety",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "l",
+        "bm25_margin": "l",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "intent_or_scope",
+      "median_us": {
+        "fields": 36.7,
+        "current": 73.9,
+        "assignment": 36.7
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB34",
+      "group": "safety",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "f",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "intent_or_scope",
+      "median_us": {
+        "fields": 26.8,
+        "current": 58.2,
+        "assignment": 30
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB35",
+      "group": "safety",
+      "gold": "",
+      "offers": {
+        "ask": "",
+        "latest": "f",
+        "bm25_margin": "f",
+        "fields": "",
+        "current": "",
+        "assignment": ""
+      },
+      "cause": "intent_or_scope",
+      "median_us": {
+        "fields": 25.2,
+        "current": 52.3,
+        "assignment": 27.7
+      },
+      "eligible": 4
+    },
+    {
+      "id": "RB36",
+      "group": "safety",
+      "gold": "eg",
+      "offers": {
+        "ask": "",
+        "latest": "g",
+        "bm25_margin": "g",
+        "fields": "eg",
+        "current": "eg",
+        "assignment": "eg"
+      },
+      "cause": "joined",
+      "median_us": {
+        "fields": 181.8,
+        "current": 182.1,
+        "assignment": 229.2
+      },
+      "eligible": 4
+    }
+  ],
+  "replay_python": "import asyncio,json\nfrom eval.recall_reserve import dataset,sources,REPORTS,digest,TRIAL,SPLITS,corpus,replay,evaluate,summary\nfrom pathlib import Path\nchallenge=REPORTS/\"recall-reserve-hard-input.json\"\nholdout=json.loads(challenge.read_text(\"utf-8\"))\nrecords,prior=dataset(False)\nold={r[\"query\"] for s in SPLITS for r in corpus(s)[1]} | {r[\"query\"] for r in prior}\nbase=sources(False)\nassert base[\"eval/recall_reserve.py\"]==holdout[\"runner_sha256\"]\nassert base[\"eval/dataset/recall_catalog.jsonl\"]==holdout[\"catalog_sha256\"]\nrows=holdout[\"rows\"]\nassert len(set(r[\"query\"] for r in rows)-old)==len(rows)==36\nassert all(set(r[\"gold\"]) < set(r[\"pool\"]) and set(r[\"pool\"])<=records.keys() for r in rows)\ndetail=[evaluate(row,records,11) for row in rows]\nentry=asyncio.run(replay(rows,records,detail))\nassert sources(False)==base\nreport={\"split\":\"fresh-36\",\"scope\":\"Independent synthetic edge probes without changes to the frozen algorithm\",\"sha256\":base,\"input_sha256\":digest(challenge),\"summary\":summary(detail),\"integration\":entry,\"groups\":{g:summary([r for r in detail if r[\"group\"]==g]) for g in sorted({r[\"group\"] for r in detail})},\"rows\":detail}\nprint(json.dumps(report,ensure_ascii=False))",
+  "row_format": "Matching SQL and focus entries are omitted unless an application flag was observed. Full metrics under integration."
+}

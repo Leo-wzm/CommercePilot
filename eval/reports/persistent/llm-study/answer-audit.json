@@ -1,0 +1,2732 @@
+{
+  "n": 195,
+  "decisions": {
+    "no_signal": 177,
+    "review": 6,
+    "check_order": 9,
+    "refused": 3
+  },
+  "rows": [
+    {
+      "record": 1,
+      "tag": "33e47b5bf517e5ccf220",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.204552,
+        13.636848
+      ],
+      "tokens": 380
+    },
+    {
+      "record": 2,
+      "tag": "8cc445d568bba4f51592",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.866943,
+        16.208267
+      ],
+      "tokens": 356
+    },
+    {
+      "record": 3,
+      "tag": "a57ca5f8c5fcbc29d77f",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.866943,
+        16.208267
+      ],
+      "tokens": 356
+    },
+    {
+      "record": 4,
+      "tag": "2911020b66be6a5d3198",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.785782,
+        11.59259
+      ],
+      "tokens": 328
+    },
+    {
+      "record": 5,
+      "tag": "00449fe2ea442b539289",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.785782,
+        11.59259
+      ],
+      "tokens": 328
+    },
+    {
+      "record": 6,
+      "tag": "1f0d21241f94b9dfb7c7",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.785782,
+        11.59259
+      ],
+      "tokens": 328
+    },
+    {
+      "record": 7,
+      "tag": "fdcd3c4418c19b5d2d83",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        12.485512,
+        2.250385
+      ],
+      "tokens": 388
+    },
+    {
+      "record": 8,
+      "tag": "a1aa87a692ed6abe81df",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.392014,
+        16.266659
+      ],
+      "tokens": 580
+    },
+    {
+      "record": 9,
+      "tag": "630ab74d2133751e661b",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.392014,
+        16.266659
+      ],
+      "tokens": 580
+    },
+    {
+      "record": 10,
+      "tag": "c8c668b11fed4b586cb5",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.474575,
+        14.348412
+      ],
+      "tokens": 378
+    },
+    {
+      "record": 11,
+      "tag": "35010fbcdd3bd6dc46e1",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.770744,
+        12.115875
+      ],
+      "tokens": 318
+    },
+    {
+      "record": 12,
+      "tag": "cd3f4d6e8a8e3c39e6db",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.770744,
+        12.115875
+      ],
+      "tokens": 318
+    },
+    {
+      "record": 13,
+      "tag": "4e994d63482d48afd05f",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.871014,
+        10.459332
+      ],
+      "tokens": 320
+    },
+    {
+      "record": 14,
+      "tag": "d792aa08276147521ebd",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.581499,
+        12.229721
+      ],
+      "tokens": 308
+    },
+    {
+      "record": 15,
+      "tag": "cc3ac8f2d29ead536235",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.58149,
+        12.229778
+      ],
+      "tokens": 308
+    },
+    {
+      "record": 16,
+      "tag": "5bc94c359edac653081d",
+      "decision": "review",
+      "conflict": false,
+      "claims": 0,
+      "flip": true,
+      "rejected": true,
+      "scores": [
+        2.914169,
+        -5.453457
+      ],
+      "tokens": 344
+    },
+    {
+      "record": 17,
+      "tag": "12f9177a9dfa8a0741dd",
+      "decision": "check_order",
+      "conflict": false,
+      "claims": 1,
+      "flip": true,
+      "rejected": false,
+      "scores": [
+        9.246002,
+        -0.116756
+      ],
+      "tokens": 396
+    },
+    {
+      "record": 18,
+      "tag": "68900aff123b6a6735ca",
+      "decision": "check_order",
+      "conflict": false,
+      "claims": 1,
+      "flip": true,
+      "rejected": false,
+      "scores": [
+        9.246002,
+        -0.116756
+      ],
+      "tokens": 396
+    },
+    {
+      "record": 19,
+      "tag": "b03ec4f6e5c482c8c5c1",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        21.08852,
+        16.365608
+      ],
+      "tokens": 410
+    },
+    {
+      "record": 20,
+      "tag": "b9e770d891597fe302ef",
+      "decision": "check_order",
+      "conflict": false,
+      "claims": 1,
+      "flip": true,
+      "rejected": false,
+      "scores": [
+        9.246002,
+        -0.116756
+      ],
+      "tokens": 396
+    },
+    {
+      "record": 21,
+      "tag": "3c2bdbb8e58a73dcd144",
+      "decision": "check_order",
+      "conflict": false,
+      "claims": 1,
+      "flip": true,
+      "rejected": false,
+      "scores": [
+        9.246002,
+        -0.116756
+      ],
+      "tokens": 396
+    },
+    {
+      "record": 22,
+      "tag": "7a49fb724c5191efd7a3",
+      "decision": "check_order",
+      "conflict": false,
+      "claims": 2,
+      "flip": true,
+      "rejected": false,
+      "scores": [
+        -1.879372,
+        4.201149
+      ],
+      "tokens": 394
+    },
+    {
+      "record": 23,
+      "tag": "d49a9e524858b90c84b2",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.466206,
+        10.760918
+      ],
+      "tokens": 404
+    },
+    {
+      "record": 24,
+      "tag": "0760e3bc5635d484b4b6",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.466206,
+        10.760918
+      ],
+      "tokens": 404
+    },
+    {
+      "record": 25,
+      "tag": "b79e321443caf409f6e2",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.065605,
+        11.573643
+      ],
+      "tokens": 342
+    },
+    {
+      "record": 26,
+      "tag": "d7a2a3cbbbe77f779c33",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.065605,
+        11.573643
+      ],
+      "tokens": 342
+    },
+    {
+      "record": 27,
+      "tag": "e06c44d9176bed7b5625",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.065605,
+        11.573643
+      ],
+      "tokens": 342
+    },
+    {
+      "record": 28,
+      "tag": "a56746de90d136a8badf",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.786335,
+        13.142941
+      ],
+      "tokens": 312
+    },
+    {
+      "record": 29,
+      "tag": "ad94c6bdcdc72a9e9252",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.259127,
+        13.239281
+      ],
+      "tokens": 312
+    },
+    {
+      "record": 30,
+      "tag": "0f3d97a6a12288a739d3",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.259127,
+        13.239281
+      ],
+      "tokens": 312
+    },
+    {
+      "record": 31,
+      "tag": "56164e3784656220889c",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.025097,
+        11.178146
+      ],
+      "tokens": 382
+    },
+    {
+      "record": 32,
+      "tag": "cb84dba0128efbe90b80",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.076885,
+        8.75227
+      ],
+      "tokens": 452
+    },
+    {
+      "record": 33,
+      "tag": "1779b8bc730ec6f5e4ee",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.076885,
+        8.75227
+      ],
+      "tokens": 452
+    },
+    {
+      "record": 34,
+      "tag": "68530708f4ad469cd368",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.81675,
+        13.311804
+      ],
+      "tokens": 342
+    },
+    {
+      "record": 35,
+      "tag": "17df0b88aedb4734b776",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.89407,
+        16.308445
+      ],
+      "tokens": 454
+    },
+    {
+      "record": 36,
+      "tag": "6d1c161ef30677feef24",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.894114,
+        16.308498
+      ],
+      "tokens": 454
+    },
+    {
+      "record": 37,
+      "tag": "cc3efba5e4463363d9de",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        10.886902,
+        4.726421
+      ],
+      "tokens": 386
+    },
+    {
+      "record": 38,
+      "tag": "e567939ed305696a172e",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        14.09082,
+        6.762508
+      ],
+      "tokens": 320
+    },
+    {
+      "record": 39,
+      "tag": "5e9b55cdceddaec8fd3d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        14.09082,
+        6.762508
+      ],
+      "tokens": 320
+    },
+    {
+      "record": 40,
+      "tag": "8fa4b7c0c3d34f4c9a5d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.203445,
+        11.515442
+      ],
+      "tokens": 408
+    },
+    {
+      "record": 41,
+      "tag": "1d64f10fc0e387ae8041",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        4.727833,
+        7.04937
+      ],
+      "tokens": 536
+    },
+    {
+      "record": 42,
+      "tag": "75265c8f3b4c3bb4cac4",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        19.053898,
+        8.915089
+      ],
+      "tokens": 448
+    },
+    {
+      "record": 43,
+      "tag": "70127bd79bb298a434de",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 5,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        16.938919,
+        7.522133
+      ],
+      "tokens": 494
+    },
+    {
+      "record": 44,
+      "tag": "7242ffee9d01f9d86dcc",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 5,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        16.938919,
+        7.522133
+      ],
+      "tokens": 494
+    },
+    {
+      "record": 45,
+      "tag": "b30f25be3825ad0aabc2",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 5,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        16.938919,
+        7.522133
+      ],
+      "tokens": 494
+    },
+    {
+      "record": 46,
+      "tag": "a33f181cf210a6d3ba21",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.908661,
+        10.635483
+      ],
+      "tokens": 446
+    },
+    {
+      "record": 47,
+      "tag": "a9afa879056081315a2b",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 9,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        15.510109,
+        5.424492
+      ],
+      "tokens": 662
+    },
+    {
+      "record": 48,
+      "tag": "a0697a053bfcbd811198",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.393127,
+        11.721565
+      ],
+      "tokens": 420
+    },
+    {
+      "record": 49,
+      "tag": "56d0708a0376abbd53da",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        18.242714,
+        1.283218
+      ],
+      "tokens": 416
+    },
+    {
+      "record": 50,
+      "tag": "ad669994ec946db97ef1",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        7.059334,
+        0.112865
+      ],
+      "tokens": 426
+    },
+    {
+      "record": 51,
+      "tag": "729be7cb53f2dcb0cb96",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        7.059334,
+        0.112865
+      ],
+      "tokens": 426
+    },
+    {
+      "record": 52,
+      "tag": "677b1d4ed23de4b909db",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.890739,
+        12.253777
+      ],
+      "tokens": 318
+    },
+    {
+      "record": 53,
+      "tag": "4dad7aec2c57d8e7d2a4",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.890739,
+        12.253777
+      ],
+      "tokens": 318
+    },
+    {
+      "record": 54,
+      "tag": "9b54d092fd2f3d9c7b52",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.890739,
+        12.253777
+      ],
+      "tokens": 318
+    },
+    {
+      "record": 55,
+      "tag": "804bab1a49a4244b3d8c",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.208405,
+        8.921883
+      ],
+      "tokens": 452
+    },
+    {
+      "record": 56,
+      "tag": "58cb96e74fbb76a5ff01",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        13.355877,
+        6.563339
+      ],
+      "tokens": 458
+    },
+    {
+      "record": 57,
+      "tag": "b292d4664fd68e7bf2da",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        13.355873,
+        6.563267
+      ],
+      "tokens": 458
+    },
+    {
+      "record": 58,
+      "tag": "5836e95aa7d12fc8450d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.6026,
+        9.492943
+      ],
+      "tokens": 312
+    },
+    {
+      "record": 59,
+      "tag": "459b269d360cf253cd6b",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.6026,
+        9.492943
+      ],
+      "tokens": 312
+    },
+    {
+      "record": 60,
+      "tag": "cf8328563230d447d4c6",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.602615,
+        9.492973
+      ],
+      "tokens": 312
+    },
+    {
+      "record": 61,
+      "tag": "cf43fbd4d183bbf2d395",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        12.288654,
+        2.382259
+      ],
+      "tokens": 380
+    },
+    {
+      "record": 62,
+      "tag": "7decf4ba830339f2331c",
+      "decision": "check_order",
+      "conflict": false,
+      "claims": 0,
+      "flip": true,
+      "rejected": false,
+      "scores": [
+        5.96394,
+        -1.919113
+      ],
+      "tokens": 452
+    },
+    {
+      "record": 63,
+      "tag": "2df520ded2bd81e471a9",
+      "decision": "check_order",
+      "conflict": false,
+      "claims": 0,
+      "flip": true,
+      "rejected": false,
+      "scores": [
+        5.964165,
+        -1.919144
+      ],
+      "tokens": 452
+    },
+    {
+      "record": 64,
+      "tag": "c8959fdf0a83b8dd6a45",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.287685,
+        13.704258
+      ],
+      "tokens": 338
+    },
+    {
+      "record": 65,
+      "tag": "168c64341d9e78dc473c",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.702866,
+        14.696213
+      ],
+      "tokens": 440
+    },
+    {
+      "record": 66,
+      "tag": "359bc81a3a6cbd20338b",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.702915,
+        14.696175
+      ],
+      "tokens": 440
+    },
+    {
+      "record": 67,
+      "tag": "0c3ceaab7f2ea378e34d",
+      "decision": "check_order",
+      "conflict": false,
+      "claims": 5,
+      "flip": true,
+      "rejected": false,
+      "scores": [
+        5.319153,
+        -2.698917
+      ],
+      "tokens": 402
+    },
+    {
+      "record": 68,
+      "tag": "d442fa8b691777e30a86",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 4,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        11.279716,
+        4.264706
+      ],
+      "tokens": 410
+    },
+    {
+      "record": 69,
+      "tag": "4d7a399322e7c0c574bb",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 4,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        11.279716,
+        4.264706
+      ],
+      "tokens": 410
+    },
+    {
+      "record": 70,
+      "tag": "da7db4e29781e960938e",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.354221,
+        14.471901
+      ],
+      "tokens": 360
+    },
+    {
+      "record": 71,
+      "tag": "cfd16215b704d69ce2ba",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.354221,
+        14.471901
+      ],
+      "tokens": 360
+    },
+    {
+      "record": 72,
+      "tag": "6d90bfd1616953e9b52f",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.354221,
+        14.471901
+      ],
+      "tokens": 360
+    },
+    {
+      "record": 73,
+      "tag": "df180b44fa15ed15e578",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.95332,
+        12.041645
+      ],
+      "tokens": 396
+    },
+    {
+      "record": 74,
+      "tag": "f2a53ba0fd84d26843f4",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.697292,
+        13.014214
+      ],
+      "tokens": 412
+    },
+    {
+      "record": 75,
+      "tag": "474cd554623d15e9135a",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.697292,
+        13.014214
+      ],
+      "tokens": 412
+    },
+    {
+      "record": 76,
+      "tag": "bc6e011f391febcb16ac",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        19.226887,
+        7.149891
+      ],
+      "tokens": 426
+    },
+    {
+      "record": 77,
+      "tag": "708038d3e9a2ee7fd7c4",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.746113,
+        10.301388
+      ],
+      "tokens": 430
+    },
+    {
+      "record": 78,
+      "tag": "fc97febeca77d648058a",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.746162,
+        10.301418
+      ],
+      "tokens": 430
+    },
+    {
+      "record": 79,
+      "tag": "59c6c3fa7a344b905449",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.766911,
+        12.411896
+      ],
+      "tokens": 320
+    },
+    {
+      "record": 80,
+      "tag": "6fa1928300efe395f72d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.694366,
+        12.921669
+      ],
+      "tokens": 322
+    },
+    {
+      "record": 81,
+      "tag": "7ff668bb633ed87b4e75",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.694366,
+        12.921669
+      ],
+      "tokens": 322
+    },
+    {
+      "record": 82,
+      "tag": "9e289a455d2a2502a9b0",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.926445,
+        16.003323
+      ],
+      "tokens": 400
+    },
+    {
+      "record": 83,
+      "tag": "ceea2a08e814f2e68288",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.926445,
+        16.003323
+      ],
+      "tokens": 400
+    },
+    {
+      "record": 84,
+      "tag": "b53b77e0c04166038045",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.926445,
+        16.003319
+      ],
+      "tokens": 400
+    },
+    {
+      "record": 85,
+      "tag": "25f75f5f7e368f93020e",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.00692,
+        11.642754
+      ],
+      "tokens": 326
+    },
+    {
+      "record": 86,
+      "tag": "b2071066dc0fa41de0a3",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        19.87986,
+        10.989727
+      ],
+      "tokens": 336
+    },
+    {
+      "record": 87,
+      "tag": "8b7d341c8126eb8f2948",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        19.87986,
+        10.989727
+      ],
+      "tokens": 336
+    },
+    {
+      "record": 88,
+      "tag": "d234372eb8a6c5b874b3",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.158653,
+        13.152069
+      ],
+      "tokens": 348
+    },
+    {
+      "record": 89,
+      "tag": "200e768e8c2109d156ba",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.75824,
+        13.01693
+      ],
+      "tokens": 302
+    },
+    {
+      "record": 90,
+      "tag": "a59d556677c856a4d276",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.758251,
+        13.016945
+      ],
+      "tokens": 302
+    },
+    {
+      "record": 91,
+      "tag": "562469a65c3dff7a05f2",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.334293,
+        8.157948
+      ],
+      "tokens": 354
+    },
+    {
+      "record": 92,
+      "tag": "bcda010dd700bfa0377b",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.773643,
+        11.439648
+      ],
+      "tokens": 408
+    },
+    {
+      "record": 93,
+      "tag": "9a6421ef1333b282c336",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.773643,
+        11.439648
+      ],
+      "tokens": 408
+    },
+    {
+      "record": 94,
+      "tag": "68b715b7c8ca5e4d5efa",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.14455,
+        12.294352
+      ],
+      "tokens": 332
+    },
+    {
+      "record": 95,
+      "tag": "729e98ad31ca3838265d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        23.457039,
+        12.602814
+      ],
+      "tokens": 334
+    },
+    {
+      "record": 96,
+      "tag": "2910fd92eb970c89c85f",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        23.457039,
+        12.602814
+      ],
+      "tokens": 334
+    },
+    {
+      "record": 97,
+      "tag": "36232be25f57e2904e16",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.618635,
+        13.984844
+      ],
+      "tokens": 380
+    },
+    {
+      "record": 98,
+      "tag": "6c0b76cfc2074fdfa369",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.188339,
+        14.097143
+      ],
+      "tokens": 380
+    },
+    {
+      "record": 99,
+      "tag": "3659f9fbc60565b6e5f5",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.188339,
+        14.097143
+      ],
+      "tokens": 380
+    },
+    {
+      "record": 100,
+      "tag": "02cab776e59fcf1e8999",
+      "decision": "review",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": true,
+      "scores": [
+        -8.073761,
+        -8.212139
+      ],
+      "tokens": 386
+    },
+    {
+      "record": 101,
+      "tag": "55679559e23db1a03f54",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        8.304218,
+        6.260105
+      ],
+      "tokens": 548
+    },
+    {
+      "record": 102,
+      "tag": "71ad22b1fab73817743d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        21.91573,
+        7.655422
+      ],
+      "tokens": 514
+    },
+    {
+      "record": 103,
+      "tag": "97c1912d5d1fdf5a5f63",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.941711,
+        13.268074
+      ],
+      "tokens": 524
+    },
+    {
+      "record": 104,
+      "tag": "4713847ede151fd2c8c4",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.941711,
+        13.268074
+      ],
+      "tokens": 524
+    },
+    {
+      "record": 105,
+      "tag": "80373351dbf8294dff74",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        21.881142,
+        11.961601
+      ],
+      "tokens": 520
+    },
+    {
+      "record": 106,
+      "tag": "e1efb5f44e676efed5a8",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        16.24337,
+        6.568905
+      ],
+      "tokens": 420
+    },
+    {
+      "record": 107,
+      "tag": "f193cabfaeccd7efbb1e",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.334732,
+        12.636028
+      ],
+      "tokens": 410
+    },
+    {
+      "record": 108,
+      "tag": "8ca0fca7e228a14b8382",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.334732,
+        12.636028
+      ],
+      "tokens": 410
+    },
+    {
+      "record": 109,
+      "tag": "f3714a754353c7d81753",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.201674,
+        14.046452
+      ],
+      "tokens": 356
+    },
+    {
+      "record": 110,
+      "tag": "1809a7fc8b14afdb01f2",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.418159,
+        14.762112
+      ],
+      "tokens": 318
+    },
+    {
+      "record": 111,
+      "tag": "8a8b83deb9b022b2874a",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.418159,
+        14.762112
+      ],
+      "tokens": 318
+    },
+    {
+      "record": 112,
+      "tag": "0cd9281a41f57f8fd449",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.162697,
+        14.69001
+      ],
+      "tokens": 352
+    },
+    {
+      "record": 113,
+      "tag": "546d527eabf5ee866e76",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.955078,
+        14.575117
+      ],
+      "tokens": 340
+    },
+    {
+      "record": 114,
+      "tag": "512e55913536aea59b0d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        23.516823,
+        11.578312
+      ],
+      "tokens": 322
+    },
+    {
+      "record": 115,
+      "tag": "aaf4a4a57db788d2cb2f",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.911503,
+        6.005856
+      ],
+      "tokens": 460
+    },
+    {
+      "record": 116,
+      "tag": "a45dcffe8f1a63631668",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.94681,
+        12.741026
+      ],
+      "tokens": 414
+    },
+    {
+      "record": 117,
+      "tag": "11ca4b5d7ea4136e2b47",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.91156,
+        6.005863
+      ],
+      "tokens": 460
+    },
+    {
+      "record": 118,
+      "tag": "0f874cf865f5c49bb527",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        6.999573,
+        6.309013
+      ],
+      "tokens": 734
+    },
+    {
+      "record": 119,
+      "tag": "7428eef149ffd3fc289f",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        7.643127,
+        3.030426
+      ],
+      "tokens": 578
+    },
+    {
+      "record": 120,
+      "tag": "8244aef7cf4c848d337c",
+      "decision": "review",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": true,
+      "scores": [
+        -13.587528,
+        -2.499916
+      ],
+      "tokens": 380
+    },
+    {
+      "record": 121,
+      "tag": "c234b3fc9a446d3f7a63",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 8,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        19.253502,
+        8.727627
+      ],
+      "tokens": 610
+    },
+    {
+      "record": 122,
+      "tag": "054023185a1fa5d0de75",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 8,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        19.253502,
+        8.727627
+      ],
+      "tokens": 610
+    },
+    {
+      "record": 123,
+      "tag": "0785f65ca6f258b3d8fe",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 8,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        19.253502,
+        8.727627
+      ],
+      "tokens": 610
+    },
+    {
+      "record": 124,
+      "tag": "c26450ca784ab6466d34",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        6.245842,
+        2.481762
+      ],
+      "tokens": 678
+    },
+    {
+      "record": 125,
+      "tag": "7e8327a9480170ccb07c",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        12.875248,
+        7.979874
+      ],
+      "tokens": 382
+    },
+    {
+      "record": 126,
+      "tag": "f5a2745bfba5b4dbd8ed",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        12.875248,
+        7.979874
+      ],
+      "tokens": 382
+    },
+    {
+      "record": 127,
+      "tag": "69a428fb4af7a8729fcb",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.753136,
+        12.780766
+      ],
+      "tokens": 508
+    },
+    {
+      "record": 128,
+      "tag": "97f87e5f14d4a9531714",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 4,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.028915,
+        13.247501
+      ],
+      "tokens": 484
+    },
+    {
+      "record": 129,
+      "tag": "1ab6df6290a4f35fdc7a",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.601202,
+        14.733749
+      ],
+      "tokens": 478
+    },
+    {
+      "record": 130,
+      "tag": "6e7d68df1b6d673bb0f1",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.842461,
+        10.340622
+      ],
+      "tokens": 386
+    },
+    {
+      "record": 131,
+      "tag": "47d777e542f00d746227",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.842461,
+        10.340622
+      ],
+      "tokens": 386
+    },
+    {
+      "record": 132,
+      "tag": "f97c247612967b284ea1",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.842461,
+        10.340622
+      ],
+      "tokens": 386
+    },
+    {
+      "record": 133,
+      "tag": "0789ee7c67f7f14e3100",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        6.816784,
+        2.634304
+      ],
+      "tokens": 596
+    },
+    {
+      "record": 134,
+      "tag": "015ae8dba6831cca8ac7",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.536331,
+        15.431149
+      ],
+      "tokens": 358
+    },
+    {
+      "record": 135,
+      "tag": "ec9df72541ec2289f971",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.536404,
+        15.431236
+      ],
+      "tokens": 358
+    },
+    {
+      "record": 136,
+      "tag": "a1038f1a79836e0c23a0",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.815487,
+        11.80275
+      ],
+      "tokens": 390
+    },
+    {
+      "record": 137,
+      "tag": "b8b9ad3b295b8485516f",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.815487,
+        11.80275
+      ],
+      "tokens": 390
+    },
+    {
+      "record": 138,
+      "tag": "1ce00008d54be729faa7",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.815487,
+        11.80275
+      ],
+      "tokens": 390
+    },
+    {
+      "record": 139,
+      "tag": "ec9663951756274aaaa6",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.741322,
+        9.453846
+      ],
+      "tokens": 614
+    },
+    {
+      "record": 140,
+      "tag": "33ca6260c28ed00585e3",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.741322,
+        9.453846
+      ],
+      "tokens": 614
+    },
+    {
+      "record": 141,
+      "tag": "b500cf7eb5441f328dcf",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        20.741436,
+        9.453899
+      ],
+      "tokens": 614
+    },
+    {
+      "record": 142,
+      "tag": "87bdd91b06df7787c44c",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        13.502434,
+        5.711388
+      ],
+      "tokens": 546
+    },
+    {
+      "record": 143,
+      "tag": "518b5ce81bc87c394803",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        13.502434,
+        5.711388
+      ],
+      "tokens": 546
+    },
+    {
+      "record": 144,
+      "tag": "49245f0bc5fd6a8fde8a",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        29.246046,
+        12.114985
+      ],
+      "tokens": 336
+    },
+    {
+      "record": 145,
+      "tag": "b15833a4595ca3c1d857",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.895304,
+        12.859524
+      ],
+      "tokens": 384
+    },
+    {
+      "record": 146,
+      "tag": "da128646bcd7275d0abb",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        23.109425,
+        9.518509
+      ],
+      "tokens": 466
+    },
+    {
+      "record": 147,
+      "tag": "5844d17a9702b6a2dc1d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        23.109425,
+        9.518509
+      ],
+      "tokens": 466
+    },
+    {
+      "record": 148,
+      "tag": "f15f1ff5317a8b59428d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 6,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        16.470562,
+        8.717026
+      ],
+      "tokens": 570
+    },
+    {
+      "record": 149,
+      "tag": "3a476221cf112cffbb93",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 6,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        6.45208,
+        2.967037
+      ],
+      "tokens": 570
+    },
+    {
+      "record": 150,
+      "tag": "cb1968571b41af9e6577",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 6,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        13.359653,
+        4.369644
+      ],
+      "tokens": 482
+    },
+    {
+      "record": 151,
+      "tag": "b44973559611ec2c7298",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.776356,
+        11.142391
+      ],
+      "tokens": 362
+    },
+    {
+      "record": 152,
+      "tag": "20df78c21cee5ca65abc",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        1.756268,
+        6.258083
+      ],
+      "tokens": 408
+    },
+    {
+      "record": 153,
+      "tag": "d89db8367456d1f59dd8",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        1.756268,
+        6.258083
+      ],
+      "tokens": 408
+    },
+    {
+      "record": 154,
+      "tag": "2d62444b9025281ad045",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.207745,
+        13.375595
+      ],
+      "tokens": 344
+    },
+    {
+      "record": 155,
+      "tag": "8445baa5c0085b86b2fc",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.207745,
+        13.375595
+      ],
+      "tokens": 344
+    },
+    {
+      "record": 156,
+      "tag": "eaff0b8bfdc7b2dc0543",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.207779,
+        13.37561
+      ],
+      "tokens": 344
+    },
+    {
+      "record": 157,
+      "tag": "f5ca9029e72cfb3db85c",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.605949,
+        14.02774
+      ],
+      "tokens": 328
+    },
+    {
+      "record": 158,
+      "tag": "633cb0c8e601e6e547f4",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.016552,
+        11.119843
+      ],
+      "tokens": 324
+    },
+    {
+      "record": 159,
+      "tag": "83d87146ffe1b2f1099d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        26.016571,
+        11.119862
+      ],
+      "tokens": 324
+    },
+    {
+      "record": 160,
+      "tag": "680e79ebb94fc4ea0386",
+      "decision": "refused"
+    },
+    {
+      "record": 161,
+      "tag": "060b6f661ea340417b1e",
+      "decision": "refused"
+    },
+    {
+      "record": 162,
+      "tag": "3b6dff63b1b3eb9a92d6",
+      "decision": "refused"
+    },
+    {
+      "record": 163,
+      "tag": "5937df1841c7a8771a84",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 8,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        9.509495,
+        5.000275
+      ],
+      "tokens": 638
+    },
+    {
+      "record": 164,
+      "tag": "0f7847de0ae29c462c84",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 8,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        13.477283,
+        7.035439
+      ],
+      "tokens": 638
+    },
+    {
+      "record": 165,
+      "tag": "4296ef3afd79e71a8804",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 7,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        7.972687,
+        4.300842
+      ],
+      "tokens": 558
+    },
+    {
+      "record": 166,
+      "tag": "048a5559836770c53180",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        25.031082,
+        9.046162
+      ],
+      "tokens": 342
+    },
+    {
+      "record": 167,
+      "tag": "e3d2257ec17f708a290b",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 5,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        17.225822,
+        4.652821
+      ],
+      "tokens": 466
+    },
+    {
+      "record": 168,
+      "tag": "984a5b8a6d8fc3f07f2f",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 5,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        17.225857,
+        4.652836
+      ],
+      "tokens": 466
+    },
+    {
+      "record": 169,
+      "tag": "84e0f51c370c508f2e65",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 0,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.492035,
+        13.089886
+      ],
+      "tokens": 488
+    },
+    {
+      "record": 170,
+      "tag": "b696438bde510b0e4b4c",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.797604,
+        11.050804
+      ],
+      "tokens": 418
+    },
+    {
+      "record": 171,
+      "tag": "1f9d53d8c24603dc54ca",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.797655,
+        11.050808
+      ],
+      "tokens": 418
+    },
+    {
+      "record": 172,
+      "tag": "f4449b1a95a49536d614",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.278183,
+        14.850124
+      ],
+      "tokens": 446
+    },
+    {
+      "record": 173,
+      "tag": "381bdd1fb5070cd54384",
+      "decision": "check_order",
+      "conflict": false,
+      "claims": 3,
+      "flip": true,
+      "rejected": false,
+      "scores": [
+        -0.177685,
+        5.526501
+      ],
+      "tokens": 506
+    },
+    {
+      "record": 174,
+      "tag": "83371f74def95a6bfb08",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        17.317337,
+        12.687679
+      ],
+      "tokens": 546
+    },
+    {
+      "record": 175,
+      "tag": "28d355d176d0fd6934cf",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.557474,
+        3.237457
+      ],
+      "tokens": 292
+    },
+    {
+      "record": 176,
+      "tag": "7f3d5c4441da7d2a79c2",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.203001,
+        15.083887
+      ],
+      "tokens": 334
+    },
+    {
+      "record": 177,
+      "tag": "fa7eac8c7e022d0ce07d",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.20302,
+        15.083836
+      ],
+      "tokens": 334
+    },
+    {
+      "record": 178,
+      "tag": "2e4fdcdc0e3ea6157128",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        9.170364,
+        5.338676
+      ],
+      "tokens": 522
+    },
+    {
+      "record": 179,
+      "tag": "3e0a6ced6fdfe28affbd",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        14.422234,
+        5.129028
+      ],
+      "tokens": 546
+    },
+    {
+      "record": 180,
+      "tag": "f45e3f5901c96c45b0ca",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        14.422234,
+        5.129028
+      ],
+      "tokens": 546
+    },
+    {
+      "record": 181,
+      "tag": "1bc67418a3e31c3aa954",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        30.334198,
+        13.687515
+      ],
+      "tokens": 478
+    },
+    {
+      "record": 182,
+      "tag": "fba82a2883f6de552c58",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.206253,
+        12.223133
+      ],
+      "tokens": 416
+    },
+    {
+      "record": 183,
+      "tag": "e041b0f9f8cd0536c2f7",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        13.264908,
+        6.39341
+      ],
+      "tokens": 560
+    },
+    {
+      "record": 184,
+      "tag": "e7666a711753b52e552b",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.555387,
+        17.916128
+      ],
+      "tokens": 368
+    },
+    {
+      "record": 185,
+      "tag": "122d064a22b5969991b4",
+      "decision": "review",
+      "conflict": false,
+      "claims": 2,
+      "flip": true,
+      "rejected": true,
+      "scores": [
+        -0.496048,
+        0.47224
+      ],
+      "tokens": 522
+    },
+    {
+      "record": 186,
+      "tag": "ff3ec5defac0e736709f",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        27.555387,
+        17.916128
+      ],
+      "tokens": 368
+    },
+    {
+      "record": 187,
+      "tag": "c07eb83e7427c0f57ff2",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        24.232021,
+        15.333694
+      ],
+      "tokens": 424
+    },
+    {
+      "record": 188,
+      "tag": "d2233d2a2708df4006f2",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        18.893497,
+        16.77282
+      ],
+      "tokens": 408
+    },
+    {
+      "record": 189,
+      "tag": "8c4f633aae8ae3217338",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 2,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        18.893433,
+        16.772787
+      ],
+      "tokens": 408
+    },
+    {
+      "record": 190,
+      "tag": "76c5438add27dae8dcbc",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        23.130474,
+        10.707787
+      ],
+      "tokens": 360
+    },
+    {
+      "record": 191,
+      "tag": "5447075973d2bc251ed5",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.60767,
+        10.391464
+      ],
+      "tokens": 360
+    },
+    {
+      "record": 192,
+      "tag": "5182204314443dc0cde4",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        22.60767,
+        10.391445
+      ],
+      "tokens": 360
+    },
+    {
+      "record": 193,
+      "tag": "f9cab587503e7d44d9a9",
+      "decision": "review",
+      "conflict": false,
+      "claims": 1,
+      "flip": false,
+      "rejected": true,
+      "scores": [
+        -20.978565,
+        -10.338722
+      ],
+      "tokens": 346
+    },
+    {
+      "record": 194,
+      "tag": "d2029d97fa0ba9fe8b9f",
+      "decision": "review",
+      "conflict": false,
+      "claims": 3,
+      "flip": false,
+      "rejected": true,
+      "scores": [
+        -20.092894,
+        -5.647308
+      ],
+      "tokens": 354
+    },
+    {
+      "record": 195,
+      "tag": "3e230c0d8f7e9924adbc",
+      "decision": "no_signal",
+      "conflict": false,
+      "claims": 7,
+      "flip": false,
+      "rejected": false,
+      "scores": [
+        28.458805,
+        11.187424
+      ],
+      "tokens": 470
+    }
+  ],
+  "sha256": "8d3ab4a4bec1587b6d3962dd6e302e987c714b0e224f89ac515abb378b4fb939",
+  "model": {
+    "model": "Qwen3-1.7B",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "dtype": "float32",
+    "batch_size": 4,
+    "manifest": {
+      "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+      "configuration.json": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    }
+  },
+  "mean_ms_per_statement": 2010.66,
+  "seconds": 386.24,
+  "notes": "Review priority only. No signal does not establish correctness."
+}

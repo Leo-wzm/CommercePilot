@@ -11,6 +11,7 @@ import httpx
 
 from app.config.settings import Settings
 from app.core.exceptions import LLMProviderError
+from app.core.model_budget import claim_attempt
 from app.core.retry import is_retryable_status, with_exponential_backoff
 from app.providers.base import LLMResponse, ToolCall
 from app.schemas.common import TokenUsage
@@ -75,6 +76,7 @@ class DeepSeekProvider:
             payload["tool_choice"] = "auto"
 
         async def _call() -> LLMResponse:
+            claim_attempt()
             try:
                 response = await self._client.post(
                     "/chat/completions",
@@ -175,6 +177,7 @@ class DeepSeekProvider:
             payload["response_format"] = response_format
 
         try:
+            claim_attempt()
             async with self._client.stream(
                 "POST",
                 "/chat/completions",

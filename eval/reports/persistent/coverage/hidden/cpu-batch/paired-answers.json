@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "n": 144,
+    "logical_calls": 337,
+    "mean_input_tokens": 910.28,
+    "generated_json": 120
+  },
+  "literal_fallback": true,
+  "verifier": "aligned",
+  "model": {
+    "model": "Qwen3-1.7B",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "dtype": "float32",
+    "decode": "greedy,no_thinking",
+    "batch_size": 6,
+    "manifest": {
+      "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+      "configuration.json": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    }
+  },
+  "token_caps": {
+    "answer": 192,
+    "verify": 112,
+    "rewrite": 192
+  },
+  "sources": {
+    "paired-input.jsonl": "42a22cb15e96309c0f957161b81d674a75e3e4424d2ae0a793e13e5a16c978f1"
+  },
+  "output": "8ae8136367a374e233f936068e54a0be53d598df567aece67b0adc6eb342c803",
+  "elapsed": 1683.9,
+  "unique_inferences": 245,
+  "resumed": 108,
+  "turn_budget": {
+    "scope": "offline CPU batch",
+    "seconds": 86400.0,
+    "denied": 0
+  }
+}

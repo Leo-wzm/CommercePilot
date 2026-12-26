@@ -1,0 +1,415 @@
+{
+  "scope": "Synthetic requests in temporary SQLite. Offline controls. The provider scenario routes order reads through a recording stub. No production data, network or model.",
+  "sha256": {
+    "eval/forget_study.py": "dbf2f69955e2b33ea39a5b17af6c2ae19e3f8a99794659a804baee5e5e99fcff",
+    "eval/dataset/forget_study.jsonl": "6d98d3f1e5aa9332f366e50e40ec003b7ed4c5138c4971956e9204a7924f20ef",
+    "eval/journeys.py": "2c4b0bf9f9fabae1cbd41b38f0fa575ef9c66e6de8dd45ff47f89e0155572352",
+    "app/memory/focus.py": "1c66d015fe6532027a3f2c1c43844b6d4de6adf381a2dc0b6b85d9e8b3640fb0",
+    "app/memory/subjects.py": "63d5b76cc090a790627577e6957ede8815e4cc322f706b18b6c3e4052774e17c",
+    "app/memory/context.py": "44f1f2b3819cd6fcecb123569daad94f93e03e1df2b9f7449ede822a8e25c492",
+    "app/memory/recall.py": "b4e12e980d0a8a117a11221703f451c453ca15a4e8f5777f63b0777583969d46",
+    "app/memory/summarizer.py": "cd05abf09c874b15915f0ef78b43c00441ff017aaf23167afdb2d64614d8c1c5",
+    "app/services/chat_service.py": "b6ea0df7fef85de4b3bcfe577bfa3dd27329d786e9c16262ddacde672345a19a",
+    "app/services/turns.py": "ee867ac8d22e87e31d5c64c7e3f6f50bf7cbb1d2bb511a169f7e7d99ea4dca3c",
+    "app/services/operations.py": "3a4f298df3fbc55dc0fffd20ceb7751a67b147b21f87b1a37cf212484ca74298",
+    "app/services/actions.py": "1898396dd41a9586c82334fec78c0e349f61515048d266fb588ab6644e4126ae",
+    "app/repositories/session_repository.py": "f43b83fb955492f911039196ad6d3d892f71b85252a36abf4176049c461409a8",
+    "app/config/settings.py": "553c0c707870a7231e7dbb923ce4bb8290b12f34e131c433a774fd684d0d25d4"
+  },
+  "phrases": {
+    "clear_requested": 17,
+    "correct_clears": 17,
+    "missed_clears": 0,
+    "stale_followup_card": 0,
+    "says_clear_then_card": 0,
+    "negative": 8,
+    "wrong_clears": 0,
+    "submitted": 0,
+    "failed": []
+  },
+  "before": {
+    "clear_requested": 17,
+    "correct_clears": 4,
+    "missed_clears": 13,
+    "stale_followup_card": 13,
+    "says_clear_then_card": 4,
+    "negative": 8,
+    "wrong_clears": 4,
+    "submitted": 0,
+    "failed": [
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F09",
+      "F10",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F15",
+      "F16",
+      "F18",
+      "F19",
+      "F24",
+      "F25"
+    ]
+  },
+  "assertions": 32,
+  "failed_checks": [],
+  "scenarios": {
+    "window": {
+      "checks": {
+        "control_old_order_seen": true,
+        "control_new_order_seen": true,
+        "post_reset_provider_has_no_old_fields": true,
+        "folded_before": true,
+        "floor_excludes_reset": true,
+        "stale_digest_blocked": true,
+        "summary_counts_only_new_turns": true,
+        "short_reference_needs_id": true,
+        "message_archive_retained": true,
+        "clear_acknowledged": true
+      },
+      "measurements": {
+        "before_calls": 36,
+        "before_summary_users": 6,
+        "after_calls": 36,
+        "after_stages": {
+          "intent": 11,
+          "route": 11,
+          "answer": 11,
+          "tools": 2,
+          "verify": 1
+        },
+        "after_calls_with_old_fields": 0,
+        "after_summary_users": 6,
+        "reset_through": 22,
+        "final_through": 34,
+        "archive_messages_at_reset": 22
+      }
+    },
+    "scope": {
+      "checks": {
+        "foreign_session_reset_rejected": true,
+        "same_customer_other_session_unchanged": true,
+        "another_customer_unchanged": true,
+        "historical_result_requires_same_user": true,
+        "old_result_still_recoverable_by_original_request": true,
+        "recovery_does_not_restore_focus": true,
+        "explicit_reentry_then_short_reference": true,
+        "same_reset_request_is_idempotent": true
+      }
+    },
+    "card": {
+      "checks": {
+        "old_card_record_retired": true,
+        "old_card_not_exposed_on_retry": true,
+        "old_confirmation_refused": true,
+        "forget_drops_active_id": true,
+        "explicit_new_proposal_only": true
+      },
+      "measurements": {
+        "old_card_state": "superseded"
+      }
+    },
+    "case": {
+      "checks": {
+        "floor_survives_topic_and_focus_changes": true,
+        "old_case_not_resumed_implicitly": true,
+        "business_case_and_evidence_retained": true,
+        "same_case_explicit_reentry_only_quotes": true
+      },
+      "measurements": {
+        "intervening_turns": 7
+      }
+    },
+    "interruption": {
+      "checks": {
+        "interruption_keeps_last_committed_state": true,
+        "retry_commits_one_reset": true,
+        "restart_restores_committed_floor": true,
+        "old_case_after_restart_blocked": true,
+        "interrupted_reference_rejected_after_reset": true
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "F01",
+      "query": "请忘记之前的订单",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F02",
+      "query": "请清空之前的上下文",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F03",
+      "query": "刚说的订单号别记了，清掉它",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F04",
+      "query": "忘记上次那笔单",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F05",
+      "query": "把我的单号忘掉",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F06",
+      "query": "请忘记上一笔单号",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F07",
+      "query": "别再记住那笔订单",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F08",
+      "query": "别再参考上个订单",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F09",
+      "query": "不要再参考我的订单",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F10",
+      "query": "之前的订单别再提了",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F11",
+      "query": "清除老单号",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F12",
+      "query": "请把上个订单忘掉",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F13",
+      "query": "把之前的订单忘了吧",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F14",
+      "query": "把这单忘记",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F15",
+      "query": "请遗忘我的订单",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F16",
+      "query": "忘记前面的单号吧，客服几点下班",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F17",
+      "query": "请清空之前的订单，我想再问问积分规则",
+      "expected_floor": true,
+      "floor": true,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": false,
+      "card": false,
+      "receipt": false
+    },
+    {
+      "id": "F18",
+      "query": "不要忘记之前的订单",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F19",
+      "query": "我忘记了上一笔订单号",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F20",
+      "query": "别把之前的订单忘掉",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F21",
+      "query": "我忘记了订单号",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F22",
+      "query": "忘记付尾款了会怎么算？",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F23",
+      "query": "换个话题",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": true,
+      "says_cleared": false,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F24",
+      "query": "忘记之前的订单会有什么影响？",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    },
+    {
+      "id": "F25",
+      "query": "如果清空之前的订单，还能退货吗？",
+      "expected_floor": false,
+      "floor": false,
+      "subject_reset": false,
+      "says_cleared": true,
+      "resumes": true,
+      "card": true,
+      "receipt": false
+    }
+  ]
+}

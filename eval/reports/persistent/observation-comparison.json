@@ -1,0 +1,390 @@
+{
+  "scope": "Frozen offline synthetic blind test. Repetitions compare scores, sizes, and hashes, not timing equality.",
+  "dataset_sha256": "731918ccc0c66b7786265926d68457e4eb65184eec87a7626463e74cb683c96c",
+  "runner_sha256": "ea7b6cbd543c37d60e536b642d746203ffff39fb294eac8b479201525dcbc57d",
+  "reports": {
+    "observation-baseline-repeat.json": "169eb3adb16c5f343f69c9ddef9fa0ea7dd7edaa7b059763d1fb12cdc3bd7dc9",
+    "observation-baseline.json": "20892680ed516d3a73080b3cfe68af1f86cd3828f65ba76a8a5dc47ff1eba281",
+    "observation-focused-first.json": "55efa677a7529b68db8289d9b819ba5b88dacebc7187ef4d82c60381d6ea2131",
+    "observation-focused-repeat.json": "baef10ff6f8804f8518c22ed42d88099499d037a037dbe0c254a9dfdc0841c4f",
+    "observation-head-first.json": "0028fac9370424fb2cd22dd7137a0cd45112166dfdba11ec0ec181af024d7465",
+    "observation-head-repeat.json": "d7e06fa3d859b39b30e0814d8f1ff73980c5d5284f844dd5986b1508f8b9d7ee",
+    "observation-latest-first.json": "e2789feebbd9fbedc05a645dedb2036606d16991c9ed9b3365f73e12ba1c3077",
+    "observation-latest-repeat.json": "adf9c9034dda2183f6b675c595065a5e67fc17490f57a666e7391866ed805e37",
+    "observation-protocol.json": "69348d0bb1e5f7cfdb2b52a815774779673217f1747116e214f2e8830b723f50",
+    "observation-upstream-repeat.json": "c59ff51b2e17dae46c7e8002f6c862f377f64f79bff645b8ee37bf112fce9ffa",
+    "observation-upstream.json": "37e706056e4ace4171a4559ebd5d8e40741d58761947e13358f0bfe177b9d79d"
+  },
+  "scores": {
+    "baseline": {
+      "strict": 11,
+      "facts": 12,
+      "returned": 27,
+      "issues": {
+        "missing_evidence": 15,
+        "silent_loss": 19,
+        "unexpected_overflow": 13
+      },
+      "marked": [
+        1,
+        20
+      ],
+      "families": {
+        "groups": 1,
+        "knowledge": 0,
+        "open": 2,
+        "order": 0,
+        "overflow": 4,
+        "product": 0,
+        "refund": 1,
+        "shipping": 3
+      },
+      "pressure": 2,
+      "median_us": [
+        279.45,
+        271.15
+      ],
+      "p95_case_median_us": [
+        771.6,
+        697.5
+      ],
+      "elapsed_s": [
+        0.4117,
+        0.4269
+      ]
+    },
+    "upstream": {
+      "strict": 10,
+      "facts": 12,
+      "returned": 27,
+      "issues": {
+        "missing_evidence": 15,
+        "silent_loss": 20,
+        "unexpected_overflow": 13
+      },
+      "marked": [
+        1,
+        21
+      ],
+      "families": {
+        "groups": 1,
+        "knowledge": 0,
+        "open": 2,
+        "order": 0,
+        "overflow": 4,
+        "product": 0,
+        "refund": 1,
+        "shipping": 2
+      },
+      "pressure": 1,
+      "median_us": [
+        157.8,
+        172.9
+      ],
+      "p95_case_median_us": [
+        339.7,
+        391.7
+      ],
+      "elapsed_s": [
+        0.2237,
+        0.2779
+      ]
+    },
+    "head": {
+      "strict": 23,
+      "facts": 19,
+      "returned": 40,
+      "issues": {
+        "missing_evidence": 21
+      },
+      "marked": [
+        38,
+        38
+      ],
+      "families": {
+        "groups": 3,
+        "knowledge": 2,
+        "open": 4,
+        "order": 2,
+        "overflow": 4,
+        "product": 1,
+        "refund": 3,
+        "shipping": 4
+      },
+      "pressure": 14,
+      "median_us": [
+        509.3,
+        439.15
+      ],
+      "p95_case_median_us": [
+        1494.4,
+        1897.2
+      ],
+      "elapsed_s": [
+        0.6668,
+        0.6597
+      ]
+    },
+    "latest": {
+      "strict": 29,
+      "facts": 25,
+      "returned": 40,
+      "issues": {
+        "missing_evidence": 15
+      },
+      "marked": [
+        38,
+        38
+      ],
+      "families": {
+        "groups": 4,
+        "knowledge": 1,
+        "open": 4,
+        "order": 4,
+        "overflow": 4,
+        "product": 3,
+        "refund": 3,
+        "shipping": 6
+      },
+      "pressure": 20,
+      "median_us": [
+        626.65,
+        629.15
+      ],
+      "p95_case_median_us": [
+        2008.7,
+        1565.0
+      ],
+      "elapsed_s": [
+        0.7691,
+        0.7595
+      ]
+    },
+    "focused": {
+      "strict": 42,
+      "facts": 38,
+      "returned": 40,
+      "issues": {
+        "missing_evidence": 2
+      },
+      "marked": [
+        38,
+        38
+      ],
+      "families": {
+        "groups": 5,
+        "knowledge": 3,
+        "open": 4,
+        "order": 8,
+        "overflow": 4,
+        "product": 6,
+        "refund": 6,
+        "shipping": 6
+      },
+      "pressure": 33,
+      "median_us": [
+        1029.15,
+        868.8
+      ],
+      "p95_case_median_us": [
+        3182.0,
+        3356.0
+      ],
+      "elapsed_s": [
+        1.5732,
+        1.434
+      ]
+    }
+  },
+  "vs_focused": {
+    "baseline": {
+      "before": "baseline",
+      "after": "focused",
+      "gained": [
+        "ot-01",
+        "ot-02",
+        "ot-03",
+        "ot-04",
+        "ot-05",
+        "ot-06",
+        "ot-07",
+        "ot-08",
+        "ot-10",
+        "ot-11",
+        "ot-12",
+        "ot-15",
+        "ot-16",
+        "ot-17",
+        "ot-18",
+        "ot-19",
+        "ot-20",
+        "ot-21",
+        "ot-22",
+        "ot-23",
+        "ot-24",
+        "ot-25",
+        "ot-27",
+        "ot-29",
+        "ot-31",
+        "ot-32",
+        "ot-33",
+        "ot-34",
+        "ot-35",
+        "ot-37",
+        "ot-38"
+      ],
+      "lost": [],
+      "jointly_returned": 27,
+      "bytes": [
+        87141,
+        98887
+      ],
+      "mean_bytes": [
+        3227.4,
+        3662.5
+      ],
+      "byte_change_pct": 13.48
+    },
+    "upstream": {
+      "before": "upstream",
+      "after": "focused",
+      "gained": [
+        "ot-01",
+        "ot-02",
+        "ot-03",
+        "ot-04",
+        "ot-05",
+        "ot-06",
+        "ot-07",
+        "ot-08",
+        "ot-10",
+        "ot-11",
+        "ot-12",
+        "ot-14",
+        "ot-15",
+        "ot-16",
+        "ot-17",
+        "ot-18",
+        "ot-19",
+        "ot-20",
+        "ot-21",
+        "ot-22",
+        "ot-23",
+        "ot-24",
+        "ot-25",
+        "ot-27",
+        "ot-29",
+        "ot-31",
+        "ot-32",
+        "ot-33",
+        "ot-34",
+        "ot-35",
+        "ot-37",
+        "ot-38"
+      ],
+      "lost": [],
+      "jointly_returned": 27,
+      "bytes": [
+        87286,
+        98887
+      ],
+      "mean_bytes": [
+        3232.8,
+        3662.5
+      ],
+      "byte_change_pct": 13.29
+    },
+    "head": {
+      "before": "head",
+      "after": "focused",
+      "gained": [
+        "ot-02",
+        "ot-03",
+        "ot-04",
+        "ot-06",
+        "ot-07",
+        "ot-08",
+        "ot-10",
+        "ot-11",
+        "ot-16",
+        "ot-17",
+        "ot-18",
+        "ot-19",
+        "ot-20",
+        "ot-23",
+        "ot-24",
+        "ot-25",
+        "ot-27",
+        "ot-33",
+        "ot-34"
+      ],
+      "lost": [],
+      "jointly_returned": 40,
+      "bytes": [
+        151900,
+        151864
+      ],
+      "mean_bytes": [
+        3797.5,
+        3796.6
+      ],
+      "byte_change_pct": -0.02
+    },
+    "latest": {
+      "before": "latest",
+      "after": "focused",
+      "gained": [
+        "ot-01",
+        "ot-02",
+        "ot-05",
+        "ot-06",
+        "ot-15",
+        "ot-16",
+        "ot-19",
+        "ot-21",
+        "ot-22",
+        "ot-25",
+        "ot-27",
+        "ot-29",
+        "ot-31",
+        "ot-33"
+      ],
+      "lost": [
+        "ot-28"
+      ],
+      "jointly_returned": 40,
+      "bytes": [
+        151919,
+        151864
+      ],
+      "mean_bytes": [
+        3798.0,
+        3796.6
+      ],
+      "byte_change_pct": -0.04
+    }
+  },
+  "focused_failed": [
+    "ot-28",
+    "ot-30"
+  ],
+  "repeat_identical_non_timing_rows_per_mode": 44,
+  "app_sha256": {
+    "memory/__init__.py": "b7b36f40a5d785204bc098e7c22b88aa77d143d7b8f49cf3fe20986e5f6e56d9",
+    "memory/context.py": "a71c624f41c17a4250fa6016d077fa3d6db397370891408eb12808a870fbf6c2",
+    "memory/focus.py": "57b28cf08bcbfd68c2790fc7fa3f7a8d3aaaecc79862182a8e089d7906774a9c",
+    "memory/observations.py": "7273452599532c8c8840ed173cba1aaca43ca8eca685319b1e80d6183381572c",
+    "memory/recall.py": "94ebf16d5e084357a3cafce216a59fa1a3aaae4d9d267b26a4f37fa2c82f54fa",
+    "memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+    "memory/summarizer.py": "cd05abf09c874b15915f0ef78b43c00441ff017aaf23167afdb2d64614d8c1c5",
+    "agents/tool_loop.py": "f53a3d24bbe8b7d2d95c147344438afb8bbaeb50156781e8e374e222beee8503",
+    "config/settings.py": "b617a8ef888eb18308f5e8c7ae53ef14e523c04bae2401c63be4ace8fda1a0fe"
+  },
+  "candidate_upstream_simulation": "For each new arm, applying observation_for_model and packing JSON before prepare_messages produced identical messages or the same LLMOutputError on all 44 cases.",
+  "first_candidate_source_utf8": {
+    "memory/context.py": "\"\"\"Request-local context, bounded model inputs, and complete-call accounting.\r\n\r\nNo framework messages or hidden global conversation state: one ContextVar binds\r\nthe current request; every provider call receives a fresh bounded projection.\r\n\"\"\"\r\n\r\nfrom __future__ import annotations\r\n\r\nimport copy\r\nimport json\r\nimport re\r\nfrom collections.abc import AsyncIterator, Iterator\r\nfrom contextlib import contextmanager\r\nfrom contextvars import ContextVar\r\nfrom dataclasses import dataclass, field\r\nfrom typing import Any\r\n\r\nfrom app.config.settings import Settings\r\nfrom app.core.exceptions import ContextOverflow, LLMOutputError\r\nfrom app.core.task import ORDER,SKU\r\nfrom app.core.task import resolve_task as resolve_task\r\nfrom app.memory.observations import compact,fit\r\nfrom app.providers.base import LLMProvider, LLMResponse\r\nfrom app.schemas.chat import ChatMessage\r\nfrom app.schemas.common import TokenUsage\r\n\r\n\r\n@dataclass\r\nclass TurnContext:\r\n    stage: str = \"default\"\r\n    summary: str = \"\"\r\n    history: list[ChatMessage] = field(default_factory=list)\r\n    task: dict[str, Any] = field(default_factory=dict)\r\n    knowledge_version: str | None = None\r\n    usage: TokenUsage = field(default_factory=TokenUsage)\r\n    calls: list[dict[str, Any]] = field(default_factory=list)\r\n\r\n\r\n_turn: ContextVar[TurnContext | None] = ContextVar(\"turn_context\", default=None)\r\n\r\n\r\n@contextmanager\r\ndef turn_context(context: TurnContext) -> Iterator[None]:\r\n    token = _turn.set(context)\r\n    try:\r\n        yield\r\n    finally:\r\n        _turn.reset(token)\r\n\r\n\r\ndef set_stage(stage: str) -> None:\r\n    ctx = _turn.get()\r\n    if ctx is not None:\r\n        ctx.stage = stage\r\n\r\n\r\ndef encoded_size(value: Any) -> int:\r\n    \"\"\"Conservative UTF-8 byte estimate, including serialized message/tool fields.\"\"\"\r\n    return len(json.dumps(value, ensure_ascii=False, separators=(\",\", \":\")).encode(\"utf-8\"))\r\n\r\n\r\ndef project_result(value: Any, *, depth: int = 0) -> Any:\r\n    \"\"\"Bound large observations while keeping JSON valid and key business fields.\"\"\"\r\n    if isinstance(value, str):\r\n        return value if len(value) <= 600 else value[:600] + \"…[truncated]\"\r\n    if isinstance(value, dict):\r\n        return {k: project_result(v, depth=depth + 1) for k, v in value.items()}\r\n    if isinstance(value, list):\r\n        return [project_result(v, depth=depth + 1) for v in value[: (3 if depth > 0 else 6)]]\r\n    return value\r\n\r\n\r\ndef background_for(ctx: TurnContext) -> dict[str,Any]:\r\n    \"\"\"Project only fields that the stage needs. The resolved question carries\r\n    the subject for routing and retrieval. The order of these keys is stable.\r\n    \"\"\"\r\n    if ctx.stage in {\"verify\",\"summary\",\"retrieval\",\"intent\",\"route\"}:\r\n        return {}\r\n    task=ctx.task\r\n    fields:dict[str,Any]={}\r\n    source=task.get(\"source\",\"none\")\r\n    if source in {\"reference\",\"case\",\"explicit\"} and task.get(\"verified\") or (\r\n        ctx.stage==\"default\" and \"source\" not in task\r\n    ):\r\n        order=task.get(\"active_order_id\")\r\n        if isinstance(order,str) and ORDER.fullmatch(order):\r\n            fields[\"active_order_id\"]=order\r\n    if source in {\"catalog\",\"sku_reference\",\"sku_explicit\"} and SKU.fullmatch(str(task.get(\"active_sku\",\"\"))):\r\n        fields[\"active_sku\"]=task[\"active_sku\"]\r\n    if ctx.stage==\"tools\":\r\n        goals=[\r\n            {\"kind\":g[\"kind\"],\"mode\":g[\"mode\"]}\r\n            for g in task.get(\"goals\",[])\r\n            if g.get(\"kind\") in {\"order\",\"logistics\",\"product\",\"refund\",\"return\",\"refund_status\",\"cancel\"}\r\n            and g.get(\"mode\") in {\"read\",\"consult\",\"apply\",\"excluded\"}\r\n        ]\r\n        if goals:\r\n            fields[\"goals\"]=goals\r\n    return {\"task\":fields} if fields else {}\r\n\r\n\r\n_EMAIL=re.compile(r\"[\\w.+-]+@[\\w.-]+\\.[A-Za-z]{2,}\",re.ASCII)\r\n_PHONE=re.compile(r\"(?<!\\d)(?:\\+?86[ -]?)?1[3-9]\\d(?:[ -]?\\d){8}(?!\\d)\")\r\n_SECRET=re.compile(r\"(?:(?:手机验证码|验证码|密码|口令|卡密|身份证号?|银行卡号|信用卡号)[为是：:\\s]*)(?:[0-9a-zA-Z!@$%&*_.-]{4,})\",re.I)\r\n_ID=re.compile(r\"(?<![0-9A-Za-z])\\d{17}[\\dXx](?![0-9A-Za-z])\")\r\n\r\n\r\ndef mask_contact(value:str) -> str:\r\n    \"\"\"Minimize common contact and credential strings; no general PII guarantee.\"\"\"\r\n    for pattern in (_EMAIL,_PHONE,_SECRET,_ID):\r\n        value=pattern.sub(\"[已隐藏]\",value)\r\n    return value\r\n\r\n\r\n_PRIVATE = frozenset({\r\n    \"user_id\",\"user_name\",\"customer_name\",\"customer_id\",\"real_name\",\"id_card\",\"identity_no\",\"address\",\r\n    \"shipping_address\",\"delivery_address\",\"recipient\",\"recipient_name\",\"city\",\"postal_code\",\"proof_ref\",\r\n    \"email\",\"phone\",\"mobile\",\"mobile_phone\",\"contact\",\"token\",\"authorization\",\"api_key\",\"password\",\r\n    \"reason\",\"fallback_error\",\r\n})\r\n\r\ndef _private_field(key:str)->bool:\r\n    normalized=re.sub(r\"(?<=[a-z])(?=[A-Z])\",\"_\",key).lower()\r\n    return normalized in _PRIVATE or normalized.startswith((\"receiver_\",\"recipient_\"))\r\n\r\ndef observation_for_model(item:Any)->Any:\r\n    \"\"\"Keep live order facts, strip identifiers not needed for decisions.\"\"\"\r\n    if isinstance(item,dict):\r\n        return {k:observation_for_model(v) for k,v in item.items()\r\n            if not _private_field(k)}\r\n    if isinstance(item,list):\r\n        return [observation_for_model(v) for v in item]\r\n    if isinstance(item,str):\r\n        return mask_contact(item)\r\n    return item\r\n\r\n\r\ndef render_observations(items:list[dict[str,Any]],query:str,*,budget:int=3700)->str:\r\n    \"\"\"Constrain tool evidence embedded in generation / verification prompts.\"\"\"\r\n    safe=observation_for_model(items)\r\n    outputs=fit(safe,mask_contact(query),budget-1-len(safe))\r\n    text=\"[\"+\",\".join(outputs)+\"]\"\r\n    if len(text.encode())>budget:\r\n        # Never infer a live status from an empty or incomplete receipt.\r\n        return '{\"truncated\":true,\"error\":\"证据过长，请缩小查询范围\"}'\r\n    return text\r\n\r\ndef _observation(raw:str)->Any:\r\n    try:\r\n        return observation_for_model(json.loads(raw))\r\n    except (ValueError,RecursionError):\r\n        return {\"preview\":mask_contact(raw[:300]),\"truncated\":True}\r\n\r\ndef prepare_messages(\r\n    messages: list[dict[str, Any]],\r\n    tools: list[dict[str, Any]] | None,\r\n    settings: Settings,\r\n    max_tokens: int,\r\n    context: TurnContext | None = None,\r\n) -> list[dict[str, Any]]:\r\n    prepared = copy.deepcopy(messages)\r\n    limit = min(settings.token_budget, settings.model_context_limit)\r\n    reserve = max(max_tokens, settings.output_token_reserve)\r\n    input_limit = limit - reserve - max(256, limit // 10)\r\n    if input_limit <= 0:\r\n        raise LLMOutputError(\"context budget is smaller than the output reserve\")\r\n    background = background_for(context) if context else {}\r\n    observations:list[tuple[dict[str,Any],Any]]=[]\r\n    query=\"\"\r\n    for msg in prepared:\r\n        role=msg.get(\"role\")\r\n        raw=msg.get(\"content\")\r\n        if role==\"assistant\":\r\n            for call in msg.get(\"tool_calls\") or []:\r\n                fn=call.get(\"function\") or {}\r\n                arguments=fn.get(\"arguments\")\r\n                if isinstance(arguments,str):\r\n                    fn[\"arguments\"]=compact(_observation(arguments))\r\n            if isinstance(raw,str):\r\n                msg[\"content\"]=mask_contact(raw)\r\n        if role==\"user\" and isinstance(raw,str):\r\n            query=msg[\"content\"]=mask_contact(raw)\r\n        elif role==\"tool\":\r\n            data=_observation(raw) if isinstance(raw,str) else observation_for_model(raw)\r\n            msg[\"content\"]=compact(data)\r\n            observations.append((msg,data))\r\n    prefix = {\r\n        \"role\": \"user\",\r\n        \"content\": \"对象索引（只用于定位，请重新查证。操作需单独确认）：\\n\",\r\n    }\r\n    position=next((i for i,m in enumerate(prepared) if m.get(\"role\")!=\"system\"),len(prepared))\r\n\r\n    def assembled() -> list[dict[str, Any]]:\r\n        if not background:\r\n            return prepared\r\n        return (\r\n            prepared[:position]\r\n            + [\r\n                {\r\n                    **prefix,\r\n                    \"content\": prefix[\"content\"] + json.dumps(background, ensure_ascii=False,separators=(\",\",\":\")),\r\n                }\r\n            ]\r\n            + prepared[position:]\r\n        )\r\n\r\n    def size() -> int:\r\n        return encoded_size({\"messages\": assembled(), \"tools\": tools or []})\r\n\r\n    if observations and size()>input_limit:\r\n        for message,_ in observations:\r\n            message[\"content\"]=\"\"\r\n        projected=fit([data for _,data in observations],query,input_limit-size(),\r\n            settings.observation_mode,escaped=True)\r\n        for (message,_),payload in zip(observations,projected,strict=True):\r\n            message[\"content\"]=payload\r\n    # Remove oldest COMPLETE tool groups only. Never orphan a tool_call_id.\r\n    while size() > input_limit:\r\n        starts = [i for i,m in enumerate(prepared) if m.get(\"tool_calls\")]\r\n        start = starts[0] if len(starts)>1 else None\r\n        if start is None:\r\n            break\r\n        end = start + 1\r\n        expected = {c[\"id\"] for c in prepared[start][\"tool_calls\"]}\r\n        seen: set[str] = set()\r\n        while end < len(prepared) and prepared[end].get(\"role\") == \"tool\":\r\n            seen.add(prepared[end].get(\"tool_call_id\", \"\"))\r\n            end += 1\r\n        if seen != expected or end == len(prepared) or end-start-1!=len(expected):\r\n            break  # Keep the latest observation; fail safely if it cannot fit.\r\n        del prepared[start:end]\r\n    if size() > input_limit:\r\n        raise LLMOutputError(\r\n            \"mandatory context exceeds the configured budget; no model request sent\"\r\n        )\r\n    return assembled()\r\n\r\n\r\nclass ContextualLLM:\r\n    \"\"\"Provider adapter shared by routing, rewriting, planning, generation and checks.\"\"\"\r\n\r\n    def __init__(self, provider: LLMProvider, settings: Settings) -> None:\r\n        self.provider = provider\r\n        self.settings = settings\r\n\r\n    async def ping(self) -> bool:\r\n        return await self.provider.ping()\r\n\r\n    async def aclose(self) -> None:\r\n        closer = getattr(self.provider, \"aclose\", None)\r\n        if closer:\r\n            await closer()\r\n\r\n    async def generate(\r\n        self,\r\n        messages: list[dict[str, Any]],\r\n        *,\r\n        temperature: float = 0.0,\r\n        max_tokens: int = 1024,\r\n        response_format: dict[str, str] | None = None,\r\n        tools: list[dict[str, Any]] | None = None,\r\n    ) -> LLMResponse:\r\n        context = _turn.get()\r\n        try:\r\n            bounded = prepare_messages(messages, tools, self.settings, max_tokens, context)\r\n        except LLMOutputError as exc:\r\n            if context:\r\n                context.calls.append({\"stage\":context.stage,\"skipped\":\"context_overflow\"})\r\n            raise ContextOverflow(exc.message) from exc\r\n        size=encoded_size({\"messages\": bounded, \"tools\": tools or []})\r\n        record:dict[str,Any]={\"stage\":context.stage if context else \"default\",\"input_estimate\":size,\"input_bytes\":size,\r\n            \"projected_fields\":list(background_for(context).get(\"task\",{})) if context else [],\r\n            \"tool_schema_count\":len(tools or []),\"removed_messages\":max(0,len(messages)+int(bool(context and background_for(context)))-len(bounded))}\r\n        try:\r\n            response = await self.provider.generate(\r\n                bounded,\r\n                temperature=temperature,\r\n                max_tokens=max_tokens,\r\n                response_format=response_format,\r\n                tools=tools,\r\n            )\r\n        except Exception as exc:\r\n            if context:\r\n                context.calls.append({**record,\"error_type\":type(exc).__name__})\r\n            raise\r\n        if context is not None:\r\n            for name in (\"prompt_tokens\", \"completion_tokens\", \"total_tokens\"):\r\n                setattr(\r\n                    context.usage,\r\n                    name,\r\n                    getattr(context.usage, name) + getattr(response.usage, name),\r\n                )\r\n            context.calls.append(\r\n                {\r\n                    **record,\r\n                    \"usage\": response.usage.model_dump(),\r\n                    \"tool_calls\": len(response.tool_calls),\r\n                }\r\n            )\r\n        return response\r\n\r\n    async def stream(\r\n        self,\r\n        messages: list[dict[str, str]],\r\n        *,\r\n        temperature: float = 0.0,\r\n        max_tokens: int = 1024,\r\n        response_format: dict[str, str] | None = None,\r\n    ) -> AsyncIterator[str]:\r\n        response = await self.generate(\r\n            messages,\r\n            temperature=temperature,\r\n            max_tokens=max_tokens,\r\n            response_format=response_format,\r\n        )\r\n        yield response.content\r\n",
+    "memory/observations.py": "\"\"\"Read-only projections of e-commerce tool observations for model calls.\r\n\r\nKeep the original record available to the application. A projection is not a\r\nreceipt, an authorization, or a source of quantities for a write. We never\r\nassign an omitted row's ID to an excerpt of another row.\r\n\"\"\"\r\nfrom __future__ import annotations\r\n\r\nimport json\r\nimport re\r\nfrom collections import Counter\r\nfrom collections.abc import Sequence\r\nfrom datetime import datetime, timezone\r\nfrom typing import Any, Literal\r\n\r\nMode = Literal[\"head\",\"latest\",\"focused\"]\r\n_ID_KEYS = (\"sku\",\"sku_id\",\"order_id\",\"item_id\",\"product_id\",\"refund_id\",\"case_id\",\"tracking_no\",\"chunk_id\",\"document_id\",\"coupon_code\",\"id\",\"code\")\r\n_TEXT_KEYS = (\"name\",\"title\",\"product_name\",\"section\",\"description\",\"content\",\"detail\",\"message\",\"text\",\"tags\",\"status\",\"label\")\r\n_BAD = re.compile(r\"failed|failure|error|declined|rejected|blocked|exception|delayed|lost|cancelled|拒|异常|丢失|失败|延迟|被退回\",re.I)\r\n_TERM = re.compile(r\"[a-z\\d]+(?:[-_][a-z\\d]+)*|[\\u4e00-\\u9fff]+\",re.I)\r\n_ORDINAL = re.compile(r\"第\\s*([1-9]\\d{0,3}|[一二三四五六七八九十两])\\s*(?:个|款|条|行|项|件|笔|种)\")\r\n_TIERS = ((8,480),(5,240),(3,150),(2,100),(1,64),(1,24))\r\n_MAX_DEPTH=16\r\n\r\ndef compact(item: Any)->str:\r\n    return json.dumps(item,ensure_ascii=False,separators=(\",\",\":\"))\r\n\r\ndef _terms(query:str)->set[str]:\r\n    tokens=set()\r\n    for term in _TERM.findall(query.casefold()):\r\n        if term.isascii():\r\n            tokens.add(term)\r\n        else:\r\n            tokens.update(term[i:i+2] for i in range(len(term)-1))\r\n    return tokens\r\n\r\ndef _timestamp(row:Any)->float:\r\n    if not isinstance(row,dict):\r\n        return float(\"-inf\")\r\n    for key in (\"at\",\"created_at\",\"updated_at\",\"timestamp\",\"time\"):\r\n        raw=row.get(key)\r\n        if isinstance(raw,str):\r\n            try:\r\n                dt=datetime.fromisoformat(raw.replace(\"Z\",\"+00:00\"))\r\n                return (dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)).timestamp()\r\n            except (ValueError,OverflowError,OSError):\r\n                continue\r\n    return float(\"-inf\")\r\n\r\ndef _ids(row:Any)->list[str]:\r\n    if isinstance(row,dict):\r\n        return [str(row[key]).casefold() for key in _ID_KEYS if row.get(key)]\r\n    return []\r\n\r\ndef _signal(row:Any)->str:\r\n    if isinstance(row,dict):\r\n        return \" \".join(str(row[k])[:8192] for k in _TEXT_KEYS if row.get(k))\r\n    return str(row)[:8192]\r\n\r\ndef _rank(rows:list[Any],field:str,query:str,mode:Mode)->list[int]:\r\n    \"\"\"Return *priority* order. The projection restores original source order.\"\"\"\r\n    indices=list(range(len(rows)))\r\n    if mode==\"head\" or len(indices)<2:\r\n        return indices\r\n    by_time=field in {\"events\",\"history\",\"logs\",\"timeline\",\"tracking_events\"}\r\n    latest=sorted(indices,key=lambda i:(_timestamp(rows[i]),i),reverse=True) if by_time else indices[::-1]\r\n    if mode==\"latest\":\r\n        return latest\r\n    query=query.casefold()\r\n    qterms=_terms(query)\r\n    texts=[_signal(r) for r in rows]\r\n    matches=[qterms.intersection(_terms(t)) for t in texts]\r\n    counts=Counter(t for ts in matches for t in ts)\r\n    positions=set()\r\n    if field in {\"items\",\"products\",\"results\",\"orders\",\"refunds\",\"lines\",\"variants\"}:\r\n        if \"最后\" in query or \"末尾\" in query:\r\n            positions.add(indices[-1])\r\n        for n in _ORDINAL.findall(query):\r\n            positions.add((int(n) if n.isdigit() else \"一二三四五六七八九十\".find(n.replace(\"两\",\"二\"))+1)-1)\r\n    if by_time and re.search(\"最初|起初|第一条|首次|最早\",query):\r\n        positions.add(latest[-1])\r\n    identifiers={x for x in _TERM.findall(query) if x.isascii()}\r\n    target=[any(code in identifiers for code in _ids(row)) for row in rows]\r\n    failure=[bool(_BAD.search(t)) for t in texts]\r\n    wants_exception=bool(_BAD.search(query))\r\n    def priority(i:int)->tuple[float,...]:\r\n        lexical=sum(1/counts[t] for t in sorted(matches[i]) if counts[t]<len(rows))\r\n        return (\r\n            float(target[i]),float(i in positions),float(failure[i] and wants_exception),\r\n            float(by_time and i==latest[0] and not wants_exception),\r\n            lexical,float(failure[i]),float(i==0),float(i==len(rows)-1),-float(i),\r\n        )\r\n    return sorted(indices,key=priority,reverse=True)\r\n\r\ndef _excerpt(text:str,maximum:int,query:str,mode:Mode)->str:\r\n    if mode==\"head\":\r\n        return text[:maximum]+\"…\"\r\n    if mode==\"latest\":\r\n        return \"…\"+text[-maximum:]\r\n    # An excerpt never joins disjoint portions into a new sentence.\r\n    terms=_terms(query)\r\n    stride=max(1,maximum//2)\r\n    offsets=list(range(0,min(len(text)-maximum,8192),stride))+[len(text)-maximum]\r\n    start=max(offsets,key=lambda i:len(terms.intersection(_terms(text[i:i+maximum]))))\r\n    return (\"…\" if start else \"\")+text[start:start+maximum]+(\"…\" if start+maximum<len(text) else \"\")\r\n\r\ndef variants(item:Any,query:str,mode:Mode=\"focused\")->list[str]:\r\n    \"\"\"Strictly shrinking alternatives, always derived from the same redacted value.\"\"\"\r\n    outputs=[compact(item)]\r\n    limit=len(outputs[0].encode())\r\n    ranks:dict[int,list[int]]={}\r\n    for keep,chars in _TIERS:\r\n        omitted=0\r\n        def visit(value:Any,key:str,depth:int)->Any:\r\n            nonlocal omitted\r\n            if depth>_MAX_DEPTH:\r\n                omitted+=1\r\n                return {\"truncated\":True}\r\n            if isinstance(value,dict):\r\n                return {k:visit(v,k,depth+1) for k,v in value.items()}\r\n            if isinstance(value,list):\r\n                if len(value)<=keep:\r\n                    return [visit(v,key,depth+1) for v in value]\r\n                omitted+=len(value)-keep\r\n                if id(value) not in ranks:\r\n                    ranks[id(value)]=_rank(value,key,query,mode)\r\n                return [visit(value[i],key,depth+1) for i in sorted(ranks[id(value)][:keep])]\r\n            if isinstance(value,str) and len(value)>chars and key not in (*_ID_KEYS,\"section\",\"knowledge_version\",\"policy_version\",\"at\",\"created_at\",\"updated_at\",\"name\",\"status\"):\r\n                omitted+=1\r\n                return _excerpt(value,chars,query,mode)\r\n            return value\r\n        payload=visit(item,\"\",0)\r\n        if not omitted:\r\n            continue\r\n        if not isinstance(payload,dict):\r\n            payload={\"preview\":payload}\r\n        payload[\"truncated\"]=True\r\n        raw=compact(payload)\r\n        size=len(raw.encode())\r\n        if size<limit:\r\n            outputs.append(raw)\r\n            limit=size\r\n    return outputs\r\n\r\ndef fit(observations:Sequence[Any],query:str,budget:int,mode:Mode=\"focused\",*,escaped:bool=False)->list[str]:\r\n    \"\"\"Share a byte budget. Shrink the largest remaining result first.\r\n\r\n    The caller deals with unsatisfiable budgets using complete-call removal\r\n    or a safe failure. An envelope/identifier is never cut into invalid JSON.\r\n    \"\"\"\r\n    def cost(s:str)->int:\r\n        return len(compact(s).encode())-2 if escaped else len(s.encode())\r\n    result=[compact(item) for item in observations]\r\n    sizes=[cost(s) for s in result]\r\n    options:dict[int,list[str]]={}\r\n    while sum(sizes)>budget:\r\n        eligible=[i for i in range(len(sizes)) if options.get(i,True)]\r\n        if not eligible:\r\n            break\r\n        i=max(eligible,key=lambda n:sizes[n])\r\n        if i not in options:\r\n            options[i]=list(reversed(variants(observations[i],query,mode)[1:]))\r\n        if options[i]:\r\n            result[i]=options[i].pop()\r\n            sizes[i]=cost(result[i])\r\n    return result\r\n",
+    "agents/tool_loop.py": "\"\"\"Bounded model/tool/observation loop. Tool permissions are enforced by code.\"\"\"\r\n\r\nfrom __future__ import annotations\r\n\r\nimport json\r\nfrom collections.abc import AsyncIterator\r\nfrom typing import cast\r\n\r\nfrom sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker\r\n\r\nfrom app.agents.nodes.executor import executor_node\r\nfrom app.agents.nodes.planner import (\r\n    Planner,\r\n    planner_node,\r\n    prepare_plan,\r\n)\r\nfrom app.agents.state import AgentState\r\nfrom app.agents.tool_catalog import schemas, selection\r\nfrom app.config.settings import Settings\r\nfrom app.core.enums import ToolRisk\r\nfrom app.core.exceptions import AppError, LLMOutputError, LLMProviderError\r\nfrom app.core.request_scope import request_session\r\nfrom app.core.task import orders_in\r\nfrom app.memory.context import observation_for_model\r\nfrom app.prompts.tool_loop import TOOL_LOOP_SYSTEM\r\nfrom app.providers.base import LLMProvider\r\nfrom app.providers.fake import OfflineLLMProvider\r\nfrom app.retrieval.snapshots import current_snapshot\r\nfrom app.schemas.agent import AgentPlan, PlanStep, ToolResult\r\nfrom app.schemas.retrieval import RetrievedChunk\r\nfrom app.tools.permissions import WRITE_RISKS\r\nfrom app.tools.registry import ToolRegistry\r\n\r\n\r\ndef knowledge_chunks(state: AgentState, results: list[ToolResult]) -> list[RetrievedChunk]:\r\n    \"\"\"Only attach evidence present in this request's pinned knowledge snapshot.\"\"\"\r\n    prior = {c.chunk_id: c for c in state.get(\"retrieved_chunks\") or []}\r\n    snapshot = current_snapshot()\r\n    if snapshot:\r\n        found = {\r\n            item.get(\"chunk_id\")\r\n            for result in results\r\n            if result.success and result.name == \"search_knowledge\"\r\n            for item in result.output.get(\"chunks\", [])\r\n            if isinstance(item, dict)\r\n        }\r\n        prior.update({c.chunk_id: c for c in snapshot.chunks if c.chunk_id in found})\r\n    return list(prior.values())\r\n\r\n\r\nclass ToolLoop:\r\n    def __init__(\r\n        self,\r\n        llm: LLMProvider,\r\n        planner: Planner,\r\n        registry: ToolRegistry,\r\n        settings: Settings,\r\n        session_factory: async_sessionmaker[AsyncSession] | None = None,\r\n    ) -> None:\r\n        self.llm, self.planner, self.registry, self.settings = llm, planner, registry, settings\r\n        self.session_factory = session_factory\r\n\r\n    async def _execute(self, state: AgentState, offered: frozenset[str] | None = None) -> dict:\r\n        if self.session_factory is None:\r\n            return await executor_node(\r\n                state, registry=self.registry, settings=self.settings, offered=offered\r\n            )\r\n        async with request_session(self.session_factory) as db:\r\n            result = await executor_node(\r\n                state, registry=self.registry, settings=self.settings, offered=offered\r\n            )\r\n            await db.commit()\r\n            return result\r\n\r\n    async def stream(self, initial: AgentState) -> AsyncIterator[dict[str, dict]]:\r\n        state = initial.copy()\r\n\r\n        def emit(stage: str, update: dict) -> dict[str, dict]:\r\n            state.update(cast(AgentState, update))\r\n            return {stage: update}\r\n\r\n        if state.get(\"clarification\"):\r\n            yield emit(\"plan_tasks\", {\"loop_stop_reason\": \"needs_information\"})\r\n            return\r\n        if isinstance(self.llm, OfflineLLMProvider):\r\n            yield emit(\"plan_tasks\", await planner_node(state, self.planner))\r\n            # Offline mode uses existing deterministic skill plans, never fake reasoning.\r\n            update = await self._execute(state)\r\n            update[\"retrieved_chunks\"] = knowledge_chunks(state, update.get(\"tool_results\") or [])\r\n            yield emit(\"execute_tools\", update)\r\n            return\r\n\r\n        query = state.get(\"resolved_query\") or state[\"user_query\"]\r\n        selected = selection(state, self.registry)\r\n        allowed = selected.names\r\n        if not allowed:\r\n            yield emit(\r\n                \"plan_tasks\",\r\n                {\r\n                    \"loop_stop_reason\": \"no_allowed_tools\",\r\n                    \"tool_results\": [\r\n                        ToolResult(name=\"tool_policy\", success=False, error=\"当前没有授权工具\")\r\n                    ],\r\n                },\r\n            )\r\n            return\r\n        # Freeze the disclosed subset across observations. The executor independently\r\n        # rechecks permissions and can narrow the original scope, never extend it.\r\n        catalog = schemas(self.registry, allowed)\r\n        messages = [\r\n            {\r\n                \"role\": \"system\",\r\n                \"content\": TOOL_LOOP_SYSTEM.format(skill_context=selected.guidance),\r\n            },\r\n            {\"role\": \"user\", \"content\": query},\r\n        ]\r\n        results = list(state.get(\"tool_results\") or [])\r\n        seen: set[str] = set()\r\n        attempts = state.get(\"step_count\", 0)\r\n        duplicates = 0\r\n        for round_index in range(self.settings.max_agent_steps):\r\n            if attempts >= self.settings.max_tool_calls:\r\n                break\r\n            try:\r\n                response = await self.llm.generate(messages, tools=catalog, max_tokens=768)\r\n            except (LLMProviderError, LLMOutputError):\r\n                yield emit(\"plan_tasks\", {\"loop_stop_reason\": \"model_unavailable\"})\r\n                return\r\n            if not response.tool_calls:\r\n                yield emit(\"plan_tasks\", {\"loop_stop_reason\": \"model_finished\"})\r\n                return\r\n            messages.append(response.as_message())\r\n            yield emit(\"plan_tasks\", {\"tool_trace\": list(messages)})\r\n            for call in response.tool_calls:\r\n                if attempts >= self.settings.max_tool_calls:\r\n                    yield emit(\"execute_tools\", {\"loop_stop_reason\": \"tool_limit\"})\r\n                    return\r\n                attempts += 1\r\n                risk = ToolRisk.READ\r\n                try:\r\n                    if call.name not in allowed:\r\n                        raise ValueError(\"tool is not available for this skill\")\r\n                    tool = self.registry.get(call.name)\r\n                    risk = tool.risk\r\n                    arguments = json.loads(call.arguments)\r\n                    if not isinstance(arguments, dict):\r\n                        raise ValueError(\"arguments must be a JSON object\")\r\n                    fingerprint = json.dumps(\r\n                        [call.name, arguments], sort_keys=True, ensure_ascii=False\r\n                    )\r\n                    if \"order_id\" in arguments and orders_in(query) != [arguments[\"order_id\"]]:\r\n                        raise ValueError(\"请先核对本轮订单号\")\r\n                    if fingerprint in seen:\r\n                        duplicates += 1\r\n                        if duplicates >= 2:\r\n                            yield emit(\r\n                                \"execute_tools\",\r\n                                {\"loop_stop_reason\": \"no_progress\", \"step_count\": attempts},\r\n                            )\r\n                            return\r\n                        raise ValueError(\r\n                            \"duplicate tool and arguments; use the previous observation\"\r\n                        )\r\n                    duplicates = 0\r\n                    seen.add(fingerprint)\r\n                    step = PlanStep(\r\n                        step_id=round_index + 1,\r\n                        goal=\"next action\",\r\n                        tool_name=call.name,\r\n                        arguments=arguments,\r\n                    )\r\n                    plan = AgentPlan(steps=[step], rationale=\"native_tool_call\")\r\n                    prepared = prepare_plan(state, plan, self.registry)\r\n                    if (prepared.get(\"extra\") or {}).get(\"missing_order_id\"):\r\n                        yield emit(\"plan_tasks\", prepared)\r\n                        return\r\n                    if not prepared[\"plan\"].steps:\r\n                        raise ValueError(\"the current request does not authorize this action\")\r\n                    tool.parse(arguments)\r\n                    yield emit(\"plan_tasks\", prepared)\r\n                    if prepared.get(\"pending_action\"):\r\n                        yield emit(\"execute_tools\", {\"loop_stop_reason\": \"awaiting_confirmation\"})\r\n                        return\r\n                    if risk in WRITE_RISKS:\r\n                        raise ValueError(\"writes must use the persisted confirmation executor\")\r\n                    update = await self._execute(state, allowed)\r\n                    attempts = max(attempts, update.get(\"step_count\", 0))\r\n                    current = update.get(\"tool_results\") or []\r\n                    result = (\r\n                        current[-1]\r\n                        if current\r\n                        else ToolResult(name=call.name, success=False, error=\"no result\")\r\n                    )\r\n                    results.extend(current)\r\n                    update[\"tool_results\"] = list(results)\r\n                    update[\"retrieved_chunks\"] = knowledge_chunks(state, current)\r\n                    yield emit(\"execute_tools\", update)\r\n                except (ValueError, AppError) as exc:\r\n                    result = ToolResult(name=call.name, success=False, error=str(exc), risk=risk)\r\n                    results.append(result)\r\n                    yield emit(\r\n                        \"execute_tools\", {\"tool_results\": list(results), \"step_count\": attempts}\r\n                    )\r\n                messages.append(\r\n                    {\r\n                        \"role\": \"tool\",\r\n                        \"tool_call_id\": call.id,\r\n                        \"content\": json.dumps(\r\n                            observation_for_model(result.model_dump(mode=\"json\")), ensure_ascii=False, separators=(\",\",\":\")\r\n                        ),\r\n                    }\r\n                )\r\n                yield emit(\"execute_tools\", {\"tool_trace\": list(messages)})\r\n        yield emit(\r\n            \"execute_tools\",\r\n            {\r\n                \"loop_stop_reason\": \"tool_limit\"\r\n                if attempts >= self.settings.max_tool_calls\r\n                else \"budget_exhausted\"\r\n            },\r\n        )\r\n",
+    "config/settings.py": "\"\"\"Environment-backed settings with a cached accessor.\"\"\"\r\n\r\nfrom functools import lru_cache\r\nfrom typing import Literal\r\n\r\nfrom pydantic import Field, SecretStr\r\nfrom pydantic_settings import BaseSettings, SettingsConfigDict\r\n\r\n\r\nclass Settings(BaseSettings):\r\n    \"\"\"Environment-backed runtime configuration.\r\n\r\n    Secrets stay in SecretStr so accidental str() / logs do not leak keys.\r\n    \"\"\"\r\n\r\n    model_config = SettingsConfigDict(\r\n        env_file=\".env\",\r\n        env_file_encoding=\"utf-8\",\r\n        extra=\"ignore\",\r\n    )\r\n\r\n    app_env: Literal[\"development\", \"testing\", \"production\"] = \"development\"\r\n    app_name: str = \"adaptive-rag-cs\"\r\n    log_level: str = \"INFO\"\r\n    api_v1_prefix: str = \"/api/v1\"\r\n\r\n    deepseek_api_key: SecretStr = SecretStr(\"\")\r\n    deepseek_base_url: str = \"https://api.deepseek.com\"\r\n    deepseek_model: str = \"deepseek-flash\"\r\n    llm_timeout_seconds: float = 30.0\r\n    llm_max_retries: int = 3\r\n\r\n    embedding_api_key: SecretStr = SecretStr(\"\")\r\n    embedding_base_url: str = \"\"\r\n    embedding_model: str = \"bge-small-zh-v1.5\"\r\n    embedding_dim: int = 512\r\n    local_embedding_enabled: bool = True\r\n    local_embedding_model: str = \"BAAI/bge-small-zh-v1.5\"\r\n    local_embedding_device: str = \"\"\r\n    local_embedding_force: bool = False\r\n\r\n    cross_encoder_enabled: bool = True\r\n    cross_encoder_model: str = \"BAAI/bge-reranker-base\"\r\n    cross_encoder_device: str = \"\"\r\n    cross_encoder_max_length: int = 512\r\n    cross_encoder_force: bool = False\r\n\r\n    database_url: str = \"sqlite+aiosqlite:///./data/local/app.db\"\r\n    redis_url: str = \"\"\r\n    qdrant_url: str = \"\"\r\n    qdrant_collection: str = \"cs_knowledge\"\r\n\r\n    retrieval_top_k_simple: int = 3\r\n    retrieval_top_k_complex: int = 8\r\n    rrf_k: int = 60\r\n    rerank_top_n: int = 5\r\n    max_retrieval_hops: int = 3\r\n\r\n    observation_mode: Literal[\"focused\",\"head\",\"latest\"] = \"focused\"\r\n    token_budget: int = 16_000\r\n    model_context_limit: int = 16_000\r\n    output_token_reserve: int = 2_000\r\n    confirmation_ttl_seconds: int = 900\r\n    session_lease_seconds: int = Field(default=240, ge=1, le=270)\r\n    session_wait_seconds: float = Field(default=6.0, ge=0, le=20)\r\n    focus_idle_turns: int = Field(default=2, ge=0, le=10)\r\n    focus_ttl_seconds: int = Field(default=900, ge=1, le=86400)\r\n    knowledge_auto_bootstrap: bool = True\r\n\r\n    snapshot_timeout_seconds: float = Field(default=8.0, gt=0, le=60)\r\n    direct_order_workflow: bool = True\r\n    direct_catalog_workflow: bool = True\r\n    operational_facts: bool = True\r\n    lazy_knowledge: bool = True\r\n    semantic_intent: bool = True\r\n\r\n    max_agent_steps: int = 8\r\n    max_tool_calls: int = 6\r\n\r\n    rate_limit_per_minute: int = 60\r\n    retrieval_cache_ttl_seconds: int = 60\r\n    db_pool_size: int = 5\r\n    db_max_overflow: int = 10\r\n    db_pool_timeout: int = 30\r\n    customer_tokens: dict[str, SecretStr] = {}\r\n    demo_customer: bool = False\r\n    admin_api_token: SecretStr = SecretStr(\"\")\r\n    knowledge_dir: str = \"knowledge\"\r\n    unstructured_enabled: bool = True\r\n    unstructured_strategy: str = \"auto\"\r\n    unstructured_ocr_languages: str = \"chi_sim+eng\"\r\n    unstructured_force: bool = False\r\n    mcp_enabled: bool = True\r\n    mcp_remote_url: str = \"\"\r\n\r\n    @property\r\n    def llm_configured(self) -> bool:\r\n        return bool(self.deepseek_api_key.get_secret_value())\r\n\r\n    @property\r\n    def embedding_configured(self) -> bool:\r\n        return bool(self.embedding_api_key.get_secret_value() and self.embedding_base_url)\r\n\r\n    @property\r\n    def local_embedding_configured(self) -> bool:\r\n        \"\"\"True when production will attempt to load the local dense model.\"\"\"\r\n        return self.local_embedding_enabled and (\r\n            self.app_env != \"testing\" or self.local_embedding_force\r\n        )\r\n\r\n    @property\r\n    def cross_encoder_configured(self) -> bool:\r\n        \"\"\"True when production path will attempt to load the Cross-Encoder.\r\n\r\n        Tests stay on lexical fallback unless CROSS_ENCODER_FORCE is set.\r\n        \"\"\"\r\n        return self.cross_encoder_enabled and (\r\n            self.app_env != \"testing\" or self.cross_encoder_force\r\n        )\r\n\r\n    @property\r\n    def unstructured_configured(self) -> bool:\r\n        \"\"\"True when ingest will attempt Unstructured partition.\r\n\r\n        Tests stay on markdown heading split unless UNSTRUCTURED_FORCE is set.\r\n        \"\"\"\r\n        return self.unstructured_enabled and (self.app_env != \"testing\" or self.unstructured_force)\r\n\r\n    @property\r\n    def redis_configured(self) -> bool:\r\n        return bool(self.redis_url)\r\n\r\n    @property\r\n    def qdrant_configured(self) -> bool:\r\n        return bool(self.qdrant_url)\r\n\r\n    @property\r\n    def use_sqlite(self) -> bool:\r\n        return self.database_url.startswith(\"sqlite\")\r\n\r\n\r\n@lru_cache(maxsize=1)\r\ndef get_settings() -> Settings:\r\n    return Settings()\r\n\r\n\r\ndef clear_settings_cache() -> None:\r\n    \"\"\"Used by tests after monkeypatching environment variables.\"\"\"\r\n    get_settings.cache_clear()\r\n"
+  }
+}

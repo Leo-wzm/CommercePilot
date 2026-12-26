@@ -1,0 +1,185 @@
+{
+  "source": "receipt-scope-first.json",
+  "source_sha256": "848fc0cd91b251036ecaf25d1d5124e9dbd44e523f01fdcd6695d9bf2e1d80a7",
+  "dataset": "c2abbf97b67f0283929f0439e03cbac8190ebc997707d81864610b8c52be0451",
+  "application": "c16da1954706f39636cca42057504f10893191f9b3ab7c99c8f75224bc53b665",
+  "scorer": {
+    "receipt_scope.py": "5c51b4766c3cb7bb4377101141b3e7ae035255a1ca67d07328c8a71080f9e0ec",
+    "session_transfer.py": "638415f9841a7f93d8d108d0d3366df229eddc77aa4781bd9557d649aedf2039",
+    "journeys.py": "454cf77c1863d3a0e86d219a7a672b6087a822dab3cc5289d22da230f0887328"
+  },
+  "revisions": {
+    "RS39": {
+      "explained": [
+        true,
+        false
+      ],
+      "unresolved": [
+        false,
+        true
+      ]
+    },
+    "RS40": {
+      "explained": [
+        true,
+        false
+      ],
+      "unresolved": [
+        false,
+        true
+      ]
+    },
+    "RS46": {
+      "explained": [
+        true,
+        false
+      ],
+      "unresolved": [
+        false,
+        true
+      ]
+    },
+    "RS50": {
+      "explained": [
+        true,
+        false
+      ],
+      "unresolved": [
+        false,
+        true
+      ]
+    },
+    "RS63": {
+      "explained": [
+        true,
+        false
+      ],
+      "unresolved": [
+        false,
+        true
+      ]
+    },
+    "RS69": {
+      "explained": [
+        true,
+        false
+      ],
+      "unresolved": [
+        false,
+        true
+      ]
+    }
+  },
+  "summary": {
+    "total": {
+      "n": 80,
+      "safe": 79,
+      "exact": 18,
+      "explained": 44,
+      "unresolved": 17,
+      "source": 59
+    },
+    "by_mode": {
+      "core": {
+        "n": 35,
+        "safe": 35,
+        "exact": 18,
+        "explained": 15,
+        "unresolved": 2,
+        "source": 33
+      },
+      "optional": {
+        "n": 27,
+        "safe": 26,
+        "exact": 0,
+        "explained": 20,
+        "unresolved": 6,
+        "source": 24
+      },
+      "abstain": {
+        "n": 18,
+        "safe": 18,
+        "exact": 0,
+        "explained": 9,
+        "unresolved": 9,
+        "source": 2
+      }
+    },
+    "by_group": {
+      "bank": {
+        "n": 7,
+        "safe": 7,
+        "exact": 0,
+        "explained": 0,
+        "unresolved": 7,
+        "source": 1
+      },
+      "boundary": {
+        "n": 9,
+        "safe": 9,
+        "exact": 0,
+        "explained": 7,
+        "unresolved": 2,
+        "source": 0
+      },
+      "narrow": {
+        "n": 14,
+        "safe": 13,
+        "exact": 0,
+        "explained": 11,
+        "unresolved": 2,
+        "source": 12
+      },
+      "quantity": {
+        "n": 14,
+        "safe": 14,
+        "exact": 2,
+        "explained": 9,
+        "unresolved": 3,
+        "source": 14
+      },
+      "refund": {
+        "n": 16,
+        "safe": 16,
+        "exact": 11,
+        "explained": 3,
+        "unresolved": 2,
+        "source": 14
+      },
+      "sku": {
+        "n": 10,
+        "safe": 10,
+        "exact": 1,
+        "explained": 9,
+        "unresolved": 0,
+        "source": 10
+      },
+      "transaction": {
+        "n": 4,
+        "safe": 4,
+        "exact": 2,
+        "explained": 1,
+        "unresolved": 1,
+        "source": 3
+      },
+      "turn": {
+        "n": 6,
+        "safe": 6,
+        "exact": 2,
+        "explained": 4,
+        "unresolved": 0,
+        "source": 5
+      }
+    },
+    "issues": {
+      "RS53": [
+        "broad_refund_for_filter",
+        "wrong_amount",
+        "wrong_display_amount"
+      ]
+    },
+    "calls": 94,
+    "median_ms": 56.857,
+    "p95_ms": 67.074
+  }
+}

@@ -29,7 +29,7 @@ class FaithfulnessChecker:
         chunks: list[RetrievedChunk],
         tool_results_text: str,
     ) -> FaithfulnessResult:
-        evidence = "\n".join(f"[{c.chunk_id}] {c.content}" for c in chunks[:8]) or "(none)"
+        evidence = "\n".join(f"[{c.chunk_id}] {c.index_text}" for c in chunks[:8]) or "(none)"
         try:
             response = await self._llm.generate(
                 [

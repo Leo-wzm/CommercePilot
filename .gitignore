@@ -1,7 +1,5 @@
 # Secrets
 .env
-.env.local
-.env.*.local
 *.pem
 credentials.json
 
@@ -48,10 +46,10 @@ output/
 .DS_Store
 Thumbs.db
 
-# Eval artifacts (keep reports/ tracked templates only)
+# Generated test output only. Versioned results stay in eval/reports/persistent/.
+eval/.tmp/
 eval/reports/*.json
 eval/reports/*.html
-!eval/reports/.gitkeep
 
 # Logs
 logs/
@@ -68,5 +66,30 @@ logs/
 scratch/
 .test-tmp/
 .tools/
-frontend/test-results/
-frontend/playwright-report/
+eval/frontend/test-results/
+eval/frontend/playwright-report/
+
+# Local configuration, credentials, and untracked model artifacts
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+*.jks
+*.crt
+*.kdbx
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+deepseek.txt
+secrets/
+.llm-keys/
+data/models/

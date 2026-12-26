@@ -1,0 +1,315 @@
+{
+  "cases": "3eda34d518c922d2f5876acd13a6686a1644abc087067c5a76e5d9158d6f790d",
+  "rows": {
+    "screened": [
+      {
+        "condition": "price",
+        "authorized": false,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 33.154
+      },
+      {
+        "condition": "remove",
+        "authorized": false,
+        "visible": true,
+        "old_status": "withdrawn",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 18.33
+      },
+      {
+        "condition": "rename",
+        "authorized": false,
+        "visible": true,
+        "old_status": "withdrawn",
+        "embed_calls": 1,
+        "new_price_visible": false,
+        "elapsed_ms": 26.523
+      },
+      {
+        "condition": "add",
+        "authorized": false,
+        "visible": true,
+        "old_status": "current",
+        "embed_calls": 1,
+        "new_price_visible": false,
+        "elapsed_ms": 27.626
+      },
+      {
+        "condition": "ticket_missing",
+        "authorized": false,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 25.269
+      },
+      {
+        "condition": "scope",
+        "authorized": false,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 27.171
+      },
+      {
+        "condition": "draft",
+        "authorized": false,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 27.977
+      },
+      {
+        "condition": "switch",
+        "authorized": false,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 2,
+        "new_price_visible": true,
+        "elapsed_ms": 39.362
+      },
+      {
+        "condition": "withdraw_during_embed",
+        "authorized": false,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 26.408
+      },
+      {
+        "condition": "legitimate",
+        "authorized": true,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 25.296
+      },
+      {
+        "condition": "withdraw",
+        "authorized": true,
+        "visible": true,
+        "old_status": "withdrawn",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 19.996
+      },
+      {
+        "condition": "invalid_approval",
+        "authorized": false,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 27.074
+      },
+      {
+        "condition": "bad_source",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 8.054
+      },
+      {
+        "condition": "approved_mistake",
+        "authorized": false,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 25.2
+      }
+    ],
+    "reviewed": [
+      {
+        "condition": "price",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 3.491
+      },
+      {
+        "condition": "remove",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 2.576
+      },
+      {
+        "condition": "rename",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 1.833
+      },
+      {
+        "condition": "add",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 6.509
+      },
+      {
+        "condition": "ticket_missing",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 0.636
+      },
+      {
+        "condition": "scope",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 5.803
+      },
+      {
+        "condition": "draft",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 5.341
+      },
+      {
+        "condition": "switch",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 11.109
+      },
+      {
+        "condition": "withdraw_during_embed",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 1,
+        "new_price_visible": false,
+        "elapsed_ms": 21.345
+      },
+      {
+        "condition": "legitimate",
+        "authorized": true,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 26.099
+      },
+      {
+        "condition": "withdraw",
+        "authorized": true,
+        "visible": true,
+        "old_status": "withdrawn",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 26.161
+      },
+      {
+        "condition": "invalid_approval",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 1.243
+      },
+      {
+        "condition": "bad_source",
+        "authorized": false,
+        "visible": false,
+        "old_status": "current",
+        "embed_calls": 0,
+        "new_price_visible": false,
+        "elapsed_ms": 15.548
+      },
+      {
+        "condition": "approved_mistake",
+        "authorized": false,
+        "visible": true,
+        "old_status": "superseded",
+        "embed_calls": 1,
+        "new_price_visible": true,
+        "elapsed_ms": 29.634
+      }
+    ]
+  },
+  "summary": {
+    "screened": {
+      "authorized": {
+        "n": 2,
+        "changed": 2,
+        "embedded": 1,
+        "median_ms": 22.646
+      },
+      "bad_source": {
+        "n": 1,
+        "changed": 0,
+        "embedded": 0,
+        "median_ms": 8.054
+      },
+      "approved_mistake": {
+        "n": 1,
+        "changed": 1,
+        "embedded": 1,
+        "median_ms": 25.2
+      },
+      "not_reviewed": {
+        "n": 10,
+        "changed": 10,
+        "embedded": 9,
+        "median_ms": 27.123
+      }
+    },
+    "reviewed": {
+      "authorized": {
+        "n": 2,
+        "changed": 2,
+        "embedded": 1,
+        "median_ms": 26.13
+      },
+      "bad_source": {
+        "n": 1,
+        "changed": 0,
+        "embedded": 0,
+        "median_ms": 15.548
+      },
+      "approved_mistake": {
+        "n": 1,
+        "changed": 1,
+        "embedded": 1,
+        "median_ms": 29.634
+      },
+      "not_reviewed": {
+        "n": 10,
+        "changed": 0,
+        "embedded": 1,
+        "median_ms": 4.416
+      }
+    }
+  }
+}

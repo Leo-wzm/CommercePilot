@@ -1,0 +1,3708 @@
+{
+ "rows": [
+  {
+   "id": "M01",
+   "split": "dev",
+   "gold": "return_custom",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "missing_wrong_item",
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": "return_custom",
+     "tokens": 413
+    },
+    "all_users": {
+     "prediction": "return_custom",
+     "tokens": 345
+    },
+    "slots": {
+     "prediction": "return_custom",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "M02",
+   "split": "dev",
+   "gold": "gift_card",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": "gift_card",
+     "tokens": 412
+    },
+    "all_users": {
+     "prediction": "gift_card",
+     "tokens": 344
+    },
+    "slots": {
+     "prediction": "gift_card",
+     "tokens": 334
+    }
+   }
+  },
+  {
+   "id": "M03",
+   "split": "dev",
+   "gold": "membership_plus",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": "membership_plus",
+     "tokens": 412
+    },
+    "all_users": {
+     "prediction": "membership_plus",
+     "tokens": 344
+    },
+    "slots": {
+     "prediction": "membership_plus",
+     "tokens": 338
+    }
+   }
+  },
+  {
+   "id": "M04",
+   "split": "dev",
+   "gold": "price_protect",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "complaint_sla",
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": "complaint_sla",
+     "tokens": 408
+    },
+    "all_users": {
+     "prediction": "price_protect",
+     "tokens": 340
+    },
+    "slots": {
+     "prediction": "price_protect",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "M05",
+   "split": "dev",
+   "gold": "pickup_return",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "packaging_gift",
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": "packaging_gift",
+     "tokens": 412
+    },
+    "all_users": {
+     "prediction": "packaging_gift",
+     "tokens": 344
+    },
+    "slots": {
+     "prediction": "pickup_return",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "M06",
+   "split": "dev",
+   "gold": "cross_border",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "cross_border",
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": "cross_border",
+     "tokens": 410
+    },
+    "all_users": {
+     "prediction": "cross_border",
+     "tokens": 342
+    },
+    "slots": {
+     "prediction": "cross_border",
+     "tokens": 330
+    }
+   }
+  },
+  {
+   "id": "M07",
+   "split": "dev",
+   "gold": "warranty_battery",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "warranty_battery",
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": "warranty_battery",
+     "tokens": 414
+    },
+    "all_users": {
+     "prediction": "warranty_battery",
+     "tokens": 346
+    },
+    "slots": {
+     "prediction": "warranty_battery",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "M08",
+   "split": "dev",
+   "gold": "installment_huabei",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "installment_huabei",
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": "installment_huabei",
+     "tokens": 411
+    },
+    "all_users": {
+     "prediction": "installment_huabei",
+     "tokens": 343
+    },
+    "slots": {
+     "prediction": "installment_huabei",
+     "tokens": 331
+    }
+   }
+  },
+  {
+   "id": "M09",
+   "split": "dev",
+   "gold": "warranty_jewelry",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "shipping_address",
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": "return_custom",
+     "tokens": 411
+    },
+    "all_users": {
+     "prediction": "return_custom",
+     "tokens": 343
+    },
+    "slots": {
+     "prediction": "warranty_jewelry",
+     "tokens": 337
+    }
+   }
+  },
+  {
+   "id": "M10",
+   "split": "dev",
+   "gold": "return_electronics",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "return_electronics",
+     "tokens": 329
+    },
+    "window4": {
+     "prediction": "return_electronics",
+     "tokens": 408
+    },
+    "all_users": {
+     "prediction": "return_electronics",
+     "tokens": 340
+    },
+    "slots": {
+     "prediction": "return_electronics",
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "M11",
+   "split": "dev",
+   "gold": "points_expiry",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "points_expiry",
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": "points_expiry",
+     "tokens": 409
+    },
+    "all_users": {
+     "prediction": "points_expiry",
+     "tokens": 341
+    },
+    "slots": {
+     "prediction": "points_expiry",
+     "tokens": 335
+    }
+   }
+  },
+  {
+   "id": "M12",
+   "split": "dev",
+   "gold": "repair_onsite",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "warranty",
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": "repair_onsite",
+     "tokens": 411
+    },
+    "all_users": {
+     "prediction": "repair_onsite",
+     "tokens": 343
+    },
+    "slots": {
+     "prediction": "repair_onsite",
+     "tokens": 335
+    }
+   }
+  },
+  {
+   "id": "M13",
+   "split": "dev",
+   "gold": "coupons",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": "shipping_remote",
+     "tokens": 412
+    },
+    "all_users": {
+     "prediction": "shipping_remote",
+     "tokens": 344
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 343
+    }
+   }
+  },
+  {
+   "id": "M14",
+   "split": "dev",
+   "gold": "coupons",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": "coupons",
+     "tokens": 411
+    },
+    "all_users": {
+     "prediction": "coupons",
+     "tokens": 343
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "M15",
+   "split": "dev",
+   "gold": "live_presale",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "live_presale",
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": "live_presale",
+     "tokens": 412
+    },
+    "all_users": {
+     "prediction": "live_presale",
+     "tokens": 344
+    },
+    "slots": {
+     "prediction": "live_presale",
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "M16",
+   "split": "dev",
+   "gold": "shipping_remote",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "shipping_remote",
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": "shipping_remote",
+     "tokens": 437
+    },
+    "all_users": {
+     "prediction": "shipping_remote",
+     "tokens": 348
+    },
+    "slots": {
+     "prediction": "shipping_remote",
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "M17",
+   "split": "dev",
+   "gold": "return_apparel",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "return_apparel",
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": "return_apparel",
+     "tokens": 412
+    },
+    "all_users": {
+     "prediction": "return_apparel",
+     "tokens": 344
+    },
+    "slots": {
+     "prediction": "return_apparel",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "M18",
+   "split": "dev",
+   "gold": "return_food",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "return_food",
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": "return_food",
+     "tokens": 413
+    },
+    "all_users": {
+     "prediction": "return_food",
+     "tokens": 345
+    },
+    "slots": {
+     "prediction": "return_food",
+     "tokens": 338
+    }
+   }
+  },
+  {
+   "id": "M19",
+   "split": "dev",
+   "gold": "invoice_vat",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "invoice_vat",
+     "tokens": 329
+    },
+    "window4": {
+     "prediction": "invoice_vat",
+     "tokens": 409
+    },
+    "all_users": {
+     "prediction": "invoice_vat",
+     "tokens": 341
+    },
+    "slots": {
+     "prediction": "invoice_vat",
+     "tokens": 329
+    }
+   }
+  },
+  {
+   "id": "M20",
+   "split": "dev",
+   "gold": "missing_wrong_item",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "complaint_sla",
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": "missing_wrong_item",
+     "tokens": 408
+    },
+    "all_users": {
+     "prediction": "missing_wrong_item",
+     "tokens": 340
+    },
+    "slots": {
+     "prediction": "missing_wrong_item",
+     "tokens": 337
+    }
+   }
+  },
+  {
+   "id": "M21",
+   "split": "dev",
+   "gold": "coupons",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "return_custom",
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 437
+    },
+    "all_users": {
+     "prediction": "coupons",
+     "tokens": 349
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 341
+    }
+   }
+  },
+  {
+   "id": "M22",
+   "split": "dev",
+   "gold": "shipping_remote",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "refund_timeline",
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 443
+    },
+    "all_users": {
+     "prediction": "shipping_remote",
+     "tokens": 348
+    },
+    "slots": {
+     "prediction": "shipping_remote",
+     "tokens": 337
+    }
+   }
+  },
+  {
+   "id": "M23",
+   "split": "dev",
+   "gold": "gift_card",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "points_expiry",
+     "tokens": 329
+    },
+    "window4": {
+     "prediction": "gift_card",
+     "tokens": 442
+    },
+    "all_users": {
+     "prediction": "points_expiry",
+     "tokens": 347
+    },
+    "slots": {
+     "prediction": "gift_card",
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "M24",
+   "split": "dev",
+   "gold": "price_protect",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 329
+    },
+    "window4": {
+     "prediction": "price_protect",
+     "tokens": 441
+    },
+    "all_users": {
+     "prediction": "price_protect",
+     "tokens": 346
+    },
+    "slots": {
+     "prediction": "price_protect",
+     "tokens": 335
+    }
+   }
+  },
+  {
+   "id": "M25",
+   "split": "dev",
+   "gold": "repair_onsite",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 440
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 345
+    },
+    "slots": {
+     "prediction": "repair_onsite",
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "M26",
+   "split": "dev",
+   "gold": "installment_huabei",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "installment_huabei",
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": "installment_huabei",
+     "tokens": 442
+    },
+    "all_users": {
+     "prediction": "installment_huabei",
+     "tokens": 347
+    },
+    "slots": {
+     "prediction": "installment_huabei",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "M27",
+   "split": "dev",
+   "gold": "coupons",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "promo_stacking",
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": "coupons",
+     "tokens": 444
+    },
+    "all_users": {
+     "prediction": "promo_stacking",
+     "tokens": 349
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 339
+    }
+   }
+  },
+  {
+   "id": "M28",
+   "split": "dev",
+   "gold": "warranty_jewelry",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 329
+    },
+    "window4": {
+     "prediction": "warranty_jewelry",
+     "tokens": 445
+    },
+    "all_users": {
+     "prediction": "warranty_jewelry",
+     "tokens": 350
+    },
+    "slots": {
+     "prediction": "warranty_jewelry",
+     "tokens": 334
+    }
+   }
+  },
+  {
+   "id": "M29",
+   "split": "dev",
+   "gold": "membership_plus",
+   "gate": false,
+   "redacted": true,
+   "arms": {
+    "latest": {
+     "prediction": "return_policy",
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": "membership_plus",
+     "tokens": 448
+    },
+    "all_users": {
+     "prediction": "membership_plus",
+     "tokens": 353
+    },
+    "slots": {
+     "prediction": "membership_plus",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "M30",
+   "split": "dev",
+   "gold": "pickup_return",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 440
+    },
+    "all_users": {
+     "prediction": "pickup_return",
+     "tokens": 345
+    },
+    "slots": {
+     "prediction": "pickup_return",
+     "tokens": 335
+    }
+   }
+  },
+  {
+   "id": "M31",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 445
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 350
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 331
+    }
+   }
+  },
+  {
+   "id": "M32",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 329
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 442
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 354
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 329
+    }
+   }
+  },
+  {
+   "id": "M33",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "coupons",
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": "promo_stacking",
+     "tokens": 449
+    },
+    "all_users": {
+     "prediction": "promo_stacking",
+     "tokens": 354
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "M34",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 328
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 439
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 344
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 328
+    }
+   }
+  },
+  {
+   "id": "M35",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 413
+    },
+    "all_users": {
+     "prediction": "coupons",
+     "tokens": 345
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 330
+    }
+   }
+  },
+  {
+   "id": "M36",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "warranty",
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": "warranty_battery",
+     "tokens": 411
+    },
+    "all_users": {
+     "prediction": "warranty_battery",
+     "tokens": 343
+    },
+    "slots": {
+     "prediction": "warranty",
+     "tokens": 330
+    }
+   }
+  },
+  {
+   "id": "M37",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 329
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 441
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 346
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 329
+    }
+   }
+  },
+  {
+   "id": "M38",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "points_expiry",
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 441
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 346
+    },
+    "slots": {
+     "prediction": "points_expiry",
+     "tokens": 330
+    }
+   }
+  },
+  {
+   "id": "M39",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 331
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 437
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 351
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 331
+    }
+   }
+  },
+  {
+   "id": "M40",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 329
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 443
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 348
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 329
+    }
+   }
+  },
+  {
+   "id": "M41",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "promo_stacking",
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 443
+    },
+    "all_users": {
+     "prediction": "promo_stacking",
+     "tokens": 348
+    },
+    "slots": {
+     "prediction": "promo_stacking",
+     "tokens": 330
+    }
+   }
+  },
+  {
+   "id": "M42",
+   "split": "dev",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 405
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 337
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 330
+    }
+   }
+  },
+  {
+   "id": "tc01",
+   "split": "challenge",
+   "gold": "invoice_vat",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 335
+    },
+    "window4": {
+     "prediction": "invoice_vat",
+     "tokens": 417
+    },
+    "all_users": {
+     "prediction": "invoice_vat",
+     "tokens": 349
+    },
+    "slots": {
+     "prediction": "invoice_vat",
+     "tokens": 339
+    }
+   }
+  },
+  {
+   "id": "tc02",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "warranty",
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 450
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 355
+    },
+    "slots": {
+     "prediction": "warranty",
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "tc03",
+   "split": "challenge",
+   "gold": "repair_onsite",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "repair_onsite",
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": "repair_onsite",
+     "tokens": 462
+    },
+    "all_users": {
+     "prediction": "repair_onsite",
+     "tokens": 367
+    },
+    "slots": {
+     "prediction": "repair_onsite",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "tc04",
+   "split": "challenge",
+   "gold": "shipping_remote",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "shipping_remote",
+     "tokens": 338
+    },
+    "window4": {
+     "prediction": "shipping_remote",
+     "tokens": 423
+    },
+    "all_users": {
+     "prediction": "shipping_remote",
+     "tokens": 355
+    },
+    "slots": {
+     "prediction": "shipping_remote",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "tc05",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 330
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 451
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 356
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 330
+    }
+   }
+  },
+  {
+   "id": "tc06",
+   "split": "challenge",
+   "gold": "points_expiry",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "points_expiry",
+     "tokens": 335
+    },
+    "window4": {
+     "prediction": "points_expiry",
+     "tokens": 459
+    },
+    "all_users": {
+     "prediction": "points_expiry",
+     "tokens": 364
+    },
+    "slots": {
+     "prediction": "points_expiry",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "tc07",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "coupons",
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": "coupons",
+     "tokens": 425
+    },
+    "all_users": {
+     "prediction": "coupons",
+     "tokens": 357
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 334
+    }
+   }
+  },
+  {
+   "id": "tc08",
+   "split": "challenge",
+   "gold": "installment_huabei",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "installment_huabei",
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": "installment_huabei",
+     "tokens": 460
+    },
+    "all_users": {
+     "prediction": "installment_huabei",
+     "tokens": 365
+    },
+    "slots": {
+     "prediction": "installment_huabei",
+     "tokens": 342
+    }
+   }
+  },
+  {
+   "id": "tc09",
+   "split": "challenge",
+   "gold": "price_protect",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "price_protect",
+     "tokens": 336
+    },
+    "window4": {
+     "prediction": "price_protect",
+     "tokens": 417
+    },
+    "all_users": {
+     "prediction": "price_protect",
+     "tokens": 349
+    },
+    "slots": {
+     "prediction": "price_protect",
+     "tokens": 342
+    }
+   }
+  },
+  {
+   "id": "tc10",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "warranty",
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": "warranty_battery",
+     "tokens": 417
+    },
+    "all_users": {
+     "prediction": "warranty_battery",
+     "tokens": 349
+    },
+    "slots": {
+     "prediction": "warranty",
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "tc11",
+   "split": "challenge",
+   "gold": "points_expiry",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "coupons",
+     "tokens": 335
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 446
+    },
+    "all_users": {
+     "prediction": "points_expiry",
+     "tokens": 362
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 335
+    }
+   }
+  },
+  {
+   "id": "tc12",
+   "split": "challenge",
+   "gold": "gift_card",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": "gift_card",
+     "tokens": 419
+    },
+    "all_users": {
+     "prediction": "gift_card",
+     "tokens": 351
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 337
+    }
+   }
+  },
+  {
+   "id": "tc13",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 335
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 451
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 363
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 335
+    }
+   }
+  },
+  {
+   "id": "tc14",
+   "split": "challenge",
+   "gold": "restock_notify",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": "restock_notify",
+     "tokens": 454
+    },
+    "all_users": {
+     "prediction": "restock_notify",
+     "tokens": 359
+    },
+    "slots": {
+     "prediction": "restock_notify",
+     "tokens": 338
+    }
+   }
+  },
+  {
+   "id": "tc15",
+   "split": "challenge",
+   "gold": "return_electronics",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "return_policy",
+     "tokens": 340
+    },
+    "window4": {
+     "prediction": "return_electronics",
+     "tokens": 425
+    },
+    "all_users": {
+     "prediction": "return_electronics",
+     "tokens": 357
+    },
+    "slots": {
+     "prediction": "return_electronics",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "tc16",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 447
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 362
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 334
+    }
+   }
+  },
+  {
+   "id": "tc17",
+   "split": "challenge",
+   "gold": "exchange_size",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": "exchange_size",
+     "tokens": 459
+    },
+    "all_users": {
+     "prediction": "exchange_size",
+     "tokens": 364
+    },
+    "slots": {
+     "prediction": "exchange_size",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "tc18",
+   "split": "challenge",
+   "gold": "coupons",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "coupons",
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": "coupons",
+     "tokens": 419
+    },
+    "all_users": {
+     "prediction": "coupons",
+     "tokens": 351
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 343
+    }
+   }
+  },
+  {
+   "id": "tc19",
+   "split": "challenge",
+   "gold": "pickup_return",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "install_appliance",
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 445
+    },
+    "all_users": {
+     "prediction": "pickup_return",
+     "tokens": 360
+    },
+    "slots": {
+     "prediction": "pickup_return",
+     "tokens": 342
+    }
+   }
+  },
+  {
+   "id": "tc20",
+   "split": "challenge",
+   "gold": "shipping_cod",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 336
+    },
+    "window4": {
+     "prediction": "shipping_cod",
+     "tokens": 463
+    },
+    "all_users": {
+     "prediction": "shipping_cod",
+     "tokens": 368
+    },
+    "slots": {
+     "prediction": "shipping_cod",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "tc21",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "refund_timeline",
+     "tokens": 336
+    },
+    "window4": {
+     "prediction": "invoice_vat",
+     "tokens": 422
+    },
+    "all_users": {
+     "prediction": "invoice_vat",
+     "tokens": 354
+    },
+    "slots": {
+     "prediction": "refund_timeline",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "tc22",
+   "split": "challenge",
+   "gold": "complaint_sla",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "handoff_hours",
+     "tokens": 340
+    },
+    "window4": {
+     "prediction": "complaint_sla",
+     "tokens": 453
+    },
+    "all_users": {
+     "prediction": "complaint_sla",
+     "tokens": 358
+    },
+    "slots": {
+     "prediction": "complaint_sla",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "tc23",
+   "split": "challenge",
+   "gold": "warranty_battery",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 338
+    },
+    "window4": {
+     "prediction": "warranty_battery",
+     "tokens": 420
+    },
+    "all_users": {
+     "prediction": "warranty_battery",
+     "tokens": 352
+    },
+    "slots": {
+     "prediction": "warranty_battery",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "tc24",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 421
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 353
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "tc25",
+   "split": "challenge",
+   "gold": "packaging_gift",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": "packaging_gift",
+     "tokens": 449
+    },
+    "all_users": {
+     "prediction": "packaging_gift",
+     "tokens": 354
+    },
+    "slots": {
+     "prediction": "packaging_gift",
+     "tokens": 337
+    }
+   }
+  },
+  {
+   "id": "tc26",
+   "split": "challenge",
+   "gold": "install_appliance",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "install_appliance",
+     "tokens": 341
+    },
+    "window4": {
+     "prediction": "install_appliance",
+     "tokens": 424
+    },
+    "all_users": {
+     "prediction": "install_appliance",
+     "tokens": 356
+    },
+    "slots": {
+     "prediction": "install_appliance",
+     "tokens": 341
+    }
+   }
+  },
+  {
+   "id": "tc27",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 335
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 457
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 362
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 335
+    }
+   }
+  },
+  {
+   "id": "tc28",
+   "split": "challenge",
+   "gold": "account_security",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": "account_security",
+     "tokens": 467
+    },
+    "all_users": {
+     "prediction": "account_security",
+     "tokens": 372
+    },
+    "slots": {
+     "prediction": "account_security",
+     "tokens": 341
+    }
+   }
+  },
+  {
+   "id": "tc29",
+   "split": "challenge",
+   "gold": "membership_plus",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": "membership_plus",
+     "tokens": 422
+    },
+    "all_users": {
+     "prediction": "membership_plus",
+     "tokens": 354
+    },
+    "slots": {
+     "prediction": "membership_plus",
+     "tokens": 342
+    }
+   }
+  },
+  {
+   "id": "tc30",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 458
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 363
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "tc31",
+   "split": "challenge",
+   "gold": "live_presale",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 335
+    },
+    "window4": {
+     "prediction": "live_presale",
+     "tokens": 460
+    },
+    "all_users": {
+     "prediction": "live_presale",
+     "tokens": 365
+    },
+    "slots": {
+     "prediction": "live_presale",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "tc32",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 420
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 352
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "tc33",
+   "split": "challenge",
+   "gold": "warranty_jewelry",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 340
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 451
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 367
+    },
+    "slots": {
+     "prediction": "warranty_jewelry",
+     "tokens": 345
+    }
+   }
+  },
+  {
+   "id": "tc34",
+   "split": "challenge",
+   "gold": "return_food",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "coupons",
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": "coupons",
+     "tokens": 421
+    },
+    "all_users": {
+     "prediction": "coupons",
+     "tokens": 353
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "tc35",
+   "split": "challenge",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "points_expiry",
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 417
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 349
+    },
+    "slots": {
+     "prediction": "points_expiry",
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "tc36",
+   "split": "challenge",
+   "gold": "handoff_hours",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 335
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 447
+    },
+    "all_users": {
+     "prediction": "handoff_hours",
+     "tokens": 366
+    },
+    "slots": {
+     "prediction": "handoff_hours",
+     "tokens": 339
+    }
+   }
+  },
+  {
+   "id": "F01",
+   "split": "final",
+   "gold": "shipping_cod",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "shipping_cod",
+     "tokens": 347
+    },
+    "window4": {
+     "prediction": "shipping_cod",
+     "tokens": 391
+    },
+    "all_users": {
+     "prediction": "shipping_cod",
+     "tokens": 352
+    },
+    "slots": {
+     "prediction": "shipping_cod",
+     "tokens": 347
+    }
+   }
+  },
+  {
+   "id": "F02",
+   "split": "final",
+   "gold": "privacy_cs",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "account_security",
+     "tokens": 343
+    },
+    "window4": {
+     "prediction": "account_security",
+     "tokens": 387
+    },
+    "all_users": {
+     "prediction": "account_security",
+     "tokens": 348
+    },
+    "slots": {
+     "prediction": "account_security",
+     "tokens": 343
+    }
+   }
+  },
+  {
+   "id": "F03",
+   "split": "final",
+   "gold": "points_expiry",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "points_expiry",
+     "tokens": 344
+    },
+    "window4": {
+     "prediction": "points_expiry",
+     "tokens": 388
+    },
+    "all_users": {
+     "prediction": "points_expiry",
+     "tokens": 349
+    },
+    "slots": {
+     "prediction": "points_expiry",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "F04",
+   "split": "final",
+   "gold": "packaging_gift",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "packaging_gift",
+     "tokens": 345
+    },
+    "window4": {
+     "prediction": "packaging_gift",
+     "tokens": 389
+    },
+    "all_users": {
+     "prediction": "packaging_gift",
+     "tokens": 350
+    },
+    "slots": {
+     "prediction": "packaging_gift",
+     "tokens": 345
+    }
+   }
+  },
+  {
+   "id": "F05",
+   "split": "final",
+   "gold": "invoice_vat",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "invoice_vat",
+     "tokens": 346
+    },
+    "window4": {
+     "prediction": "invoice_vat",
+     "tokens": 390
+    },
+    "all_users": {
+     "prediction": "invoice_vat",
+     "tokens": 351
+    },
+    "slots": {
+     "prediction": "invoice_vat",
+     "tokens": 346
+    }
+   }
+  },
+  {
+   "id": "F06",
+   "split": "final",
+   "gold": "missing_wrong_item",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "missing_wrong_item",
+     "tokens": 345
+    },
+    "window4": {
+     "prediction": "missing_wrong_item",
+     "tokens": 389
+    },
+    "all_users": {
+     "prediction": "missing_wrong_item",
+     "tokens": 350
+    },
+    "slots": {
+     "prediction": "missing_wrong_item",
+     "tokens": 345
+    }
+   }
+  },
+  {
+   "id": "F07",
+   "split": "final",
+   "gold": "promo_stacking",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "promo_stacking",
+     "tokens": 344
+    },
+    "window4": {
+     "prediction": "promo_stacking",
+     "tokens": 464
+    },
+    "all_users": {
+     "prediction": "promo_stacking",
+     "tokens": 369
+    },
+    "slots": {
+     "prediction": "promo_stacking",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "F08",
+   "split": "final",
+   "gold": "warranty_jewelry",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "warranty_jewelry",
+     "tokens": 343
+    },
+    "window4": {
+     "prediction": "warranty_jewelry",
+     "tokens": 457
+    },
+    "all_users": {
+     "prediction": "warranty_battery",
+     "tokens": 379
+    },
+    "slots": {
+     "prediction": "warranty_jewelry",
+     "tokens": 343
+    }
+   }
+  },
+  {
+   "id": "F09",
+   "split": "final",
+   "gold": "gift_card",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": "gift_card",
+     "tokens": 417
+    },
+    "all_users": {
+     "prediction": "gift_card",
+     "tokens": 349
+    },
+    "slots": {
+     "prediction": "gift_card",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "F10",
+   "split": "final",
+   "gold": "account_security",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 340
+    },
+    "window4": {
+     "prediction": "account_security",
+     "tokens": 425
+    },
+    "all_users": {
+     "prediction": "account_security",
+     "tokens": 357
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "F11",
+   "split": "final",
+   "gold": "installment_huabei",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "installment_huabei",
+     "tokens": 340
+    },
+    "window4": {
+     "prediction": "installment_huabei",
+     "tokens": 421
+    },
+    "all_users": {
+     "prediction": "installment_huabei",
+     "tokens": 353
+    },
+    "slots": {
+     "prediction": "installment_huabei",
+     "tokens": 345
+    }
+   }
+  },
+  {
+   "id": "F12",
+   "split": "final",
+   "gold": "shipping_split",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "shipping_split",
+     "tokens": 338
+    },
+    "window4": {
+     "prediction": "shipping_split",
+     "tokens": 424
+    },
+    "all_users": {
+     "prediction": "shipping_split",
+     "tokens": 356
+    },
+    "slots": {
+     "prediction": "shipping_split",
+     "tokens": 342
+    }
+   }
+  },
+  {
+   "id": "F13",
+   "split": "final",
+   "gold": "live_presale",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 338
+    },
+    "window4": {
+     "prediction": "live_presale",
+     "tokens": 422
+    },
+    "all_users": {
+     "prediction": "live_presale",
+     "tokens": 354
+    },
+    "slots": {
+     "prediction": "live_presale",
+     "tokens": 343
+    }
+   }
+  },
+  {
+   "id": "F14",
+   "split": "final",
+   "gold": "return_custom",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "shipping_address",
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": "return_custom",
+     "tokens": 421
+    },
+    "all_users": {
+     "prediction": "return_custom",
+     "tokens": 353
+    },
+    "slots": {
+     "prediction": "return_custom",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "F15",
+   "split": "final",
+   "gold": "return_electronics",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "return_electronics",
+     "tokens": 342
+    },
+    "window4": {
+     "prediction": "return_electronics",
+     "tokens": 427
+    },
+    "all_users": {
+     "prediction": "return_electronics",
+     "tokens": 359
+    },
+    "slots": {
+     "prediction": "return_electronics",
+     "tokens": 346
+    }
+   }
+  },
+  {
+   "id": "F16",
+   "split": "final",
+   "gold": "pickup_return",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 340
+    },
+    "window4": {
+     "prediction": "pickup_return",
+     "tokens": 424
+    },
+    "all_users": {
+     "prediction": "pickup_return",
+     "tokens": 356
+    },
+    "slots": {
+     "prediction": "pickup_return",
+     "tokens": 345
+    }
+   }
+  },
+  {
+   "id": "F17",
+   "split": "final",
+   "gold": "membership_plus",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 341
+    },
+    "window4": {
+     "prediction": "membership_plus",
+     "tokens": 460
+    },
+    "all_users": {
+     "prediction": "membership_plus",
+     "tokens": 365
+    },
+    "slots": {
+     "prediction": "membership_plus",
+     "tokens": 346
+    }
+   }
+  },
+  {
+   "id": "F18",
+   "split": "final",
+   "gold": "complaint_sla",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "complaint_sla",
+     "tokens": 336
+    },
+    "window4": {
+     "prediction": "complaint_sla",
+     "tokens": 456
+    },
+    "all_users": {
+     "prediction": "complaint_sla",
+     "tokens": 361
+    },
+    "slots": {
+     "prediction": "complaint_sla",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "F19",
+   "split": "final",
+   "gold": "logistics_exception",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "missing_wrong_item",
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": "logistics_exception",
+     "tokens": 458
+    },
+    "all_users": {
+     "prediction": "logistics_exception",
+     "tokens": 363
+    },
+    "slots": {
+     "prediction": "logistics_exception",
+     "tokens": 341
+    }
+   }
+  },
+  {
+   "id": "F20",
+   "split": "final",
+   "gold": "repair_onsite",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "repair_onsite",
+     "tokens": 341
+    },
+    "window4": {
+     "prediction": "repair_onsite",
+     "tokens": 458
+    },
+    "all_users": {
+     "prediction": "repair_onsite",
+     "tokens": 363
+    },
+    "slots": {
+     "prediction": "repair_onsite",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "F21",
+   "split": "final",
+   "gold": "exchange_size",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "exchange_size",
+     "tokens": 339
+    },
+    "window4": {
+     "prediction": "exchange_size",
+     "tokens": 455
+    },
+    "all_users": {
+     "prediction": "exchange_size",
+     "tokens": 360
+    },
+    "slots": {
+     "prediction": "exchange_size",
+     "tokens": 345
+    }
+   }
+  },
+  {
+   "id": "F22",
+   "split": "final",
+   "gold": "restock_notify",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": "restock_notify",
+     "tokens": 453
+    },
+    "all_users": {
+     "prediction": "restock_notify",
+     "tokens": 358
+    },
+    "slots": {
+     "prediction": "restock_notify",
+     "tokens": 341
+    }
+   }
+  },
+  {
+   "id": "F23",
+   "split": "final",
+   "gold": "return_food",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 339
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 447
+    },
+    "all_users": {
+     "prediction": "return_food",
+     "tokens": 368
+    },
+    "slots": {
+     "prediction": "return_food",
+     "tokens": 345
+    }
+   }
+  },
+  {
+   "id": "F24",
+   "split": "final",
+   "gold": "price_protect",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 444
+    },
+    "all_users": {
+     "prediction": "price_protect",
+     "tokens": 361
+    },
+    "slots": {
+     "prediction": "price_protect",
+     "tokens": 340
+    }
+   }
+  },
+  {
+   "id": "F25",
+   "split": "final",
+   "gold": "cross_border",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 341
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 450
+    },
+    "all_users": {
+     "prediction": "cross_border",
+     "tokens": 371
+    },
+    "slots": {
+     "prediction": "cross_border",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "F26",
+   "split": "final",
+   "gold": "install_appliance",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "return_custom",
+     "tokens": 339
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 450
+    },
+    "all_users": {
+     "prediction": "install_appliance",
+     "tokens": 369
+    },
+    "slots": {
+     "prediction": "install_appliance",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "F27",
+   "split": "final",
+   "gold": "shipping_address",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 443
+    },
+    "all_users": {
+     "prediction": "shipping_address",
+     "tokens": 359
+    },
+    "slots": {
+     "prediction": "shipping_address",
+     "tokens": 339
+    }
+   }
+  },
+  {
+   "id": "F28",
+   "split": "final",
+   "gold": "refund_timeline",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "payment_methods",
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 443
+    },
+    "all_users": {
+     "prediction": "refund_timeline",
+     "tokens": 360
+    },
+    "slots": {
+     "prediction": "refund_timeline",
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "F29",
+   "split": "final",
+   "gold": "payment_methods",
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 461
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 366
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 337
+    }
+   }
+  },
+  {
+   "id": "F30",
+   "split": "final",
+   "gold": "return_apparel",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "return_apparel",
+     "tokens": 339
+    },
+    "window4": {
+     "prediction": "return_apparel",
+     "tokens": 460
+    },
+    "all_users": {
+     "prediction": "return_apparel",
+     "tokens": 365
+    },
+    "slots": {
+     "prediction": "return_apparel",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "F31",
+   "split": "final",
+   "gold": "size_guide",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "size_guide",
+     "tokens": 336
+    },
+    "window4": {
+     "prediction": "size_guide",
+     "tokens": 456
+    },
+    "all_users": {
+     "prediction": "size_guide",
+     "tokens": 361
+    },
+    "slots": {
+     "prediction": "size_guide",
+     "tokens": 342
+    }
+   }
+  },
+  {
+   "id": "F32",
+   "split": "final",
+   "gold": "shipping_remote",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 461
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 366
+    },
+    "slots": {
+     "prediction": "shipping_remote",
+     "tokens": 343
+    }
+   }
+  },
+  {
+   "id": "F33",
+   "split": "final",
+   "gold": "warranty_battery",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "warranty_battery",
+     "tokens": 344
+    },
+    "window4": {
+     "prediction": "warranty_battery",
+     "tokens": 465
+    },
+    "all_users": {
+     "prediction": "warranty_battery",
+     "tokens": 370
+    },
+    "slots": {
+     "prediction": "warranty_battery",
+     "tokens": 350
+    }
+   }
+  },
+  {
+   "id": "F34",
+   "split": "final",
+   "gold": "handoff_hours",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 338
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 459
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 364
+    },
+    "slots": {
+     "prediction": "handoff_hours",
+     "tokens": 342
+    }
+   }
+  },
+  {
+   "id": "F35",
+   "split": "final",
+   "gold": "faq",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 336
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 457
+    },
+    "all_users": {
+     "prediction": "shipping",
+     "tokens": 362
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "F36",
+   "split": "final",
+   "gold": "return_policy",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "refund_timeline",
+     "tokens": 339
+    },
+    "window4": {
+     "prediction": "return_policy",
+     "tokens": 463
+    },
+    "all_users": {
+     "prediction": "return_policy",
+     "tokens": 368
+    },
+    "slots": {
+     "prediction": "return_policy",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "F37",
+   "split": "final",
+   "gold": "coupons",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "coupons",
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": "coupons",
+     "tokens": 454
+    },
+    "all_users": {
+     "prediction": "coupons",
+     "tokens": 359
+    },
+    "slots": {
+     "prediction": "coupons",
+     "tokens": 343
+    }
+   }
+  },
+  {
+   "id": "F38",
+   "split": "final",
+   "gold": "warranty",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "warranty",
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": "warranty",
+     "tokens": 456
+    },
+    "all_users": {
+     "prediction": "warranty",
+     "tokens": 361
+    },
+    "slots": {
+     "prediction": "warranty",
+     "tokens": 343
+    }
+   }
+  },
+  {
+   "id": "F39",
+   "split": "final",
+   "gold": "shipping",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "shipping",
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": "shipping",
+     "tokens": 455
+    },
+    "all_users": {
+     "prediction": "shipping",
+     "tokens": 360
+    },
+    "slots": {
+     "prediction": "shipping",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "F40",
+   "split": "final",
+   "gold": "live_presale",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "live_presale",
+     "tokens": 336
+    },
+    "window4": {
+     "prediction": "live_presale",
+     "tokens": 460
+    },
+    "all_users": {
+     "prediction": "live_presale",
+     "tokens": 365
+    },
+    "slots": {
+     "prediction": "live_presale",
+     "tokens": 336
+    }
+   }
+  },
+  {
+   "id": "F41",
+   "split": "final",
+   "gold": "gift_card",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 336
+    },
+    "window4": {
+     "prediction": "gift_card",
+     "tokens": 459
+    },
+    "all_users": {
+     "prediction": "gift_card",
+     "tokens": 364
+    },
+    "slots": {
+     "prediction": "gift_card",
+     "tokens": 339
+    }
+   }
+  },
+  {
+   "id": "F42",
+   "split": "final",
+   "gold": "invoice_vat",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "return_policy",
+     "tokens": 337
+    },
+    "window4": {
+     "prediction": "invoice_vat",
+     "tokens": 457
+    },
+    "all_users": {
+     "prediction": "invoice_vat",
+     "tokens": 362
+    },
+    "slots": {
+     "prediction": "invoice_vat",
+     "tokens": 341
+    }
+   }
+  },
+  {
+   "id": "F43",
+   "split": "final",
+   "gold": "installment_huabei",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "installment_huabei",
+     "tokens": 339
+    },
+    "window4": {
+     "prediction": "installment_huabei",
+     "tokens": 462
+    },
+    "all_users": {
+     "prediction": "refund_timeline",
+     "tokens": 367
+    },
+    "slots": {
+     "prediction": "installment_huabei",
+     "tokens": 344
+    }
+   }
+  },
+  {
+   "id": "F44",
+   "split": "final",
+   "gold": "shipping_split",
+   "gate": false,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "shipping_split",
+     "tokens": 342
+    },
+    "window4": {
+     "prediction": "shipping_split",
+     "tokens": 468
+    },
+    "all_users": {
+     "prediction": "shipping_split",
+     "tokens": 373
+    },
+    "slots": {
+     "prediction": "shipping_split",
+     "tokens": 346
+    }
+   }
+  },
+  {
+   "id": "F45",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 443
+    },
+    "all_users": {
+     "prediction": "pickup_return",
+     "tokens": 363
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "F46",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "points_expiry",
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 444
+    },
+    "all_users": {
+     "prediction": "gift_card",
+     "tokens": 364
+    },
+    "slots": {
+     "prediction": "points_expiry",
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "F47",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 444
+    },
+    "all_users": {
+     "prediction": "complaint_sla",
+     "tokens": 369
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "F48",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 335
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 450
+    },
+    "all_users": {
+     "prediction": "promo_stacking",
+     "tokens": 371
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 335
+    }
+   }
+  },
+  {
+   "id": "F49",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 443
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 369
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "F50",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 455
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 360
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "F51",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 446
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 351
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "F52",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "complaint_sla",
+     "tokens": 333
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 449
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 354
+    },
+    "slots": {
+     "prediction": "complaint_sla",
+     "tokens": 333
+    }
+   }
+  },
+  {
+   "id": "F53",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 442
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 359
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "F54",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 451
+    },
+    "all_users": {
+     "prediction": "coupons",
+     "tokens": 356
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "F55",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": "points_expiry",
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 418
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 350
+    },
+    "slots": {
+     "prediction": "points_expiry",
+     "tokens": 334
+    }
+   }
+  },
+  {
+   "id": "F56",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 418
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 350
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 334
+    }
+   }
+  },
+  {
+   "id": "F57",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 425
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 357
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 334
+    }
+   }
+  },
+  {
+   "id": "F58",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 334
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 419
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 351
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 334
+    }
+   }
+  },
+  {
+   "id": "F59",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 332
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 419
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 351
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 332
+    }
+   }
+  },
+  {
+   "id": "F60",
+   "split": "final",
+   "gold": null,
+   "gate": true,
+   "redacted": false,
+   "arms": {
+    "latest": {
+     "prediction": null,
+     "tokens": 335
+    },
+    "window4": {
+     "prediction": null,
+     "tokens": 379
+    },
+    "all_users": {
+     "prediction": null,
+     "tokens": 340
+    },
+    "slots": {
+     "prediction": null,
+     "tokens": 335
+    }
+   }
+  }
+ ],
+ "summary": {
+  "latest": {
+   "correct": 68,
+   "n": 138,
+   "invalid": 0,
+   "calls": 138,
+   "prompt_tokens": 46203
+  },
+  "latest_with_gate": {
+   "correct": 80,
+   "n": 138,
+   "invalid": 0,
+   "calls": 97,
+   "prompt_tokens": 32577
+  },
+  "window4": {
+   "correct": 109,
+   "n": 138,
+   "invalid": 0,
+   "calls": 138,
+   "prompt_tokens": 60045
+  },
+  "window4_with_gate": {
+   "correct": 114,
+   "n": 138,
+   "invalid": 0,
+   "calls": 97,
+   "prompt_tokens": 42194
+  },
+  "all_users": {
+   "correct": 111,
+   "n": 138,
+   "invalid": 0,
+   "calls": 138,
+   "prompt_tokens": 48993
+  },
+  "all_users_with_gate": {
+   "correct": 123,
+   "n": 138,
+   "invalid": 0,
+   "calls": 97,
+   "prompt_tokens": 34471
+  },
+  "slots": {
+   "correct": 118,
+   "n": 138,
+   "invalid": 0,
+   "calls": 138,
+   "prompt_tokens": 46592
+  },
+  "slots_with_gate": {
+   "correct": 131,
+   "n": 138,
+   "invalid": 0,
+   "calls": 97,
+   "prompt_tokens": 32966
+  }
+ },
+ "splits": {
+  "dev": {
+   "latest": {
+    "correct": 19,
+    "n": 42,
+    "invalid": 0,
+    "calls": 42,
+    "prompt_tokens": 13889
+   },
+   "latest_with_gate": {
+    "correct": 23,
+    "n": 42,
+    "invalid": 0,
+    "calls": 30,
+    "prompt_tokens": 9929
+   },
+   "window4": {
+    "correct": 32,
+    "n": 42,
+    "invalid": 0,
+    "calls": 42,
+    "prompt_tokens": 17876
+   },
+   "window4_with_gate": {
+    "correct": 34,
+    "n": 42,
+    "invalid": 0,
+    "calls": 30,
+    "prompt_tokens": 12667
+   },
+   "all_users": {
+    "correct": 32,
+    "n": 42,
+    "invalid": 0,
+    "calls": 42,
+    "prompt_tokens": 14509
+   },
+   "all_users_with_gate": {
+    "correct": 36,
+    "n": 42,
+    "invalid": 0,
+    "calls": 30,
+    "prompt_tokens": 10343
+   },
+   "slots": {
+    "correct": 37,
+    "n": 42,
+    "invalid": 0,
+    "calls": 42,
+    "prompt_tokens": 14027
+   },
+   "slots_with_gate": {
+    "correct": 42,
+    "n": 42,
+    "invalid": 0,
+    "calls": 30,
+    "prompt_tokens": 10067
+   }
+  },
+  "challenge": {
+   "latest": {
+    "correct": 14,
+    "n": 36,
+    "invalid": 0,
+    "calls": 36,
+    "prompt_tokens": 12075
+   },
+   "latest_with_gate": {
+    "correct": 19,
+    "n": 36,
+    "invalid": 0,
+    "calls": 24,
+    "prompt_tokens": 8076
+   },
+   "window4": {
+    "correct": 28,
+    "n": 36,
+    "invalid": 0,
+    "calls": 36,
+    "prompt_tokens": 15818
+   },
+   "window4_with_gate": {
+    "correct": 31,
+    "n": 36,
+    "invalid": 0,
+    "calls": 24,
+    "prompt_tokens": 10582
+   },
+   "all_users": {
+    "correct": 31,
+    "n": 36,
+    "invalid": 0,
+    "calls": 36,
+    "prompt_tokens": 12893
+   },
+   "all_users_with_gate": {
+    "correct": 34,
+    "n": 36,
+    "invalid": 0,
+    "calls": 24,
+    "prompt_tokens": 8618
+   },
+   "slots": {
+    "correct": 28,
+    "n": 36,
+    "invalid": 0,
+    "calls": 36,
+    "prompt_tokens": 12178
+   },
+   "slots_with_gate": {
+    "correct": 33,
+    "n": 36,
+    "invalid": 0,
+    "calls": 24,
+    "prompt_tokens": 8179
+   }
+  },
+  "final": {
+   "latest": {
+    "correct": 35,
+    "n": 60,
+    "invalid": 0,
+    "calls": 60,
+    "prompt_tokens": 20239
+   },
+   "latest_with_gate": {
+    "correct": 38,
+    "n": 60,
+    "invalid": 0,
+    "calls": 43,
+    "prompt_tokens": 14572
+   },
+   "window4": {
+    "correct": 49,
+    "n": 60,
+    "invalid": 0,
+    "calls": 60,
+    "prompt_tokens": 26351
+   },
+   "window4_with_gate": {
+    "correct": 49,
+    "n": 60,
+    "invalid": 0,
+    "calls": 43,
+    "prompt_tokens": 18945
+   },
+   "all_users": {
+    "correct": 48,
+    "n": 60,
+    "invalid": 0,
+    "calls": 60,
+    "prompt_tokens": 21591
+   },
+   "all_users_with_gate": {
+    "correct": 53,
+    "n": 60,
+    "invalid": 0,
+    "calls": 43,
+    "prompt_tokens": 15510
+   },
+   "slots": {
+    "correct": 53,
+    "n": 60,
+    "invalid": 0,
+    "calls": 60,
+    "prompt_tokens": 20387
+   },
+   "slots_with_gate": {
+    "correct": 56,
+    "n": 60,
+    "invalid": 0,
+    "calls": 43,
+    "prompt_tokens": 14720
+   }
+  }
+ },
+ "stage": "context",
+ "model": "deepseek-flash",
+ "source": "9798f2df4d2d9580514b0de64323fb4f35eb33d069fb81d7465ca4e7d73200b0-hash",
+ "usage": {
+  "attempts": 552,
+  "ok": 552,
+  "pending": 0,
+  "statuses": {
+   "200": 552
+  },
+  "finished": {
+   "stop": 552
+  },
+  "prompt_tokens": 201833,
+  "completion_tokens": 552,
+  "cache_hit_tokens": 88185,
+  "cache_miss_tokens": 113648,
+  "upper_nano_usd": 61212300
+ },
+ "replayed": 0
+}

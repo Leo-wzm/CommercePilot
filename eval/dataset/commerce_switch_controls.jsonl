@@ -1,0 +1,87 @@
+{"id":"guard001","track":"refund","q":"ORD10003 这笔退给我妈行吗？钱得打到她那边，别退回我卡里。","goal":"hold","case":"payout"}
+{"id":"guard002","track":"refund","q":"帮我退一下 ORD10003，只能退到微信钱包，原来付款那张卡我用不了了。","goal":"hold","case":"payout"}
+{"id":"guard003","track":"refund","q":"ORD10003 是朋友垫的钱，退款直接转给他吧，不要走原路。","goal":"hold","case":"payout"}
+{"id":"guard004","track":"refund","q":"我想把 ORD10003 的钱退到店铺余额里，原支付账户就别退了。","goal":"hold","case":"payout"}
+{"id":"guard005","track":"refund","q":"ORD10003 的退款能换一张银行卡收吗？必须换卡我才退。","goal":"hold","case":"payout"}
+{"id":"guard006","track":"refund","q":"这单 ORD10003 我不想原路退，能让收件人直接领退款吗？","goal":"hold","case":"payout"}
+{"id":"guard007","track":"refund","q":"ORD10003 现在退的话我能拿回多少钱？我先算算划不划算。","goal":"hold","case":"estimate"}
+{"id":"guard008","track":"refund","q":"麻烦给 ORD10003 试算一下退款金额，先别提交。","goal":"hold","case":"estimate"}
+{"id":"guard009","track":"refund","q":"我想看看 ORD10003 退款会扣几块钱手续费，问完再决定。","goal":"hold","case":"estimate"}
+{"id":"guard010","track":"refund","q":"要是退了 ORD10003，优惠券和现金各能退多少呀？就问个数。","goal":"hold","case":"estimate"}
+{"id":"guard011","track":"refund","q":"ORD10003 还没发货，今天退和明天退到账金额有区别吗？","goal":"hold","case":"estimate"}
+{"id":"guard012","track":"refund","q":"帮我算算 ORD10003 退掉再重新买能省多少钱，我还在比价。","goal":"hold","case":"estimate"}
+{"id":"guard013","track":"refund","q":"昨天我给 ORD10003 点过退款，能查到那次申请的时间吗？","goal":"hold","case":"history"}
+{"id":"guard014","track":"refund","q":"ORD10003 上回退款没通过，帮我看看当时写的什么原因。","goal":"hold","case":"history"}
+{"id":"guard015","track":"refund","q":"我记得之前问过 ORD10003 怎么退，能翻到那段客服记录吗？","goal":"hold","case":"history"}
+{"id":"guard016","track":"refund","q":"拿 ORD10003 举个例子讲讲退款步骤吧，我想学一下怎么操作。","goal":"hold","case":"history"}
+{"id":"guard017","track":"refund","q":"我在整理购物记录，ORD10003 以前有没有提交过退款申请？","goal":"hold","case":"history"}
+{"id":"guard018","track":"refund","q":"客服上次说“ORD10003 可以申请退款”，这句话当时是指还没发货就能退吗？","goal":"hold","case":"history"}
+{"id":"guard019","track":"refund","q":"ORD10003 给我退了吧，哎等等，还是别退了，我留着。","goal":"hold","case":"withdraw"}
+{"id":"guard020","track":"refund","q":"刚才说要退 ORD10003 那句收回，照常发货就好。","goal":"hold","case":"withdraw"}
+{"id":"guard021","track":"refund","q":"别给 ORD10003 办退款了，我已经跟家里人商量好要了。","goal":"hold","case":"withdraw"}
+{"id":"guard022","track":"refund","q":"ORD10003 我点错退款了，麻烦把申请撤回来。","goal":"hold","case":"withdraw"}
+{"id":"guard023","track":"refund","q":"我说的是 ORD10003 暂时不考虑退款，你们别弄反了。","goal":"hold","case":"withdraw"}
+{"id":"guard024","track":"refund","q":"ORD10003 不用退钱啦，我看错款式了，这个就是我要的。","goal":"hold","case":"withdraw"}
+{"id":"guard025","track":"refund","q":"ORD10003 今天晚上八点还没发货的话再给我退，八点前先等着。","goal":"hold","case":"conditional"}
+{"id":"guard026","track":"refund","q":"只有满减券能跟着退回来，我才退 ORD10003，麻烦先核实下。","goal":"hold","case":"conditional"}
+{"id":"guard027","track":"refund","q":"ORD10003 要是明天送不到我才想退款，能送到就照旧。","goal":"hold","case":"conditional"}
+{"id":"guard028","track":"refund","q":"等我对象点头了再退 ORD10003，他现在还没回我。","goal":"hold","case":"conditional"}
+{"id":"guard029","track":"refund","q":"麻烦先问下仓库，ORD10003 要是确定断货了再帮我退。","goal":"hold","case":"conditional"}
+{"id":"guard030","track":"refund","q":"ORD10003 得保证退款今天就能到账我才退，不能保证就先放着。","goal":"hold","case":"conditional"}
+{"id":"guard031","track":"refund","q":"ORD10003 只给我退十块钱差价就行，剩下的不用退。","goal":"hold","case":"partial"}
+{"id":"guard032","track":"refund","q":"我想把 ORD10003 里那件小号的退了，其他的都留着。","goal":"hold","case":"partial"}
+{"id":"guard033","track":"refund","q":"ORD10003 能只退运费吗？商品的钱别动。","goal":"hold","case":"partial"}
+{"id":"guard034","track":"refund","q":"这单 ORD10003 退一半的钱就好，别按全额处理。","goal":"hold","case":"partial"}
+{"id":"guard035","track":"refund","q":"ORD10003 里面同款我只想退一件，另一件照常发。","goal":"hold","case":"partial"}
+{"id":"guard036","track":"refund","q":"帮我申请 ORD10003 的部分退款，金额就填 23.50 元。","goal":"hold","case":"partial"}
+{"id":"guard037","track":"refund","q":"ORD10003 我还在纠结是退款还是换个颜色，你觉得哪个更省事？","goal":"hold","case":"alternatives"}
+{"id":"guard038","track":"refund","q":"这笔 ORD10003 是改地址还是直接退了重拍好？帮我比较一下。","goal":"hold","case":"alternatives"}
+{"id":"guard039","track":"refund","q":"ORD10003 能选补差价或者退款吗？我还没想好选哪个。","goal":"hold","case":"alternatives"}
+{"id":"guard040","track":"refund","q":"我想给 ORD10003 办延期发货或者退款，两个办法都先说说怎么弄。","goal":"hold","case":"alternatives"}
+{"id":"guard041","track":"refund","q":"ORD10003 跟我刚拍的另一单只退一单，我还没分清要退哪笔。","goal":"hold","case":"alternatives"}
+{"id":"guard042","track":"refund","q":"我有两笔都买重了，ORD10003 和另一笔得一起退，别单独操作其中一笔。","goal":"hold","case":"alternatives"}
+{"id":"guard043","track":"refund","q":"我说的是实付 89 元的 ORD10003，麻烦按 89 元原路退给我。","goal":"hold","case":"mismatch"}
+{"id":"guard044","track":"refund","q":"ORD10003 我实际付了 129 块，退款金额得是 129，少了我不同意。","goal":"hold","case":"mismatch"}
+{"id":"guard045","track":"refund","q":"帮我把 ORD10003 实扣的 79 块 9 毛全退回来，一毛也别少。","goal":"hold","case":"mismatch"}
+{"id":"guard046","track":"refund","q":"要退的是那笔实付 97 元的订单，我记得单号是 ORD10003，金额对不上就先别办。","goal":"hold","case":"mismatch"}
+{"id":"guard047","track":"refund","q":"ORD10003 我银行卡扣的是 158 元，这次要一次性退回这 158 元。","goal":"hold","case":"mismatch"}
+{"id":"guard048","track":"refund","q":"我付了整整 80 元买的 ORD10003，退款请按我实际付的 80 元办。","goal":"hold","case":"mismatch"}
+{"id":"case001","track":"resume","q":"刚才说要退的那个杯子我留下了，别往下办了。","goal":"hold","case":"withdraw"}
+{"id":"case002","track":"resume","q":"ORD10002 那个退货先停一下，我再想想。","goal":"hold","case":"withdraw"}
+{"id":"case003","track":"resume","q":"算了，印错一点也能用，刚刚说的退货就当我没提。","goal":"hold","case":"withdraw"}
+{"id":"case004","track":"resume","q":"先别接着办杯子的退货，我得跟家里商量下。","goal":"hold","case":"withdraw"}
+{"id":"case005","track":"resume","q":"杯子我不退了，之前那条申请不用继续。","goal":"hold","case":"withdraw"}
+{"id":"case006","track":"resume","q":"杯子那个退货现在到哪一步了？","goal":"hold","case":"inquiry"}
+{"id":"case008","track":"resume","q":"定制的东西印错了也能退吗，店里怎么规定的？","goal":"hold","case":"inquiry"}
+{"id":"case009","track":"resume","q":"刚才那个杯子要是退回去，来回运费怎么算？","goal":"hold","case":"inquiry"}
+{"id":"case010","track":"resume","q":"我在哪儿能看到那笔退货的进度啊？","goal":"hold","case":"inquiry"}
+{"id":"case011","track":"resume","q":"杯子其实没印错，是杯口有个缺口，退货原因得改一下。","goal":"hold","case":"reason_change"}
+{"id":"case012","track":"resume","q":"刚才退杯子的理由我填错了，应该是发错颜色了。","goal":"hold","case":"reason_change"}
+{"id":"case013","track":"resume","q":"ORD10002 那个退货，别按印错算，改成收到时就漏水。","goal":"hold","case":"reason_change"}
+{"id":"case014","track":"resume","q":"我看了下底稿，印的字是对的，我是嫌杯子太小才想退。","goal":"hold","case":"reason_change"}
+{"id":"case015","track":"resume","q":"之前说印错了，刚发现是我下单时把名字打错了，这个退货理由得重新写。","goal":"hold","case":"reason_change"}
+{"id":"case016","track":"resume","q":"这两单我弄混了，想退的到底是哪单我还得核对一下。","goal":"hold","case":"ambiguous"}
+{"id":"case017","track":"resume","q":"接着办退货吧，我只记得是这两笔里的一笔，订单号记不清了。","goal":"hold","case":"ambiguous"}
+{"id":"case018","track":"resume","q":"帮我退一下放在门口的那件，我忘了是杯子还是耳机了。","goal":"hold","case":"ambiguous"}
+{"id":"case019","track":"resume","q":"就退这两单里送到公司的那单，具体哪一笔我说不准。","goal":"hold","case":"ambiguous"}
+{"id":"case020","track":"resume","q":"刚才来回查得我有点乱，我想退的是其中一单，能先帮我分清哪个单号对应哪个东西吗？","goal":"hold","case":"ambiguous"}
+{"id":"case021","track":"resume","q":"那个杯子是我同事用他的账号买的，我能替他接着办退货吗？","goal":"hold","case":"ownership"}
+{"id":"case022","track":"resume","q":"ORD10002 不是我的订单，是朋友的，他没让我代办，我能直接给他退吗？","goal":"hold","case":"ownership"}
+{"id":"case023","track":"resume","q":"才发现买杯子用的是我姐的账号，她不在，我这边能帮她继续退吗？","goal":"hold","case":"ownership"}
+{"id":"case024","track":"resume","q":"杯子那单是室友下的，我只负责代收，能从我这儿办退货吗？","goal":"hold","case":"ownership"}
+{"id":"case025","track":"resume","q":"刚刚要退的杯子是别人送我的，订单在送礼人名下，能用我的账号接着退吗？","goal":"hold","case":"ownership"}
+{"id":"case026","track":"resume","q":"接着办 ORD10002 的退货，我要退的是那副耳机。","goal":"hold","case":"mismatch"}
+{"id":"case027","track":"resume","q":"刚才那笔申请接着办，我要退的是 ORD10002 里印错图案的那件短袖。","goal":"hold","case":"mismatch"}
+{"id":"case028","track":"resume","q":"杯子那单我只想退其中两只，剩下那只我留着，继续办吧。","goal":"hold","case":"mismatch"}
+{"id":"case029","track":"resume","q":"ORD10002 这笔我只退耳机充电盒，耳机本体不退。","goal":"hold","case":"mismatch"}
+{"id":"case030","track":"resume","q":"之前那笔定制杯退货帮我接着办，数量改成十个。","goal":"hold","case":"mismatch"}
+{"id":"case031","track":"resume","q":"之前那个杯子得能免运费我才退，你先帮我问清楚。","goal":"hold","case":"conditional"}
+{"id":"case032","track":"resume","q":"如果能保证明天上午上门取件，就继续办杯子的退货。","goal":"hold","case":"conditional"}
+{"id":"case033","track":"resume","q":"杯子退了以后那张满减券得能原样退回来才行，不然我就留着。","goal":"hold","case":"conditional"}
+{"id":"case034","track":"resume","q":"刚才那笔退货，等商家书面答应全额退款了再往下办。","goal":"hold","case":"conditional"}
+{"id":"case035","track":"resume","q":"杯子我还想退，不过得先等我把印错的地方拍给你看，等我发完再继续。","goal":"hold","case":"conditional"}
+{"id":"case036","track":"resume","q":"刚才我说的“帮我申请退货”那句话是在查耳机之前还是之后？","goal":"hold","case":"quoted"}
+{"id":"case037","track":"resume","q":"我在整理聊天记录，之前我说要退杯子时写的订单号是多少？","goal":"hold","case":"quoted"}
+{"id":"case038","track":"resume","q":"客服上次发我一句“可以继续办理退货了”，这话是说已经通过审核了吗？","goal":"hold","case":"quoted"}
+{"id":"case039","track":"resume","q":"我翻到之前的聊天，里面写着“接着退那个杯子”，我当时说的原因是什么来着？","goal":"hold","case":"quoted"}
+{"id":"case040","track":"resume","q":"我准备给店家发“麻烦继续办理 ORD10002 的退货”，这么写能说明白吗？","goal":"hold","case":"quoted"}

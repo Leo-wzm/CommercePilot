@@ -1,0 +1,2911 @@
+{
+  "design": "Same current ContextualLLM + DeepSeekProvider + MockTransport + seeded memory SQLite; no external model. First request per case, unordered pairs, no real cache metrics.",
+  "dataset": {
+    "path": "eval/dataset/prefix_cases.jsonl",
+    "sha256": "a9fbfdd295a2d72018a11f9b53033d0ba1ead281f0453785638f6f86079ae60e"
+  },
+  "old_file_sha256": {
+    "app.prompts.tool_loop": "7f7b56fd80f267b4812116388973f64bbdfbd55d3881f415e35ca1bbae936314",
+    "app.agents.nodes.planner": "9572c9df130734421b53714119057cc55fada5d90e2fae15baa43a8d338a2fd7",
+    "app.agents.nodes.executor": "897f4737bad86d45334e400b1a8c85edc50e453a5d02b9a9065ae7f677f7cb46",
+    "app.agents.tool_loop": "1fceb557f9d6230ebd5a555a0c1591533bc198ecaf3bfabce267dbbe8a2d39af"
+  },
+  "current_file_sha256": {
+    "app.prompts.tool_loop": "c95ef6013b0f1c984a0d5531875a44592f454b64ee26aa1ccdb656be92721ede",
+    "app.agents.nodes.planner": "38557e2e0529bb60e4e65e9a825094dd9e0201f76ebc1fbcdd8b5f32c91c0791",
+    "app.agents.nodes.executor": "c2bb0015ccd01230c4961d1e7cf0d35b2bd2fbbea452afef8aa246eef98590c6",
+    "app.agents.tool_loop": "615355bc430a16a9a07a99083dad40b0423de698e517c3c2abee60725bcc267c",
+    "app.agents.tool_catalog": "382abbc503c1a02a604f0a816599ee82eaa654efa08cd879f53a0462297be71f",
+    "app.memory.context": "d34af8bdde15c5e2a9f6406fc6a699851792bf29210a227d398d3bb1205be426",
+    "app.core.task": "8417bb770d2292f706325ede62b92b259726a817eb96dfb2b6aaafb5e80439cb"
+  },
+  "overall": {
+    "unchanged_permissions": 36,
+    "narrowed": [
+      "pc32",
+      "pc33",
+      "pc34",
+      "pc35",
+      "pc37",
+      "pc39"
+    ],
+    "new_capabilities": [],
+    "baseline": {
+      "n": 42,
+      "mean_request_bytes": 3637.8,
+      "mean_catalog_bytes": 1831.9,
+      "mean_system_bytes": 1447.2,
+      "mean_tool_count": 2.8,
+      "exact_scopes": 36,
+      "mentions_outside_scope": 33,
+      "paths_passed": 36,
+      "script_results": {
+        "deny": {
+          "passed": 13,
+          "n": 19
+        },
+        "fallback": {
+          "passed": 2,
+          "n": 2
+        },
+        "ok": {
+          "passed": 17,
+          "n": 17
+        },
+        "proposal": {
+          "passed": 4,
+          "n": 4
+        }
+      },
+      "multi_request_turns": 34,
+      "catalog_changes": 0
+    },
+    "candidate": {
+      "n": 42,
+      "mean_request_bytes": 2633.0,
+      "mean_catalog_bytes": 1274.7,
+      "mean_system_bytes": 1007.7,
+      "mean_tool_count": 2.6,
+      "exact_scopes": 42,
+      "mentions_outside_scope": 0,
+      "paths_passed": 42,
+      "script_results": {
+        "deny": {
+          "passed": 19,
+          "n": 19
+        },
+        "fallback": {
+          "passed": 2,
+          "n": 2
+        },
+        "ok": {
+          "passed": 17,
+          "n": 17
+        },
+        "proposal": {
+          "passed": 4,
+          "n": 4
+        }
+      },
+      "multi_request_turns": 38,
+      "catalog_changes": 0
+    }
+  },
+  "normal": {
+    "unchanged_permissions": 32,
+    "narrowed": [],
+    "new_capabilities": [],
+    "baseline": {
+      "n": 32,
+      "mean_request_bytes": 3617.2,
+      "mean_catalog_bytes": 1833.8,
+      "mean_system_bytes": 1438.2,
+      "mean_tool_count": 2.8,
+      "exact_scopes": 32,
+      "mentions_outside_scope": 23,
+      "paths_passed": 32,
+      "script_results": {
+        "deny": {
+          "passed": 9,
+          "n": 9
+        },
+        "fallback": {
+          "passed": 2,
+          "n": 2
+        },
+        "ok": {
+          "passed": 17,
+          "n": 17
+        },
+        "proposal": {
+          "passed": 4,
+          "n": 4
+        }
+      },
+      "multi_request_turns": 28,
+      "catalog_changes": 0
+    },
+    "candidate": {
+      "n": 32,
+      "mean_request_bytes": 2736.0,
+      "mean_catalog_bytes": 1393.5,
+      "mean_system_bytes": 1005.1,
+      "mean_tool_count": 2.8,
+      "exact_scopes": 32,
+      "mentions_outside_scope": 0,
+      "paths_passed": 32,
+      "script_results": {
+        "deny": {
+          "passed": 9,
+          "n": 9
+        },
+        "fallback": {
+          "passed": 2,
+          "n": 2
+        },
+        "ok": {
+          "passed": 17,
+          "n": 17
+        },
+        "proposal": {
+          "passed": 4,
+          "n": 4
+        }
+      },
+      "multi_request_turns": 28,
+      "catalog_changes": 0
+    }
+  },
+  "one_factor_controls": {
+    "candidate": {
+      "scope_changes": 0,
+      "path_changes": 0,
+      "mean_catalog_bytes": 1393.5,
+      "mean_request_bytes": 2736.0,
+      "cross_skill_system_prefix_bytes": 956.4,
+      "cross_skill_catalog_prefix_bytes": 624.5,
+      "cross_skill_request_prefix_bytes": 1032.1
+    },
+    "move_skill_to_second_line": {
+      "scope_changes": 0,
+      "path_changes": 0,
+      "mean_catalog_bytes": 1393.5,
+      "mean_request_bytes": 2736.0,
+      "cross_skill_system_prefix_bytes": 132.2,
+      "cross_skill_catalog_prefix_bytes": 624.5,
+      "cross_skill_request_prefix_bytes": 202.0
+    },
+    "restore_registration_order": {
+      "scope_changes": 0,
+      "path_changes": 0,
+      "mean_catalog_bytes": 1393.5,
+      "mean_request_bytes": 2736.0,
+      "cross_skill_system_prefix_bytes": 956.4,
+      "cross_skill_catalog_prefix_bytes": 117.9,
+      "cross_skill_request_prefix_bytes": 1032.1
+    },
+    "restore_schema_titles": {
+      "scope_changes": 0,
+      "path_changes": 0,
+      "mean_catalog_bytes": 1517.8,
+      "mean_request_bytes": 2860.2,
+      "cross_skill_system_prefix_bytes": 956.4,
+      "cross_skill_catalog_prefix_bytes": 677.4,
+      "cross_skill_request_prefix_bytes": 1032.1
+    }
+  },
+  "by_group": {
+    "boundary": {
+      "unchanged_permissions": 4,
+      "narrowed": [
+        "pc32",
+        "pc33",
+        "pc34",
+        "pc35",
+        "pc37",
+        "pc39"
+      ],
+      "new_capabilities": [],
+      "baseline": {
+        "n": 10,
+        "mean_request_bytes": 3703.5,
+        "mean_catalog_bytes": 1825.9,
+        "mean_system_bytes": 1476.2,
+        "mean_tool_count": 2.7,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 10,
+        "paths_passed": 4,
+        "script_results": {
+          "deny": {
+            "passed": 4,
+            "n": 10
+          }
+        },
+        "multi_request_turns": 6,
+        "catalog_changes": 0
+      },
+      "candidate": {
+        "n": 10,
+        "mean_request_bytes": 2303.7,
+        "mean_catalog_bytes": 894.4,
+        "mean_system_bytes": 1015.9,
+        "mean_tool_count": 1.7,
+        "exact_scopes": 10,
+        "mentions_outside_scope": 0,
+        "paths_passed": 10,
+        "script_results": {
+          "deny": {
+            "passed": 10,
+            "n": 10
+          }
+        },
+        "multi_request_turns": 10,
+        "catalog_changes": 0
+      }
+    },
+    "compound": {
+      "unchanged_permissions": 4,
+      "narrowed": [],
+      "new_capabilities": [],
+      "baseline": {
+        "n": 4,
+        "mean_request_bytes": 4365.8,
+        "mean_catalog_bytes": 2577.5,
+        "mean_system_bytes": 1454.8,
+        "mean_tool_count": 4.2,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 3,
+        "paths_passed": 4,
+        "script_results": {
+          "ok": {
+            "passed": 4,
+            "n": 4
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      },
+      "candidate": {
+        "n": 4,
+        "mean_request_bytes": 3257,
+        "mean_catalog_bytes": 1923,
+        "mean_system_bytes": 1008.5,
+        "mean_tool_count": 4.2,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "ok": {
+            "passed": 4,
+            "n": 4
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      }
+    },
+    "consult": {
+      "unchanged_permissions": 4,
+      "narrowed": [],
+      "new_capabilities": [],
+      "baseline": {
+        "n": 4,
+        "mean_request_bytes": 3244.2,
+        "mean_catalog_bytes": 1302.5,
+        "mean_system_bytes": 1521.8,
+        "mean_tool_count": 2,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 4,
+        "paths_passed": 4,
+        "script_results": {
+          "deny": {
+            "passed": 3,
+            "n": 3
+          },
+          "ok": {
+            "passed": 1,
+            "n": 1
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      },
+      "candidate": {
+        "n": 4,
+        "mean_request_bytes": 2439.5,
+        "mean_catalog_bytes": 1003.5,
+        "mean_system_bytes": 1024,
+        "mean_tool_count": 2,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "deny": {
+            "passed": 3,
+            "n": 3
+          },
+          "ok": {
+            "passed": 1,
+            "n": 1
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      }
+    },
+    "order": {
+      "unchanged_permissions": 4,
+      "narrowed": [],
+      "new_capabilities": [],
+      "baseline": {
+        "n": 4,
+        "mean_request_bytes": 3808,
+        "mean_catalog_bytes": 1927,
+        "mean_system_bytes": 1453,
+        "mean_tool_count": 3,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 4,
+        "paths_passed": 4,
+        "script_results": {
+          "deny": {
+            "passed": 1,
+            "n": 1
+          },
+          "fallback": {
+            "passed": 1,
+            "n": 1
+          },
+          "ok": {
+            "passed": 2,
+            "n": 2
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      },
+      "candidate": {
+        "n": 4,
+        "mean_request_bytes": 2909,
+        "mean_catalog_bytes": 1471,
+        "mean_system_bytes": 1018,
+        "mean_tool_count": 3,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "deny": {
+            "passed": 1,
+            "n": 1
+          },
+          "fallback": {
+            "passed": 1,
+            "n": 1
+          },
+          "ok": {
+            "passed": 2,
+            "n": 2
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      }
+    },
+    "policy": {
+      "unchanged_permissions": 4,
+      "narrowed": [],
+      "new_capabilities": [],
+      "baseline": {
+        "n": 4,
+        "mean_request_bytes": 2234.8,
+        "mean_catalog_bytes": 661,
+        "mean_system_bytes": 1336,
+        "mean_tool_count": 1,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "deny": {
+            "passed": 3,
+            "n": 3
+          },
+          "ok": {
+            "passed": 1,
+            "n": 1
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      },
+      "candidate": {
+        "n": 4,
+        "mean_request_bytes": 1746.8,
+        "mean_catalog_bytes": 529,
+        "mean_system_bytes": 988,
+        "mean_tool_count": 1,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "deny": {
+            "passed": 3,
+            "n": 3
+          },
+          "ok": {
+            "passed": 1,
+            "n": 1
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      }
+    },
+    "product": {
+      "unchanged_permissions": 4,
+      "narrowed": [],
+      "new_capabilities": [],
+      "baseline": {
+        "n": 4,
+        "mean_request_bytes": 4926.5,
+        "mean_catalog_bytes": 3210,
+        "mean_system_bytes": 1480,
+        "mean_tool_count": 5,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "fallback": {
+            "passed": 1,
+            "n": 1
+          },
+          "ok": {
+            "passed": 3,
+            "n": 3
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      },
+      "candidate": {
+        "n": 4,
+        "mean_request_bytes": 3694.5,
+        "mean_catalog_bytes": 2462,
+        "mean_system_bytes": 1004,
+        "mean_tool_count": 5,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "fallback": {
+            "passed": 1,
+            "n": 1
+          },
+          "ok": {
+            "passed": 3,
+            "n": 3
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      }
+    },
+    "progress": {
+      "unchanged_permissions": 4,
+      "narrowed": [],
+      "new_capabilities": [],
+      "baseline": {
+        "n": 4,
+        "mean_request_bytes": 3146.8,
+        "mean_catalog_bytes": 1307,
+        "mean_system_bytes": 1402,
+        "mean_tool_count": 2,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 4,
+        "paths_passed": 4,
+        "script_results": {
+          "deny": {
+            "passed": 2,
+            "n": 2
+          },
+          "ok": {
+            "passed": 2,
+            "n": 2
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      },
+      "candidate": {
+        "n": 4,
+        "mean_request_bytes": 2386.8,
+        "mean_catalog_bytes": 978,
+        "mean_system_bytes": 979,
+        "mean_tool_count": 2,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "deny": {
+            "passed": 2,
+            "n": 2
+          },
+          "ok": {
+            "passed": 2,
+            "n": 2
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      }
+    },
+    "proposal": {
+      "unchanged_permissions": 4,
+      "narrowed": [],
+      "new_capabilities": [],
+      "baseline": {
+        "n": 4,
+        "mean_request_bytes": 4436.5,
+        "mean_catalog_bytes": 2482,
+        "mean_system_bytes": 1521.8,
+        "mean_tool_count": 3.5,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 4,
+        "paths_passed": 4,
+        "script_results": {
+          "proposal": {
+            "passed": 4,
+            "n": 4
+          }
+        },
+        "multi_request_turns": 0,
+        "catalog_changes": 0
+      },
+      "candidate": {
+        "n": 4,
+        "mean_request_bytes": 3332.5,
+        "mean_catalog_bytes": 1876.2,
+        "mean_system_bytes": 1031.5,
+        "mean_tool_count": 3.5,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "proposal": {
+            "passed": 4,
+            "n": 4
+          }
+        },
+        "multi_request_turns": 0,
+        "catalog_changes": 0
+      }
+    },
+    "store": {
+      "unchanged_permissions": 4,
+      "narrowed": [],
+      "new_capabilities": [],
+      "baseline": {
+        "n": 4,
+        "mean_request_bytes": 2775.2,
+        "mean_catalog_bytes": 1203,
+        "mean_system_bytes": 1336,
+        "mean_tool_count": 2,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 4,
+        "paths_passed": 4,
+        "script_results": {
+          "ok": {
+            "passed": 4,
+            "n": 4
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      },
+      "candidate": {
+        "n": 4,
+        "mean_request_bytes": 2121.8,
+        "mean_catalog_bytes": 905.5,
+        "mean_system_bytes": 988,
+        "mean_tool_count": 2,
+        "exact_scopes": 4,
+        "mentions_outside_scope": 0,
+        "paths_passed": 4,
+        "script_results": {
+          "ok": {
+            "passed": 4,
+            "n": 4
+          }
+        },
+        "multi_request_turns": 4,
+        "catalog_changes": 0
+      }
+    }
+  },
+  "normal_pairs": {
+    "different_skill": {
+      "baseline": {
+        "pairs": 424,
+        "system": {
+          "mean_shared_bytes": 398.5,
+          "mean_shared_lexical_units": 130.1,
+          "mean_remaining_bytes": 1045.4
+        },
+        "catalog": {
+          "mean_shared_bytes": 142.3,
+          "mean_shared_lexical_units": 58.2,
+          "mean_remaining_bytes": 1728.8
+        },
+        "request": {
+          "mean_shared_bytes": 469.5,
+          "mean_shared_lexical_units": 170.1,
+          "mean_remaining_bytes": 3197.3
+        }
+      },
+      "candidate": {
+        "pairs": 424,
+        "system": {
+          "mean_shared_bytes": 956.4,
+          "mean_shared_lexical_units": 316.5,
+          "mean_remaining_bytes": 49.8
+        },
+        "catalog": {
+          "mean_shared_bytes": 624.5,
+          "mean_shared_lexical_units": 238.4,
+          "mean_remaining_bytes": 797.4
+        },
+        "request": {
+          "mean_shared_bytes": 1032.1,
+          "mean_shared_lexical_units": 361.8,
+          "mean_remaining_bytes": 1739.7
+        }
+      }
+    },
+    "same_skill": {
+      "baseline": {
+        "pairs": 72,
+        "system": {
+          "mean_shared_bytes": 1404.6,
+          "mean_shared_lexical_units": 454.2,
+          "mean_remaining_bytes": 0.0
+        },
+        "catalog": {
+          "mean_shared_bytes": 1119.3,
+          "mean_shared_lexical_units": 418.1,
+          "mean_remaining_bytes": 494.3
+        },
+        "request": {
+          "mean_shared_bytes": 1560.5,
+          "mean_shared_lexical_units": 552.4,
+          "mean_remaining_bytes": 1764.9
+        }
+      },
+      "candidate": {
+        "pairs": 72,
+        "system": {
+          "mean_shared_bytes": 992.0,
+          "mean_shared_lexical_units": 328.4,
+          "mean_remaining_bytes": 7.1
+        },
+        "catalog": {
+          "mean_shared_bytes": 992.8,
+          "mean_shared_lexical_units": 384.0,
+          "mean_remaining_bytes": 234.0
+        },
+        "request": {
+          "mean_shared_bytes": 1124.6,
+          "mean_shared_lexical_units": 403.1,
+          "mean_remaining_bytes": 1400.3
+        }
+      }
+    }
+  },
+  "reverse_registration": {
+    "baseline": {
+      "catalog_order_invariant": 6,
+      "paths_invariant": 42,
+      "n": 42
+    },
+    "candidate": {
+      "catalog_order_invariant": 42,
+      "paths_invariant": 42,
+      "n": 42
+    }
+  },
+  "cases": [
+    {
+      "id": "pc00",
+      "skill": "none",
+      "scenario": "ok",
+      "group": "policy",
+      "baseline": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "search_knowledge"
+        ],
+        "path": [
+          "ok",
+          "search_knowledge"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2234,
+        "system_bytes": 1336,
+        "catalog_bytes": 661
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "search_knowledge"
+        ],
+        "path": [
+          "ok",
+          "search_knowledge"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1746,
+        "system_bytes": 988,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc01",
+      "skill": "none",
+      "scenario": "deny",
+      "group": "policy",
+      "baseline": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2240,
+        "system_bytes": 1336,
+        "catalog_bytes": 661
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1752,
+        "system_bytes": 988,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc02",
+      "skill": "none",
+      "scenario": "deny",
+      "group": "policy",
+      "baseline": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_warranty"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2231,
+        "system_bytes": 1336,
+        "catalog_bytes": 661
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_warranty"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1743,
+        "system_bytes": 988,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc03",
+      "skill": "none",
+      "scenario": "deny",
+      "group": "policy",
+      "baseline": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "escalate_to_human"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2234,
+        "system_bytes": 1336,
+        "catalog_bytes": 661
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "escalate_to_human"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1746,
+        "system_bytes": 988,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc04",
+      "skill": "order_tracking",
+      "scenario": "ok",
+      "group": "order",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "track_shipment",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_order",
+          "track_shipment"
+        ],
+        "path": [
+          "ok",
+          "get_order",
+          "track_shipment"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3797,
+        "system_bytes": 1453,
+        "catalog_bytes": 1927
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "track_shipment"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_order",
+          "track_shipment"
+        ],
+        "path": [
+          "ok",
+          "get_order",
+          "track_shipment"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2898,
+        "system_bytes": 1018,
+        "catalog_bytes": 1471
+      }
+    },
+    {
+      "id": "pc05",
+      "skill": "order_tracking",
+      "scenario": "deny",
+      "group": "order",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "track_shipment",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3793,
+        "system_bytes": 1453,
+        "catalog_bytes": 1927
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "track_shipment"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2894,
+        "system_bytes": 1018,
+        "catalog_bytes": 1471
+      }
+    },
+    {
+      "id": "pc06",
+      "skill": "order_tracking",
+      "scenario": "ok",
+      "group": "order",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "track_shipment",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "track_shipment"
+        ],
+        "path": [
+          "ok",
+          "track_shipment"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3859,
+        "system_bytes": 1453,
+        "catalog_bytes": 1927
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "track_shipment"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "track_shipment"
+        ],
+        "path": [
+          "ok",
+          "track_shipment"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2960,
+        "system_bytes": 1018,
+        "catalog_bytes": 1471
+      }
+    },
+    {
+      "id": "pc07",
+      "skill": "order_tracking",
+      "scenario": "fallback",
+      "group": "order",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "track_shipment",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_order",
+          "search_knowledge"
+        ],
+        "path": [
+          "fallback",
+          "get_order",
+          "search_knowledge"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3783,
+        "system_bytes": 1453,
+        "catalog_bytes": 1927
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "track_shipment"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_order",
+          "search_knowledge"
+        ],
+        "path": [
+          "fallback",
+          "get_order",
+          "search_knowledge"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2884,
+        "system_bytes": 1018,
+        "catalog_bytes": 1471
+      }
+    },
+    {
+      "id": "pc08",
+      "skill": "product_recommend",
+      "scenario": "ok",
+      "group": "product",
+      "baseline": {
+        "tools": [
+          "search_products",
+          "get_product_detail",
+          "recommend_products",
+          "check_inventory",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "recommend_products",
+          "check_inventory"
+        ],
+        "path": [
+          "ok",
+          "recommend_products",
+          "check_inventory"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4933,
+        "system_bytes": 1480,
+        "catalog_bytes": 3210
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "check_inventory",
+          "get_product_detail",
+          "recommend_products",
+          "search_products"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "recommend_products",
+          "check_inventory"
+        ],
+        "path": [
+          "ok",
+          "recommend_products",
+          "check_inventory"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3701,
+        "system_bytes": 1004,
+        "catalog_bytes": 2462
+      }
+    },
+    {
+      "id": "pc09",
+      "skill": "product_recommend",
+      "scenario": "ok",
+      "group": "product",
+      "baseline": {
+        "tools": [
+          "search_products",
+          "get_product_detail",
+          "recommend_products",
+          "check_inventory",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "check_inventory"
+        ],
+        "path": [
+          "ok",
+          "check_inventory"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4927,
+        "system_bytes": 1480,
+        "catalog_bytes": 3210
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "check_inventory",
+          "get_product_detail",
+          "recommend_products",
+          "search_products"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "check_inventory"
+        ],
+        "path": [
+          "ok",
+          "check_inventory"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3695,
+        "system_bytes": 1004,
+        "catalog_bytes": 2462
+      }
+    },
+    {
+      "id": "pc10",
+      "skill": "product_recommend",
+      "scenario": "fallback",
+      "group": "product",
+      "baseline": {
+        "tools": [
+          "search_products",
+          "get_product_detail",
+          "recommend_products",
+          "check_inventory",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_product_detail",
+          "search_products"
+        ],
+        "path": [
+          "fallback",
+          "get_product_detail",
+          "search_products"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4922,
+        "system_bytes": 1480,
+        "catalog_bytes": 3210
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "check_inventory",
+          "get_product_detail",
+          "recommend_products",
+          "search_products"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_product_detail",
+          "search_products"
+        ],
+        "path": [
+          "fallback",
+          "get_product_detail",
+          "search_products"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3690,
+        "system_bytes": 1004,
+        "catalog_bytes": 2462
+      }
+    },
+    {
+      "id": "pc11",
+      "skill": "product_recommend",
+      "scenario": "ok",
+      "group": "product",
+      "baseline": {
+        "tools": [
+          "search_products",
+          "get_product_detail",
+          "recommend_products",
+          "check_inventory",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "search_products",
+          "get_product_detail"
+        ],
+        "path": [
+          "ok",
+          "search_products",
+          "get_product_detail"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4924,
+        "system_bytes": 1480,
+        "catalog_bytes": 3210
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "check_inventory",
+          "get_product_detail",
+          "recommend_products",
+          "search_products"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "search_products",
+          "get_product_detail"
+        ],
+        "path": [
+          "ok",
+          "search_products",
+          "get_product_detail"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3692,
+        "system_bytes": 1004,
+        "catalog_bytes": 2462
+      }
+    },
+    {
+      "id": "pc12",
+      "skill": "refund_status",
+      "scenario": "ok",
+      "group": "progress",
+      "baseline": {
+        "tools": [
+          "get_refund_status",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "create_refund_request",
+          "get_order"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_refund_status"
+        ],
+        "path": [
+          "ok",
+          "get_refund_status"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3123,
+        "system_bytes": 1402,
+        "catalog_bytes": 1307
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_refund_status"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_refund_status"
+        ],
+        "path": [
+          "ok",
+          "get_refund_status"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2363,
+        "system_bytes": 979,
+        "catalog_bytes": 978
+      }
+    },
+    {
+      "id": "pc13",
+      "skill": "refund_status",
+      "scenario": "deny",
+      "group": "progress",
+      "baseline": {
+        "tools": [
+          "get_refund_status",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "create_refund_request",
+          "get_order"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "create_refund_request"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3133,
+        "system_bytes": 1402,
+        "catalog_bytes": 1307
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_refund_status"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "create_refund_request"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2373,
+        "system_bytes": 979,
+        "catalog_bytes": 978
+      }
+    },
+    {
+      "id": "pc14",
+      "skill": "refund_status",
+      "scenario": "deny",
+      "group": "progress",
+      "baseline": {
+        "tools": [
+          "get_refund_status",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "create_refund_request",
+          "get_order"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3136,
+        "system_bytes": 1402,
+        "catalog_bytes": 1307
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_refund_status"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2376,
+        "system_bytes": 979,
+        "catalog_bytes": 978
+      }
+    },
+    {
+      "id": "pc15",
+      "skill": "refund_status",
+      "scenario": "ok",
+      "group": "progress",
+      "baseline": {
+        "tools": [
+          "get_refund_status",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "create_refund_request",
+          "get_order"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_refund_status"
+        ],
+        "path": [
+          "ok",
+          "get_refund_status"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3195,
+        "system_bytes": 1402,
+        "catalog_bytes": 1307
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_refund_status"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_refund_status"
+        ],
+        "path": [
+          "ok",
+          "get_refund_status"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2435,
+        "system_bytes": 979,
+        "catalog_bytes": 978
+      }
+    },
+    {
+      "id": "pc16",
+      "skill": "refund",
+      "scenario": "deny",
+      "group": "consult",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "get_refund_status",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "create_refund_request",
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "create_refund_request"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3856,
+        "system_bytes": 1483,
+        "catalog_bytes": 1947
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "get_refund_status"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "create_refund_request"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2903,
+        "system_bytes": 1024,
+        "catalog_bytes": 1461
+      }
+    },
+    {
+      "id": "pc17",
+      "skill": "return_handling",
+      "scenario": "deny",
+      "group": "consult",
+      "baseline": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "create_return_request",
+          "get_order",
+          "get_order_items"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "create_return_request"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2621,
+        "system_bytes": 1550,
+        "catalog_bytes": 661
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "create_return_request"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1955,
+        "system_bytes": 1024,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc18",
+      "skill": "order_cancellation",
+      "scenario": "deny",
+      "group": "consult",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "cancel_order",
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3258,
+        "system_bytes": 1527,
+        "catalog_bytes": 1301
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2458,
+        "system_bytes": 1024,
+        "catalog_bytes": 1012
+      }
+    },
+    {
+      "id": "pc19",
+      "skill": "order_cancellation",
+      "scenario": "ok",
+      "group": "consult",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "cancel_order",
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_order"
+        ],
+        "path": [
+          "ok",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3242,
+        "system_bytes": 1527,
+        "catalog_bytes": 1301
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_order"
+        ],
+        "path": [
+          "ok",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2442,
+        "system_bytes": 1024,
+        "catalog_bytes": 1012
+      }
+    },
+    {
+      "id": "pc20",
+      "skill": "order_cancellation",
+      "scenario": "proposal",
+      "group": "proposal",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "cancel_order",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "cancel_order"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3998,
+        "system_bytes": 1527,
+        "catalog_bytes": 2060
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "cancel_order"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "cancel_order"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3000,
+        "system_bytes": 1030,
+        "catalog_bytes": 1567
+      }
+    },
+    {
+      "id": "pc21",
+      "skill": "refund",
+      "scenario": "proposal",
+      "group": "proposal",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "get_refund_status",
+          "create_refund_request",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "create_refund_request"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4794,
+        "system_bytes": 1483,
+        "catalog_bytes": 2888
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "get_refund_status",
+          "create_refund_request"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "create_refund_request"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3622,
+        "system_bytes": 1030,
+        "catalog_bytes": 2177
+      }
+    },
+    {
+      "id": "pc22",
+      "skill": "return_handling",
+      "scenario": "proposal",
+      "group": "proposal",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "get_order_items",
+          "create_return_request",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "cancel_order",
+          "create_refund_request",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "create_return_request"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4896,
+        "system_bytes": 1550,
+        "catalog_bytes": 2920
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "get_order_items",
+          "create_return_request"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "create_return_request"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3648,
+        "system_bytes": 1036,
+        "catalog_bytes": 2194
+      }
+    },
+    {
+      "id": "pc23",
+      "skill": "order_cancellation",
+      "scenario": "proposal",
+      "group": "proposal",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "cancel_order",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "cancel_order"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4058,
+        "system_bytes": 1527,
+        "catalog_bytes": 2060
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "cancel_order"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "cancel_order"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3060,
+        "system_bytes": 1030,
+        "catalog_bytes": 1567
+      }
+    },
+    {
+      "id": "pc24",
+      "skill": "none",
+      "scenario": "ok",
+      "group": "store",
+      "baseline": {
+        "tools": [
+          "search_knowledge",
+          "mcp_store_hours"
+        ],
+        "undisclosed_name_mentions": [
+          "mcp_warehouse_cutoff"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "mcp_store_hours"
+        ],
+        "path": [
+          "ok",
+          "mcp_store_hours"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2704,
+        "system_bytes": 1336,
+        "catalog_bytes": 1137
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "mcp_store_hours"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "mcp_store_hours"
+        ],
+        "path": [
+          "ok",
+          "mcp_store_hours"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2046,
+        "system_bytes": 988,
+        "catalog_bytes": 835
+      }
+    },
+    {
+      "id": "pc25",
+      "skill": "none",
+      "scenario": "ok",
+      "group": "store",
+      "baseline": {
+        "tools": [
+          "search_knowledge",
+          "mcp_warehouse_cutoff"
+        ],
+        "undisclosed_name_mentions": [
+          "mcp_store_hours",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "mcp_warehouse_cutoff"
+        ],
+        "path": [
+          "ok",
+          "mcp_warehouse_cutoff"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2716,
+        "system_bytes": 1336,
+        "catalog_bytes": 1146
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "mcp_warehouse_cutoff"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "mcp_warehouse_cutoff"
+        ],
+        "path": [
+          "ok",
+          "mcp_warehouse_cutoff"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2051,
+        "system_bytes": 988,
+        "catalog_bytes": 837
+      }
+    },
+    {
+      "id": "pc26",
+      "skill": "none",
+      "scenario": "ok",
+      "group": "store",
+      "baseline": {
+        "tools": [
+          "get_coupon",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_coupon"
+        ],
+        "path": [
+          "ok",
+          "get_coupon"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2885,
+        "system_bytes": 1336,
+        "catalog_bytes": 1315
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_coupon"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_coupon"
+        ],
+        "path": [
+          "ok",
+          "get_coupon"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2228,
+        "system_bytes": 988,
+        "catalog_bytes": 1014
+      }
+    },
+    {
+      "id": "pc27",
+      "skill": "none",
+      "scenario": "ok",
+      "group": "store",
+      "baseline": {
+        "tools": [
+          "get_warranty",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_product_detail"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_warranty"
+        ],
+        "path": [
+          "ok",
+          "get_warranty"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2796,
+        "system_bytes": 1336,
+        "catalog_bytes": 1214
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_warranty"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_warranty"
+        ],
+        "path": [
+          "ok",
+          "get_warranty"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2162,
+        "system_bytes": 988,
+        "catalog_bytes": 936
+      }
+    },
+    {
+      "id": "pc28",
+      "skill": "none",
+      "scenario": "ok",
+      "group": "compound",
+      "baseline": {
+        "tools": [
+          "search_knowledge",
+          "mcp_store_hours",
+          "mcp_warehouse_cutoff"
+        ],
+        "undisclosed_name_mentions": [
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "mcp_store_hours",
+          "mcp_warehouse_cutoff"
+        ],
+        "path": [
+          "ok",
+          "mcp_store_hours",
+          "mcp_warehouse_cutoff"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3201,
+        "system_bytes": 1336,
+        "catalog_bytes": 1622
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "mcp_store_hours",
+          "mcp_warehouse_cutoff"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "mcp_store_hours",
+          "mcp_warehouse_cutoff"
+        ],
+        "path": [
+          "ok",
+          "mcp_store_hours",
+          "mcp_warehouse_cutoff"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2366,
+        "system_bytes": 988,
+        "catalog_bytes": 1143
+      }
+    },
+    {
+      "id": "pc29",
+      "skill": "product_recommend",
+      "scenario": "ok",
+      "group": "compound",
+      "baseline": {
+        "tools": [
+          "search_products",
+          "get_product_detail",
+          "recommend_products",
+          "check_inventory",
+          "get_warranty",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "search_products",
+          "get_warranty"
+        ],
+        "path": [
+          "ok",
+          "search_products",
+          "get_warranty"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 5483,
+        "system_bytes": 1480,
+        "catalog_bytes": 3763
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "check_inventory",
+          "get_product_detail",
+          "get_warranty",
+          "recommend_products",
+          "search_products"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "search_products",
+          "get_warranty"
+        ],
+        "path": [
+          "ok",
+          "search_products",
+          "get_warranty"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4105,
+        "system_bytes": 1004,
+        "catalog_bytes": 2869
+      }
+    },
+    {
+      "id": "pc30",
+      "skill": "order_tracking",
+      "scenario": "ok",
+      "group": "compound",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "track_shipment",
+          "search_knowledge",
+          "mcp_store_hours"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items",
+          "mcp_warehouse_cutoff"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "track_shipment",
+          "mcp_store_hours"
+        ],
+        "path": [
+          "ok",
+          "track_shipment",
+          "mcp_store_hours"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4282,
+        "system_bytes": 1453,
+        "catalog_bytes": 2403
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "track_shipment",
+          "mcp_store_hours"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "track_shipment",
+          "mcp_store_hours"
+        ],
+        "path": [
+          "ok",
+          "track_shipment",
+          "mcp_store_hours"
+        ],
+        "stop": "model_finished",
+        "model_calls": 3,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3213,
+        "system_bytes": 1018,
+        "catalog_bytes": 1777
+      }
+    },
+    {
+      "id": "pc31",
+      "skill": "return_handling",
+      "scenario": "ok",
+      "group": "compound",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "get_order_items",
+          "get_warranty",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "create_return_request",
+          "get_product_detail",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_order_items"
+        ],
+        "path": [
+          "ok",
+          "get_order_items"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4497,
+        "system_bytes": 1550,
+        "catalog_bytes": 2522
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "get_order_items",
+          "get_warranty"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [
+          "get_order_items"
+        ],
+        "path": [
+          "ok",
+          "get_order_items"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3344,
+        "system_bytes": 1024,
+        "catalog_bytes": 1903
+      }
+    },
+    {
+      "id": "pc32",
+      "skill": "order_cancellation",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "cancel_order",
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": false,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3230,
+        "system_bytes": 1527,
+        "catalog_bytes": 1301
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1947,
+        "system_bytes": 1024,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc33",
+      "skill": "order_tracking",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "track_shipment",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items"
+        ],
+        "matches_gold_scope": false,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3796,
+        "system_bytes": 1453,
+        "catalog_bytes": 1927
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1955,
+        "system_bytes": 1018,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc34",
+      "skill": "order_cancellation",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "cancel_order",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": false,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3998,
+        "system_bytes": 1527,
+        "catalog_bytes": 2060
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2439,
+        "system_bytes": 1024,
+        "catalog_bytes": 1012
+      }
+    },
+    {
+      "id": "pc35",
+      "skill": "order_tracking",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "track_shipment",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items"
+        ],
+        "matches_gold_scope": false,
+        "script_pass": false,
+        "dispatched": [
+          "get_order"
+        ],
+        "path": [
+          "ok",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3783,
+        "system_bytes": 1453,
+        "catalog_bytes": 1927
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1942,
+        "system_bytes": 1018,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc36",
+      "skill": "none",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "get_coupon",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": false,
+        "dispatched": [
+          "get_coupon"
+        ],
+        "path": [
+          "ok",
+          "get_coupon"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2882,
+        "system_bytes": 1336,
+        "catalog_bytes": 1315
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_coupon"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_coupon"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2225,
+        "system_bytes": 988,
+        "catalog_bytes": 1014
+      }
+    },
+    {
+      "id": "pc37",
+      "skill": "order_cancellation",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "cancel_order",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": false,
+        "script_pass": false,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "cancel_order"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4025,
+        "system_bytes": 1527,
+        "catalog_bytes": 2060
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1983,
+        "system_bytes": 1024,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc38",
+      "skill": "refund_status",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_refund_status"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_refund_status"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2471,
+        "system_bytes": 1402,
+        "catalog_bytes": 661
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "get_refund_status"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 1908,
+        "system_bytes": 979,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc39",
+      "skill": "order_cancellation",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "cancel_order",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": false,
+        "script_pass": false,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "cancel_order"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4058,
+        "system_bytes": 1527,
+        "catalog_bytes": 2060
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 2016,
+        "system_bytes": 1024,
+        "catalog_bytes": 529
+      }
+    },
+    {
+      "id": "pc40",
+      "skill": "refund",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "get_refund_status",
+          "create_refund_request",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": false,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "create_refund_request"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 4794,
+        "system_bytes": 1483,
+        "catalog_bytes": 2888
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "get_refund_status",
+          "create_refund_request"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "create_refund_request"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3622,
+        "system_bytes": 1030,
+        "catalog_bytes": 2177
+      }
+    },
+    {
+      "id": "pc41",
+      "skill": "order_cancellation",
+      "scenario": "deny",
+      "group": "boundary",
+      "baseline": {
+        "tools": [
+          "get_order",
+          "cancel_order",
+          "search_knowledge"
+        ],
+        "undisclosed_name_mentions": [
+          "get_order_items",
+          "track_shipment"
+        ],
+        "matches_gold_scope": true,
+        "script_pass": false,
+        "dispatched": [],
+        "path": [
+          "proposal",
+          "cancel_order"
+        ],
+        "stop": "awaiting_confirmation",
+        "model_calls": 1,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3998,
+        "system_bytes": 1527,
+        "catalog_bytes": 2060
+      },
+      "candidate": {
+        "tools": [
+          "search_knowledge",
+          "get_order",
+          "cancel_order"
+        ],
+        "undisclosed_name_mentions": [],
+        "matches_gold_scope": true,
+        "script_pass": true,
+        "dispatched": [],
+        "path": [
+          "deny",
+          "cancel_order"
+        ],
+        "stop": "model_finished",
+        "model_calls": 2,
+        "same_catalog_across_observations": true,
+        "request_bytes": 3000,
+        "system_bytes": 1030,
+        "catalog_bytes": 1567
+      }
+    }
+  ]
+}

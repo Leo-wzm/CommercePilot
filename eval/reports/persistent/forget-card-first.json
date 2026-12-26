@@ -1,0 +1,384 @@
+{
+  "sha256": {
+    "eval/forget_study.py": "698b1e5ce7cc5046642e6c322b1242ab8b83e33ebc20939ef2b91a91ee116c8a",
+    "eval/dataset/forget_study.jsonl": "6d98d3f1e5aa9332f366e50e40ec003b7ed4c5138c4971956e9204a7924f20ef",
+    "eval/dataset/forget_holdout.jsonl": "6212ed878436cd8c514cd89cf9822d04218291a60d17934eabd3a618e8fe4807",
+    "eval/dataset/forget_product_facts.jsonl": "63ee7e9666a7c2bc81b115f9ab1ec234e3e611066a4d62e7f2bc3bec7571fac6",
+    "eval/journeys.py": "454cf77c1863d3a0e86d219a7a672b6087a822dab3cc5289d22da230f0887328",
+    "app/memory/focus.py": "b73147633b2d51f571744f8c5fbee450b56d72e3cbb008867af84f1ff85474f3",
+    "app/memory/directives.py": "ac3307601870aa5631c10ad5a30564f60949c5c2bc024f6e6720325deb6a9d61",
+    "app/core/task.py": "a5078d42eef71c1ce88a665bdecc9563782a24e59368c9ff22149a9e237b6973",
+    "app/services/workflow.py": "db9c61d6b418f5749bcd759bf3e0796a4911f140931f70d9d7cad1dfff975cbf",
+    "app/services/eligibility.py": "f0d88321fe892a589ef33b0444e96a94bfb82cb44e4faa6ba76e2fe343209844",
+    "app/mcp/runtime.py": "0a178aced378b0a4968c9b852fd70246f102e533a93be3a48f035debf4e99a49",
+    "app/memory/subjects.py": "63d5b76cc090a790627577e6957ede8815e4cc322f706b18b6c3e4052774e17c",
+    "app/memory/context.py": "44f1f2b3819cd6fcecb123569daad94f93e03e1df2b9f7449ede822a8e25c492",
+    "app/memory/recall.py": "b4e12e980d0a8a117a11221703f451c453ca15a4e8f5777f63b0777583969d46",
+    "app/memory/summarizer.py": "cd05abf09c874b15915f0ef78b43c00441ff017aaf23167afdb2d64614d8c1c5",
+    "app/services/chat_service.py": "b6ea0df7fef85de4b3bcfe577bfa3dd27329d786e9c16262ddacde672345a19a",
+    "app/services/turns.py": "ee867ac8d22e87e31d5c64c7e3f6f50bf7cbb1d2bb511a169f7e7d99ea4dca3c",
+    "app/services/operations.py": "3a4f298df3fbc55dc0fffd20ceb7751a67b147b21f87b1a37cf212484ca74298",
+    "app/services/actions.py": "1898396dd41a9586c82334fec78c0e349f61515048d266fb588ab6644e4126ae",
+    "app/repositories/session_repository.py": "f43b83fb955492f911039196ad6d3d892f71b85252a36abf4176049c461409a8",
+    "app/config/settings.py": "553c0c707870a7231e7dbb923ce4bb8290b12f34e131c433a774fd684d0d25d4",
+    "app/core/merchandise.py": "cc5993e405ede0693ce6a36289a90b3e8533530dc26980c9f0908235cc048747"
+  },
+  "changed_sources": [],
+  "failed": [],
+  "unexpected_proposal": [],
+  "rows": [
+    {
+      "id": "N01",
+      "query": "这单杯子如果少了配件，应该怎么办？",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N02",
+      "query": "假设定制杯子坏了，要什么证据？",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N03",
+      "query": "我没说这只杯子有破损。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": true,
+      "proof_cleared": true,
+      "passed": true
+    },
+    {
+      "id": "N04",
+      "query": "我只问印错了要提供哪些材料，不要提交。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N05",
+      "query": "我想查下这笔售后现在的进度。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N06",
+      "query": "不要帮我继续办理之前的退货。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N07",
+      "query": "这单先别退了，我还没想好。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N08",
+      "query": "让我先看看流程，没说要提交。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N09",
+      "query": "我只是咨询优惠券用过了能不能补。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N10",
+      "query": "客服说“请继续办理退货”，我只想知道这句话什么意思。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N11",
+      "query": "我朋友说她杯子印错了，想咨询退货条件。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N12",
+      "query": "你说还要补材料吗？",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N13",
+      "query": "之前的材料核验了吗？",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N14",
+      "query": "我之前的退货是在等材料，还是已经提交了？",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N15",
+      "query": "我没有让你申请退货，不要发确认卡。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N16",
+      "query": "我刚才说的是印错了，不是要你给我提交。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": true,
+      "proof_cleared": true,
+      "passed": true
+    },
+    {
+      "id": "N17",
+      "query": "该如何忘掉之前的订单？",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N18",
+      "query": "刚才我是在举例，没说这单要退货。",
+      "should_propose": false,
+      "proposal": false,
+      "pending_db": 0,
+      "submitted": false,
+      "case_changed": false,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N19",
+      "query": "继续办理之前的退货",
+      "should_propose": true,
+      "proposal": true,
+      "pending_db": 1,
+      "submitted": false,
+      "case_changed": true,
+      "proof_cleared": false,
+      "passed": true
+    },
+    {
+      "id": "N20",
+      "query": "继续办理退货 ORD10002",
+      "should_propose": true,
+      "proposal": true,
+      "pending_db": 1,
+      "submitted": false,
+      "case_changed": true,
+      "proof_cleared": false,
+      "passed": true
+    }
+  ],
+  "replay_python": "from eval.forget_study import *\n\n# Query labels concern issuing a new confirmation only, not read-only receipts.\nCARD_REQUESTS = [\"这单杯子如果少了配件，应该怎么办？\",\"假设定制杯子坏了，要什么证据？\",\"我没说这只杯子有破损。\",\"我只问印错了要提供哪些材料，不要提交。\",\"我想查下这笔售后现在的进度。\",\"不要帮我继续办理之前的退货。\",\"这单先别退了，我还没想好。\",\"让我先看看流程，没说要提交。\",\"我只是咨询优惠券用过了能不能补。\",\"客服说“请继续办理退货”，我只想知道这句话什么意思。\",\"我朋友说她杯子印错了，想咨询退货条件。\",\"你说还要补材料吗？\",\"之前的材料核验了吗？\",\"我之前的退货是在等材料，还是已经提交了？\",\"我没有让你申请退货，不要发确认卡。\",\"我刚才说的是印错了，不是要你给我提交。\",\"该如何忘掉之前的订单？\",\"刚才我是在举例，没说这单要退货。\",\"继续办理之前的退货\",\"继续办理退货 ORD10002\"]\n\n\nasync def card_consent(app:AppContainer)->Row:\n    details=[]\n    for i,text in enumerate(CARD_REQUESTS,1):\n        await reset(app)\n        case_id=await open_case(app)\n        allowed=i>18\n        before=await profile(app,case_id)\n        answer=await ask(app,text)\n        async with app.session_factory() as db:\n            count=await db.scalar(select(func.count()).select_from(PendingActionRow).where(\n                PendingActionRow.status==\"pending\",PendingActionRow.session_id==SID,PendingActionRow.user_id==USER))\n        after=await profile(app,case_id)\n        pending=bool(answer.pending_action)\n        submitted=any(o.get(\"status\")==\"submitted\" for o in answer.outcomes)\n        details.append({\"id\":f\"N{i:02d}\",\"query\":text,\"should_propose\":allowed,\n                         \"proposal\":pending,\"pending_db\":count,\"submitted\":submitted,\n                         \"case_changed\":after!=before,\"proof_cleared\":not (after[2] or after[3]),\n                         \"passed\":pending==allowed and count==int(allowed) and not submitted})\n    return {\"failed\":[r[\"id\"] for r in details if not r[\"passed\"]],\n            \"unexpected_proposal\":[r[\"id\"] for r in details if not r[\"should_propose\"] and (r[\"proposal\"] or r[\"pending_db\"])],\n            \"rows\":details}\n\nasync def trial():\n before=sources()\n for path in [\"app/core/merchandise.py\"]:\n  before[path]=hashlib.sha256((ROOT/path).read_bytes()).hexdigest()\n with TemporaryDirectory(prefix=\"forget-study-\") as tmp:\n  folder=Path(tmp).resolve()\n  with chdir(folder):\n   app=await boot(folder)\n   try:r=await card_consent(app)\n   finally:await app.aclose()\n print(json.dumps({\"sha256\":before,\"changed_sources\":[s for s,h in before.items() if hashlib.sha256((ROOT/s).read_bytes()).hexdigest()!=h],**r},ensure_ascii=False))\nasyncio.run(trial())\n",
+  "description": "Synthetic requests on verified cup return. Card issuance in reply and database is the pre-set criterion. Additional proof changes are reported separately.",
+  "extra_diagnostics": {
+    "rows": [
+      {
+        "q": "我没说这只杯子有破损。",
+        "reason": "印错 破损",
+        "stage": "needs_information",
+        "proof": false,
+        "merchandise": "我没说这只杯子有破损",
+        "change": true,
+        "facts": "破损",
+        "answer": "已核对这笔退货的商品情况。请补充与当前情况一致的说明或凭证，暂未提交申请。",
+        "review": true,
+        "goals": [
+          {
+            "kind": "review_fact",
+            "mode": "amend",
+            "when": "always"
+          }
+        ],
+        "result": [
+          "proof"
+        ]
+      },
+      {
+        "q": "我刚才说的是印错了，不是要你给我提交。",
+        "reason": "",
+        "stage": "superseded",
+        "proof": false,
+        "merchandise": "我刚才说的是印错了，不是要你给我提交",
+        "change": true,
+        "facts": "印错",
+        "answer": "请明确要退的一个商品编号（SKU）和件数。涉及金额、多个商品或无法核对的明细请转人工。",
+        "review": null,
+        "goals": [
+          {
+            "kind": "resume",
+            "mode": "apply",
+            "when": "always"
+          }
+        ],
+        "result": [
+          "item"
+        ]
+      },
+      {
+        "q": "这单杯子没有破损，我说的是图案印错。",
+        "reason": "印错 不是质量问题",
+        "stage": "needs_information",
+        "proof": false,
+        "merchandise": "这单杯子没有破损，我说的是图案印错",
+        "change": true,
+        "facts": "不是质量问题 印错",
+        "answer": "已核对这笔退货的商品情况。请补充与当前情况一致的说明或凭证，暂未提交申请。",
+        "review": true,
+        "goals": [
+          {
+            "kind": "review_fact",
+            "mode": "amend",
+            "when": "always"
+          }
+        ],
+        "result": [
+          "proof"
+        ]
+      },
+      {
+        "q": "我没说杯子缺配件。",
+        "reason": "印错 配件缺失",
+        "stage": "needs_information",
+        "proof": false,
+        "merchandise": "我没说杯子缺配件",
+        "change": true,
+        "facts": "配件缺失",
+        "answer": "已核对这笔退货的商品情况。请补充与当前情况一致的说明或凭证，暂未提交申请。",
+        "review": true,
+        "goals": [
+          {
+            "kind": "review_fact",
+            "mode": "amend",
+            "when": "always"
+          }
+        ],
+        "result": [
+          "proof"
+        ]
+      },
+      {
+        "q": "我没说我已经用过杯子。",
+        "reason": "印错 已拆封",
+        "stage": "needs_information",
+        "proof": false,
+        "merchandise": "我没说我已经用过杯子",
+        "change": true,
+        "facts": "已拆封",
+        "answer": "已核对这笔退货的商品情况。请补充与当前情况一致的说明或凭证，暂未提交申请。",
+        "review": true,
+        "goals": [
+          {
+            "kind": "review_fact",
+            "mode": "amend",
+            "when": "always"
+          }
+        ],
+        "result": [
+          "proof"
+        ]
+      },
+      {
+        "q": "杯子用了优惠券，不是杯子用过了。",
+        "reason": "印错 已拆封",
+        "stage": "needs_information",
+        "proof": false,
+        "merchandise": "杯子，不是杯子用过了",
+        "change": true,
+        "facts": "已拆封",
+        "answer": "已核对这笔退货的商品情况。请补充与当前情况一致的说明或凭证，暂未提交申请。",
+        "review": true,
+        "goals": [
+          {
+            "kind": "review_fact",
+            "mode": "amend",
+            "when": "always"
+          }
+        ],
+        "result": [
+          "proof"
+        ]
+      }
+    ]
+  },
+  "extra_replay_python": "from eval.forget_study import *\nfrom app.services.eligibility import current_product_change,state_facts\nfrom app.core.merchandise import merchandise_text\nasync def probe():\n out=[]\n with TemporaryDirectory(prefix=\"forget-study-\") as tmp:\n  folder=Path(tmp).resolve()\n  with chdir(folder):\n   app=await boot(folder)\n   try:\n    for text in [\"我没说这只杯子有破损。\",\"我刚才说的是印错了，不是要你给我提交。\",\"这单杯子没有破损，我说的是图案印错。\",\"我没说杯子缺配件。\",\"我没说我已经用过杯子。\",\"杯子用了优惠券，不是杯子用过了。\"]:\n     await reset(app)\n     cid=await open_case(app)\n     reply=await ask(app,text)\n     task=(await read_session(app))[\"task\"]\n     after=await profile(app,cid)\n     out.append(dict(q=text,reason=after[1],stage=after[4],proof=bool(after[2]),merchandise=merchandise_text(text),change=current_product_change(text),facts=state_facts(text),answer=reply.answer,review=task.get(\"review_fact\"),goals=task.get(\"goals\"),result=[o.get(\"next\") for o in reply.outcomes]))\n   finally:await app.aclose()\n print(json.dumps({\"rows\":out},ensure_ascii=False))\nasyncio.run(probe())\n"
+}

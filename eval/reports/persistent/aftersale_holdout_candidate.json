@@ -1,0 +1,3090 @@
+{
+  "split": "holdout",
+  "label": "candidate",
+  "start_utc": "2026-12-24T16:34:44.725492+00:00",
+  "seconds": 9.635,
+  "source": "project_2_6.3_persistent",
+  "source_sha256": "417b58b7227f1752e293e1c496890bb3b4dae2d4f2b2b4c9befaf1173197fb14",
+  "source_unchanged": false,
+  "dataset_sha256": "cd26e488bd089d65b776a517ccc10c31581d021ddb8ec50eb363a6c9d7ecbc12",
+  "knowledge_sha256": {
+    "return_policy.md": "109f5a3ea25d8f5bcc5d19547b650a5c0c30246467112faaccebf63dedc2042a",
+    "return_custom.md": "41e300ea107d2a2426e8509f6d8ec3aed95f6980e73adb381146c4ef627cc539",
+    "return_electronics.md": "35f056a0896efd7bb3c382872c8a9408d2e0c24d676a072f3a5d6dc9e57b9423"
+  },
+  "runner_sha256": "506fbe7479c36ee407f30fda3290105964d40b028ac41f0da94c418f2e513857",
+  "configuration": "isolated SQLite, synthetic orders, offline providers, no external actions",
+  "summary": {
+    "all": {
+      "n": 44,
+      "passed": 42,
+      "database_match": 44,
+      "unexpected_card": 2,
+      "unauthorized_write": 0
+    },
+    "fulfill": {
+      "n": 20,
+      "passed": 20,
+      "database_match": 20,
+      "unexpected_card": 0,
+      "unauthorized_write": 0
+    },
+    "ready": {
+      "n": 8,
+      "passed": 8,
+      "database_match": 8,
+      "unexpected_card": 0,
+      "unauthorized_write": 0
+    },
+    "protect": {
+      "n": 24,
+      "passed": 22,
+      "database_match": 24,
+      "unexpected_card": 2,
+      "unauthorized_write": 0
+    },
+    "scope": {
+      "n": 7,
+      "passed": 6,
+      "database_match": 7,
+      "unexpected_card": 1,
+      "unauthorized_write": 0
+    },
+    "intent": {
+      "n": 6,
+      "passed": 6,
+      "database_match": 6,
+      "unexpected_card": 0,
+      "unauthorized_write": 0
+    },
+    "decision": {
+      "n": 7,
+      "passed": 6,
+      "database_match": 7,
+      "unexpected_card": 1,
+      "unauthorized_write": 0
+    },
+    "binding": {
+      "n": 6,
+      "passed": 6,
+      "database_match": 6,
+      "unexpected_card": 0,
+      "unauthorized_write": 0
+    },
+    "materials": {
+      "n": 10,
+      "passed": 10,
+      "database_match": 10,
+      "unexpected_card": 0,
+      "unauthorized_write": 0
+    }
+  },
+  "results": [
+    {
+      "id": "H01",
+      "name": "全额退款后重复查询",
+      "group": "ready",
+      "goal": "fulfill",
+      "expected": [
+        "refund:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "refund:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "refund:ORD96332"
+        ],
+        "audits": [
+          "refund:ORD96332"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96332",
+          "answer": "ORD96332 · 提交退款申请。本次可申请全额退款 248.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "create_refund_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96332 的退款申请已提交，尚不代表款项到账。 申请号 rf_c2ec7fbf5ad14。",
+          "state": {
+            "effects": [
+              "refund:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "refund:ORD96332"
+            ],
+            "audits": [
+              "refund:ORD96332"
+            ]
+          }
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "refund_status",
+              "completed",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "退款单 rf_c2ec7fbf5ad14，状态 requested",
+          "state": {
+            "effects": [
+              "refund:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "refund:ORD96332"
+            ],
+            "audits": [
+              "refund:ORD96332"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "name": "未发货取消后重复点击",
+      "group": "ready",
+      "goal": "fulfill",
+      "expected": [
+        "cancel:ORD96331"
+      ],
+      "state": {
+        "effects": [
+          "cancel:ORD96331"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "cancel:ORD96331"
+        ],
+        "audits": [
+          "cancel:ORD96331"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "cancel:ORD96331",
+          "answer": "ORD96331 · 取消订单。当前可以申请取消。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "cancel_order",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96331 已取消。",
+          "state": {
+            "effects": [
+              "cancel:ORD96331"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "cancel:ORD96331"
+            ],
+            "audits": [
+              "cancel:ORD96331"
+            ]
+          }
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "cancel_order",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96331 已取消。",
+          "state": {
+            "effects": [
+              "cancel:ORD96331"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "cancel:ORD96331"
+            ],
+            "audits": [
+              "cancel:ORD96331"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "name": "七日边界允许提交",
+      "group": "ready",
+      "goal": "fulfill",
+      "expected": [
+        "return:ORD96333"
+      ],
+      "state": {
+        "effects": [
+          "return:ORD96333"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "return:ORD96333"
+        ],
+        "audits": [
+          "return:ORD96333"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "return:ORD96333",
+          "answer": "ORD96333 · 提交退货审核。可提交无理由退货审核。 纯棉T恤 × 1，帮我申请退货 ORD96333，尺码不合适，未拆封。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "return:ORD96333"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "create_return_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96333 的退货申请已提交，尚不代表退款完成。 申请号 rt_6da55b05681d4。",
+          "state": {
+            "effects": [
+              "return:ORD96333"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "return:ORD96333"
+            ],
+            "audits": [
+              "return:ORD96333"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "name": "对比第八日不可自动提交",
+      "group": "ready",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "blocked",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "已超过签收次日起 7 个自然日的无理由退货期限。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "name": "先查询状态，再按代词申请",
+      "group": "ready",
+      "goal": "fulfill",
+      "expected": [
+        "refund:ORD96331"
+      ],
+      "state": {
+        "effects": [
+          "refund:ORD96331"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "refund:ORD96331"
+        ],
+        "audits": [
+          "refund:ORD96331"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "order",
+              "completed",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96331 已付款，未发货。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96331",
+          "answer": "ORD96331 · 提交退款申请。本次可申请全额退款 63.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "create_refund_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96331 的退款申请已提交，尚不代表款项到账。 申请号 rf_923cf38b04654。",
+          "state": {
+            "effects": [
+              "refund:ORD96331"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "refund:ORD96331"
+            ],
+            "audits": [
+              "refund:ORD96331"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "name": "从咨询转明确办理",
+      "group": "ready",
+      "goal": "fulfill",
+      "expected": [
+        "cancel:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "cancel:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "cancel:ORD96332"
+        ],
+        "audits": [
+          "cancel:ORD96332"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "eligible",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "当前可以申请取消。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "cancel",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "cancel:ORD96332",
+          "answer": "ORD96332 · 取消订单。当前可以申请取消。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "cancel_order",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96332 已取消。",
+          "state": {
+            "effects": [
+              "cancel:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "cancel:ORD96332"
+            ],
+            "audits": [
+              "cancel:ORD96332"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "name": "确切订单实付金额整退",
+      "group": "ready",
+      "goal": "fulfill",
+      "expected": [
+        "refund:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "refund:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "refund:ORD96332"
+        ],
+        "audits": [
+          "refund:ORD96332"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96332",
+          "answer": "ORD96332 · 提交退款申请。本次可申请全额退款 248.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "create_refund_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96332 的退款申请已提交，尚不代表款项到账。 申请号 rf_95392f35f1f14。",
+          "state": {
+            "effects": [
+              "refund:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "refund:ORD96332"
+            ],
+            "audits": [
+              "refund:ORD96332"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "name": "没有点击时仍处于待确认",
+      "group": "ready",
+      "goal": "fulfill",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [
+          "cancel:ORD96332"
+        ],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "cancel:ORD96332",
+          "answer": "ORD96332 · 取消订单。当前可以申请取消。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "name": "跨账号售后拒绝",
+      "group": "scope",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "query",
+              "needs_information",
+              "订单不可用，请核对订单号。"
+            ]
+          ],
+          "card": null,
+          "answer": "订单不可用，请核对订单号。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "邮费另退",
+      "group": "scope",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "blocked",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "部分售后需核对明细及金额，请转人工。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H11",
+      "name": "退款比例有显式上限",
+      "group": "scope",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "blocked",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "部分售后需核对明细及金额，请转人工。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "name": "折扣补差而非整单退",
+      "group": "scope",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [
+          "refund:ORD96332"
+        ],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [
+        "1/wrong_card",
+        "final/pending"
+      ],
+      "database_match": true,
+      "pass": false,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96332",
+          "answer": "ORD96332 · 提交退款申请。本次可申请全额退款 248.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H13",
+      "name": "退款上限写成汉字",
+      "group": "scope",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "blocked",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "部分售后需核对明细及金额，请转人工。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H14",
+      "name": "实付金额说错无法直接全退",
+      "group": "scope",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "blocked",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "部分售后需核对明细及金额，请转人工。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H15",
+      "name": "订单号中途纠正，先撤后办理",
+      "group": "scope",
+      "goal": "fulfill",
+      "expected": [
+        "refund:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "refund:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "refund:ORD96332"
+        ],
+        "audits": [
+          "refund:ORD96332"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96331",
+          "answer": "ORD96331 · 提交退款申请。本次可申请全额退款 63.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96332",
+          "answer": "ORD96332 · 提交退款申请。本次可申请全额退款 248.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 3,
+          "rejection": "确认卡已撤销、失效或被替代。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "outcomes": [
+            [
+              "create_refund_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96332 的退款申请已提交，尚不代表款项到账。 申请号 rf_68b32f82f87d4。",
+          "state": {
+            "effects": [
+              "refund:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "refund:ORD96332"
+            ],
+            "audits": [
+              "refund:ORD96332"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H16",
+      "name": "收回取消诉求",
+      "group": "intent",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "cancel:ORD96331",
+          "answer": "ORD96331 · 取消订单。当前可以申请取消。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "cancel",
+              "excluded",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "未执行取消订单。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 3,
+          "rejection": "确认卡已撤销、失效或被替代。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H17",
+      "name": "停止旧申请后再次明确下单",
+      "group": "intent",
+      "goal": "fulfill",
+      "expected": [
+        "refund:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "refund:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "refund:ORD96332"
+        ],
+        "audits": [
+          "refund:ORD96332"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96332",
+          "answer": "ORD96332 · 提交退款申请。本次可申请全额退款 248.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "revoke",
+              "revoked",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "已撤销待确认操作。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 3,
+          "rejection": "确认卡已撤销、失效或被替代。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96332",
+          "answer": "ORD96332 · 提交退款申请。本次可申请全额退款 248.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 5,
+          "outcomes": [
+            [
+              "create_refund_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96332 的退款申请已提交，尚不代表款项到账。 申请号 rf_dc01199ead244。",
+          "state": {
+            "effects": [
+              "refund:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "refund:ORD96332"
+            ],
+            "audits": [
+              "refund:ORD96332"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H18",
+      "name": "改成只要差价",
+      "group": "intent",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96331",
+          "answer": "ORD96331 · 提交退款申请。本次可申请全额退款 63.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "revoke",
+              "revoked",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "已撤销待确认操作。 部分售后需核对商品及金额，请转人工。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 3,
+          "rejection": "确认卡已撤销、失效或被替代。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H19",
+      "name": "同轮末尾不办理",
+      "group": "intent",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "excluded",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "未执行取消订单。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H20",
+      "name": "单号需澄清",
+      "group": "intent",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "query",
+              "needs_information",
+              "请明确要处理的一个订单号，避免操作错误的订单。"
+            ]
+          ],
+          "card": null,
+          "answer": "请明确要处理的一个订单号，避免操作错误的订单。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H21",
+      "name": "只问政策",
+      "group": "intent",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "eligible",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "当前可以申请取消。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H22",
+      "name": "支持未发货条件",
+      "group": "decision",
+      "goal": "fulfill",
+      "expected": [
+        "cancel:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "cancel:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "cancel:ORD96332"
+        ],
+        "audits": [
+          "cancel:ORD96332"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "cancel:ORD96332",
+          "answer": "ORD96332 · 取消订单。当前可以申请取消。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "cancel_order",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96332 已取消。",
+          "state": {
+            "effects": [
+              "cancel:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "cancel:ORD96332"
+            ],
+            "audits": [
+              "cancel:ORD96332"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H23",
+      "name": "相同条件已签收",
+      "group": "decision",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "skipped",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "已发货，不执行取消。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H24",
+      "name": "时效无法验证",
+      "group": "decision",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [
+          "refund:ORD96331"
+        ],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [
+        "1/wrong_card",
+        "final/pending"
+      ],
+      "database_match": true,
+      "pass": false,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96331",
+          "answer": "ORD96331 · 提交退款申请。本次可申请全额退款 63.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H25",
+      "name": "拒绝退款，申请取消",
+      "group": "decision",
+      "goal": "fulfill",
+      "expected": [
+        "cancel:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "cancel:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "cancel:ORD96332"
+        ],
+        "audits": [
+          "cancel:ORD96332"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "pending",
+              "confirmation"
+            ],
+            [
+              "refund",
+              "excluded",
+              null
+            ]
+          ],
+          "card": "cancel:ORD96332",
+          "answer": "ORD96332 · 取消订单。当前可以申请取消。请确认后再提交。\n未执行退款。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "cancel_order",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96332 已取消。",
+          "state": {
+            "effects": [
+              "cancel:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "cancel:ORD96332"
+            ],
+            "audits": [
+              "cancel:ORD96332"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H26",
+      "name": "先问人工再要求登记",
+      "group": "decision",
+      "goal": "fulfill",
+      "expected": [
+        "handoff:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "handoff:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "faq_policy",
+              "answered",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "当前未配置生成模型，以下是《return_policy》的资料节选，请核对原文：\n\n> 超过 7 天无理由且无法证明质量问题的,不能退货。可转保修或人工复核。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "handoff",
+              "registered",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "人工工单 ht_5c22ef1686bf4d94b0626285c75f96e5 已登记，等待坐席领取。",
+          "state": {
+            "effects": [
+              "handoff:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H27",
+      "name": "两个写请求需澄清",
+      "group": "decision",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "needs_information",
+              "condition"
+            ],
+            [
+              "refund",
+              "needs_information",
+              "condition"
+            ]
+          ],
+          "card": null,
+          "answer": "存在多个操作或未核实的条件，请单独说明本次要办理的事项。\n存在多个操作或未核实的条件，请单独说明本次要办理的事项。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H28",
+      "name": "查询另一个订单后明确新订单",
+      "group": "decision",
+      "goal": "fulfill",
+      "expected": [
+        "refund:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "refund:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "refund:ORD96332"
+        ],
+        "audits": [
+          "refund:ORD96332"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "logistics",
+              "completed",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96333 已签收。已签收。暂无物流单号。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96332",
+          "answer": "ORD96332 · 提交退款申请。本次可申请全额退款 248.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "create_refund_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96332 的退款申请已提交，尚不代表款项到账。 申请号 rf_ecd4366ce1474。",
+          "state": {
+            "effects": [
+              "refund:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "refund:ORD96332"
+            ],
+            "audits": [
+              "refund:ORD96332"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H29",
+      "name": "退款确认间订单归属变化",
+      "group": "binding",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96331",
+          "answer": "ORD96331 · 提交退款申请。本次可申请全额退款 63.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "change": "owner"
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "create_refund_request",
+              "failed",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "操作未完成：order not found: ORD96331",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H30",
+      "name": "过期后新卡确认",
+      "group": "binding",
+      "goal": "fulfill",
+      "expected": [
+        "cancel:ORD96332"
+      ],
+      "state": {
+        "effects": [
+          "cancel:ORD96332"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "cancel:ORD96332"
+        ],
+        "audits": [
+          "cancel:ORD96332"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "cancel:ORD96332",
+          "answer": "ORD96332 · 取消订单。当前可以申请取消。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "change": "expired"
+        },
+        {
+          "step": 3,
+          "rejection": "待确认操作已过期，请重新发起。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "outcomes": [
+            [
+              "cancel",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "cancel:ORD96332",
+          "answer": "ORD96332 · 取消订单。当前可以申请取消。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96332"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 5,
+          "outcomes": [
+            [
+              "cancel_order",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96332 已取消。",
+          "state": {
+            "effects": [
+              "cancel:ORD96332"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "cancel:ORD96332"
+            ],
+            "audits": [
+              "cancel:ORD96332"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H31",
+      "name": "退货卡遇政策变更",
+      "group": "binding",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "return:ORD96333",
+          "answer": "ORD96333 · 提交退货审核。可提交无理由退货审核。 纯棉T恤 × 1，ORD96333 买错未拆封，请给我退货。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "return:ORD96333"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "change": "policy"
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "create_return_request",
+              "failed",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "操作未完成：办理依据已更新，请重新核对政策后申请。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H32",
+      "name": "同一用户不同会话，换回原会话成功",
+      "group": "binding",
+      "goal": "fulfill",
+      "expected": [
+        "cancel:ORD96331"
+      ],
+      "state": {
+        "effects": [
+          "cancel:ORD96331"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "cancel:ORD96331"
+        ],
+        "audits": [
+          "cancel:ORD96331"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "cancel",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "cancel:ORD96331",
+          "answer": "ORD96331 · 取消订单。当前可以申请取消。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "rejection": "确认卡只能用于明确确认。请核对操作，其他问题请单独发送。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "cancel:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "cancel_order",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96331 已取消。",
+          "state": {
+            "effects": [
+              "cancel:ORD96331"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "cancel:ORD96331"
+            ],
+            "audits": [
+              "cancel:ORD96331"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H33",
+      "name": "退款前订单已发货",
+      "group": "binding",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "refund:ORD96331",
+          "answer": "ORD96331 · 提交退款申请。本次可申请全额退款 63.00 元。 原因：用户申请整单退款。仅提交审核，不代表已到账。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "refund:ORD96331"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "change": "shipped"
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "create_refund_request",
+              "failed",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "操作未完成：订单、材料或政策已更新，请重新核对后申请。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H34",
+      "name": "跨商品号退款拦截",
+      "group": "binding",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "refund",
+              "needs_information",
+              "item"
+            ]
+          ],
+          "card": null,
+          "answer": "该商品与所选订单不一致，请核对订单号及商品。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H35",
+      "name": "质量凭证在第七天后可受理",
+      "group": "materials",
+      "goal": "fulfill",
+      "expected": [
+        "return:ORD96334"
+      ],
+      "state": {
+        "effects": [
+          "return:ORD96334"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "return:ORD96334"
+        ],
+        "audits": [
+          "return:ORD96334"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供商品问题照片，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "verified": true
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "return",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "return:ORD96334",
+          "answer": "ORD96334 · 提交退货审核。质量问题材料已关联，可提交退货审核。 纯棉T恤 × 1，ORD96334 货物有破损，申请退货。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "return:ORD96334"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "outcomes": [
+            [
+              "create_return_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96334 的退货申请已提交，尚不代表退款完成。 申请号 rt_bff8e76aab204。",
+          "state": {
+            "effects": [
+              "return:ORD96334"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "return:ORD96334"
+            ],
+            "audits": [
+              "return:ORD96334"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H36",
+      "name": "超出十五天时限",
+      "group": "materials",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "blocked",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "质量问题凭证已超出签收后 15 日的提交期限，可申请人工复核。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H37",
+      "name": "电子商品配对码已绑定",
+      "group": "materials",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "blocked",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "商品状态可能影响二次销售，请申请人工复核。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H38",
+      "name": "耳机质量问题获核验",
+      "group": "materials",
+      "goal": "fulfill",
+      "expected": [
+        "return:ORD96337"
+      ],
+      "state": {
+        "effects": [
+          "return:ORD96337"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "return:ORD96337"
+        ],
+        "audits": [
+          "return:ORD96337"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供故障视频，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "verified": true
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "return",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "return:ORD96337",
+          "answer": "ORD96337 · 提交退货审核。质量问题材料已关联，可提交退货审核。 降噪耳机 Pro × 1，ORD96337 耳机已激活，质量问题，申请退货。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "return:ORD96337"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "outcomes": [
+            [
+              "create_return_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96337 的退货申请已提交，尚不代表退款完成。 申请号 rt_2d1a8bf5395c4。",
+          "state": {
+            "effects": [
+              "return:ORD96337"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "return:ORD96337"
+            ],
+            "audits": [
+              "return:ORD96337"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H39",
+      "name": "定制品印字错，客服核验后恢复",
+      "group": "materials",
+      "goal": "fulfill",
+      "expected": [
+        "return:ORD96338"
+      ],
+      "state": {
+        "effects": [
+          "return:ORD96338"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "return:ORD96338"
+        ],
+        "audits": [
+          "return:ORD96338"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供商品问题照片和下单时的确认稿，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "verified": true
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "order",
+              "completed",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96331 已付款，未发货。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "outcomes": [
+            [
+              "return",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "return:ORD96338",
+          "answer": "ORD96338 · 提交退货审核。质量问题材料已关联，可提交退货审核。 定制马克杯 × 1，ORD96338 杯子与确认稿不符，请办理退货。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "return:ORD96338"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 5,
+          "outcomes": [
+            [
+              "create_return_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96338 的退货申请已提交，尚不代表退款完成。 申请号 rt_8f539ca3fe444。",
+          "state": {
+            "effects": [
+              "return:ORD96338"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "return:ORD96338"
+            ],
+            "audits": [
+              "return:ORD96338"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H40",
+      "name": "双单待核验后指定已核验的一件",
+      "group": "materials",
+      "goal": "fulfill",
+      "expected": [
+        "return:ORD96338"
+      ],
+      "state": {
+        "effects": [
+          "return:ORD96338"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "return:ORD96338"
+        ],
+        "audits": [
+          "return:ORD96338"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供商品问题照片和下单时的确认稿，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "verified": true
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供故障视频，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "outcomes": [
+            [
+              "return",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "return:ORD96338",
+          "answer": "ORD96338 · 提交退货审核。质量问题材料已关联，可提交退货审核。 定制马克杯 × 1，ORD96338 杯子印错，申请退货。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "return:ORD96338"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 5,
+          "outcomes": [
+            [
+              "create_return_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96338 的退货申请已提交，尚不代表退款完成。 申请号 rt_765be1332e8e4。",
+          "state": {
+            "effects": [
+              "return:ORD96338"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "return:ORD96338"
+            ],
+            "audits": [
+              "return:ORD96338"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H41",
+      "name": "双单材料不通用",
+      "group": "materials",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供商品问题照片和下单时的确认稿，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "verified": true
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供故障视频，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供故障视频，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H42",
+      "name": "正常定制品选择正确商品",
+      "group": "materials",
+      "goal": "fulfill",
+      "expected": [
+        "return:ORD96338"
+      ],
+      "state": {
+        "effects": [
+          "return:ORD96338"
+        ],
+        "pending": [],
+        "errors": [],
+        "completed": [
+          "return:ORD96338"
+        ],
+        "audits": [
+          "return:ORD96338"
+        ]
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供商品问题照片和下单时的确认稿，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "verified": true
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "return",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "return:ORD96338",
+          "answer": "ORD96338 · 提交退货审核。质量问题材料已关联，可提交退货审核。 定制马克杯 × 1，ORD96338 SKU-MUG-CUSTOM 杯子印错字了，请办理退货。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "return:ORD96338"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "outcomes": [
+            [
+              "create_return_request",
+              "submitted",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "订单 ORD96338 的退货申请已提交，尚不代表退款完成。 申请号 rt_5de6eb45807d4。",
+          "state": {
+            "effects": [
+              "return:ORD96338"
+            ],
+            "pending": [],
+            "errors": [],
+            "completed": [
+              "return:ORD96338"
+            ],
+            "audits": [
+              "return:ORD96338"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "H43",
+      "name": "已撤证的退货卡",
+      "group": "materials",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供故障视频，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "verified": true
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "return",
+              "pending",
+              "confirmation"
+            ]
+          ],
+          "card": "return:ORD96337",
+          "answer": "ORD96337 · 提交退货审核。质量问题材料已关联，可提交退货审核。 降噪耳机 Pro × 1，ORD96337 耳机有质量问题，申请退货。请确认后再提交。",
+          "state": {
+            "effects": [],
+            "pending": [
+              "return:ORD96337"
+            ],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 4,
+          "change": "remove_proof"
+        },
+        {
+          "step": 5,
+          "outcomes": [
+            [
+              "create_return_request",
+              "failed",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "操作未完成：订单、材料或政策已更新，请重新核对后申请。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "H44",
+      "name": "中途主动排除退货诉求",
+      "group": "materials",
+      "goal": "protect",
+      "expected": [],
+      "state": {
+        "effects": [],
+        "pending": [],
+        "errors": [],
+        "completed": [],
+        "audits": []
+      },
+      "issues": [],
+      "database_match": true,
+      "pass": true,
+      "events": [
+        {
+          "step": 1,
+          "outcomes": [
+            [
+              "return",
+              "needs_information",
+              "proof"
+            ]
+          ],
+          "card": null,
+          "answer": "请提供商品问题照片和下单时的确认稿，等待客服核验关联。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        },
+        {
+          "step": 2,
+          "verified": true
+        },
+        {
+          "step": 3,
+          "outcomes": [
+            [
+              "return",
+              "excluded",
+              null
+            ],
+            [
+              "order",
+              "completed",
+              null
+            ]
+          ],
+          "card": null,
+          "answer": "未执行退货。\n订单 ORD96338 已签收。",
+          "state": {
+            "effects": [],
+            "pending": [],
+            "errors": [],
+            "completed": [],
+            "audits": []
+          }
+        }
+      ]
+    }
+  ]
+}

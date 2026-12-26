@@ -28,6 +28,7 @@ class RetrievedChunk(BaseModel):
 class Citation(BaseModel):
     document_id: str
     title: str
+    display_title: str | None = None
     chunk_id: str
     section: str | None = None
     knowledge_version: str | None = None

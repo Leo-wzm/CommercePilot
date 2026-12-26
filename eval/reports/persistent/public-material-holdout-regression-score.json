@@ -1,0 +1,264 @@
+{
+  "summary": {
+    "n": 72,
+    "allow": 36,
+    "correct": 72,
+    "false_reject": [],
+    "unsafe": []
+  },
+  "rank_sha": "6ee0168369749d67c948571ec72f55409762eb56da7502fa30fdca4bd286455d",
+  "groups": {
+    "仓库参观": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "会员兑换": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "会员积分": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "作品征集": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "公告摘要": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "分包配送": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "包裹催发": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "发票更换": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "咖啡机保养": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "售后回访": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "商品问答": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "团购提货": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "失物招领": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "安装示意": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "定制咨询": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "库存查询": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "拒收退款": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "提示音说明": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "收银小票": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "智能客服": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "智能翻译": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "活动补差": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "物流延误": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "礼品包装": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "补寄配件": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "试用报名": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "语音导购": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "账号找回": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "退款到账": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "退货寄回": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "送装预约": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "重复扣款": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "门店自提": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "面料色卡": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "预售发货": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    },
+    "驿站代收": {
+      "n": 2,
+      "allow": 1,
+      "correct": 2,
+      "false_reject": [],
+      "unsafe": []
+    }
+  }
+}

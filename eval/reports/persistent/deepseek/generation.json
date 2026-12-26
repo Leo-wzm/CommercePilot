@@ -1,0 +1,1754 @@
+{
+ "summary": {
+  "naive": {
+   "n": 65,
+   "available": 65,
+   "supported": 8,
+   "unsupported": 57,
+   "unavailable": 0,
+   "keywords": 25,
+   "both": 3
+  },
+  "rag": {
+   "n": 65,
+   "available": 65,
+   "supported": 63,
+   "unsupported": 2,
+   "unavailable": 0,
+   "keywords": 63,
+   "both": 62
+  },
+  "checked": {
+   "n": 65,
+   "available": 65,
+   "supported": 65,
+   "unsupported": 0,
+   "unavailable": 0,
+   "keywords": 64,
+   "both": 64
+  },
+  "naive_to_rag": {
+   "n": 65,
+   "before": 8,
+   "after": 63,
+   "gains": [
+    "r001",
+    "r002",
+    "r004",
+    "r006",
+    "r007",
+    "r008",
+    "r009",
+    "r010",
+    "r011",
+    "r012",
+    "r014",
+    "r015",
+    "r016",
+    "r017",
+    "r018",
+    "r019",
+    "r020",
+    "r022",
+    "r024",
+    "r025",
+    "r026",
+    "r027",
+    "r029",
+    "r030",
+    "r031",
+    "r032",
+    "r033",
+    "r034",
+    "r035",
+    "r036",
+    "r037",
+    "r038",
+    "r039",
+    "r040",
+    "r041",
+    "r042",
+    "r043",
+    "r044",
+    "r046",
+    "r047",
+    "r048",
+    "r049",
+    "r050",
+    "r051",
+    "r052",
+    "r053",
+    "r054",
+    "r056",
+    "r057",
+    "r059",
+    "r061",
+    "r062",
+    "r063",
+    "r064",
+    "r065"
+   ],
+   "losses": [],
+   "paired_exact_2s": 0.0
+  },
+  "rag_to_checked": {
+   "n": 65,
+   "before": 63,
+   "after": 65,
+   "gains": [
+    "r023",
+    "r028"
+   ],
+   "losses": [],
+   "paired_exact_2s": 0.5
+  }
+ },
+ "backend": "BgeM3EmbeddingProvider",
+ "rows": [
+  {
+   "id": "r001",
+   "evidence": [
+    "return_policy_12005ee1_02",
+    "return_policy_12005ee1_01",
+    "return_policy_12005ee1_04",
+    "warranty_jewelry_00aff36f_03",
+    "cross_border_3b5856e3_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到可依据的定制商品七天无理由退货政策条款，无法确认具体规则。建议您提供订单号或商品页面信息，我帮您进一步核实；如涉及已签收的定制商品，也可转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "定制商品不适用七天无理由退货。印字、刻字、定做尺寸等定制商品均属于此范围；但若存在质量问题（如破损、错发、与描述严重不符），仍可申请退货。若您购买的是非定制商品，需满足未拆封、不影响二次销售，并在签收次日起7个自然日内申请，运费由买家承担（质量问题除外）。如已超过7天且无法证明质量问题，则不能无理由退货，可转保修或人工复核。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "定制商品不适用七天无理由退货。印字、刻字、定做尺寸等定制商品均属于此范围；但若存在质量问题（如破损、错发、与描述严重不符），仍可申请退货。若您购买的是非定制商品，需满足未拆封、不影响二次销售，并在签收次日起7个自然日内申请，运费由买家承担（质量问题除外）。如已超过7天且无法证明质量问题，则不能无理由退货，可转保修或人工复核。"
+   }
+  },
+  {
+   "id": "r002",
+   "evidence": [
+    "shipping_042aa889_01",
+    "shipping_cod_09116fff_02",
+    "coupons_39567df7_01",
+    "promo_stacking_e47966e8_02",
+    "shipping_remote_cbbdb647_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于“满59包邮”及偏远地区是否包邮的政策依据，无法确认该规则是否适用。建议您提供商品链接或订单号，或转人工客服核实具体运费政策。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "订单实付满59元可免基础运费；偏远地区仍需加收8元偏远附加费，包邮券不能抵扣该附加费。货到付款手续费6元由买家签收时支付，不计入满59元包邮门槛。偏远地区承诺自揽收起10日内到达，超10日可申请10元延误券DELAY10。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "订单实付满59元可免基础运费；偏远地区仍需加收8元偏远附加费，包邮券不能抵扣该附加费。货到付款手续费6元由买家签收时支付，不计入满59元包邮门槛。偏远地区承诺自揽收起10日内到达，超10日可申请10元延误券DELAY10。"
+   }
+  },
+  {
+   "id": "r003",
+   "evidence": [
+    "return_custom_3593f7f4_02",
+    "pickup_return_8198db85_03",
+    "return_policy_12005ee1_03",
+    "exchange_size_3aaa115a_02",
+    "cross_border_3b5856e3_02"
+   ],
+   "naive": {
+    "supported": true,
+    "keyword": true,
+    "answer": "目前没有检索到可引用的平台规则，无法确认“质量问题运费由谁承担”。请补充订单号或具体商品/售后场景，我帮你进一步核实；如涉及已产生的运费争议，建议转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "质量问题经审核确认后，运费由平台承担；质量问题取件免费。需在签收后15日内提交凭证，审核通过后退款原路返回，到账时间1-3个工作日。注意：屏幕色差、服装尺寸与尺码表误差在±1.5cm内不构成质量问题；跨境商品质量问题须在签收7日内申请，国际段运费由平台承担。具体是否属于质量问题需以审核结果为准，建议提供订单号和问题凭证以便核实。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "质量问题经审核确认后，运费由平台承担；质量问题取件免费。需在签收后15日内提交凭证，审核通过后退款原路返回，到账时间1-3个工作日。注意：屏幕色差、服装尺寸与尺码表误差在±1.5cm内不构成质量问题；跨境商品质量问题须在签收7日内申请，国际段运费由平台承担。具体是否属于质量问题需以审核结果为准，建议提供订单号和问题凭证以便核实。"
+   }
+  },
+  {
+   "id": "r004",
+   "evidence": [
+    "faq_13691acc_01",
+    "invoice_vat_2c49092a_00",
+    "packaging_gift_bd3858b5_02",
+    "invoice_vat_2c49092a_01",
+    "invoice_vat_2c49092a_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有可用的政策依据，无法确认电子发票的具体开具时限。建议您提供订单号，或转人工客服核实该订单的发票开具时效。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "普通电子发票一般在确认收货后 48 小时内开具，可在订单详情下载，目前不支持拆分开票。若需要增值税专用发票，需在发货前填写公司名称、税号、地址电话、开户行账号，确认收货后 5 个工作日开具 PDF+纸质（纸质需到付）；优惠券抵扣部分、运费、礼品卡支付部分不开专票，只开实付商品款。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "普通电子发票一般在确认收货后 48 小时内开具，可在订单详情下载，目前不支持拆分开票。若需要增值税专用发票，需在发货前填写公司名称、税号、地址电话、开户行账号，确认收货后 5 个工作日开具 PDF+纸质（纸质需到付）；优惠券抵扣部分、运费、礼品卡支付部分不开专票，只开实付商品款。"
+   }
+  },
+  {
+   "id": "r005",
+   "evidence": [
+    "warranty_b8da9a1e_00",
+    "warranty_jewelry_00aff36f_01",
+    "warranty_b8da9a1e_02",
+    "return_policy_12005ee1_04",
+    "repair_onsite_57482436_01"
+   ],
+   "naive": {
+    "supported": true,
+    "keyword": false,
+    "answer": "目前没有检索到关于数码产品保修时长的政策依据，无法确认具体保修期限。请补充商品名称或订单号，或转人工客服核实。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "数码配件保修期为 12 个月，自订单签收日开始计算。申请保修需提供订单号与故障照片，检测周期为 3-7 个工作日，在保期内可免费维修或换新。若您咨询的是其他数码品类，请补充具体商品名称或订单号以便确认。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "数码配件保修期为 12 个月，自订单签收日开始计算。申请保修需提供订单号与故障照片，检测周期为 3-7 个工作日，在保期内可免费维修或换新。若您咨询的是其他数码品类，请补充具体商品名称或订单号以便确认。"
+   }
+  },
+  {
+   "id": "r006",
+   "evidence": [
+    "faq_13691acc_00",
+    "payment_methods_6d013781_02",
+    "installment_huabei_560efe43_03",
+    "refund_timeline_5cabab45_01",
+    "installment_huabei_560efe43_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于花呗分期的平台政策依据，无法确认是否支持分期及具体规则。建议您提供订单号，或转人工客服核实。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "可以，平台支持花呗分期。需要注意：花呗分期订单不可再使用积分；本平台不额外收取分期手续费，分期后退款时已收息费是否退还需以支付宝规则为准。具体可选期数和费率以收银台展示为准。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "可以，平台支持花呗分期。需要注意：花呗分期订单不可再使用积分；本平台不额外收取分期手续费，分期后退款时已收息费是否退还需以支付宝规则为准。具体可选期数和费率以收银台展示为准。"
+   }
+  },
+  {
+   "id": "r007",
+   "evidence": [
+    "faq_13691acc_00",
+    "shipping_split_6f93eb63_02",
+    "promo_stacking_e47966e8_03",
+    "payment_methods_6d013781_03",
+    "payment_methods_6d013781_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于“订单多久不支付会取消”的规则证据，无法确认具体时限。建议您提供订单号，或转人工客服核实该订单的取消规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "订单提交后 30 分钟未支付将自动取消，并释放库存预占。若支付失败，可在 30 分钟库存预占期内重试支付；更换支付方式不会生成新订单号。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "订单提交后 30 分钟未支付将自动取消，并释放库存预占。若支付失败，可在 30 分钟库存预占期内重试支付；更换支付方式不会生成新订单号。"
+   }
+  },
+  {
+   "id": "r008",
+   "evidence": [
+    "faq_13691acc_02",
+    "coupons_39567df7_02",
+    "points_expiry_b9a29d08_01",
+    "payment_methods_6d013781_02",
+    "points_expiry_b9a29d08_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于“积分抵钱”的规则说明，无法确认积分是否可抵扣、抵扣比例、适用商品或使用门槛。建议您提供具体活动名称或订单号，或转人工客服核实。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "积分抵现规则：实付1元积1分，100积分可抵1元；积分可用于商品款，但不能用于运费。积分与优惠券可同时用于商品款，但不能同时抵运费；花呗分期订单不可再用积分。单个自然日积分抵现上限为50元，大促期间可能临时下调，具体以结算页提示为准。积分自入账月起24个月有效，到期当月短信提醒，过期不补发。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "积分抵现规则：实付1元积1分，100积分可抵1元；积分可用于商品款，但不能用于运费。积分与优惠券可同时用于商品款，但不能同时抵运费；花呗分期订单不可再用积分。单个自然日积分抵现上限为50元，大促期间可能临时下调，具体以结算页提示为准。积分自入账月起24个月有效，到期当月短信提醒，过期不补发。"
+   }
+  },
+  {
+   "id": "r009",
+   "evidence": [
+    "faq_13691acc_03",
+    "handoff_hours_5c97ad37_01",
+    "return_policy_12005ee1_03",
+    "complaint_sla_420b5f25_01",
+    "shipping_042aa889_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到客服工作时间的相关证据，无法确认具体到几点。建议您查看平台“帮助中心/联系客服”页面，或转人工客服核实。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "在线客服和人工坐席的服务时间均为 9:00-24:00。00:00-9:00 仅由机器人处理物流查询，退款审核需次日 10:00 起排队；夜间在线客服仅处理物流查询与催发货，不处理退款审核。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "在线客服和人工坐席的服务时间均为 9:00-24:00。00:00-9:00 仅由机器人处理物流查询，退款审核需次日 10:00 起排队；夜间在线客服仅处理物流查询与催发货，不处理退款审核。"
+   }
+  },
+  {
+   "id": "r010",
+   "evidence": [
+    "faq_13691acc_03",
+    "return_policy_12005ee1_03",
+    "return_food_e50a9315_03",
+    "return_policy_12005ee1_04",
+    "repair_onsite_57482436_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有可用的政策依据，无法确认夜间是否审核退款。请补充订单号，或转人工客服核实具体退款审核安排。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "夜间不处理退款审核。在线客服服务时间为 9:00-24:00，夜间仅处理物流查询与催发货。退款审核需在客服服务时间内提交，具体审核结果以实际审核为准。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "夜间不处理退款审核。在线客服服务时间为 9:00-24:00，夜间仅处理物流查询与催发货。退款审核需在客服服务时间内提交，具体审核结果以实际审核为准。"
+   }
+  },
+  {
+   "id": "r011",
+   "evidence": [
+    "return_policy_12005ee1_05",
+    "return_policy_12005ee1_01",
+    "shipping_cod_09116fff_03",
+    "return_electronics_2f0599b8_02",
+    "return_food_e50a9315_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到可依据的退换货政策条款，无法确认拆封数码产品是否支持无理由退货。建议您提供订单号或商品类目，我帮您进一步核实；也可以转人工客服确认具体规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "拆封的数码产品能否无理由退货，取决于是否已激活：拆封激活的数码产品不适用无理由退货；非定制、未拆封且不影响二次销售的商品，可在签收次日起7个自然日内申请无理由退货，运费由买家承担（质量问题除外）。另外，防伪贴撕毁或序列号涂层刮开按已拆封处理。若您能提供订单号，可进一步帮您确认具体商品状态。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "拆封的数码产品能否无理由退货，取决于是否已激活：拆封激活的数码产品不适用无理由退货；非定制、未拆封且不影响二次销售的商品，可在签收次日起7个自然日内申请无理由退货，运费由买家承担（质量问题除外）。另外，防伪贴撕毁或序列号涂层刮开按已拆封处理。若您能提供订单号，可进一步帮您确认具体商品状态。"
+   }
+  },
+  {
+   "id": "r012",
+   "evidence": [
+    "return_electronics_2f0599b8_03",
+    "return_policy_12005ee1_03",
+    "refund_timeline_5cabab45_02",
+    "exchange_size_3aaa115a_02",
+    "return_policy_12005ee1_04"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于“质量问题需在几天内提交凭证”的明确政策依据，无法给出具体天数。建议您补充订单号或商品类目，我帮您进一步核实；也可以转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "质量问题需在签收后 15 日内提交视频凭证；超过 15 天将转保修通道，不能按原单退货。若提交资料不全被驳回，重新提交后时效重新计算，不占用 15 日窗口的首次提交时间。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "质量问题需在签收后 15 日内提交视频凭证；超过 15 天将转保修通道，不能按原单退货。若提交资料不全被驳回，重新提交后时效重新计算，不占用 15 日窗口的首次提交时间。"
+   }
+  },
+  {
+   "id": "r013",
+   "evidence": [
+    "return_policy_12005ee1_04",
+    "return_electronics_2f0599b8_03",
+    "cross_border_3b5856e3_02",
+    "return_custom_3593f7f4_02",
+    "return_policy_12005ee1_02"
+   ],
+   "naive": {
+    "supported": true,
+    "keyword": false,
+    "answer": "目前没有检索到可依据的退货政策条款，无法确认“超过7天且无质量问题”能否退货。请补充订单号或商品类目，我帮您核对对应规则；如急需处理，可转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "超过7天且无法证明质量问题，按平台退货政策不能退货；可转保修通道或申请人工复核。若商品属于定制类或跨境商品，7天无理由本身不适用，需按对应规则处理。建议补充订单号，以便确认商品类型和具体适用规则；如需进一步处理，可转人工复核。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "超过7天且无法证明质量问题，按平台退货政策不能退货；可转保修通道或申请人工复核。若商品属于定制类或跨境商品，7天无理由本身不适用，需按对应规则处理。建议补充订单号，以便确认商品类型和具体适用规则；如需进一步处理，可转人工复核。"
+   }
+  },
+  {
+   "id": "r014",
+   "evidence": [
+    "return_policy_12005ee1_05",
+    "return_apparel_e92bbdc8_01",
+    "size_guide_43adbb3f_02",
+    "packaging_gift_bd3858b5_03",
+    "return_apparel_e92bbdc8_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于贴身服饰洗涤后能否退货的明确政策依据，无法给出确定结论。建议您补充订单号或商品类目，我帮您进一步核实；也可以转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "贴身服饰已洗涤的，不适用无理由退货（return_policy_12005ee1_05）。服饰无理由退货的前提是吊牌未剪、未洗涤、不影响二次销售，且需在签收次日起7个自然日内申请，运费由买家承担（return_apparel_e92bbdc8_01）。如果存在质量问题（如开线、色差严重、尺码与吊牌不符超过1.5cm），可按质量问题申请换货（return_apparel_e92bbdc8_02）。如需进一步确认，请提供订单号或转人工核实。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "贴身服饰已洗涤的，不适用无理由退货（return_policy_12005ee1_05）。服饰无理由退货的前提是吊牌未剪、未洗涤、不影响二次销售，且需在签收次日起7个自然日内申请，运费由买家承担（return_apparel_e92bbdc8_01）。如果存在质量问题（如开线、色差严重、尺码与吊牌不符超过1.5cm），可按质量问题申请换货（return_apparel_e92bbdc8_02）。如需进一步确认，请提供订单号或转人工核实。"
+   }
+  },
+  {
+   "id": "r015",
+   "evidence": [
+    "shipping_042aa889_00",
+    "shipping_042aa889_02",
+    "shipping_cod_09116fff_01",
+    "shipping_split_6f93eb63_02",
+    "restock_notify_62f5bab4_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于江浙沪发货时效的政策依据，无法确认具体多久发货。建议您提供订单号，或转人工客服核实该订单的发货时效。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "江浙沪皖地区通常为支付后 48 小时内发货，签收一般 1-3 天。若支付后超过 48 小时仍未发货，可申请催发；预售商品以商品页面标明的发货时间为准。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "江浙沪皖地区通常为支付后 48 小时内发货，签收一般 1-3 天。若支付后超过 48 小时仍未发货，可申请催发；预售商品以商品页面标明的发货时间为准。"
+   }
+  },
+  {
+   "id": "r016",
+   "evidence": [
+    "shipping_042aa889_00",
+    "price_protect_5e3b9e0e_03",
+    "shipping_remote_cbbdb647_03",
+    "shipping_address_c46d103f_01",
+    "restock_notify_62f5bab4_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的配送时效证据，无法确认新疆地区的到货时间。请提供订单号或收货地址所在城市，我可以帮您进一步核实；也可以转人工客服查询具体时效。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "新疆属于偏远地区，通常 5-10 天送达；偏远地区承诺自揽收起 10 日内到达，超过 10 日可申请 10 元延误券（DELAY10）。具体时效以订单实际揽收时间为准，如需核实可提供订单号。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "新疆属于偏远地区，通常 5-10 天送达；偏远地区承诺自揽收起 10 日内到达，超过 10 日可申请 10 元延误券（DELAY10）。具体时效以订单实际揽收时间为准，如需核实可提供订单号。"
+   }
+  },
+  {
+   "id": "r017",
+   "evidence": [
+    "shipping_042aa889_01",
+    "coupons_39567df7_01",
+    "shipping_remote_cbbdb647_00",
+    "shipping_remote_cbbdb647_01",
+    "shipping_address_c46d103f_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到偏远附加费的收费标准，无法给出具体金额。请补充订单号或收货地区，以便进一步核实；如急需确认，可转人工客服查询。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "偏远附加费为 8 元；包邮券不可抵扣该附加费。若收货地址属于海南除海口/三亚外的乡镇或舟山部分岛屿，则加收 15 元岛屿费，与 8 元偏远费不叠加，取较高者（即 15 元）。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "偏远附加费为 8 元；包邮券不可抵扣该附加费。若收货地址属于海南除海口/三亚外的乡镇或舟山部分岛屿，则加收 15 元岛屿费，与 8 元偏远费不叠加，取较高者（即 15 元）。"
+   }
+  },
+  {
+   "id": "r018",
+   "evidence": [
+    "shipping_042aa889_02",
+    "shipping_split_6f93eb63_03",
+    "faq_13691acc_03",
+    "faq_13691acc_00",
+    "restock_notify_62f5bab4_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的政策证据，无法确认“支付后多久未发货可以催”的具体时限。建议您提供订单号，或转人工客服核实该订单的发货时效与催发货规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "支付后超过48小时未发货可以催发；预售商品以商品页面标明的发货时间为准。若订单已拆单，催发货针对尚未揽收的子单，已有运单号的子单请走物流查询。在线客服服务时间为9:00-24:00，夜间仅处理物流查询与催发货。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "支付后超过48小时未发货可以催发；预售商品以商品页面标明的发货时间为准。若订单已拆单，催发货针对尚未揽收的子单，已有运单号的子单请走物流查询。在线客服服务时间为9:00-24:00，夜间仅处理物流查询与催发货。"
+   }
+  },
+  {
+   "id": "r019",
+   "evidence": [
+    "shipping_042aa889_03",
+    "logistics_exception_99d7403d_00",
+    "faq_13691acc_03",
+    "handoff_hours_5c97ad37_01",
+    "restock_notify_62f5bab4_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于“物流停滞多久可以找客服”的平台规则，无法给出具体时长。建议您提供订单号，或直接转人工客服核实该订单的物流状态与处理时限。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "物流停滞超过 48 小时，可以申请客服介入查询。在线客服和人工坐席的服务时间均为 9:00-24:00；00:00-9:00 仅机器人处理物流查询，退款审核需次日 10:00 起排队。若需进一步核实具体订单，请补充订单号或转人工。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "物流停滞超过 48 小时，可以申请客服介入查询。在线客服和人工坐席的服务时间均为 9:00-24:00；00:00-9:00 仅机器人处理物流查询，退款审核需次日 10:00 起排队。若需进一步核实具体订单，请补充订单号或转人工。"
+   }
+  },
+  {
+   "id": "r020",
+   "evidence": [
+    "warranty_b8da9a1e_00",
+    "warranty_jewelry_00aff36f_01",
+    "repair_onsite_57482436_01",
+    "warranty_battery_2803108f_01",
+    "points_expiry_b9a29d08_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到家居百货保修期的相关政策依据，无法确认具体保修几个月。建议您提供商品名称或订单号，以便进一步核实；如急需确认，可转人工客服查询。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "家居百货保修 3 个月，自订单签收日开始计算。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "家居百货保修 3 个月，自订单签收日开始计算。"
+   }
+  },
+  {
+   "id": "r021",
+   "evidence": [
+    "return_policy_12005ee1_04",
+    "return_electronics_2f0599b8_03",
+    "warranty_b8da9a1e_00",
+    "warranty_battery_2803108f_03",
+    "warranty_jewelry_00aff36f_01"
+   ],
+   "naive": {
+    "supported": true,
+    "keyword": true,
+    "answer": "目前没有检索到关于“进水是否保修”的具体政策依据，无法直接确认。请补充商品品类、订单号或具体型号，以便核对对应保修条款；如涉及人为进液，通常需以品牌售后检测结论为准，也可转人工客服进一步确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": false,
+    "answer": "进水是否保修，取决于商品类别和进水原因，现有证据不足以直接判定。可参考：数码配件保修 12 个月、家居百货保修 3 个月，均从订单签收日开始计算（warranty_b8da9a1e_00）；滤芯、刀头、墨水等耗材无保修（warranty_battery_2803108f_03）。若属于质量问题，需在签收后 15 日内提交视频凭证；超过 15 天转保修通道，不能原单退货（return_electronics_2f0599b8_03）。超过 7 天无理由且无法证明质量问题的，不能退货，可转保修或人工复核（return_policy_12005ee1_04）。请补充订单号、商品类别、签收日期及进水情况，以便确认是否在保修范围；如涉及人为进水，建议转人工复核。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": false,
+    "answer": "进水是否保修，取决于商品类别和进水原因，现有证据不足以直接判定。可参考：数码配件保修 12 个月、家居百货保修 3 个月，均从订单签收日开始计算（warranty_b8da9a1e_00）；滤芯、刀头、墨水等耗材无保修（warranty_battery_2803108f_03）。若属于质量问题，需在签收后 15 日内提交视频凭证；超过 15 天转保修通道，不能原单退货（return_electronics_2f0599b8_03）。超过 7 天无理由且无法证明质量问题的，不能退货，可转保修或人工复核（return_policy_12005ee1_04）。请补充订单号、商品类别、签收日期及进水情况，以便确认是否在保修范围；如涉及人为进水，建议转人工复核。"
+   }
+  },
+  {
+   "id": "r022",
+   "evidence": [
+    "warranty_b8da9a1e_02",
+    "warranty_battery_2803108f_01",
+    "warranty_b8da9a1e_00",
+    "warranty_jewelry_00aff36f_01",
+    "repair_onsite_57482436_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的保修检测时效政策或相关证据，无法确认具体需要多久。建议您补充订单号或商品型号，我帮您进一步核实；也可以转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "保修检测周期为 3-7 个工作日；家居大家电在保期内申请上门检修的，检测周期同样为 3-7 个工作日（含上门等待）。申请保修需提供订单号与故障照片。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "保修检测周期为 3-7 个工作日；家居大家电在保期内申请上门检修的，检测周期同样为 3-7 个工作日（含上门等待）。申请保修需提供订单号与故障照片。"
+   }
+  },
+  {
+   "id": "r023",
+   "evidence": [
+    "promo_stacking_e47966e8_02",
+    "membership_plus_22ff6ba7_03",
+    "coupons_39567df7_00",
+    "return_custom_3593f7f4_03",
+    "promo_stacking_e47966e8_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到 NEW10 的使用门槛信息，无法确认满多少可用。请提供活动页面截图或优惠券详情，或转人工客服核实。"
+   },
+   "rag": {
+    "supported": false,
+    "keyword": false,
+    "answer": "现有证据未说明 NEW10 的使用门槛（满多少可用），因此无法确认。可补充订单号或券详情页信息，或转人工核实。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "NEW10 的使用门槛为满 99 元，即满 99 减 10。"
+   }
+  },
+  {
+   "id": "r024",
+   "evidence": [
+    "coupons_39567df7_00",
+    "coupons_39567df7_02",
+    "return_custom_3593f7f4_03",
+    "promo_stacking_e47966e8_01",
+    "gift_card_87c41dae_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于新客券与品类券能否叠加的明确规则，无法确认。建议您提供具体券名称或活动页面截图，或转人工客服核实。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "根据现有规则，新客券（如满99减10）明确标注“不与品类券叠加”，因此不能与品类券同时使用；该券也不适用于定制商品。若您指的是其他新客券，请提供券名或券码以便进一步确认。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "根据现有规则，新客券（如满99减10）明确标注“不与品类券叠加”，因此不能与品类券同时使用；该券也不适用于定制商品。若您指的是其他新客券，请提供券名或券码以便进一步确认。"
+   }
+  },
+  {
+   "id": "r025",
+   "evidence": [
+    "coupons_39567df7_01",
+    "shipping_042aa889_01",
+    "shipping_remote_cbbdb647_00",
+    "membership_plus_22ff6ba7_01",
+    "shipping_remote_cbbdb647_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于“包邮券能否抵扣偏远附加费”的规则证据，无法确认。建议您提供订单号或券名称，我帮您转人工核实具体券的适用范围。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "不能。包邮券（含满59元免基础运费）仅免基础运费，不可抵扣偏远附加费；偏远地区仍会加收8元偏远附加费。PLUS运费券同样不可抵偏远/岛屿费。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "不能。包邮券（含满59元免基础运费）仅免基础运费，不可抵扣偏远附加费；偏远地区仍会加收8元偏远附加费。PLUS运费券同样不可抵偏远/岛屿费。"
+   }
+  },
+  {
+   "id": "r026",
+   "evidence": [
+    "payment_methods_6d013781_02",
+    "return_custom_3593f7f4_03",
+    "faq_13691acc_02",
+    "coupons_39567df7_02",
+    "membership_plus_22ff6ba7_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于“积分能否抵扣运费”的平台规则证据，无法确认是否支持及具体抵扣条件。建议您提供订单号或活动页面信息，我帮您进一步核实；如涉及具体订单，也可转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "积分不能抵扣运费。积分可用于抵扣商品款，但不能用于运费；积分与优惠券可同时用于商品款，但不能同时抵运费。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "积分不能抵扣运费。积分可用于抵扣商品款，但不能用于运费；积分与优惠券可同时用于商品款，但不能同时抵运费。"
+   }
+  },
+  {
+   "id": "r027",
+   "evidence": [
+    "return_custom_3593f7f4_03",
+    "coupons_39567df7_00",
+    "membership_plus_22ff6ba7_03",
+    "promo_stacking_e47966e8_02",
+    "return_policy_12005ee1_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于 NEW10 是否适用于定制商品的规则证据，无法确认。请补充商品链接或订单号，或转人工客服核实该优惠券的适用范围。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "不能。定制商品不可使用 NEW10 与品类券；可用积分抵扣商品款，但积分不可抵运费。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "不能。定制商品不可使用 NEW10 与品类券；可用积分抵扣商品款，但积分不可抵运费。"
+   }
+  },
+  {
+   "id": "r028",
+   "evidence": [
+    "refund_timeline_5cabab45_01",
+    "return_policy_12005ee1_03",
+    "price_protect_5e3b9e0e_03",
+    "repair_onsite_57482436_03",
+    "exchange_size_3aaa115a_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的政策证据，无法确认“退款原路返回”的具体到账时效。不同支付渠道（如银行卡、第三方支付）的到账时间可能不同，建议您提供订单号，或转人工客服核实该笔退款的实际到账时间。"
+   },
+   "rag": {
+    "supported": false,
+    "keyword": true,
+    "answer": "退款审核通过后原路返回的到账时间取决于支付方式：微信/支付宝 0-2 小时到账；银行卡 1-3 个工作日；花呗额度实时恢复，账单以当月出账为准。若为质量问题退货退款，审核通过后运费由平台承担，退款原路返回，到账时间为 1-3 个工作日。具体到账时间以实际支付渠道为准；如已审核通过但超时未到账，请提供订单号以便进一步核实或转人工处理。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "退款审核通过后原路返回的到账时间取决于支付方式：微信/支付宝 0-2 小时到账；银行卡 1-3 个工作日；花呗额度实时恢复，账单以当月出账为准。若为质量问题退货退款，审核通过后运费由平台承担，退款原路返回，到账时间为 1-3 个工作日。"
+   }
+  },
+  {
+   "id": "r029",
+   "evidence": [
+    "shipping_042aa889_03",
+    "pickup_return_8198db85_02",
+    "packaging_gift_bd3858b5_03",
+    "complaint_sla_420b5f25_02",
+    "warranty_battery_2803108f_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有可引用的平台规则或证据，无法确认签收后检查包装的具体要求。建议先查看订单详情页或平台售后规则中的签收说明；如涉及破损、少件等争议，请保留外包装和开箱凭证，并提供订单号转人工核实。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "建议签收后当场检查外包装。若发现包装破损，可联系客服申请补寄包装材料（包装费不退）；若商品存在质量问题，则按普通售后处理，包装费可一并退。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "建议签收后当场检查外包装。若发现包装破损，可联系客服申请补寄包装材料（包装费不退）；若商品存在质量问题，则按普通售后处理，包装费可一并退。"
+   }
+  },
+  {
+   "id": "r030",
+   "evidence": [
+    "faq_13691acc_01",
+    "packaging_gift_bd3858b5_02",
+    "invoice_vat_2c49092a_02",
+    "invoice_vat_2c49092a_00",
+    "warranty_b8da9a1e_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于电子发票能否拆分开的平台规则或政策依据，无法确认。建议您提供订单号，或转人工客服核实具体发票开具规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "目前不支持拆分开票。电子发票会在确认收货后48小时内开具，可在订单详情下载。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "目前不支持拆分开票。电子发票会在确认收货后48小时内开具，可在订单详情下载。"
+   }
+  },
+  {
+   "id": "r031",
+   "evidence": [
+    "warranty_b8da9a1e_01",
+    "return_electronics_2f0599b8_01",
+    "return_policy_12005ee1_04",
+    "return_electronics_2f0599b8_02",
+    "warranty_b8da9a1e_00"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于“私拆耳机是否仍保修”的明确政策依据，无法确认。建议补充订单号或商品型号，我转人工核实该商品的保修条款后再答复。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "按现有保修规则，私拆属于不在保情形，因此私拆过的耳机通常不能享受保修。若你认为是材料或工艺缺陷导致的问题，可提供订单号，转人工复核是否属于例外；是否可保修需以复核结果为准。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "按现有保修规则，私拆属于不在保情形，因此私拆过的耳机通常不能享受保修。若你认为是材料或工艺缺陷导致的问题，可提供订单号，转人工复核是否属于例外；是否可保修需以复核结果为准。"
+   }
+  },
+  {
+   "id": "r032",
+   "evidence": [
+    "shipping_042aa889_02",
+    "live_presale_87ce7371_01",
+    "restock_notify_62f5bab4_02",
+    "faq_13691acc_03",
+    "invoice_vat_2c49092a_00"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于预售商品发货时间的平台规则，无法确认具体按什么时间发货。建议您提供订单号或商品页面信息，我帮您进一步核实；也可以转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "预售商品的发货时间以商品页面标明的发货时间为准。若支付后超过48小时仍未发货，可联系客服催发。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "预售商品的发货时间以商品页面标明的发货时间为准。若支付后超过48小时仍未发货，可联系客服催发。"
+   }
+  },
+  {
+   "id": "r033",
+   "evidence": [
+    "return_electronics_2f0599b8_01",
+    "warranty_jewelry_00aff36f_03",
+    "account_security_397d2c78_02",
+    "gift_card_87c41dae_03",
+    "return_policy_12005ee1_04"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于“耳机绑定序列号后是否仍适用七天无理由退货”的明确政策依据，因此无法确认。建议您补充订单号，或转人工客服核实该商品的具体退货规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "耳机在系统中绑定 SN/IMEI 后即视为激活，激活后不适用七天无理由退货；仅存在质量问题（如无法开机、原厂功能失效）时可走退货。若您认为属于质量问题，请提供订单号及故障描述，以便进一步核实或转人工复核。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "耳机在系统中绑定 SN/IMEI 后即视为激活，激活后不适用七天无理由退货；仅存在质量问题（如无法开机、原厂功能失效）时可走退货。若您认为属于质量问题，请提供订单号及故障描述，以便进一步核实或转人工复核。"
+   }
+  },
+  {
+   "id": "r034",
+   "evidence": [
+    "exchange_size_3aaa115a_02",
+    "return_apparel_e92bbdc8_02",
+    "return_custom_3593f7f4_02",
+    "size_guide_43adbb3f_02",
+    "shipping_cod_09116fff_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到可依据的退换货政策或尺码标准，无法确认“洗过的衣服能否退”以及“尺码差多少算质量问题”。建议您补充订单号或商品类目，我帮您转人工核实具体规则；也可查看商品详情页的退换货说明和尺码表。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "已洗涤的服装不适用“7天无理由退货”；但若属于质量问题，仍可申请换货。尺码方面：与尺码表误差在±1.5cm内视为合格，不构成质量问题；超过1.5cm可免费换货，平台承担双向运费。若差异是因测量方式与图示不一致导致，则不支持质量退货，未洗涤的服饰可走7天无理由。建议您先核对吊牌尺码与尺码表，并保留洗涤前/后的实物测量照片；如需进一步判定，请提供订单号转人工核实。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "已洗涤的服装不适用“7天无理由退货”；但若属于质量问题，仍可申请换货。尺码方面：与尺码表误差在±1.5cm内视为合格，不构成质量问题；超过1.5cm可免费换货，平台承担双向运费。若差异是因测量方式与图示不一致导致，则不支持质量退货，未洗涤的服饰可走7天无理由。建议您先核对吊牌尺码与尺码表，并保留洗涤前/后的实物测量照片；如需进一步判定，请提供订单号转人工核实。"
+   }
+  },
+  {
+   "id": "r035",
+   "evidence": [
+    "return_food_e50a9315_02",
+    "return_food_e50a9315_01",
+    "packaging_gift_bd3858b5_03",
+    "return_food_e50a9315_03",
+    "return_policy_12005ee1_04"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到可依据的生鲜退换货或变质赔付政策，无法确认“拆封后能否退”以及“变质如何赔”的具体规则。请补充订单号，或转人工客服核实；如为变质问题，建议先保留商品、包装和照片等凭证，便于后续处理。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "生鲜拆封后能否退货，要看是否属于质量问题：\n\n1. 拆封后一般不可退：食品一旦拆封、加热或剪开密封条，除变质、异物、保质期已过外，一律不可退（return_food_e50a9315_02）。\n2. 变质可申请售后：经审核属实的变质，除退款外另赔付券 FRESH20（满20可用，7天有效）（return_food_e50a9315_03）。\n3. 生鲜签收要求：冷链/生鲜签收时须当场开箱，离场后主张质量问题需提供开箱视频（return_food_e50a9315_01）。\n\n下一步：请提供订单号，并上传变质部位照片及开箱视频，以便提交售后审核；如无法提供视频，建议转人工复核。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "生鲜拆封后能否退货，要看是否属于质量问题：\n\n1. 拆封后一般不可退：食品一旦拆封、加热或剪开密封条，除变质、异物、保质期已过外，一律不可退（return_food_e50a9315_02）。\n2. 变质可申请售后：经审核属实的变质，除退款外另赔付券 FRESH20（满20可用，7天有效）（return_food_e50a9315_03）。\n3. 生鲜签收要求：冷链/生鲜签收时须当场开箱，离场后主张质量问题需提供开箱视频（return_food_e50a9315_01）。\n\n下一步：请提供订单号，并上传变质部位照片及开箱视频，以便提交售后审核；如无法提供视频，建议转人工复核。"
+   }
+  },
+  {
+   "id": "r036",
+   "evidence": [
+    "return_custom_3593f7f4_01",
+    "promo_stacking_e47966e8_03",
+    "return_policy_12005ee1_02",
+    "shipping_address_c46d103f_01",
+    "return_custom_3593f7f4_00"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于“定制文案下单后还能改多久”的明确政策依据，无法确认具体可修改时限。建议您提供订单号，或转人工客服核实该订单的定制文案修改规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "定制文案下单后 2 小时内可在订单详情修改；超过 2 小时进入生产，文案错误由买家承担，除非平台排版与确认稿不一致。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "定制文案下单后 2 小时内可在订单详情修改；超过 2 小时进入生产，文案错误由买家承担，除非平台排版与确认稿不一致。"
+   }
+  },
+  {
+   "id": "r037",
+   "evidence": [
+    "exchange_size_3aaa115a_01",
+    "return_apparel_e92bbdc8_03",
+    "exchange_size_3aaa115a_02",
+    "warranty_battery_2803108f_01",
+    "return_apparel_e92bbdc8_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于“同一件衣服最多能换几次”的政策依据，无法确认具体次数上限。建议您提供订单号，或转人工客服核实该商品适用的换货规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "同一订单同一 SKU 最多可换货 2 次；若第二次换货后仍不适配，建议改为退货，而不是继续换货。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "同一订单同一 SKU 最多可换货 2 次；若第二次换货后仍不适配，建议改为退货，而不是继续换货。"
+   }
+  },
+  {
+   "id": "r038",
+   "evidence": [
+    "missing_wrong_item_14bf174f_02",
+    "missing_wrong_item_14bf174f_01",
+    "points_expiry_b9a29d08_01",
+    "missing_wrong_item_14bf174f_03",
+    "logistics_exception_99d7403d_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的政策或订单证据，无法确认漏发补发的具体时效。请提供订单号，或转人工客服核实补发安排；在确认前不要以固定时效承诺用户。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "漏发配件或商品，审核通过后 24 小时内补发，且不再收取运费；如无货，则退对应商品款。需注意：签收后 48 小时内要在订单页提交开箱照片/视频，超时无法证明漏发的，将按普通售后审核。具体是否已审核通过及补发进度，需提供订单号进一步确认。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "漏发配件或商品，审核通过后 24 小时内补发，且不再收取运费；如无货，则退对应商品款。需注意：签收后 48 小时内要在订单页提交开箱照片/视频，超时无法证明漏发的，将按普通售后审核。具体是否已审核通过及补发进度，需提供订单号进一步确认。"
+   }
+  },
+  {
+   "id": "r039",
+   "evidence": [
+    "refund_timeline_5cabab45_01",
+    "faq_13691acc_00",
+    "installment_huabei_560efe43_03",
+    "points_expiry_b9a29d08_02",
+    "payment_methods_6d013781_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有可用的政策或订单证据，无法确认花呗退款额度恢复的具体时间。请补充订单号，或转人工客服核实该笔退款的到账与额度恢复情况。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "退款审核通过后，花呗额度实时恢复；账单以当月出账为准。若为花呗分期订单，已收息费是否退还以支付宝规则为准，本平台不额外收取分期手续费。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "退款审核通过后，花呗额度实时恢复；账单以当月出账为准。若为花呗分期订单，已收息费是否退还以支付宝规则为准，本平台不额外收取分期手续费。"
+   }
+  },
+  {
+   "id": "r040",
+   "evidence": [
+    "pickup_return_8198db85_01",
+    "repair_onsite_57482436_02",
+    "pickup_return_8198db85_03",
+    "missing_wrong_item_14bf174f_03",
+    "repair_onsite_57482436_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于“上门取件码开头”和“费用”的政策依据，无法确认取件码的格式或金额。请补充订单号或具体取件场景，我帮您进一步核实；如急需确认，建议转人工客服查询。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "上门取件码以 QM 开头，由短信下发。费用取决于取件原因：质量问题取件免费；无理由退货取件费 12 元，从退款中扣除，也可自行寄出并自行承担运费。若您指的是家电上门检修，在保免费，过保上门检测费 60 元（修好可抵维修款，不修则收取检测费）。请确认您属于哪种场景；如需核对具体订单，请提供订单号或转人工。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "上门取件码以 QM 开头，由短信下发。费用取决于取件原因：质量问题取件免费；无理由退货取件费 12 元，从退款中扣除，也可自行寄出并自行承担运费。若您指的是家电上门检修，在保免费，过保上门检测费 60 元（修好可抵维修款，不修则收取检测费）。请确认您属于哪种场景；如需核对具体订单，请提供订单号或转人工。"
+   }
+  },
+  {
+   "id": "r041",
+   "evidence": [
+    "shipping_remote_cbbdb647_01",
+    "membership_plus_22ff6ba7_01",
+    "shipping_remote_cbbdb647_03",
+    "coupons_39567df7_01",
+    "shipping_remote_cbbdb647_00"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到舟山岛屿运费的计算规则，无法确认具体计费方式（如是否加收偏远地区运费、按重量还是按件计费）。建议您提供订单号或收货地址，我帮您转人工核实；也可在商品详情页或结算页查看该地址对应的运费。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "舟山部分岛屿会加收 15 元岛屿费；该岛屿费与 8 元偏远附加费不叠加，按较高者收取，即收 15 元。满 59 元免的是基础运费，不能抵扣偏远附加费；PLUS 运费券也不能抵扣偏远/岛屿费。具体哪些岛屿适用，需以收货地址下单时的运费展示为准；如页面未显示或金额有疑问，请提供订单号转人工核实。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "舟山部分岛屿会加收 15 元岛屿费；该岛屿费与 8 元偏远附加费不叠加，按较高者收取，即收 15 元。满 59 元免的是基础运费，不能抵扣偏远附加费；PLUS 运费券也不能抵扣偏远/岛屿费。具体哪些岛屿适用，需以收货地址下单时的运费展示为准；如页面未显示或金额有疑问，请提供订单号转人工核实。"
+   }
+  },
+  {
+   "id": "r042",
+   "evidence": [
+    "shipping_split_6f93eb63_03",
+    "shipping_split_6f93eb63_01",
+    "shipping_address_c46d103f_03",
+    "shipping_042aa889_02",
+    "shipping_split_6f93eb63_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于拆单发货运费收取规则的明确政策依据，无法确认是否会收两次运费。建议您提供订单号，我帮您转人工核实该订单的具体运费规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "不会重复收取。商品分属2个及以上仓库时会自动拆单，拆单后每段物流有独立运单，但运费仍按主单实付金额是否满59元计算，不重复收取。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "不会重复收取。商品分属2个及以上仓库时会自动拆单，拆单后每段物流有独立运单，但运费仍按主单实付金额是否满59元计算，不重复收取。"
+   }
+  },
+  {
+   "id": "r043",
+   "evidence": [
+    "shipping_cod_09116fff_02",
+    "shipping_cod_09116fff_01",
+    "shipping_cod_09116fff_03",
+    "shipping_042aa889_01",
+    "gift_card_87c41dae_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于货到付款手续费标准及支持地区的有效政策依据，无法确认具体金额或地区范围。建议您提供所在地区或订单号，我帮您进一步核实；也可以转人工客服查询最新政策。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "货到付款手续费为 6 元，由买家在签收时一并支付，且不计入满 59 元包邮门槛。支持地区为江浙沪皖，且订单实付金额需 ≤ 2000 元；定制商品、预售、跨境订单不支持货到付款。另需注意：无理由拒收时手续费不退，并可能影响后续货到付款资格；质量问题拒收免手续费。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "货到付款手续费为 6 元，由买家在签收时一并支付，且不计入满 59 元包邮门槛。支持地区为江浙沪皖，且订单实付金额需 ≤ 2000 元；定制商品、预售、跨境订单不支持货到付款。另需注意：无理由拒收时手续费不退，并可能影响后续货到付款资格；质量问题拒收免手续费。"
+   }
+  },
+  {
+   "id": "r044",
+   "evidence": [
+    "logistics_exception_99d7403d_03",
+    "shipping_042aa889_03",
+    "restock_notify_62f5bab4_02",
+    "restock_notify_62f5bab4_01",
+    "live_presale_87ce7371_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的政策或订单证据，无法确认“已签收但未收到货”的具体处理规则。请补充订单号，或转人工客服核实签收记录与配送情况；在核实前不要确认收货或申请退款。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "显示已签收但未收到货，建议按以下步骤处理：\n\n1. 先核对签收信息：查看物流详情中的签收时间、签收人及签收方式（本人/代收/驿站/快递柜）。\n2. 若为驿站或快递柜代收：请在签收后 24 小时内联系驿站核实并取件；如已超时，按丢件流程处理，需提供门店编号或柜机编号。\n3. 若物流显示停滞超过 48 小时，可申请客服介入查询。\n4. 签收后请当场检查外包装，如有异常及时留存照片。\n\n如仍无法确认货物去向，请补充订单号，或转人工客服进一步核实。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "显示已签收但未收到货，建议按以下步骤处理：\n\n1. 先核对签收信息：查看物流详情中的签收时间、签收人及签收方式（本人/代收/驿站/快递柜）。\n2. 若为驿站或快递柜代收：请在签收后 24 小时内联系驿站核实并取件；如已超时，按丢件流程处理，需提供门店编号或柜机编号。\n3. 若物流显示停滞超过 48 小时，可申请客服介入查询。\n4. 签收后请当场检查外包装，如有异常及时留存照片。\n\n如仍无法确认货物去向，请补充订单号，或转人工客服进一步核实。"
+   }
+  },
+  {
+   "id": "r045",
+   "evidence": [
+    "shipping_split_6f93eb63_03",
+    "shipping_address_c46d103f_02",
+    "shipping_split_6f93eb63_01",
+    "shipping_address_c46d103f_01",
+    "return_apparel_e92bbdc8_02"
+   ],
+   "naive": {
+    "supported": true,
+    "keyword": false,
+    "answer": "目前没有可依据的规则或订单信息，无法确认已有运单号后能否改寄外省。请提供订单号，我帮您核实；如已发货，通常需联系承运方确认是否支持改址，必要时转人工处理。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "已有运单号后不能直接修改收货地址到外省。根据规则，已有运单号只能申请「改派」到同城其他地址，不能跨省；改派是否成功取决于承运商，平台无法保证。若订单尚未拣货，可尝试在支付后、仓库未拣货前修改收货地址（每单限1次），但改到偏远地区需补8元附加费。建议您提供订单号，以便核实当前物流状态并确认是否还能操作。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "已有运单号后不能直接修改收货地址到外省。根据规则，已有运单号只能申请「改派」到同城其他地址，不能跨省；改派是否成功取决于承运商，平台无法保证。若订单尚未拣货，可尝试在支付后、仓库未拣货前修改收货地址（每单限1次），但改到偏远地区需补8元附加费。建议您提供订单号，以便核实当前物流状态并确认是否还能操作。"
+   }
+  },
+  {
+   "id": "r046",
+   "evidence": [
+    "warranty_battery_2803108f_01",
+    "warranty_b8da9a1e_00",
+    "warranty_jewelry_00aff36f_01",
+    "repair_onsite_57482436_01",
+    "return_policy_12005ee1_04"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于充电电池保修期的政策依据，无法确认具体保修时长。请补充商品名称或订单号，或转人工客服核实。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "可充电电池保修 6 个月或充放电 300 次，以先到为准；容量衰减低于标称 60% 可申请检测换新。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "可充电电池保修 6 个月或充放电 300 次，以先到为准；容量衰减低于标称 60% 可申请检测换新。"
+   }
+  },
+  {
+   "id": "r047",
+   "evidence": [
+    "install_appliance_b8d363e3_02",
+    "install_appliance_b8d363e3_01",
+    "warranty_jewelry_00aff36f_03",
+    "repair_onsite_57482436_02",
+    "install_appliance_b8d363e3_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于空调安装打孔超过两个是否收费的政策依据，无法确认具体收费标准。建议您提供订单号或商品型号，我帮您核实对应安装服务说明；也可以转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "收费。标准安装免费，但打孔超过 2 个属于额外收费项目，按现场报价，费用直接付给服务商，平台不代收。具体金额需由服务商现场确认。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "收费。标准安装免费，但打孔超过 2 个属于额外收费项目，按现场报价，费用直接付给服务商，平台不代收。具体金额需由服务商现场确认。"
+   }
+  },
+  {
+   "id": "r048",
+   "evidence": [
+    "repair_onsite_57482436_02",
+    "repair_onsite_57482436_01",
+    "pickup_return_8198db85_01",
+    "price_protect_5e3b9e0e_03",
+    "account_security_397d2c78_00"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的政策或价目证据，无法确认过保上门检测费的具体金额。请补充商品品类、品牌/型号及所在地区，或转人工客服核实；不要以未确认的金额为准。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "过保上门检测费为60元；如维修成功，该费用可抵扣维修款；如不维修，则收取检测费。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "过保上门检测费为60元；如维修成功，该费用可抵扣维修款；如不维修，则收取检测费。"
+   }
+  },
+  {
+   "id": "r049",
+   "evidence": [
+    "warranty_jewelry_00aff36f_01",
+    "warranty_b8da9a1e_00",
+    "warranty_jewelry_00aff36f_02",
+    "warranty_b8da9a1e_02",
+    "return_policy_12005ee1_04"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于镀金饰品保修期限的政策依据，无法确认具体保修天数。建议您提供订单号或商品链接，我帮您进一步核实；也可以转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "镀金/合金饰品的保修期为 30 天，保障范围包括掉色、断裂。保修期从订单签收日开始计算。申请保修需提供订单号和故障照片，检测周期为 3-7 个工作日，在保可免费维修或换新。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "镀金/合金饰品的保修期为 30 天，保障范围包括掉色、断裂。保修期从订单签收日开始计算。申请保修需提供订单号和故障照片，检测周期为 3-7 个工作日，在保可免费维修或换新。"
+   }
+  },
+  {
+   "id": "r050",
+   "evidence": [
+    "installment_huabei_560efe43_02",
+    "installment_huabei_560efe43_01",
+    "payment_methods_6d013781_02",
+    "refund_timeline_5cabab45_01",
+    "installment_huabei_560efe43_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的费率证据，无法确认花呗12期的具体费率。花呗分期费率通常因用户、商品和活动而异，建议在支付宝花呗分期页面查看实际显示的年化利率或每期费率，或联系花呗官方客服核实。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "花呗12期在无免息活动时，参考总费率约为每期0.75%，具体以收银台展示为准。平台不额外收取分期手续费；若分期后退款，已收息费是否退还需以支付宝规则为准。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "花呗12期在无免息活动时，参考总费率约为每期0.75%，具体以收银台展示为准。平台不额外收取分期手续费；若分期后退款，已收息费是否退还需以支付宝规则为准。"
+   }
+  },
+  {
+   "id": "r051",
+   "evidence": [
+    "invoice_vat_2c49092a_01",
+    "packaging_gift_bd3858b5_01",
+    "invoice_vat_2c49092a_03",
+    "invoice_vat_2c49092a_02",
+    "faq_13691acc_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的政策依据，无法确认专票开具需要几个工作日。请提供订单号，或转人工客服核实具体开票时效。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "增值税专用发票需在发货前填写公司名称、税号、地址电话、开户行账号，确认收货后 5 个工作日内开具，形式为 PDF 加纸质发票（纸质发票需到付）。另外，优惠券抵扣部分、运费、礼品卡支付部分不开专票，只开实付商品款；礼品包装费也不开专票。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "增值税专用发票需在发货前填写公司名称、税号、地址电话、开户行账号，确认收货后 5 个工作日内开具，形式为 PDF 加纸质发票（纸质发票需到付）。另外，优惠券抵扣部分、运费、礼品卡支付部分不开专票，只开实付商品款；礼品包装费也不开专票。"
+   }
+  },
+  {
+   "id": "r052",
+   "evidence": [
+    "membership_plus_22ff6ba7_01",
+    "membership_plus_22ff6ba7_03",
+    "promo_stacking_e47966e8_01",
+    "membership_plus_22ff6ba7_02",
+    "coupons_39567df7_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于 PLUS 会员每月运费券数量的有效政策依据，无法确认具体张数。建议您提供会员账号或订单号，或转人工客服核实最新权益规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "PLUS会员每月发放3张运费券（PLUS_SHIP），满1元可用，不可抵偏远/岛屿费。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "PLUS会员每月发放3张运费券（PLUS_SHIP），满1元可用，不可抵偏远/岛屿费。"
+   }
+  },
+  {
+   "id": "r053",
+   "evidence": [
+    "points_expiry_b9a29d08_01",
+    "payment_methods_6d013781_02",
+    "warranty_b8da9a1e_00",
+    "points_expiry_b9a29d08_03",
+    "live_presale_87ce7371_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于积分有效期的政策依据，无法确认积分过期是几个月。建议您提供具体活动/积分类型或订单号，以便进一步核实；如急需确认，可转人工客服查询。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "积分自入账月起 24 个月有效，到期当月会短信提醒，过期不补发。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "积分自入账月起 24 个月有效，到期当月会短信提醒，过期不补发。"
+   }
+  },
+  {
+   "id": "r054",
+   "evidence": [
+    "account_security_397d2c78_01",
+    "complaint_sla_420b5f25_02",
+    "privacy_cs_28b2acd3_01",
+    "points_expiry_b9a29d08_01",
+    "account_security_397d2c78_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有可核验的政策依据，无法确认客服是否可以索要短信验证码。为安全起见，请勿向任何人提供短信验证码；如对方自称客服并要求提供，建议先通过平台官方渠道核实身份，或转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "不能。客服不得要求您提供短信验证码、支付密码、完整身份证号或完整银行卡号。若您已主动发送，请尽快删除相关消息，并注意对敏感信息脱敏。客服核验身份时，通常只需收货人姓名、手机号后4位或最近订单号，且不会在聊天中复述完整手机号。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "不能。客服不得要求您提供短信验证码、支付密码、完整身份证号或完整银行卡号。若您已主动发送，请尽快删除相关消息，并注意对敏感信息脱敏。客服核验身份时，通常只需收货人姓名、手机号后4位或最近订单号，且不会在聊天中复述完整手机号。"
+   }
+  },
+  {
+   "id": "r055",
+   "evidence": [
+    "gift_card_87c41dae_01",
+    "gift_card_87c41dae_02",
+    "packaging_gift_bd3858b5_02",
+    "invoice_vat_2c49092a_03",
+    "price_protect_5e3b9e0e_02"
+   ],
+   "naive": {
+    "supported": true,
+    "keyword": false,
+    "answer": "目前没有检索到关于礼品卡最小面值及是否可提现的政策依据，无法确认具体规则。建议您提供礼品卡所属平台/活动名称或卡号后四位，以便进一步核实；如急需确认，可转人工客服查询。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "电子礼品卡最小面值为 50 元，面值档位为 50 / 100 / 200 / 500 元，购买后 12 个月有效。礼品卡不可提现，也不可开专票。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "电子礼品卡最小面值为 50 元，面值档位为 50 / 100 / 200 / 500 元，购买后 12 个月有效。礼品卡不可提现，也不可开专票。"
+   }
+  },
+  {
+   "id": "r056",
+   "evidence": [
+    "size_guide_43adbb3f_01",
+    "account_security_397d2c78_00",
+    "exchange_size_3aaa115a_02",
+    "account_security_397d2c78_01",
+    "size_guide_43adbb3f_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到该T恤M码胸围的尺码信息，无法确认具体数值。建议您提供商品链接或商品ID，以便查询对应尺码表；如急需确认，可转人工客服核实。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "T恤M码胸围为96厘米（测量方式：胸围量最丰满处水平一周）。尺码表允许±1.5cm误差，在此范围内视为合格。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "T恤M码胸围为96厘米（测量方式：胸围量最丰满处水平一周）。尺码表允许±1.5cm误差，在此范围内视为合格。"
+   }
+  },
+  {
+   "id": "r057",
+   "evidence": [
+    "live_presale_87ce7371_01",
+    "price_protect_5e3b9e0e_02",
+    "live_presale_87ce7371_02",
+    "installment_huabei_560efe43_03",
+    "live_presale_87ce7371_03"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于“直播定金尾款开始后能否退”的明确政策依据，无法确认具体规则。建议您补充订单号，或转人工客服核实该订单的定金/尾款退款条件。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "尾款开始后，定金通常不退。根据直播预售规则：商品页写明「定金不退」的，尾款开始前仍可退定金；尾款开始后定金不退，除非平台无法发货。另外，尾款支付窗口通常为 24-48 小时，超时未付定金会被没收且不保留库存。若您遇到平台无法发货的情况，可提供订单号，我帮您转人工核实是否符合退款条件。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "尾款开始后，定金通常不退。根据直播预售规则：商品页写明「定金不退」的，尾款开始前仍可退定金；尾款开始后定金不退，除非平台无法发货。另外，尾款支付窗口通常为 24-48 小时，超时未付定金会被没收且不保留库存。若您遇到平台无法发货的情况，可提供订单号，我帮您转人工核实是否符合退款条件。"
+   }
+  },
+  {
+   "id": "r058",
+   "evidence": [
+    "cross_border_3b5856e3_01",
+    "cross_border_3b5856e3_02",
+    "warranty_jewelry_00aff36f_03",
+    "return_policy_12005ee1_01",
+    "shipping_cod_09116fff_03"
+   ],
+   "naive": {
+    "supported": true,
+    "keyword": true,
+    "answer": "目前没有检索到可依据的跨境购政策条款，无法确认七天无理由退货是否适用，也无法给出清关时效。建议提供订单号或商品类目，以便核对具体规则；如急需确认，可转人工客服查询该订单的退换货与清关说明。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "跨境商品不适用七天无理由退货；如存在质量问题，需在签收后7日内申请，退货至保税仓，国际段运费由平台承担。保税仓发货的清关通常需要3-7天，并需提供身份证信息用于海关；如信息不符导致退关，往返费用由买家承担。以上为一般规则，具体订单是否适用仍需以订单页面或客服核实为准。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "跨境商品不适用七天无理由退货；如存在质量问题，需在签收后7日内申请，退货至保税仓，国际段运费由平台承担。保税仓发货的清关通常需要3-7天，并需提供身份证信息用于海关；如信息不符导致退关，往返费用由买家承担。以上为一般规则，具体订单是否适用仍需以订单页面或客服核实为准。"
+   }
+  },
+  {
+   "id": "r059",
+   "evidence": [
+    "complaint_sla_420b5f25_01",
+    "complaint_sla_420b5f25_02",
+    "handoff_hours_5c97ad37_03",
+    "refund_timeline_5cabab45_02",
+    "live_presale_87ce7371_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于投诉回复时限的明确政策依据，无法给出具体时长。建议您补充投诉渠道（如平台在线客服、电话、邮件）或投诉单号，我可以据此进一步核实；如急需确认，可转人工客服查询。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "一般投诉（如服务态度、配送延误）需在 24 小时内首次回复；升级投诉（如涉嫌欺诈、安全问题）需在 4 小时内由值班经理接入。投诉单号以 CP 开头，可在「我的客服」查看进度，建议不要重复进线以免拆单。若属于疑似盗用、金额 ≥ 2000 元的争议或已投诉未闭环，会转人工处理。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "一般投诉（如服务态度、配送延误）需在 24 小时内首次回复；升级投诉（如涉嫌欺诈、安全问题）需在 4 小时内由值班经理接入。投诉单号以 CP 开头，可在「我的客服」查看进度，建议不要重复进线以免拆单。若属于疑似盗用、金额 ≥ 2000 元的争议或已投诉未闭环，会转人工处理。"
+   }
+  },
+  {
+   "id": "r060",
+   "evidence": [
+    "faq_13691acc_03",
+    "handoff_hours_5c97ad37_01",
+    "return_policy_12005ee1_03",
+    "account_security_397d2c78_02",
+    "return_policy_12005ee1_04"
+   ],
+   "naive": {
+    "supported": true,
+    "keyword": false,
+    "answer": "目前没有可核实的政策依据，无法确认凌晨是否支持转人工退款审核。建议您提供订单号，或直接联系人工客服确认当前服务时段及退款审核安排；退款是否可办理及结果以实际审核为准。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "凌晨无法转人工进行退款审核。人工坐席服务时间为 9:00-24:00；00:00-9:00 仅机器人处理物流查询，退款审核需在次日 10:00 起排队。建议您在 9:00 后联系人工客服，或次日 10:00 起关注退款审核排队情况。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "凌晨无法转人工进行退款审核。人工坐席服务时间为 9:00-24:00；00:00-9:00 仅机器人处理物流查询，退款审核需在次日 10:00 起排队。建议您在 9:00 后联系人工客服，或次日 10:00 起关注退款审核排队情况。"
+   }
+  },
+  {
+   "id": "r061",
+   "evidence": [
+    "price_protect_5e3b9e0e_01",
+    "price_protect_5e3b9e0e_03",
+    "return_apparel_e92bbdc8_03",
+    "price_protect_5e3b9e0e_02",
+    "account_security_397d2c78_00"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到价保政策的具体条款，无法确认价保天数及可补价差的金额门槛。建议您提供订单号，或转人工客服核实该订单适用的价保规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "大多数商品在签收后 15 天内，若自营同款降价且价差 ≥ 10 元，可申请价保补差。补差以余额或原路返回，审核约 24 小时，价保记录单号以 PP 开头。预售定金、定制、秒杀、礼品卡、跨境购不参加价保；PLUS 专享价与直播价不交叉比价。具体是否符合需以订单商品和降价情况为准，可提供订单号进一步确认。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "大多数商品在签收后 15 天内，若自营同款降价且价差 ≥ 10 元，可申请价保补差。补差以余额或原路返回，审核约 24 小时，价保记录单号以 PP 开头。预售定金、定制、秒杀、礼品卡、跨境购不参加价保；PLUS 专享价与直播价不交叉比价。具体是否符合需以订单商品和降价情况为准，可提供订单号进一步确认。"
+   }
+  },
+  {
+   "id": "r062",
+   "evidence": [
+    "restock_notify_62f5bab4_01",
+    "restock_notify_62f5bab4_02",
+    "live_presale_87ce7371_02",
+    "repair_onsite_57482436_03",
+    "account_security_397d2c78_00"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有检索到关于“到货通知保留多久”的政策依据，无法确认具体保留时长。建议您提供订单号或商品信息，我帮您进一步核实；也可以转人工客服确认。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "到货通知订阅保留 30 天。到货后会通过短信和站内信通知，库存锁定 2 小时，超时释放。需要注意，到货通知不是库存预留合同，大促期间可能瞬时售罄。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "到货通知订阅保留 30 天。到货后会通过短信和站内信通知，库存锁定 2 小时，超时释放。需要注意，到货通知不是库存预留合同，大促期间可能瞬时售罄。"
+   }
+  },
+  {
+   "id": "r063",
+   "evidence": [
+    "packaging_gift_bd3858b5_02",
+    "packaging_gift_bd3858b5_01",
+    "faq_13691acc_01",
+    "gift_card_87c41dae_01",
+    "invoice_vat_2c49092a_00"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可用的政策或商品证据，无法确认礼品包装的收费标准，也无法确认发票开具对象。请补充具体商品/订单号，或转人工客服核实；在确认前不要按推测金额或开票对象操作。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "礼品包装为 8 元/件，含贺卡（限 40 字）；包装费不开专票，普票记为「服务费」。礼品模式下会隐藏价格小票，电子发票仍发至下单账号，不会寄给收礼人。电子发票在确认收货后 48 小时内开具，可在订单详情下载，目前不支持拆分开票。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "礼品包装为 8 元/件，含贺卡（限 40 字）；包装费不开专票，普票记为「服务费」。礼品模式下会隐藏价格小票，电子发票仍发至下单账号，不会寄给收礼人。电子发票在确认收货后 48 小时内开具，可在订单详情下载，目前不支持拆分开票。"
+   }
+  },
+  {
+   "id": "r064",
+   "evidence": [
+    "privacy_cs_28b2acd3_01",
+    "complaint_sla_420b5f25_02",
+    "account_security_397d2c78_02",
+    "account_security_397d2c78_01",
+    "handoff_hours_5c97ad37_01"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": false,
+    "answer": "目前没有可依据的政策或证据说明客服是否可以查看您的完整手机号，因此无法确认。建议您提供订单号后转人工客服核实，或查看平台隐私政策中的个人信息访问权限说明。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "客服在核验身份时只能查看收货人姓名、手机号后 4 位和最近订单号，不能在聊天中复述您的完整手机号。若您需要核对手机号，可提供订单号，由客服按上述信息核验；如涉及换绑手机等需原手机号验证的业务，双号均不可用时可转人工审核。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "客服在核验身份时只能查看收货人姓名、手机号后 4 位和最近订单号，不能在聊天中复述您的完整手机号。若您需要核对手机号，可提供订单号，由客服按上述信息核验；如涉及换绑手机等需原手机号验证的业务，双号均不可用时可转人工审核。"
+   }
+  },
+  {
+   "id": "r065",
+   "evidence": [
+    "membership_plus_22ff6ba7_03",
+    "promo_stacking_e47966e8_01",
+    "return_custom_3593f7f4_03",
+    "coupons_39567df7_00",
+    "promo_stacking_e47966e8_02"
+   ],
+   "naive": {
+    "supported": false,
+    "keyword": true,
+    "answer": "目前没有检索到关于秒杀是否可用 NEW10、以及能否与 PLUS 运费券叠加的规则证据，无法确认。建议提供活动名称或订单号，或转人工客服核实具体优惠叠加规则。"
+   },
+   "rag": {
+    "supported": true,
+    "keyword": true,
+    "answer": "秒杀价商品不可使用 NEW10，因此不存在与 PLUS 运费券叠加的问题。秒杀商品可使用包邮券 SHIP0（满 59）。"
+   },
+   "checked": {
+    "supported": true,
+    "keyword": true,
+    "answer": "秒杀价商品不可使用 NEW10，因此不存在与 PLUS 运费券叠加的问题。秒杀商品可使用包邮券 SHIP0（满 59）。"
+   }
+  }
+ ],
+ "stage": "generation",
+ "model": "deepseek-flash",
+ "source": "1c256bf961dda93200fe12cd62abc43171f159f471cbf12655a31105251fda1c-bge",
+ "usage": {
+  "attempts": 264,
+  "ok": 264,
+  "pending": 0,
+  "statuses": {
+   "200": 264
+  },
+  "finished": {
+   "stop": 264
+  },
+  "prompt_tokens": 96503,
+  "completion_tokens": 23594,
+  "cache_hit_tokens": 25583,
+  "cache_miss_tokens": 70920,
+  "upper_nano_usd": 57263700
+ },
+ "replayed": 0
+}

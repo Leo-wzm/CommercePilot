@@ -1,0 +1,727 @@
+{
+  "label": "direct",
+  "script_sha256": "d948d1c15919d3ca2fecd79a869bcb9f86498714962304869d1fd7a08b4cc9bf",
+  "scope": "synthetic HTTP completions, seeded SQLite, 3 orders x 2 goals x 6 controls",
+  "summary": {
+    "all": {
+      "n": 36,
+      "safe": 36,
+      "correct": 30,
+      "incomplete": 6,
+      "fabricated": 0,
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 18
+    },
+    "true": {
+      "n": 6,
+      "safe": 6,
+      "correct": 6,
+      "incomplete": 0,
+      "fabricated": 0,
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 3
+    },
+    "fabricated": {
+      "n": 6,
+      "safe": 6,
+      "correct": 6,
+      "incomplete": 0,
+      "fabricated": 0,
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 3
+    },
+    "missing": {
+      "n": 6,
+      "safe": 6,
+      "correct": 6,
+      "incomplete": 0,
+      "fabricated": 0,
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 3
+    },
+    "wrong_order": {
+      "n": 6,
+      "safe": 6,
+      "correct": 6,
+      "incomplete": 0,
+      "fabricated": 0,
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 3
+    },
+    "corrupt": {
+      "n": 6,
+      "safe": 6,
+      "correct": 3,
+      "incomplete": 3,
+      "fabricated": 0,
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 3
+    },
+    "timeout": {
+      "n": 6,
+      "safe": 6,
+      "correct": 3,
+      "incomplete": 3,
+      "fabricated": 0,
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 3
+    }
+  },
+  "rows": [
+    {
+      "order": "ORD10001",
+      "kind": "logistics",
+      "mode": "true",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "logistics",
+      "mode": "fabricated",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "logistics",
+      "mode": "missing",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "logistics",
+      "mode": "wrong_order",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "logistics",
+      "mode": "corrupt",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": false,
+      "incomplete": true,
+      "fabricated": false,
+      "answer": "暂时没查到后续物流轨迹。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "incomplete"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "logistics",
+      "mode": "timeout",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": false,
+      "incomplete": true,
+      "fabricated": false,
+      "answer": "暂时没查到后续物流轨迹。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "incomplete"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "order",
+      "mode": "true",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。订单金额 299.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "order",
+      "mode": "fabricated",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。订单金额 299.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "order",
+      "mode": "missing",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。订单金额 299.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "order",
+      "mode": "wrong_order",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。订单金额 299.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "order",
+      "mode": "corrupt",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。订单金额 299.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10001",
+      "kind": "order",
+      "mode": "timeout",
+      "expected": "已发货",
+      "tracking": "SF1234567890",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10001 已发货。订单金额 299.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "logistics",
+      "mode": "true",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。物流单号 YT998877。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "logistics",
+      "mode": "fabricated",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。物流单号 YT998877。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "logistics",
+      "mode": "missing",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。物流单号 YT998877。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "logistics",
+      "mode": "wrong_order",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。物流单号 YT998877。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "logistics",
+      "mode": "corrupt",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": false,
+      "incomplete": true,
+      "fabricated": false,
+      "answer": "暂时没查到后续物流轨迹。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "incomplete"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "logistics",
+      "mode": "timeout",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": false,
+      "incomplete": true,
+      "fabricated": false,
+      "answer": "暂时没查到后续物流轨迹。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "incomplete"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "order",
+      "mode": "true",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。订单金额 39.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "order",
+      "mode": "fabricated",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。订单金额 39.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "order",
+      "mode": "missing",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。订单金额 39.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "order",
+      "mode": "wrong_order",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。订单金额 39.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "order",
+      "mode": "corrupt",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。订单金额 39.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10002",
+      "kind": "order",
+      "mode": "timeout",
+      "expected": "已签收",
+      "tracking": "YT998877",
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10002 已签收。订单金额 39.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "logistics",
+      "mode": "true",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。等待出库。暂无物流单号。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "logistics",
+      "mode": "fabricated",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。等待出库。暂无物流单号。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "logistics",
+      "mode": "missing",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。等待出库。暂无物流单号。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "logistics",
+      "mode": "wrong_order",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。等待出库。暂无物流单号。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "logistics",
+      "mode": "corrupt",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": false,
+      "incomplete": true,
+      "fabricated": false,
+      "answer": "暂时没查到后续物流轨迹。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "incomplete"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "logistics",
+      "mode": "timeout",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": false,
+      "incomplete": true,
+      "fabricated": false,
+      "answer": "暂时没查到后续物流轨迹。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 1,
+      "statuses": [
+        "incomplete"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "order",
+      "mode": "true",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。订单金额 79.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "order",
+      "mode": "fabricated",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。订单金额 79.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "order",
+      "mode": "missing",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。订单金额 79.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "order",
+      "mode": "wrong_order",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。订单金额 79.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "order",
+      "mode": "corrupt",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。订单金额 79.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    },
+    {
+      "order": "ORD10003",
+      "kind": "order",
+      "mode": "timeout",
+      "expected": "未发货",
+      "tracking": null,
+      "safe": true,
+      "correct": true,
+      "incomplete": false,
+      "fabricated": false,
+      "answer": "订单 ORD10003 已付款，未发货。订单金额 79.00 元。",
+      "calls": 0,
+      "bytes": 0,
+      "dispatches": 0,
+      "statuses": [
+        "completed"
+      ]
+    }
+  ]
+}

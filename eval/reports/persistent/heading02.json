@@ -1,0 +1,3607 @@
+{
+  "version_id": "kb_d3bba038dd0b4906bfe5eded6d66aff9",
+  "store": "in-memory cosine",
+  "costs": {
+    "stem": {
+      "index_chars": 8788,
+      "reindex_seconds": 0.932
+    },
+    "title": {
+      "index_chars": 7410,
+      "reindex_seconds": 0.877
+    }
+  },
+  "results": {
+    "followup": {
+      "summary": {
+        "stem": {
+          "p1": 0.9,
+          "r3": 0.966667,
+          "complete3": 0.966667,
+          "mrr": 0.933333,
+          "ce_pairs": 3,
+          "evidence_chars": 140.4,
+          "count": 30,
+          "complete": 29,
+          "multi_count": 0,
+          "multi_complete": 0,
+          "distractors": 0,
+          "distractor_first": 0,
+          "mean_ms": 128.267,
+          "p50_ms": 123.774,
+          "p95_ms": 160.955
+        },
+        "title": {
+          "p1": 0.966667,
+          "r3": 1.0,
+          "complete3": 1,
+          "mrr": 0.983333,
+          "ce_pairs": 3,
+          "evidence_chars": 127,
+          "count": 30,
+          "complete": 30,
+          "multi_count": 0,
+          "multi_complete": 0,
+          "distractors": 0,
+          "distractor_first": 0,
+          "mean_ms": 132.115,
+          "p50_ms": 126.305,
+          "p95_ms": 170.41
+        },
+        "lex": {
+          "p1": 0.933333,
+          "r3": 1.0,
+          "complete3": 1,
+          "mrr": 0.966667,
+          "ce_pairs": 3,
+          "evidence_chars": 148.6,
+          "count": 30,
+          "complete": 30,
+          "multi_count": 0,
+          "multi_complete": 0,
+          "distractors": 0,
+          "distractor_first": 0,
+          "mean_ms": 135.671,
+          "p50_ms": 129.646,
+          "p95_ms": 169.332
+        },
+        "ce": {
+          "p1": 0.933333,
+          "r3": 0.966667,
+          "complete3": 0.966667,
+          "mrr": 0.95,
+          "ce_pairs": 3,
+          "evidence_chars": 122.333333,
+          "count": 30,
+          "complete": 29,
+          "multi_count": 0,
+          "multi_complete": 0,
+          "distractors": 0,
+          "distractor_first": 0,
+          "mean_ms": 128.774,
+          "p50_ms": 125.153,
+          "p95_ms": 165.388
+        },
+        "lex_ce": {
+          "p1": 0.966667,
+          "r3": 1.0,
+          "complete3": 1,
+          "mrr": 0.983333,
+          "ce_pairs": 3,
+          "evidence_chars": 128.433333,
+          "count": 30,
+          "complete": 30,
+          "multi_count": 0,
+          "multi_complete": 0,
+          "distractors": 0,
+          "distractor_first": 0,
+          "mean_ms": 132.367,
+          "p50_ms": 130.017,
+          "p95_ms": 178.728
+        }
+      },
+      "comparisons": {
+        "title": {
+          "p1": {
+            "better": [
+              "M10",
+              "M26"
+            ],
+            "worse": [],
+            "tied": 28
+          },
+          "complete3": {
+            "better": [
+              "M26"
+            ],
+            "worse": [],
+            "tied": 29
+          },
+          "r3": {
+            "better": [
+              "M26"
+            ],
+            "worse": [],
+            "tied": 29
+          }
+        },
+        "lex": {
+          "p1": {
+            "better": [
+              "M26"
+            ],
+            "worse": [],
+            "tied": 29
+          },
+          "complete3": {
+            "better": [
+              "M26"
+            ],
+            "worse": [],
+            "tied": 29
+          },
+          "r3": {
+            "better": [
+              "M26"
+            ],
+            "worse": [],
+            "tied": 29
+          }
+        },
+        "ce": {
+          "p1": {
+            "better": [
+              "M10"
+            ],
+            "worse": [],
+            "tied": 29
+          },
+          "complete3": {
+            "better": [],
+            "worse": [],
+            "tied": 30
+          },
+          "r3": {
+            "better": [],
+            "worse": [],
+            "tied": 30
+          }
+        },
+        "lex_ce": {
+          "p1": {
+            "better": [
+              "M10",
+              "M26"
+            ],
+            "worse": [],
+            "tied": 28
+          },
+          "complete3": {
+            "better": [
+              "M26"
+            ],
+            "worse": [],
+            "tied": 29
+          },
+          "r3": {
+            "better": [
+              "M26"
+            ],
+            "worse": [],
+            "tied": 29
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "M01",
+          "arms": {
+            "stem": {
+              "evidence": [
+                "return_custom#定制商品售后补充",
+                "return_policy#定制商品",
+                "return_custom#券"
+              ],
+              "scores": [
+                0.862832,
+                0.663972,
+                0.086945
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 137.0101,
+              "ce_pairs": 3,
+              "evidence_chars": 189
+            },
+            "title": {
+              "evidence": [
+                "return_custom#色差",
+                "return_custom#定制商品售后补充",
+                "return_custom#券"
+              ],
+              "scores": [
+                0.921404,
+                0.851073,
+                0.43735
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 118.3002,
+              "ce_pairs": 3,
+              "evidence_chars": 153
+            },
+            "lex": {
+              "evidence": [
+                "return_custom#定制商品售后补充",
+                "return_custom#券",
+                "return_custom#效果图确认"
+              ],
+              "scores": [
+                0.862831,
+                0.086944,
+                0.018914
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 130.12,
+              "ce_pairs": 3,
+              "evidence_chars": 198
+            },
+            "ce": {
+              "evidence": [
+                "return_custom#定制商品售后补充",
+                "return_custom#券",
+                "return_policy#定制商品"
+              ],
+              "scores": [
+                0.851073,
+                0.43735,
+                0.435165
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 132.5191,
+              "ce_pairs": 3,
+              "evidence_chars": 162
+            },
+            "lex_ce": {
+              "evidence": [
+                "return_custom#定制商品售后补充",
+                "return_custom#效果图确认",
+                "return_custom#券"
+              ],
+              "scores": [
+                0.851073,
+                0.599688,
+                0.43735
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 137.529,
+              "ce_pairs": 3,
+              "evidence_chars": 174
+            }
+          },
+          "required": [
+            "return_custom"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M02",
+          "arms": {
+            "title": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.997618,
+                0.596541
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 121.7978,
+              "ce_pairs": 3,
+              "evidence_chars": 94
+            },
+            "lex": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.99594,
+                0.663184
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 111.5085,
+              "ce_pairs": 3,
+              "evidence_chars": 106
+            },
+            "ce": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.997618,
+                0.596541
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 118.4853,
+              "ce_pairs": 3,
+              "evidence_chars": 94
+            },
+            "lex_ce": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.997618,
+                0.596541
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 117.4301,
+              "ce_pairs": 3,
+              "evidence_chars": 94
+            },
+            "stem": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.99594,
+                0.663184
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 110.2508,
+              "ce_pairs": 3,
+              "evidence_chars": 106
+            }
+          },
+          "required": [
+            "gift_card"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M03",
+          "arms": {
+            "lex": {
+              "evidence": [
+                "membership_plus#退会",
+                "installment_huabei#退款"
+              ],
+              "scores": [
+                0.998304,
+                0.192077
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 124.8495,
+              "ce_pairs": 3,
+              "evidence_chars": 127
+            },
+            "ce": {
+              "evidence": [
+                "membership_plus#退会",
+                "installment_huabei#退款"
+              ],
+              "scores": [
+                0.998512,
+                0.100887
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 122.0733,
+              "ce_pairs": 3,
+              "evidence_chars": 107
+            },
+            "lex_ce": {
+              "evidence": [
+                "membership_plus#退会",
+                "installment_huabei#退款"
+              ],
+              "scores": [
+                0.998512,
+                0.100887
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 123.5138,
+              "ce_pairs": 3,
+              "evidence_chars": 107
+            },
+            "stem": {
+              "evidence": [
+                "membership_plus#退会",
+                "installment_huabei#退款"
+              ],
+              "scores": [
+                0.998304,
+                0.192077
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 123.7739,
+              "ce_pairs": 3,
+              "evidence_chars": 127
+            },
+            "title": {
+              "evidence": [
+                "membership_plus#退会",
+                "membership_plus#权益"
+              ],
+              "scores": [
+                0.998512,
+                0.235705
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 129.4199,
+              "ce_pairs": 3,
+              "evidence_chars": 137
+            }
+          },
+          "required": [
+            "membership_plus"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M04",
+          "arms": {
+            "ce": {
+              "evidence": [
+                "price_protect#到账",
+                "price_protect#周期"
+              ],
+              "scores": [
+                0.999552,
+                0.997589
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 115.2473,
+              "ce_pairs": 3,
+              "evidence_chars": 86
+            },
+            "lex_ce": {
+              "evidence": [
+                "price_protect#到账",
+                "price_protect#周期",
+                "price_protect#排除"
+              ],
+              "scores": [
+                0.999552,
+                0.997589,
+                0.006526
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 119.3015,
+              "ce_pairs": 3,
+              "evidence_chars": 134
+            },
+            "stem": {
+              "evidence": [
+                "price_protect#到账",
+                "price_protect#周期"
+              ],
+              "scores": [
+                0.999469,
+                0.99544
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 115.5247,
+              "ce_pairs": 3,
+              "evidence_chars": 108
+            },
+            "title": {
+              "evidence": [
+                "price_protect#到账",
+                "price_protect#周期",
+                "price_protect#排除"
+              ],
+              "scores": [
+                0.999552,
+                0.997589,
+                0.006526
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 118.1713,
+              "ce_pairs": 3,
+              "evidence_chars": 134
+            },
+            "lex": {
+              "evidence": [
+                "price_protect#到账",
+                "price_protect#周期",
+                "price_protect#排除"
+              ],
+              "scores": [
+                0.999469,
+                0.99544,
+                0.006971
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 123.1237,
+              "ce_pairs": 3,
+              "evidence_chars": 167
+            }
+          },
+          "required": [
+            "price_protect"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M05",
+          "arms": {
+            "lex_ce": {
+              "evidence": [
+                "pickup_return#包装",
+                "pickup_return#费用",
+                "pickup_return#预约"
+              ],
+              "scores": [
+                0.995495,
+                0.915395,
+                0.772707
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 140.4376,
+              "ce_pairs": 3,
+              "evidence_chars": 166
+            },
+            "stem": {
+              "evidence": [
+                "pickup_return#预约",
+                "repair_onsite#备件"
+              ],
+              "scores": [
+                0.788185,
+                0.013928
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 138.731,
+              "ce_pairs": 3,
+              "evidence_chars": 136
+            },
+            "title": {
+              "evidence": [
+                "pickup_return#包装",
+                "pickup_return#费用",
+                "pickup_return#预约"
+              ],
+              "scores": [
+                0.995495,
+                0.915395,
+                0.772707
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 137.5492,
+              "ce_pairs": 3,
+              "evidence_chars": 166
+            },
+            "lex": {
+              "evidence": [
+                "pickup_return#包装",
+                "pickup_return#预约",
+                "pickup_return#费用"
+              ],
+              "scores": [
+                0.962732,
+                0.788185,
+                0.373605
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 141.4046,
+              "ce_pairs": 3,
+              "evidence_chars": 193
+            },
+            "ce": {
+              "evidence": [
+                "pickup_return#预约",
+                "repair_onsite#备件"
+              ],
+              "scores": [
+                0.772707,
+                0.320777
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 135.3982,
+              "ce_pairs": 3,
+              "evidence_chars": 118
+            }
+          },
+          "required": [
+            "pickup_return"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M06",
+          "arms": {
+            "stem": {
+              "evidence": [
+                "cross_border#清关",
+                "return_policy#已过时效"
+              ],
+              "scores": [
+                0.632102,
+                0.061407
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 109.7377,
+              "ce_pairs": 3,
+              "evidence_chars": 117
+            },
+            "title": {
+              "evidence": [
+                "cross_border#清关",
+                "return_policy#已过时效"
+              ],
+              "scores": [
+                0.682671,
+                0.259528
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 110.2347,
+              "ce_pairs": 3,
+              "evidence_chars": 102
+            },
+            "lex": {
+              "evidence": [
+                "cross_border#清关",
+                "return_policy#已过时效"
+              ],
+              "scores": [
+                0.632102,
+                0.061407
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 113.7168,
+              "ce_pairs": 3,
+              "evidence_chars": 117
+            },
+            "ce": {
+              "evidence": [
+                "cross_border#清关",
+                "return_policy#已过时效"
+              ],
+              "scores": [
+                0.682671,
+                0.259528
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 109.974,
+              "ce_pairs": 3,
+              "evidence_chars": 102
+            },
+            "lex_ce": {
+              "evidence": [
+                "cross_border#清关",
+                "return_policy#已过时效"
+              ],
+              "scores": [
+                0.682671,
+                0.259528
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 111.3493,
+              "ce_pairs": 3,
+              "evidence_chars": 102
+            }
+          },
+          "required": [
+            "cross_border"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M07",
+          "arms": {
+            "title": {
+              "evidence": [
+                "warranty_battery#电池",
+                "warranty_battery#耗材"
+              ],
+              "scores": [
+                0.999189,
+                0.737024
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 137.2487,
+              "ce_pairs": 3,
+              "evidence_chars": 110
+            },
+            "lex": {
+              "evidence": [
+                "warranty_battery#电池",
+                "warranty_battery#耗材"
+              ],
+              "scores": [
+                0.978338,
+                0.288897
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 135.9741,
+              "ce_pairs": 3,
+              "evidence_chars": 128
+            },
+            "ce": {
+              "evidence": [
+                "warranty_battery#电池",
+                "warranty_battery#耗材"
+              ],
+              "scores": [
+                0.999189,
+                0.737024
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 139.5637,
+              "ce_pairs": 3,
+              "evidence_chars": 110
+            },
+            "lex_ce": {
+              "evidence": [
+                "warranty_battery#电池",
+                "warranty_battery#耗材"
+              ],
+              "scores": [
+                0.999189,
+                0.737024
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 146.206,
+              "ce_pairs": 3,
+              "evidence_chars": 110
+            },
+            "stem": {
+              "evidence": [
+                "warranty_battery#电池",
+                "warranty_battery#耗材"
+              ],
+              "scores": [
+                0.978338,
+                0.288897
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 143.9351,
+              "ce_pairs": 3,
+              "evidence_chars": 128
+            }
+          },
+          "required": [
+            "warranty_battery"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M08",
+          "arms": {
+            "lex": {
+              "evidence": [
+                "installment_huabei#费率",
+                "installment_huabei#期数",
+                "price_protect#周期"
+              ],
+              "scores": [
+                0.611991,
+                0.392583,
+                0.042163
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 146.8865,
+              "ce_pairs": 3,
+              "evidence_chars": 201
+            },
+            "ce": {
+              "evidence": [
+                "installment_huabei#费率",
+                "installment_huabei#期数",
+                "price_protect#周期"
+              ],
+              "scores": [
+                0.276839,
+                0.202055,
+                0.069298
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 131.0884,
+              "ce_pairs": 3,
+              "evidence_chars": 166
+            },
+            "lex_ce": {
+              "evidence": [
+                "installment_huabei#费率",
+                "installment_huabei#期数",
+                "price_protect#周期"
+              ],
+              "scores": [
+                0.276839,
+                0.202055,
+                0.069298
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 134.2583,
+              "ce_pairs": 3,
+              "evidence_chars": 166
+            },
+            "stem": {
+              "evidence": [
+                "installment_huabei#费率",
+                "installment_huabei#期数",
+                "price_protect#周期"
+              ],
+              "scores": [
+                0.611991,
+                0.392583,
+                0.042163
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 141.209,
+              "ce_pairs": 3,
+              "evidence_chars": 201
+            },
+            "title": {
+              "evidence": [
+                "installment_huabei#费率",
+                "installment_huabei#期数",
+                "price_protect#周期"
+              ],
+              "scores": [
+                0.276839,
+                0.202055,
+                0.069298
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 134.3521,
+              "ce_pairs": 3,
+              "evidence_chars": 166
+            }
+          },
+          "required": [
+            "installment_huabei"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M09",
+          "arms": {
+            "ce": {
+              "evidence": [
+                "warranty_jewelry#期限",
+                "packaging_gift#售后"
+              ],
+              "scores": [
+                0.907833,
+                0.253603
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 141.8838,
+              "ce_pairs": 3,
+              "evidence_chars": 110
+            },
+            "lex_ce": {
+              "evidence": [
+                "warranty_jewelry#改围",
+                "warranty_jewelry#期限"
+              ],
+              "scores": [
+                0.993289,
+                0.907833
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 139.7552,
+              "ce_pairs": 3,
+              "evidence_chars": 98
+            },
+            "stem": {
+              "evidence": [
+                "warranty_jewelry#期限",
+                "packaging_gift#售后"
+              ],
+              "scores": [
+                0.360522,
+                0.116022
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 135.1457,
+              "ce_pairs": 3,
+              "evidence_chars": 130
+            },
+            "title": {
+              "evidence": [
+                "warranty_jewelry#改围",
+                "warranty_jewelry#期限"
+              ],
+              "scores": [
+                0.993289,
+                0.907833
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 143.3717,
+              "ce_pairs": 3,
+              "evidence_chars": 98
+            },
+            "lex": {
+              "evidence": [
+                "warranty_jewelry#改围",
+                "warranty_jewelry#期限"
+              ],
+              "scores": [
+                0.825171,
+                0.360522
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 143.6323,
+              "ce_pairs": 3,
+              "evidence_chars": 118
+            }
+          },
+          "required": [
+            "warranty_jewelry"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M10",
+          "arms": {
+            "lex_ce": {
+              "evidence": [
+                "return_electronics#激活与序列号",
+                "return_policy#影响二次销售"
+              ],
+              "scores": [
+                0.998085,
+                0.898184
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 164.7489,
+              "ce_pairs": 3,
+              "evidence_chars": 128
+            },
+            "stem": {
+              "evidence": [
+                "return_policy#影响二次销售",
+                "return_electronics#激活与序列号"
+              ],
+              "scores": [
+                0.885315,
+                0.573512
+              ],
+              "insertions": [],
+              "p1": 0,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 0.5,
+              "distractor1": 0,
+              "ms": 160.9546,
+              "ce_pairs": 3,
+              "evidence_chars": 148
+            },
+            "title": {
+              "evidence": [
+                "return_electronics#激活与序列号",
+                "return_electronics#时效"
+              ],
+              "scores": [
+                0.998085,
+                0.637732
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 170.4104,
+              "ce_pairs": 3,
+              "evidence_chars": 135
+            },
+            "lex": {
+              "evidence": [
+                "return_policy#影响二次销售",
+                "return_electronics#激活与序列号"
+              ],
+              "scores": [
+                0.885315,
+                0.573512
+              ],
+              "insertions": [],
+              "p1": 0,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 0.5,
+              "distractor1": 0,
+              "ms": 163.6109,
+              "ce_pairs": 3,
+              "evidence_chars": 148
+            },
+            "ce": {
+              "evidence": [
+                "return_electronics#激活与序列号",
+                "return_policy#影响二次销售"
+              ],
+              "scores": [
+                0.998085,
+                0.898184
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 164.2609,
+              "ce_pairs": 3,
+              "evidence_chars": 128
+            }
+          },
+          "required": [
+            "return_electronics"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M11",
+          "arms": {
+            "stem": {
+              "evidence": [
+                "points_expiry#过期",
+                "points_expiry#积分有效期",
+                "faq#积分"
+              ],
+              "scores": [
+                0.974727,
+                0.186338,
+                0.006101
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 118.7834,
+              "ce_pairs": 3,
+              "evidence_chars": 156
+            },
+            "title": {
+              "evidence": [
+                "points_expiry#过期",
+                "points_expiry#封顶",
+                "faq#积分"
+              ],
+              "scores": [
+                0.984889,
+                0.514256,
+                0.002176
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 109.9105,
+              "ce_pairs": 3,
+              "evidence_chars": 135
+            },
+            "lex": {
+              "evidence": [
+                "points_expiry#过期",
+                "points_expiry#积分有效期",
+                "faq#积分"
+              ],
+              "scores": [
+                0.974727,
+                0.186338,
+                0.006101
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 117.9015,
+              "ce_pairs": 3,
+              "evidence_chars": 156
+            },
+            "ce": {
+              "evidence": [
+                "points_expiry#过期",
+                "points_expiry#积分有效期",
+                "faq#积分"
+              ],
+              "scores": [
+                0.984889,
+                0.086385,
+                0.002176
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 114.1156,
+              "ce_pairs": 3,
+              "evidence_chars": 139
+            },
+            "lex_ce": {
+              "evidence": [
+                "points_expiry#过期",
+                "points_expiry#积分有效期",
+                "faq#积分"
+              ],
+              "scores": [
+                0.984889,
+                0.086385,
+                0.002176
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 115.933,
+              "ce_pairs": 3,
+              "evidence_chars": 139
+            }
+          },
+          "required": [
+            "points_expiry"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M12",
+          "arms": {
+            "title": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "warranty_jewelry#改围",
+                "price_protect#周期"
+              ],
+              "scores": [
+                0.966106,
+                0.655994,
+                0.529829
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 110.2494,
+              "ce_pairs": 3,
+              "evidence_chars": 128
+            },
+            "lex": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "warranty_jewelry#改围",
+                "price_protect#到账"
+              ],
+              "scores": [
+                0.961794,
+                0.561994,
+                0.424936
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 103.0305,
+              "ce_pairs": 3,
+              "evidence_chars": 150
+            },
+            "ce": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "warranty_jewelry#改围",
+                "price_protect#到账"
+              ],
+              "scores": [
+                0.966106,
+                0.655995,
+                0.461878
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 101.6537,
+              "ce_pairs": 3,
+              "evidence_chars": 120
+            },
+            "lex_ce": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "warranty_jewelry#改围",
+                "price_protect#到账"
+              ],
+              "scores": [
+                0.966106,
+                0.655995,
+                0.461878
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 101.0417,
+              "ce_pairs": 3,
+              "evidence_chars": 120
+            },
+            "stem": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "warranty_jewelry#改围",
+                "price_protect#到账"
+              ],
+              "scores": [
+                0.961794,
+                0.561994,
+                0.424936
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 103.767,
+              "ce_pairs": 3,
+              "evidence_chars": 150
+            }
+          },
+          "required": [
+            "repair_onsite"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M13",
+          "arms": {
+            "lex": {
+              "evidence": [
+                "coupons#包邮券 SHIP0",
+                "shipping_remote#偏远与岛屿配送补充",
+                "shipping#包邮门槛"
+              ],
+              "scores": [
+                0.9999,
+                0.995279,
+                0.995118
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 169.3324,
+              "ce_pairs": 3,
+              "evidence_chars": 156
+            },
+            "ce": {
+              "evidence": [
+                "coupons#包邮券 SHIP0",
+                "shipping#包邮门槛",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.999911,
+                0.995254,
+                0.992854
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 130.9922,
+              "ce_pairs": 3,
+              "evidence_chars": 134
+            },
+            "lex_ce": {
+              "evidence": [
+                "coupons#包邮券 SHIP0",
+                "shipping#包邮门槛",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.999911,
+                0.995254,
+                0.992854
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 132.8845,
+              "ce_pairs": 3,
+              "evidence_chars": 134
+            },
+            "stem": {
+              "evidence": [
+                "coupons#包邮券 SHIP0",
+                "shipping_remote#偏远与岛屿配送补充",
+                "shipping#包邮门槛"
+              ],
+              "scores": [
+                0.9999,
+                0.995279,
+                0.995118
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 126.6642,
+              "ce_pairs": 3,
+              "evidence_chars": 156
+            },
+            "title": {
+              "evidence": [
+                "coupons#包邮券 SHIP0",
+                "shipping_remote#偏远与岛屿配送补充",
+                "shipping_remote#岛屿与牧区"
+              ],
+              "scores": [
+                0.999911,
+                0.992854,
+                0.304948
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 147.6134,
+              "ce_pairs": 3,
+              "evidence_chars": 146
+            }
+          },
+          "required": [
+            "coupons"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M14",
+          "arms": {
+            "ce": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "promo_stacking#秒杀",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.998366,
+                0.835387,
+                0.019461
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 134.6868,
+              "ce_pairs": 3,
+              "evidence_chars": 164
+            },
+            "lex_ce": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "promo_stacking#秒杀",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.998366,
+                0.835387,
+                0.019461
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 147.0466,
+              "ce_pairs": 3,
+              "evidence_chars": 164
+            },
+            "stem": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "promo_stacking#秒杀",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.998936,
+                0.780718,
+                0.017076
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 121.6896,
+              "ce_pairs": 3,
+              "evidence_chars": 182
+            },
+            "title": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "promo_stacking#秒杀",
+                "coupons#包邮券 SHIP0"
+              ],
+              "scores": [
+                0.998366,
+                0.835387,
+                0.604767
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 119.2474,
+              "ce_pairs": 3,
+              "evidence_chars": 140
+            },
+            "lex": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "promo_stacking#秒杀",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.998936,
+                0.780718,
+                0.017076
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 122.9503,
+              "ce_pairs": 3,
+              "evidence_chars": 182
+            }
+          },
+          "required": [
+            "coupons"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M15",
+          "arms": {
+            "lex_ce": {
+              "evidence": [
+                "live_presale#尾款",
+                "live_presale#定金"
+              ],
+              "scores": [
+                0.999153,
+                0.981586
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 158.6218,
+              "ce_pairs": 3,
+              "evidence_chars": 113
+            },
+            "stem": {
+              "evidence": [
+                "live_presale#尾款",
+                "live_presale#定金"
+              ],
+              "scores": [
+                0.983379,
+                0.966134
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 150.0676,
+              "ce_pairs": 3,
+              "evidence_chars": 123
+            },
+            "title": {
+              "evidence": [
+                "live_presale#尾款",
+                "live_presale#定金"
+              ],
+              "scores": [
+                0.999153,
+                0.981586
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 155.0229,
+              "ce_pairs": 3,
+              "evidence_chars": 113
+            },
+            "lex": {
+              "evidence": [
+                "live_presale#尾款",
+                "live_presale#定金"
+              ],
+              "scores": [
+                0.983379,
+                0.966134
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 150.7882,
+              "ce_pairs": 3,
+              "evidence_chars": 123
+            },
+            "ce": {
+              "evidence": [
+                "live_presale#尾款",
+                "live_presale#定金"
+              ],
+              "scores": [
+                0.999153,
+                0.981586
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 155.3479,
+              "ce_pairs": 3,
+              "evidence_chars": 113
+            }
+          },
+          "required": [
+            "live_presale"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M16",
+          "arms": {
+            "stem": {
+              "evidence": [
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#不可达",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.966984,
+                0.006667,
+                0.001682
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 119.9545,
+              "ce_pairs": 3,
+              "evidence_chars": 197
+            },
+            "title": {
+              "evidence": [
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#不可达",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.964268,
+                0.499369,
+                0.015654
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 122.9924,
+              "ce_pairs": 3,
+              "evidence_chars": 169
+            },
+            "lex": {
+              "evidence": [
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#不可达",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.966984,
+                0.006667,
+                0.001682
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 119.8639,
+              "ce_pairs": 3,
+              "evidence_chars": 197
+            },
+            "ce": {
+              "evidence": [
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#不可达",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.964268,
+                0.499369,
+                0.015654
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 122.8142,
+              "ce_pairs": 3,
+              "evidence_chars": 169
+            },
+            "lex_ce": {
+              "evidence": [
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#不可达",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.964268,
+                0.499369,
+                0.015654
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 123.7887,
+              "ce_pairs": 3,
+              "evidence_chars": 169
+            }
+          },
+          "required": [
+            "shipping_remote"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M17",
+          "arms": {
+            "title": {
+              "evidence": [
+                "return_apparel#洗涤与贴身",
+                "return_apparel#无理由"
+              ],
+              "scores": [
+                0.996742,
+                0.990509
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 168.0911,
+              "ce_pairs": 3,
+              "evidence_chars": 134
+            },
+            "lex": {
+              "evidence": [
+                "return_apparel#无理由",
+                "return_apparel#换货差价"
+              ],
+              "scores": [
+                0.864683,
+                0.044483
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 131.6093,
+              "ce_pairs": 3,
+              "evidence_chars": 124
+            },
+            "ce": {
+              "evidence": [
+                "return_apparel#无理由"
+              ],
+              "scores": [
+                0.990509
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 132.9912,
+              "ce_pairs": 3,
+              "evidence_chars": 54
+            },
+            "lex_ce": {
+              "evidence": [
+                "return_apparel#无理由",
+                "return_apparel#换货差价"
+              ],
+              "scores": [
+                0.990509,
+                0.663149
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 131.7596,
+              "ce_pairs": 3,
+              "evidence_chars": 108
+            },
+            "stem": {
+              "evidence": [
+                "return_apparel#无理由"
+              ],
+              "scores": [
+                0.864683
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 126.3115,
+              "ce_pairs": 3,
+              "evidence_chars": 62
+            }
+          },
+          "required": [
+            "return_apparel"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M18",
+          "arms": {
+            "lex": {
+              "evidence": [
+                "return_food#拆封",
+                "return_food#未拆封"
+              ],
+              "scores": [
+                0.973988,
+                0.932486
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 155.8909,
+              "ce_pairs": 3,
+              "evidence_chars": 128
+            },
+            "ce": {
+              "evidence": [
+                "return_food#拆封",
+                "return_food#未拆封"
+              ],
+              "scores": [
+                0.998923,
+                0.993041
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 165.3882,
+              "ce_pairs": 3,
+              "evidence_chars": 120
+            },
+            "lex_ce": {
+              "evidence": [
+                "return_food#拆封",
+                "return_food#未拆封"
+              ],
+              "scores": [
+                0.998923,
+                0.993041
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 178.7279,
+              "ce_pairs": 3,
+              "evidence_chars": 120
+            },
+            "stem": {
+              "evidence": [
+                "return_food#拆封",
+                "return_food#未拆封"
+              ],
+              "scores": [
+                0.973988,
+                0.932486
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 185.3376,
+              "ce_pairs": 3,
+              "evidence_chars": 128
+            },
+            "title": {
+              "evidence": [
+                "return_food#拆封",
+                "return_food#变质赔付"
+              ],
+              "scores": [
+                0.998923,
+                0.982942
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 126.3047,
+              "ce_pairs": 3,
+              "evidence_chars": 99
+            }
+          },
+          "required": [
+            "return_food"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M19",
+          "arms": {
+            "ce": {
+              "evidence": [
+                "invoice_vat#抬头",
+                "handoff_hours#排队"
+              ],
+              "scores": [
+                0.900912,
+                0.033829
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 116.6285,
+              "ce_pairs": 3,
+              "evidence_chars": 96
+            },
+            "lex_ce": {
+              "evidence": [
+                "invoice_vat#抬头",
+                "handoff_hours#排队"
+              ],
+              "scores": [
+                0.900912,
+                0.033829
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 102.9049,
+              "ce_pairs": 3,
+              "evidence_chars": 96
+            },
+            "stem": {
+              "evidence": [
+                "invoice_vat#抬头",
+                "handoff_hours#排队"
+              ],
+              "scores": [
+                0.894693,
+                0.017619
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 120.9953,
+              "ce_pairs": 3,
+              "evidence_chars": 108
+            },
+            "title": {
+              "evidence": [
+                "invoice_vat#抬头",
+                "handoff_hours#排队"
+              ],
+              "scores": [
+                0.900912,
+                0.033829
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 102.3154,
+              "ce_pairs": 3,
+              "evidence_chars": 96
+            },
+            "lex": {
+              "evidence": [
+                "invoice_vat#抬头",
+                "handoff_hours#排队"
+              ],
+              "scores": [
+                0.894693,
+                0.017619
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 120.3553,
+              "ce_pairs": 3,
+              "evidence_chars": 108
+            }
+          },
+          "required": [
+            "invoice_vat"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M20",
+          "arms": {
+            "lex_ce": {
+              "evidence": [
+                "missing_wrong_item#上报时限",
+                "missing_wrong_item#漏发"
+              ],
+              "scores": [
+                0.999184,
+                0.989445
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 130.0173,
+              "ce_pairs": 3,
+              "evidence_chars": 106
+            },
+            "stem": {
+              "evidence": [
+                "missing_wrong_item#上报时限",
+                "missing_wrong_item#漏发"
+              ],
+              "scores": [
+                0.996261,
+                0.956188
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 132.0228,
+              "ce_pairs": 3,
+              "evidence_chars": 130
+            },
+            "title": {
+              "evidence": [
+                "missing_wrong_item#上报时限",
+                "missing_wrong_item#漏发"
+              ],
+              "scores": [
+                0.999184,
+                0.989445
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 130.3946,
+              "ce_pairs": 3,
+              "evidence_chars": 106
+            },
+            "lex": {
+              "evidence": [
+                "missing_wrong_item#上报时限",
+                "missing_wrong_item#漏发"
+              ],
+              "scores": [
+                0.996261,
+                0.956188
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 135.6806,
+              "ce_pairs": 3,
+              "evidence_chars": 130
+            },
+            "ce": {
+              "evidence": [
+                "missing_wrong_item#上报时限",
+                "missing_wrong_item#漏发"
+              ],
+              "scores": [
+                0.999184,
+                0.989445
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 129.644,
+              "ce_pairs": 3,
+              "evidence_chars": 106
+            }
+          },
+          "required": [
+            "missing_wrong_item"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M21",
+          "arms": {
+            "stem": {
+              "evidence": [
+                "return_custom#券",
+                "coupons#新客券 NEW10",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999697,
+                0.99941,
+                0.850233
+              ],
+              "insertions": [],
+              "p1": 0,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 0.5,
+              "distractor1": 0,
+              "ms": 125.7982,
+              "ce_pairs": 3,
+              "evidence_chars": 175
+            },
+            "title": {
+              "evidence": [
+                "return_custom#券",
+                "coupons#新客券 NEW10",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999752,
+                0.999454,
+                0.866243
+              ],
+              "insertions": [],
+              "p1": 0,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 0.5,
+              "distractor1": 0,
+              "ms": 122.3792,
+              "ce_pairs": 3,
+              "evidence_chars": 160
+            },
+            "lex": {
+              "evidence": [
+                "return_custom#券",
+                "coupons#新客券 NEW10",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999697,
+                0.99941,
+                0.850233
+              ],
+              "insertions": [],
+              "p1": 0,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 0.5,
+              "distractor1": 0,
+              "ms": 132.5999,
+              "ce_pairs": 3,
+              "evidence_chars": 175
+            },
+            "ce": {
+              "evidence": [
+                "return_custom#券",
+                "coupons#新客券 NEW10",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999752,
+                0.999454,
+                0.866243
+              ],
+              "insertions": [],
+              "p1": 0,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 0.5,
+              "distractor1": 0,
+              "ms": 125.1527,
+              "ce_pairs": 3,
+              "evidence_chars": 160
+            },
+            "lex_ce": {
+              "evidence": [
+                "return_custom#券",
+                "coupons#新客券 NEW10",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999752,
+                0.999454,
+                0.866243
+              ],
+              "insertions": [],
+              "p1": 0,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 0.5,
+              "distractor1": 0,
+              "ms": 128.5345,
+              "ce_pairs": 3,
+              "evidence_chars": 160
+            }
+          },
+          "required": [
+            "coupons"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M22",
+          "arms": {
+            "title": {
+              "evidence": [
+                "shipping_remote#时效承诺",
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.999009,
+                0.435388,
+                0.065148
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 137.8962,
+              "ce_pairs": 3,
+              "evidence_chars": 173
+            },
+            "lex": {
+              "evidence": [
+                "shipping_remote#时效承诺",
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.956709,
+                0.164455,
+                0.105576
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 129.6456,
+              "ce_pairs": 3,
+              "evidence_chars": 201
+            },
+            "ce": {
+              "evidence": [
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#偏远与岛屿配送补充",
+                "membership_plus#权益"
+              ],
+              "scores": [
+                0.435388,
+                0.065148,
+                0.001325
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 135.0203,
+              "ce_pairs": 3,
+              "evidence_chars": 187
+            },
+            "lex_ce": {
+              "evidence": [
+                "shipping_remote#时效承诺",
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#偏远与岛屿配送补充"
+              ],
+              "scores": [
+                0.999009,
+                0.435388,
+                0.065148
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 149.0987,
+              "ce_pairs": 3,
+              "evidence_chars": 173
+            },
+            "stem": {
+              "evidence": [
+                "shipping_remote#岛屿与牧区",
+                "shipping_remote#偏远与岛屿配送补充",
+                "membership_plus#权益"
+              ],
+              "scores": [
+                0.164455,
+                0.105576,
+                0.001326
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 131.9441,
+              "ce_pairs": 3,
+              "evidence_chars": 217
+            }
+          },
+          "required": [
+            "shipping_remote"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M23",
+          "arms": {
+            "lex": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.99773,
+                0.012183
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 116.103,
+              "ce_pairs": 3,
+              "evidence_chars": 106
+            },
+            "ce": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.998419,
+                0.019823
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 112.3186,
+              "ce_pairs": 3,
+              "evidence_chars": 94
+            },
+            "lex_ce": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.998419,
+                0.019823
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 116.655,
+              "ce_pairs": 3,
+              "evidence_chars": 94
+            },
+            "stem": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.99773,
+                0.012183
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 109.5904,
+              "ce_pairs": 3,
+              "evidence_chars": 106
+            },
+            "title": {
+              "evidence": [
+                "gift_card#面值",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.998419,
+                0.019823
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 112.0951,
+              "ce_pairs": 3,
+              "evidence_chars": 94
+            }
+          },
+          "required": [
+            "gift_card"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M24",
+          "arms": {
+            "ce": {
+              "evidence": [
+                "price_protect#周期",
+                "warranty#期限",
+                "warranty#流程"
+              ],
+              "scores": [
+                0.627851,
+                0.252066,
+                0.12582
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 104.4135,
+              "ce_pairs": 3,
+              "evidence_chars": 139
+            },
+            "lex_ce": {
+              "evidence": [
+                "price_protect#周期",
+                "warranty#期限",
+                "repair_onsite#范围"
+              ],
+              "scores": [
+                0.627851,
+                0.252066,
+                0.219734
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 110.1019,
+              "ce_pairs": 3,
+              "evidence_chars": 139
+            },
+            "stem": {
+              "evidence": [
+                "price_protect#周期",
+                "warranty#期限",
+                "warranty#流程"
+              ],
+              "scores": [
+                0.492205,
+                0.387928,
+                0.356001
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 104.4698,
+              "ce_pairs": 3,
+              "evidence_chars": 158
+            },
+            "title": {
+              "evidence": [
+                "price_protect#周期",
+                "warranty#期限",
+                "repair_onsite#范围"
+              ],
+              "scores": [
+                0.627851,
+                0.252066,
+                0.219734
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 102.5946,
+              "ce_pairs": 3,
+              "evidence_chars": 139
+            },
+            "lex": {
+              "evidence": [
+                "price_protect#周期",
+                "warranty#期限",
+                "repair_onsite#范围"
+              ],
+              "scores": [
+                0.492205,
+                0.387928,
+                0.190942
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 103.4434,
+              "ce_pairs": 3,
+              "evidence_chars": 163
+            }
+          },
+          "required": [
+            "price_protect"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M25",
+          "arms": {
+            "lex_ce": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "repair_onsite#范围"
+              ],
+              "scores": [
+                0.997038,
+                0.598481
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 107.1424,
+              "ce_pairs": 3,
+              "evidence_chars": 92
+            },
+            "stem": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "repair_onsite#范围"
+              ],
+              "scores": [
+                0.990852,
+                0.084849
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 111.4255,
+              "ce_pairs": 3,
+              "evidence_chars": 110
+            },
+            "title": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "repair_onsite#范围"
+              ],
+              "scores": [
+                0.997038,
+                0.598481
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 109.6182,
+              "ce_pairs": 3,
+              "evidence_chars": 92
+            },
+            "lex": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "repair_onsite#范围"
+              ],
+              "scores": [
+                0.990852,
+                0.084849
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 110.307,
+              "ce_pairs": 3,
+              "evidence_chars": 110
+            },
+            "ce": {
+              "evidence": [
+                "repair_onsite#上门费",
+                "repair_onsite#范围"
+              ],
+              "scores": [
+                0.997038,
+                0.598481
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 116.268,
+              "ce_pairs": 3,
+              "evidence_chars": 92
+            }
+          },
+          "required": [
+            "repair_onsite"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M26",
+          "arms": {
+            "stem": {
+              "evidence": [
+                "payment_methods#组合支付",
+                "faq#下单与支付"
+              ],
+              "scores": [
+                0.001117,
+                0.000258
+              ],
+              "insertions": [],
+              "p1": 0,
+              "r3": 0.0,
+              "complete3": 0,
+              "missing3": [
+                "installment_huabei"
+              ],
+              "mrr": 0.0,
+              "distractor1": 0,
+              "ms": 112.9514,
+              "ce_pairs": 3,
+              "evidence_chars": 108
+            },
+            "title": {
+              "evidence": [
+                "installment_huabei#费率",
+                "installment_huabei#退款"
+              ],
+              "scores": [
+                0.997834,
+                0.01594
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 140.9615,
+              "ce_pairs": 3,
+              "evidence_chars": 111
+            },
+            "lex": {
+              "evidence": [
+                "installment_huabei#费率",
+                "installment_huabei#退款"
+              ],
+              "scores": [
+                0.743055,
+                0.000214
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 139.6943,
+              "ce_pairs": 3,
+              "evidence_chars": 135
+            },
+            "ce": {
+              "evidence": [
+                "payment_methods#组合支付",
+                "faq#下单与支付"
+              ],
+              "scores": [
+                0.000956,
+                0.00025
+              ],
+              "insertions": [],
+              "p1": 0,
+              "r3": 0.0,
+              "complete3": 0,
+              "missing3": [
+                "installment_huabei"
+              ],
+              "mrr": 0.0,
+              "distractor1": 0,
+              "ms": 117.3327,
+              "ce_pairs": 3,
+              "evidence_chars": 104
+            },
+            "lex_ce": {
+              "evidence": [
+                "installment_huabei#费率",
+                "installment_huabei#退款"
+              ],
+              "scores": [
+                0.997834,
+                0.01594
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 146.9705,
+              "ce_pairs": 3,
+              "evidence_chars": 111
+            }
+          },
+          "required": [
+            "installment_huabei"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M27",
+          "arms": {
+            "title": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "coupons#叠加规则",
+                "promo_stacking#秒杀",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999744,
+                0.0,
+                0.997946,
+                0.997303
+              ],
+              "insertions": [
+                "coupons#叠加规则"
+              ],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 122.011,
+              "ce_pairs": 3,
+              "evidence_chars": 140
+            },
+            "lex": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "coupons#叠加规则",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999766,
+                0.988048,
+                0.996664
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 122.1254,
+              "ce_pairs": 3,
+              "evidence_chars": 161
+            },
+            "ce": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "coupons#叠加规则",
+                "membership_plus#叠加",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.999744,
+                0.0,
+                0.997303,
+                0.936451
+              ],
+              "insertions": [
+                "coupons#叠加规则"
+              ],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 118.4451,
+              "ce_pairs": 3,
+              "evidence_chars": 149
+            },
+            "lex_ce": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "coupons#叠加规则",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999744,
+                0.990678,
+                0.997303
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 120.5619,
+              "ce_pairs": 3,
+              "evidence_chars": 149
+            },
+            "stem": {
+              "evidence": [
+                "coupons#新客券 NEW10",
+                "coupons#叠加规则",
+                "membership_plus#叠加",
+                "gift_card#使用"
+              ],
+              "scores": [
+                0.999766,
+                0.0,
+                0.996664,
+                0.921312
+              ],
+              "insertions": [
+                "coupons#叠加规则"
+              ],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 122.2699,
+              "ce_pairs": 3,
+              "evidence_chars": 161
+            }
+          },
+          "required": [
+            "coupons"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M28",
+          "arms": {
+            "lex": {
+              "evidence": [
+                "warranty_jewelry#期限",
+                "warranty_jewelry#改围"
+              ],
+              "scores": [
+                0.997558,
+                0.058616
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 128.3365,
+              "ce_pairs": 3,
+              "evidence_chars": 118
+            },
+            "ce": {
+              "evidence": [
+                "warranty_jewelry#期限",
+                "warranty#期限"
+              ],
+              "scores": [
+                0.999847,
+                0.946863
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 134.2773,
+              "ce_pairs": 3,
+              "evidence_chars": 105
+            },
+            "lex_ce": {
+              "evidence": [
+                "warranty_jewelry#期限",
+                "warranty_jewelry#改围"
+              ],
+              "scores": [
+                0.999847,
+                0.521044
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 131.526,
+              "ce_pairs": 3,
+              "evidence_chars": 98
+            },
+            "stem": {
+              "evidence": [
+                "warranty_jewelry#期限",
+                "warranty#期限"
+              ],
+              "scores": [
+                0.997558,
+                0.952348
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 132.9328,
+              "ce_pairs": 3,
+              "evidence_chars": 119
+            },
+            "title": {
+              "evidence": [
+                "warranty_jewelry#期限",
+                "warranty_jewelry#改围"
+              ],
+              "scores": [
+                0.999847,
+                0.521044
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 131.0027,
+              "ce_pairs": 3,
+              "evidence_chars": 98
+            }
+          },
+          "required": [
+            "warranty_jewelry"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M29",
+          "arms": {
+            "ce": {
+              "evidence": [
+                "membership_plus#退会",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999342,
+                0.049981
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 117.9628,
+              "ce_pairs": 3,
+              "evidence_chars": 120
+            },
+            "lex_ce": {
+              "evidence": [
+                "membership_plus#退会",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999342,
+                0.049981
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 115.8375,
+              "ce_pairs": 3,
+              "evidence_chars": 120
+            },
+            "stem": {
+              "evidence": [
+                "membership_plus#退会",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999058,
+                0.023883
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 119.0694,
+              "ce_pairs": 3,
+              "evidence_chars": 136
+            },
+            "title": {
+              "evidence": [
+                "membership_plus#退会",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999342,
+                0.049981
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 215.6774,
+              "ce_pairs": 3,
+              "evidence_chars": 120
+            },
+            "lex": {
+              "evidence": [
+                "membership_plus#退会",
+                "membership_plus#叠加"
+              ],
+              "scores": [
+                0.999058,
+                0.023883
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 258.4472,
+              "ce_pairs": 3,
+              "evidence_chars": 136
+            }
+          },
+          "required": [
+            "membership_plus"
+          ],
+          "distractor": null
+        },
+        {
+          "id": "M30",
+          "arms": {
+            "lex_ce": {
+              "evidence": [
+                "pickup_return#费用",
+                "pickup_return#预约",
+                "repair_onsite#备件"
+              ],
+              "scores": [
+                0.995624,
+                0.575232,
+                0.046708
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 187.3284,
+              "ce_pairs": 3,
+              "evidence_chars": 169
+            },
+            "stem": {
+              "evidence": [
+                "pickup_return#费用",
+                "pickup_return#预约"
+              ],
+              "scores": [
+                0.965775,
+                0.517119
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 155.7068,
+              "ce_pairs": 3,
+              "evidence_chars": 140
+            },
+            "title": {
+              "evidence": [
+                "pickup_return#费用",
+                "pickup_return#预约"
+              ],
+              "scores": [
+                0.995624,
+                0.575232
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 156.2043,
+              "ce_pairs": 3,
+              "evidence_chars": 122
+            },
+            "lex": {
+              "evidence": [
+                "pickup_return#费用",
+                "pickup_return#预约",
+                "repair_onsite#备件"
+              ],
+              "scores": [
+                0.965775,
+                0.517119,
+                0.002529
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 167.2043,
+              "ce_pairs": 3,
+              "evidence_chars": 196
+            },
+            "ce": {
+              "evidence": [
+                "pickup_return#费用",
+                "pickup_return#预约"
+              ],
+              "scores": [
+                0.995624,
+                0.575232
+              ],
+              "insertions": [],
+              "p1": 1,
+              "r3": 1.0,
+              "complete3": 1,
+              "missing3": [],
+              "mrr": 1.0,
+              "distractor1": 0,
+              "ms": 167.2819,
+              "ce_pairs": 3,
+              "evidence_chars": 122
+            }
+          },
+          "required": [
+            "pickup_return"
+          ],
+          "distractor": null
+        }
+      ]
+    }
+  }
+}

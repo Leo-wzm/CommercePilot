@@ -1,0 +1,1122 @@
+{
+  "measured_at_utc": "2026-12-25T10:29:02.619093+00:00",
+  "command": "python -B -m eval.call_budget_study --timeout-replay",
+  "monotonic_resolution_s": 0.015625,
+  "method": "reserved with MockTransport, 30 consecutive trials per scenario, no network",
+  "trials": {
+    "slow_first": [
+      {
+        "elapsed_ms": 42.832,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 47.009,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 45.481,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 41.008,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 51.26,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 45.537,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 48.19,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 50.233,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 40.869,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 48.344,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 41.933,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 49.23,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 54.091,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 50.35,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 48.766,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 47.035,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 47.211,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 47.821,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 48.678,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 41.78,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 41.409,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 40.653,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 51.055,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 45.582,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 47.08,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 49.695,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 48.674,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 48.925,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 44.327,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      },
+      {
+        "elapsed_ms": 39.04,
+        "http_trace": [
+          "interrupted"
+        ],
+        "logical_results": [
+          "nonretryable_error",
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 2
+          }
+        }
+      }
+    ],
+    "backoff": [
+      {
+        "elapsed_ms": 47.332,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 41.705,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 44.003,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 32.105,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 49.687,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 43.538,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 44.294,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 45.583,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 49.277,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 49.409,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 49.016,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 41.114,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 50.123,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 49.837,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 39.901,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 46.246,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 49.374,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 52.742,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 48.756,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 49.109,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 36.755,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 47.627,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 47.622,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 53.866,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 45.654,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 54.909,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 53.23,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 47.271,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 42.53,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      },
+      {
+        "elapsed_ms": 42.892,
+        "http_trace": [
+          "503"
+        ],
+        "logical_results": [
+          "nonretryable_error"
+        ],
+        "budget": {
+          "mode": "reserved",
+          "logical": 1,
+          "attempts": 1,
+          "input_bytes": 219,
+          "denied": {
+            "timeout": 1
+          }
+        }
+      }
+    ]
+  }
+}

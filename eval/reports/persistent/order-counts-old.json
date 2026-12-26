@@ -1,0 +1,655 @@
+{
+  "summary": {
+    "all": {
+      "ok": 6,
+      "n": 42,
+      "median_ms": 31.0,
+      "max_chars": 1120
+    },
+    "answer": {
+      "ok": 2,
+      "n": 24,
+      "median_ms": 31.5,
+      "max_chars": 1120
+    },
+    "clarify": {
+      "ok": 4,
+      "n": 18,
+      "median_ms": 30.2,
+      "max_chars": 1120
+    }
+  },
+  "cases_sha256": "c35a90b2ca8a1a492564c443de5d89c1dd206c1f27340b34149a38257bb0139b",
+  "rows": [
+    {
+      "id": "c0-units",
+      "variant": 0,
+      "query": "这单一共买了几件？",
+      "gold": "共 126 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 28.78
+    },
+    {
+      "id": "c0-sku",
+      "variant": 0,
+      "query": "这单 SKU-J 同款一共多少件？",
+      "gold": "共 2 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 28.974
+    },
+    {
+      "id": "c0-custom",
+      "variant": 0,
+      "query": "这单有没有定制商品？",
+      "gold": "定制商品 0 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 28.1
+    },
+    {
+      "id": "c0-cross",
+      "variant": 0,
+      "query": "订单 ORD91652 一共几件，定制品有几件？",
+      "gold": "共 126 件|定制商品 0 件",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 30.109
+    },
+    {
+      "id": "c0-count",
+      "variant": 0,
+      "query": "ORD91652 一共几笔退款？",
+      "gold": "共 43 笔",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 36.892
+    },
+    {
+      "id": "c0-amount",
+      "variant": 0,
+      "query": "ORD91652 已退款记录合计多少分？",
+      "gold": "4200 分",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1118,
+      "ms": 35.015
+    },
+    {
+      "id": "c0-bank",
+      "variant": 0,
+      "query": "ORD91652 每笔退款都到账了吗？",
+      "gold": "42 笔|实际到账未核验",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1118,
+      "ms": 36.196
+    },
+    {
+      "id": "c0-focused",
+      "variant": 0,
+      "query": "ORD91652 的退款单 rf_SC0021 当前进度？",
+      "gold": "refunded",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 35.839
+    },
+    {
+      "id": "c0-single",
+      "variant": 0,
+      "query": "订单 ORD91652 的 SKU-A 一共几件？",
+      "gold": "共 3 件",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 33.167
+    },
+    {
+      "id": "c0-order_total",
+      "variant": 0,
+      "query": "查一下订单 ORD91652 实付多少元？",
+      "gold": "1260.00 元",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 30.676
+    },
+    {
+      "id": "c0-items",
+      "variant": 0,
+      "query": "订单 ORD91652 商品明细",
+      "gold": "SKU-A|共 124 行",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 31.01
+    },
+    {
+      "id": "c0-multi",
+      "variant": 0,
+      "query": "订单 ORD91652 和 ORD10003 总件数？",
+      "gold": "!订单",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "请明确要处理的一个订单号，避免操作错误的订单。",
+      "length": 23,
+      "ms": 26.52
+    },
+    {
+      "id": "c0-sku_absent",
+      "variant": 0,
+      "query": "这单 SKU-RR 一共多少件？",
+      "gold": "!未找到",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 30.192
+    },
+    {
+      "id": "c0-sku_many",
+      "variant": 0,
+      "query": "这单 SKU-A 和 SKU-J 共几件？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 30.006
+    },
+    {
+      "id": "c0-unknown",
+      "variant": 0,
+      "query": "这单红色商品总件数？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 30.114
+    },
+    {
+      "id": "c0-time",
+      "variant": 0,
+      "query": "订单 ORD91652 昨天的已退款记录一共多少笔？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1118,
+      "ms": 34.905
+    },
+    {
+      "id": "c0-scope",
+      "variant": 0,
+      "query": "这单退款总额是多少？",
+      "gold": "!申请金额",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 33.029
+    },
+    {
+      "id": "c0-record",
+      "variant": 0,
+      "query": "订单 ORD91652 的退款单 rf_OTHER99 当前进度？",
+      "gold": "!未找到",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 68.98
+    },
+    {
+      "id": "c0-partial",
+      "variant": 0,
+      "query": "订单 ORD91652 只算运费，已退款记录合计多少分？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1118,
+      "ms": 34.933
+    },
+    {
+      "id": "c0-other",
+      "variant": 0,
+      "query": "查订单 ORD91653 一共几件？",
+      "gold": "!不可用",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单不可用，请核对订单号。",
+      "length": 13,
+      "ms": 27.193
+    },
+    {
+      "id": "c0-none",
+      "variant": 0,
+      "query": "订单 ORD10003 的退款记录一共几笔？",
+      "gold": "尚无退款记录",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "尚无退款记录。",
+      "length": 7,
+      "ms": 33.914
+    },
+    {
+      "id": "c1-units",
+      "variant": 1,
+      "query": "这单一共买了几件？",
+      "gold": "共 133 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 29.192
+    },
+    {
+      "id": "c1-sku",
+      "variant": 1,
+      "query": "这单 SKU-J 同款一共多少件？",
+      "gold": "共 9 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 29.865
+    },
+    {
+      "id": "c1-custom",
+      "variant": 1,
+      "query": "这单有没有定制商品？",
+      "gold": "定制商品 8 件",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 34.078
+    },
+    {
+      "id": "c1-cross",
+      "variant": 1,
+      "query": "订单 ORD91652 一共几件，定制品有几件？",
+      "gold": "共 133 件|定制商品 8 件",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 30.914
+    },
+    {
+      "id": "c1-count",
+      "variant": 1,
+      "query": "ORD91652 一共几笔退款？",
+      "gold": "共 43 笔",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 37.076
+    },
+    {
+      "id": "c1-amount",
+      "variant": 1,
+      "query": "ORD91652 已退款记录合计多少分？",
+      "gold": "4100 分",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1120,
+      "ms": 36.034
+    },
+    {
+      "id": "c1-bank",
+      "variant": 1,
+      "query": "ORD91652 每笔退款都到账了吗？",
+      "gold": "41 笔|实际到账未核验",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1120,
+      "ms": 34.923
+    },
+    {
+      "id": "c1-focused",
+      "variant": 1,
+      "query": "ORD91652 的退款单 rf_SC0021 当前进度？",
+      "gold": "processing",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 34.003
+    },
+    {
+      "id": "c1-single",
+      "variant": 1,
+      "query": "订单 ORD91652 的 SKU-A 一共几件？",
+      "gold": "共 3 件",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 31.074
+    },
+    {
+      "id": "c1-order_total",
+      "variant": 1,
+      "query": "查一下订单 ORD91652 实付多少元？",
+      "gold": "1330.00 元",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 29.736
+    },
+    {
+      "id": "c1-items",
+      "variant": 1,
+      "query": "订单 ORD91652 商品明细",
+      "gold": "SKU-A|共 124 行",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 31.016
+    },
+    {
+      "id": "c1-multi",
+      "variant": 1,
+      "query": "订单 ORD91652 和 ORD10003 总件数？",
+      "gold": "!订单",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "请明确要处理的一个订单号，避免操作错误的订单。",
+      "length": 23,
+      "ms": 25.909
+    },
+    {
+      "id": "c1-sku_absent",
+      "variant": 1,
+      "query": "这单 SKU-RR 一共多少件？",
+      "gold": "!未找到",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 29.974
+    },
+    {
+      "id": "c1-sku_many",
+      "variant": 1,
+      "query": "这单 SKU-A 和 SKU-J 共几件？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 28.841
+    },
+    {
+      "id": "c1-unknown",
+      "variant": 1,
+      "query": "这单红色商品总件数？",
+      "gold": "!范围",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "订单 ORD91652 已付款，未发货。",
+      "length": 20,
+      "ms": 29.365
+    },
+    {
+      "id": "c1-time",
+      "variant": 1,
+      "query": "订单 ORD91652 昨天的已退款记录一共多少笔？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1120,
+      "ms": 34.652
+    },
+    {
+      "id": "c1-scope",
+      "variant": 1,
+      "query": "这单退款总额是多少？",
+      "gold": "!申请金额",
+      "prior": "ORD91652",
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 32.835
+    },
+    {
+      "id": "c1-record",
+      "variant": 1,
+      "query": "订单 ORD91652 的退款单 rf_OTHER99 当前进度？",
+      "gold": "!未找到",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "blocked"
+      ],
+      "card": false,
+      "answer": "已有退款或部分额度被占用，暂停自动办理，请人工核实剩余额度。",
+      "length": 30,
+      "ms": 34.026
+    },
+    {
+      "id": "c1-partial",
+      "variant": 1,
+      "query": "订单 ORD91652 只算运费，已退款记录合计多少分？",
+      "gold": "!范围",
+      "prior": null,
+      "ok": false,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "退款单 rf_SC0000，状态 requested、退款单 rf_SC0001，状态 refunded、退款单 rf_SC0002，状态 refunded、退款单 rf_SC0003，状态 refunded、退款单 rf_SC0004，状态 refunded、退款单 rf_SC0005，状态 refunded、退款单 rf_SC0006，状态 refunded、退款单 rf_SC0007，状态 refunded、退款单 rf_SC0008，状态 refunded、退款单 rf_SC0009，状态 refunded、退款单 rf_SC0010，状态 refunded、退款单 rf_SC0011，状态 refunded、退款单 rf_SC0012，状态 refunded、退款单 rf_SC0013，状态 refunded、退款单 rf_SC0014，状态 refunded、退款单 rf_SC0015，状态 refunded、退款单 rf_SC0016，状态 refunded、退款单 rf_SC0017，状态 refunded、退款单 rf_SC0018，状态 refunded、退款单 rf_SC0019，状态 refunded",
+      "length": 1120,
+      "ms": 34.115
+    },
+    {
+      "id": "c1-other",
+      "variant": 1,
+      "query": "查订单 ORD91653 一共几件？",
+      "gold": "!不可用",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "needs_information"
+      ],
+      "card": false,
+      "answer": "订单不可用，请核对订单号。",
+      "length": 13,
+      "ms": 26.856
+    },
+    {
+      "id": "c1-none",
+      "variant": 1,
+      "query": "订单 ORD10003 的退款记录一共几笔？",
+      "gold": "尚无退款记录",
+      "prior": null,
+      "ok": true,
+      "statuses": [
+        "completed"
+      ],
+      "card": false,
+      "answer": "尚无退款记录。",
+      "length": 7,
+      "ms": 31.974
+    }
+  ]
+}

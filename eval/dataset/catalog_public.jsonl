@@ -1,0 +1,48 @@
+{"id":"P01","pool":"retail","args":{"category":"T-Shirt","query":""},"gold":{"scope":"T-Shirt"}}
+{"id":"P02","pool":"retail","args":{"category":"T-Shirt","query":"color=blue"},"gold":{"scope":"T-Shirt","color":["blue"]}}
+{"id":"P03","pool":"retail","args":{"category":"T-Shirt","query":"material=cotton size=XL"},"gold":{"scope":"T-Shirt","material":["cotton"],"size":["XL"]}}
+{"id":"P04","pool":"retail","args":{"category":"T-Shirt","query":"not color=black under $51"},"gold":{"scope":"T-Shirt","!color":["black"],"max":5099}}
+{"id":"P05","pool":"retail","args":{"category":"T-Shirt","query":"size=L color=red at most $46.66"},"gold":{"scope":"T-Shirt","size":["L"],"color":["red"],"max":4666}}
+{"id":"P06","pool":"retail","args":{"category":"T-Shirt","query":"size=L color=red under $46.66"},"gold":{"scope":"T-Shirt","size":["L"],"color":["red"],"max":4665}}
+{"id":"P07","pool":"retail","args":{"category":"Laptop","query":"processor=i7 ram=32GB"},"gold":{"scope":"Laptop","processor":["i7"],"ram":["32GB"]}}
+{"id":"P08","pool":"retail","args":{"category":"Laptop","query":"processor=i7 under $2500"},"gold":{"scope":"Laptop","processor":["i7"],"max":249999}}
+{"id":"P09","pool":"retail","args":{"category":"Laptop","query":"color=silver ram=32GB"},"gold":{"scope":"Laptop","color":["silver"],"ram":["32GB"]}}
+{"id":"P10","pool":"retail","args":{"category":"Laptop","query":"not color=black at least $2500"},"gold":{"scope":"Laptop","!color":["black"],"min":250000}}
+{"id":"P11","pool":"retail","args":{"category":"Smartphone","query":"storage=128GB"},"gold":{"scope":"Smartphone","storage":["128GB"]}}
+{"id":"P12","pool":"retail","args":{"category":"Smartphone","query":"storage=256GB"},"gold":{"scope":"Smartphone","storage":["256GB"]}}
+{"id":"P13","pool":"retail","args":{"category":"Smartphone","query":"not color=black"},"gold":{"scope":"Smartphone","!color":["black"]}}
+{"id":"P14","pool":"retail","args":{"category":"Running Shoes","query":"size=9 not material=mesh"},"gold":{"scope":"Running Shoes","size":["9"],"!material":["mesh"]}}
+{"id":"P15","pool":"retail","args":{"category":"Running Shoes","query":"sole=rubber under $150"},"gold":{"scope":"Running Shoes","sole":["rubber"],"max":14999}}
+{"id":"P16","pool":"retail","args":{"category":"Running Shoes","query":"color=black material=leather"},"gold":{"scope":"Running Shoes","color":["black"],"material":["leather"]}}
+{"id":"P17","pool":"retail","args":{"category":"Water Bottle","query":"capacity=500ml not material=plastic"},"gold":{"scope":"Water Bottle","capacity":["500ml"],"!material":["plastic"]}}
+{"id":"P18","pool":"retail","args":{"category":"Water Bottle","query":"capacity=750ml color=red at most $48"},"gold":{"scope":"Water Bottle","capacity":["750ml"],"color":["red"],"max":4800}}
+{"id":"P19","pool":"retail","args":{"category":"Water Bottle","query":"material=glass under $46"},"gold":{"scope":"Water Bottle","material":["glass"],"max":4599}}
+{"id":"P20","pool":"retail","args":{"category":"Electric Kettle","query":"capacity=1L material=glass"},"gold":{"scope":"Electric Kettle","capacity":["1L"],"material":["glass"]}}
+{"id":"P21","pool":"retail","args":{"category":"Electric Kettle","query":"capacity=2L not color=white"},"gold":{"scope":"Electric Kettle","capacity":["2L"],"!color":["white"]}}
+{"id":"P22","pool":"retail","args":{"category":"Gaming Mouse","query":"connectivity=wireless"},"gold":{"scope":"Gaming Mouse","connectivity":["wireless"]}}
+{"id":"P23","pool":"retail","args":{"category":"Gaming Mouse","query":"connectivity=wired color=black"},"gold":{"scope":"Gaming Mouse","connectivity":["wired"],"color":["black"]}}
+{"id":"P24","pool":"retail","args":{"category":"Gaming Mouse","query":"color=white under $140"},"gold":{"scope":"Gaming Mouse","color":["white"],"max":13999}}
+{"id":"P25","pool":"retail","args":{"category":"Headphones","query":"connectivity=wireless not color=black"},"gold":{"scope":"Headphones","connectivity":["wireless"],"!color":["black"]}}
+{"id":"P26","pool":"retail","args":{"category":"Headphones","query":"type=over-ear under $350"},"gold":{"scope":"Headphones","type":["over-ear"],"max":34999}}
+{"id":"P27","pool":"retail","args":{"category":"Headphones","query":"not connectivity=wired under $345"},"gold":{"scope":"Headphones","!connectivity":["wired"],"max":34499}}
+{"id":"P28","pool":"retail","args":{"category":"Mechanical Keyboard","query":"backlight=RGB size=80%"},"gold":{"scope":"Mechanical Keyboard","backlight":["RGB"],"size":["80%"]}}
+{"id":"P29","pool":"retail","args":{"category":"Mechanical Keyboard","query":"size=60% under $235"},"gold":{"scope":"Mechanical Keyboard","size":["60%"],"max":23499}}
+{"id":"P30","pool":"retail","args":{"category":"Mechanical Keyboard","query":"not backlight=none"},"gold":{"scope":"Mechanical Keyboard","!backlight":["none"]}}
+{"id":"P31","pool":"retail","args":{"category":"Notebook","query":"size=A4"},"gold":{"scope":"Notebook","size":["A4"]}}
+{"id":"P32","pool":"retail","args":{"category":"Notebook","query":"size=A5 under $28.59"},"gold":{"scope":"Notebook","size":["A5"],"max":2858}}
+{"id":"P33","pool":"retail","args":{"category":"Notebook","query":"not color=black"},"gold":{"scope":"Notebook","!color":["black"]}}
+{"id":"P34","pool":"retail","args":{"category":"Bluetooth Speaker","query":"under $290 not color=blue"},"gold":{"scope":"Bluetooth Speaker","max":28999,"!color":["blue"]}}
+{"id":"P35","pool":"retail","args":{"category":"Bluetooth Speaker","query":"color=red at least $300"},"gold":{"scope":"Bluetooth Speaker","color":["red"],"min":30000}}
+{"id":"P36","pool":"retail","args":{"category":"Fleece Jacket","query":"size=S"},"gold":{"scope":"Fleece Jacket","size":["S"]}}
+{"id":"P37","pool":"retail","args":{"category":"Fleece Jacket","query":"size=L zipper=full"},"gold":{"scope":"Fleece Jacket","size":["L"],"zipper":["full"]}}
+{"id":"P38","pool":"retail","args":{"category":"Fleece Jacket","query":"size=XL not zipper=half"},"gold":{"scope":"Fleece Jacket","size":["XL"],"!zipper":["half"]}}
+{"id":"P39","pool":"retail","args":{"category":"Yoga Mat","query":"material=TPE"},"gold":{"scope":"Yoga Mat","material":["TPE"]}}
+{"id":"P40","pool":"retail","args":{"category":"Electric Toothbrush","query":"color=blue"},"gold":{"scope":"Electric Toothbrush","color":["blue"]}}
+{"id":"P41","pool":"retail","args":{"category":"Action Camera","query":"resolution=4K waterproof=yes"},"gold":{"scope":"Action Camera","resolution":["4K"],"waterproof":["yes"]}}
+{"id":"P42","pool":"retail","args":{"category":"Digital Camera","query":"resolution=20MP zoom=5x"},"gold":{"scope":"Digital Camera","resolution":["20MP"],"zoom":["5x"]}}
+{"id":"P43","pool":"retail","args":{"category":"Office Chair","query":"material=mesh"},"gold":{"scope":"Office Chair","material":["mesh"]}}
+{"id":"P44","pool":"retail","args":{"category":"Bicycle","query":"not type=mountain"},"gold":{"scope":"Bicycle","!type":["mountain"]}}
+{"id":"P45","pool":"retail","args":{"category":"Air Purifier","query":"features=quiet"},"gold":{"scope":"Air Purifier","features":["quiet"]}}
+{"id":"P46","pool":"retail","args":{"category":"Portable Charger","query":"capacity=10000mAh output=USB-C"},"gold":{"scope":"Portable Charger","capacity":["10000mAh"],"output":["USB-C"]}}
+{"id":"P47","pool":"retail","args":{"category":"Tablet","query":"storage=64GB not color=black"},"gold":{"scope":"Tablet","storage":["64GB"],"!color":["black"]}}
+{"id":"P48","pool":"retail","args":{"category":"Pet Bed","query":"size=large under $200"},"gold":{"scope":"Pet Bed","size":["large"],"max":19999}}

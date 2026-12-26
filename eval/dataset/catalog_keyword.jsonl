@@ -1,0 +1,50 @@
+{"id":"K01","pool":"retail","args":{"query":"T-Shirt"},"gold":{"scope":"T-Shirt"}}
+{"id":"K02","pool":"retail","args":{"query":"Laptop"},"gold":{"scope":"Laptop"}}
+{"id":"K03","pool":"retail","args":{"query":"Running Shoes"},"gold":{"scope":"Running Shoes"}}
+{"id":"K04","pool":"retail","args":{"query":"Smartphone"},"gold":{"scope":"Smartphone"}}
+{"id":"K05","pool":"retail","args":{"query":"Backpack"},"gold":{"scope":"Backpack"}}
+{"id":"K06","pool":"retail","args":{"query":"Coffee Maker"},"gold":{"scope":"Coffee Maker"}}
+{"id":"K07","pool":"retail","args":{"query":"Water Bottle"},"gold":{"scope":"Water Bottle"}}
+{"id":"K08","pool":"retail","args":{"query":"Desk Lamp"},"gold":{"scope":"Desk Lamp"}}
+{"id":"K09","pool":"retail","args":{"query":"Notebook"},"gold":{"scope":"Notebook"}}
+{"id":"K10","pool":"retail","args":{"query":"Sunglasses"},"gold":{"scope":"Sunglasses"}}
+{"id":"K11","pool":"retail","args":{"query":"Wristwatch"},"gold":{"scope":"Wristwatch"}}
+{"id":"K12","pool":"retail","args":{"query":"Electric Toothbrush"},"gold":{"scope":"Electric Toothbrush"}}
+{"id":"K13","pool":"retail","args":{"query":"Yoga Mat"},"gold":{"scope":"Yoga Mat"}}
+{"id":"K14","pool":"retail","args":{"query":"Bluetooth Speaker"},"gold":{"scope":"Bluetooth Speaker"}}
+{"id":"K15","pool":"retail","args":{"query":"Gaming Mouse"},"gold":{"scope":"Gaming Mouse"}}
+{"id":"K16","pool":"retail","args":{"query":"Action Camera"},"gold":{"scope":"Action Camera"}}
+{"id":"K17","pool":"retail","args":{"query":"Garden Hose"},"gold":{"scope":"Garden Hose"}}
+{"id":"K18","pool":"retail","args":{"query":"Hiking Boots"},"gold":{"scope":"Hiking Boots"}}
+{"id":"K19","pool":"retail","args":{"query":"Tablet"},"gold":{"scope":"Tablet"}}
+{"id":"K20","pool":"retail","args":{"query":"E-Reader"},"gold":{"scope":"E-Reader"}}
+{"id":"K21","pool":"retail","args":{"query":"Portable Charger"},"gold":{"scope":"Portable Charger"}}
+{"id":"K22","pool":"retail","args":{"query":"Indoor Security Camera"},"gold":{"scope":"Indoor Security Camera"}}
+{"id":"K23","pool":"retail","args":{"query":"Electric Kettle"},"gold":{"scope":"Electric Kettle"}}
+{"id":"K24","pool":"retail","args":{"query":"Mechanical Keyboard"},"gold":{"scope":"Mechanical Keyboard"}}
+{"id":"K25","pool":"retail","args":{"query":"Wireless Earbuds"},"gold":{"scope":"Wireless Earbuds"}}
+{"id":"K26","pool":"retail","args":{"query":"Smart Thermostat"},"gold":{"scope":"Smart Thermostat"}}
+{"id":"K27","pool":"retail","args":{"query":"Fleece Jacket"},"gold":{"scope":"Fleece Jacket"}}
+{"id":"K28","pool":"retail","args":{"query":"Wall Clock"},"gold":{"scope":"Wall Clock"}}
+{"id":"K29","pool":"retail","args":{"query":"Dumbbell Set"},"gold":{"scope":"Dumbbell Set"}}
+{"id":"K30","pool":"retail","args":{"query":"Pet Bed"},"gold":{"scope":"Pet Bed"}}
+{"id":"K31","pool":"retail","args":{"query":"Espresso Machine"},"gold":{"scope":"Espresso Machine"}}
+{"id":"K32","pool":"retail","args":{"query":"Cycling Helmet"},"gold":{"scope":"Cycling Helmet"}}
+{"id":"K33","pool":"retail","args":{"query":"LED Light Bulb"},"gold":{"scope":"LED Light Bulb"}}
+{"id":"K34","pool":"retail","args":{"query":"Digital Camera"},"gold":{"scope":"Digital Camera"}}
+{"id":"K35","pool":"retail","args":{"query":"Bookshelf"},"gold":{"scope":"Bookshelf"}}
+{"id":"K36","pool":"retail","args":{"query":"Bicycle"},"gold":{"scope":"Bicycle"}}
+{"id":"K37","pool":"retail","args":{"query":"Sneakers"},"gold":{"scope":"Sneakers"}}
+{"id":"K38","pool":"retail","args":{"query":"Office Chair"},"gold":{"scope":"Office Chair"}}
+{"id":"K39","pool":"retail","args":{"query":"Smart Watch"},"gold":{"scope":"Smart Watch"}}
+{"id":"K40","pool":"retail","args":{"query":"Tea Kettle"},"gold":{"scope":"Tea Kettle"}}
+{"id":"K41","pool":"retail","args":{"query":"Luggage Set"},"gold":{"scope":"Luggage Set"}}
+{"id":"K42","pool":"retail","args":{"query":"Patio Umbrella"},"gold":{"scope":"Patio Umbrella"}}
+{"id":"K43","pool":"retail","args":{"query":"Air Purifier"},"gold":{"scope":"Air Purifier"}}
+{"id":"K44","pool":"retail","args":{"query":"Makeup Kit"},"gold":{"scope":"Makeup Kit"}}
+{"id":"K45","pool":"retail","args":{"query":"Skateboard"},"gold":{"scope":"Skateboard"}}
+{"id":"K46","pool":"retail","args":{"query":"Jigsaw Puzzle"},"gold":{"scope":"Jigsaw Puzzle"}}
+{"id":"K47","pool":"retail","args":{"query":"Grill"},"gold":{"scope":"Grill"}}
+{"id":"K48","pool":"retail","args":{"query":"Headphones"},"gold":{"scope":"Headphones"}}
+{"id":"K49","pool":"retail","args":{"query":"Vacuum Cleaner"},"gold":{"scope":"Vacuum Cleaner"}}
+{"id":"K50","pool":"retail","args":{"query":"Perfume"},"gold":{"scope":"Perfume"}}

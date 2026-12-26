@@ -3,6 +3,7 @@ export type Strategy = "direct" | "single" | "multi" | "agent" | "refuse";
 export interface Citation {
   document_id: string;
   title: string;
+  display_title?: string | null;
   chunk_id: string;
   section: string | null;
   knowledge_version?: string | null;
@@ -24,6 +25,7 @@ export interface ChatResponse {
   outcomes?: {goal: string; status: string; detail?: string}[];
   answer: string;
   session_id: string;
+  session_version?: number | null;
   trace_id: string;
   intent: string | null;
   complexity: string | null;
@@ -39,12 +41,14 @@ export interface ChatRequest {
   message: string;
   session_id?: string;
   user_id: string;
+  resume_case?: { case_id: string; version: number };
   confirm_action_id?: string;
   idempotency_key?: string;
+  expected_session_version?: number;
 }
 
 export type StreamEvent =
-  | { event: "error"; message: string }
+  | { event: "error"; message: string; status?: "superseded" }
   | { event: "started"; trace_id: string }
   | { event: "node"; node: string; intent?: string; strategy?: Strategy }
   | { event: "token"; text: string }
@@ -69,5 +73,7 @@ export interface Conversation {
   title: string;
   updatedAt: number;
   sessionId?: string;
+  sessionVersion?: number;
+  stale?: boolean;
   messages: Message[];
 }

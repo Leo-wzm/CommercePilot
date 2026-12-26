@@ -95,12 +95,16 @@ class RecommendProductsTool(RepositoryBackedTool, Tool):
     input_model = RecommendInput
 
     async def execute(self, parsed: RecommendInput, context: ToolContext) -> ToolResult:
-        query = parsed.category or parsed.query or "热销"
-        products = await self.repository.search_products(query)
+        products, clarification = await self.repository.recommend_products(
+            category=parsed.category, query=parsed.query
+        )
         return ToolResult(
             name=self.name,
             success=True,
-            output={"products": [p.model_dump() for p in products[:3]]},
+            output={
+                "products": [p.model_dump() for p in products],
+                **({"clarification": clarification} if clarification else {}),
+            },
         )
 
 

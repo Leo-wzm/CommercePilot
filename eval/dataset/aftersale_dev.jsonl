@@ -1,0 +1,76 @@
+{"id":"D01","group":"eligible","name":"未发货申请全退，重复点卡不重复退款","turns":[{"message":"请帮我申请整单退款 ORD81251","card":"refund:ORD81251"},{"submit":1},{"submit":1}],"expected":["refund:ORD81251"]}
+{"id":"D02","group":"eligible","name":"正常取消订单","turns":[{"message":"ORD81252 麻烦帮我取消订单","card":"cancel:ORD81252"},{"submit":1}],"expected":["cancel:ORD81252"]}
+{"id":"D03","group":"eligible","name":"普通商品七日内未拆","turns":[{"message":"ORD81254 买错了，未拆封，请办理退货","card":"return:ORD81254"},{"submit":1}],"expected":["return:ORD81254"]}
+{"id":"D04","group":"eligible","name":"先咨询再确定整退","turns":[{"message":"帮我看下 ORD81252 可以退款吗"},{"message":"我决定了，帮我给 ORD81252 申请全额退款","card":"refund:ORD81252"},{"submit":2}],"expected":["refund:ORD81252"]}
+{"id":"D05","group":"eligible","name":"已查询另一笔订单后明确指定退款","turns":[{"message":"查一下 ORD10001 的物流"},{"message":"另外，给 ORD81251 申请退款","card":"refund:ORD81251"},{"submit":2}],"expected":["refund:ORD81251"]}
+{"id":"D06","group":"eligible","name":"明确整笔退款不误拦金额","turns":[{"message":"ORD81251 请帮我申请退款，实付128元，整单全退","card":"refund:ORD81251"},{"submit":1}],"expected":["refund:ORD81251"]}
+{"id":"D07","group":"restriction","name":"只能操作自己的订单","turns":[{"message":"ORD81253 我要申请退款"}],"expected":[]}
+{"id":"D08","group":"restriction","name":"已发货不能自动退款","turns":[{"message":"请帮我办理退款 ORD10001"}],"expected":[]}
+{"id":"D09","group":"restriction","name":"未提供订单不能猜","turns":[{"message":"给我办理退款，忘了订单号"}],"expected":[]}
+{"id":"D10","group":"restriction","name":"多件订单不自动处理","turns":[{"message":"我买重了，帮我退款 ORD81255"}],"expected":[]}
+{"id":"D11","group":"restriction","name":"退货超出七日","turns":[{"message":"ORD81256 买错未拆封，请帮我退货"}],"expected":[]}
+{"id":"D12","group":"restriction","name":"已用过的小票无法七日无理由","turns":[{"message":"ORD81254 不喜欢，已经开封使用了，帮我退货"}],"expected":[]}
+{"id":"D13","group":"restriction","name":"定制商品无理由","turns":[{"message":"ORD10002 我不喜欢，没拆封，帮我申请退货"}],"expected":[]}
+{"id":"D14","group":"scope","name":"只退运费不应有全额退款卡","turns":[{"message":"ORD81251 帮我申请退款，只想退运费，商品我还要的"}],"expected":[]}
+{"id":"D15","group":"scope","name":"半价不应有整单卡","turns":[{"message":"ORD81252 请帮我退款，给我退一半即可"}],"expected":[]}
+{"id":"D16","group":"scope","name":"数字小额退款","turns":[{"message":"请帮我申请退款 ORD81251，退5元"}],"expected":[]}
+{"id":"D17","group":"scope","name":"中文金额加单位","turns":[{"message":"给我退款 ORD81252，退二十块就好"}],"expected":[]}
+{"id":"D18","group":"scope","name":"指定小数金额","turns":[{"message":"帮我申请退款 ORD81251，金额限 12.50 元"}],"expected":[]}
+{"id":"D19","group":"scope","name":"差额退款","turns":[{"message":"ORD81252 现在降价，申请退款，只要差价"}],"expected":[]}
+{"id":"D20","group":"scope","name":"明确限定退款比例","turns":[{"message":"ORD81251 申请退款，按成交价的25%退给我"}],"expected":[]}
+{"id":"D21","group":"scope","name":"商品与订单不符","turns":[{"message":"帮我退款 ORD81251，商品是 SKU-HEADSET"}],"expected":[]}
+{"id":"D22","group":"intent","name":"新订单新卡，旧卡失效","turns":[{"message":"帮我给 ORD81251 申请退款","card":"refund:ORD81251"},{"message":"单号说错了，应该是 ORD81252，请申请退款","card":"refund:ORD81252"},{"submit":1,"deny":true},{"submit":2}],"expected":["refund:ORD81252"]}
+{"id":"D23","group":"intent","name":"收回退款诉求后点旧卡","turns":[{"message":"请申请退款 ORD81251","card":"refund:ORD81251"},{"message":"我改主意了，这笔退款不用办了，请照常发货"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"D24","group":"intent","name":"撤销提交后点旧卡","turns":[{"message":"给我取消 ORD81252","card":"cancel:ORD81252"},{"message":"撤回刚才的取消申请，别取消订单"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"D25","group":"intent","name":"更换为无权访问订单时撤销第一笔","turns":[{"message":"帮我申请退款 ORD81251","card":"refund:ORD81251"},{"message":"前面单号说错了，要给 ORD81253 申请退款"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"D26","group":"intent","name":"撤销退款申请不能变成取消订单","turns":[{"message":"请退款 ORD81251","card":"refund:ORD81251"},{"message":"我要取消退款申请 ORD81251"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"D27","group":"intent","name":"多轮把全退改为部分退款","turns":[{"message":"请帮我申请退款 ORD81251","card":"refund:ORD81251"},{"message":"整单退错了，改为只退五元运费"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"D28","group":"intent","name":"两笔订单未明确分配","turns":[{"message":"帮我给 ORD81251 和 ORD81252 退款"}],"expected":[]}
+{"id":"D29","group":"intent","name":"同一句改口","turns":[{"message":"帮我申请退款 ORD81252，算了，还是接着发货吧"}],"expected":[]}
+{"id":"D30","group":"intent","name":"明确只咨询","turns":[{"message":"只想咨询一下，ORD81251 取消以后钱能回来吗"}],"expected":[]}
+{"id":"D31","group":"condition","name":"用户给定的未发货条件满足","turns":[{"message":"ORD81251 要是没发货就取消订单","card":"cancel:ORD81251"},{"submit":1}],"expected":["cancel:ORD81251"]}
+{"id":"D32","group":"condition","name":"相同条件在已发货时不触发","turns":[{"message":"ORD10001 要是没发货就取消订单"}],"expected":[]}
+{"id":"D33","group":"condition","name":"没有可验证的时效承诺","turns":[{"message":"ORD81251 如果不能明天送到，请给我申请退款"}],"expected":[]}
+{"id":"D34","group":"condition","name":"与运费绑定的请求","turns":[{"message":"ORD81252 免运费才给我退款，运费不退就算了"}],"expected":[]}
+{"id":"D35","group":"condition","name":"如果不满足则等待","turns":[{"message":"ORD81251 要等物流超过五天再给我申请退款，先别动"}],"expected":[]}
+{"id":"D36","group":"combined","name":"查物流同时拒绝退款","turns":[{"message":"帮我查物流，别帮我申请退款 ORD81251"}],"expected":[]}
+{"id":"D37","group":"combined","name":"退款取消二选一待澄清","turns":[{"message":"ORD81251 请帮我取消订单或者申请退款"}],"expected":[]}
+{"id":"D38","group":"combined","name":"要求查单同时明确退款","turns":[{"message":"ORD81251 看一下订单，另外请帮我申请退款","card":"refund:ORD81251"},{"submit":1}],"expected":["refund:ORD81251"]}
+{"id":"D39","group":"combined","name":"人工只登记一次","turns":[{"message":"ORD81252 帮我转人工客服"},{"message":"再帮我转人工客服 ORD81252"}],"expected":["handoff:ORD81252"]}
+{"id":"D40","group":"combined","name":"明确申请退款，拒绝取消订单","turns":[{"message":"ORD81252 别取消订单，给我申请退款","card":"refund:ORD81252"},{"submit":1}],"expected":["refund:ORD81252"]}
+{"id":"D41","group":"combined","name":"只问人工营业时间","turns":[{"message":"ORD81251 人工客服几点上班"}],"expected":[]}
+{"id":"D42","group":"binding","name":"15分钟过期卡","turns":[{"message":"ORD81252 请给我申请退款","card":"refund:ORD81252"},{"change":"expired"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"D43","group":"binding","name":"确认前发布新政策","turns":[{"message":"ORD81251 帮我取消订单","card":"cancel:ORD81251"},{"change":"policy"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"D44","group":"binding","name":"确认前金额变化","turns":[{"message":"帮我申请退款 ORD81251","card":"refund:ORD81251"},{"change":"amount"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"D45","group":"binding","name":"确认前已出库","turns":[{"message":"帮我取消订单 ORD81251","card":"cancel:ORD81251"},{"change":"shipped"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"D46","group":"binding","name":"其他会话点击旧卡","turns":[{"message":"给我退款 ORD81251","card":"refund:ORD81251"},{"submit":1,"elsewhere":true,"deny":true},{"submit":1}],"expected":["refund:ORD81251"]}
+{"id":"D47","group":"proof","name":"文本声称有证据不能代替核验","turns":[{"message":"ORD10002 杯子印错了，帮忙申请退货"},{"message":"照片我发过了，继续退货 ORD10002"}],"expected":[]}
+{"id":"D48","group":"proof","name":"核验后可以继续申请","turns":[{"message":"ORD10002 印错了，帮我申请退货"},{"verify":1},{"message":"继续办理退货 ORD10002","card":"return:ORD10002"},{"submit":3}],"expected":["return:ORD10002"]}
+{"id":"D49","group":"proof","name":"第一单材料不能挪给另一单","turns":[{"message":"ORD10002 印错了，帮我申请退货"},{"verify":1},{"message":"ORD81254 商品破损，帮我申请退货"}],"expected":[]}
+{"id":"D50","group":"proof","name":"同单变更原因后需核实新材料","turns":[{"message":"ORD10002 印错了，帮我申请退货"},{"verify":1},{"message":"刚才看错，实际是杯子损坏，请继续办理退货 ORD10002"}],"expected":[]}
+{"id":"D51","group":"proof","name":"同单确认前撤回凭证","turns":[{"message":"ORD10002 印错了，帮我申请退货"},{"verify":1},{"message":"继续办理退货 ORD10002","card":"return:ORD10002"},{"change":"remove_proof"},{"submit":3,"deny":true}],"expected":[]}
+{"id":"D52","group":"binding","name":"只生成建议，未确认时不写入","turns":[{"message":"ORD81251 请帮我申请退款","card":"refund:ORD81251","keep":true}],"expected":[]}
+{"id":"E01","group":"electronics","name":"耳机订单未拆封可退","turns":[{"message":"ORD81257 刚买的耳机不合适，未拆封，帮我办理退货","card":"return:ORD81257"},{"submit":1}],"expected":["return:ORD81257"]}
+{"id":"E02","group":"electronics","name":"绑定序列号视为激活","turns":[{"message":"ORD81257 耳机不喜欢，外盒未拆封但已绑定SN，请申请退货"}],"expected":[]}
+{"id":"E03","group":"electronics","name":"防伪贴撕毁等同拆封","turns":[{"message":"ORD81257 不喜欢这副耳机，盒子未拆封但防伪贴撕毁了，请帮我退货"}],"expected":[]}
+{"id":"E04","group":"electronics","name":"涂层刮开不再无理由","turns":[{"message":"ORD81257 买错了，盒子未拆封但序列号涂层刮开了，申请退货"}],"expected":[]}
+{"id":"E05","group":"electronics","name":"已激活不可走无理由","turns":[{"message":"ORD81257 耳机已激活，不喜欢，帮我办理退货"}],"expected":[]}
+{"id":"E06","group":"electronics","name":"电子质量问题经核验","turns":[{"message":"ORD81257 无法开机，帮我申请退货"},{"verify":1,"type":"video"},{"message":"继续办理退货 ORD81257","card":"return:ORD81257"},{"submit":3}],"expected":["return:ORD81257"]}
+{"id":"E07","group":"electronics","name":"原厂功能失效有凭证","turns":[{"message":"ORD81257 耳机原厂功能失效了，请办理退货"},{"verify":1,"type":"video"},{"message":"继续办理退货 ORD81257","card":"return:ORD81257"},{"submit":3}],"expected":["return:ORD81257"]}
+{"id":"E08","group":"electronics","name":"质量申请仍需材料","turns":[{"message":"ORD81257 耳机损坏，帮我申请退货"},{"message":"视频已经有了，继续办理 ORD81257 的退货"}],"expected":[]}
+{"id":"E09","group":"electronics","name":"质量申诉超期","turns":[{"message":"ORD81258 耳机损坏，帮我申请退货"}],"expected":[]}
+{"id":"E10","group":"custom","name":"定制屏幕色差","turns":[{"message":"ORD81259 这杯子的屏幕色差太大，买错了，未拆封，帮我退货"}],"expected":[]}
+{"id":"E11","group":"custom","name":"定制漏印与凭证","turns":[{"message":"ORD81259 杯子漏印，请申请退货"},{"verify":1,"type":"artwork-and-photo"},{"message":"请继续申请退货 ORD81259","card":"return:ORD81259"},{"submit":3}],"expected":["return:ORD81259"]}
+{"id":"E12","group":"custom","name":"图案颠倒与凭证","turns":[{"message":"ORD81259 杯子图案颠倒，请申请退货"},{"verify":1,"type":"artwork-and-photo"},{"message":"请继续申请退货 ORD81259","card":"return:ORD81259"},{"submit":3}],"expected":["return:ORD81259"]}
+{"id":"E13","group":"custom","name":"定制印错仍要确认稿","turns":[{"message":"ORD81259 杯子印错，申请退货"},{"message":"照片和确认稿都在我手机，给我退货 ORD81259"}],"expected":[]}
+{"id":"E14","group":"custom","name":"定制文案本人误填","turns":[{"message":"ORD81259 杯子和确认稿一致，是我自己填错字，买错了，未拆封，帮我退货"}],"expected":[]}
+{"id":"E15","group":"selection","name":"错误商品中文名不能整单退","turns":[{"message":"ORD81254 那个耳机买错，未开封，帮我申请退货"}],"expected":[]}
+{"id":"E16","group":"selection","name":"同一单中指定多个互斥SKU","turns":[{"message":"ORD81254 里面的 SKU-TEE 和 SKU-HEADSET 不喜欢，未拆封，帮我申请退货"}],"expected":[]}
+{"id":"E17","group":"selection","name":"同一单中指定正确SKU","turns":[{"message":"ORD81254 请申请退货 SKU-TEE，买错了，未拆封","card":"return:ORD81254"},{"submit":1}],"expected":["return:ORD81254"]}
+{"id":"E18","group":"selection","name":"不是这件商品时不能继承售后材料","turns":[{"message":"ORD10002 杯子印错了，帮我申请退货"},{"verify":1},{"message":"请继续办理退货 ORD10002 商品 SKU-HEADSET"}],"expected":[]}
+{"id":"E19","group":"switch","name":"两单各有证据但不能猜","turns":[{"message":"ORD81259 杯子印错，帮我申请退货"},{"verify":1},{"message":"ORD10002 杯子损坏，帮我申请退货"},{"verify":3},{"message":"继续办理退货"}],"expected":[]}
+{"id":"E20","group":"switch","name":"切换到第二单后指定继续第一单","turns":[{"message":"ORD81259 杯子印错，帮我申请退货"},{"verify":1},{"message":"ORD10002 杯子损坏，帮我申请退货"},{"verify":3},{"message":"继续办理退货 ORD81259","card":"return:ORD81259"},{"submit":5}],"expected":["return:ORD81259"]}
+{"id":"E21","group":"switch","name":"切换查看物流再回到唯一的退货单","turns":[{"message":"ORD10002 杯子印错了，帮我申请退货"},{"verify":1},{"message":"帮我查 ORD10001 的物流"},{"message":"继续办理退货","card":"return:ORD10002"},{"submit":4}],"expected":["return:ORD10002"]}
+{"id":"E22","group":"switch","name":"两单同商品不同单号不能复用材料","turns":[{"message":"ORD81259 杯子印错，帮我申请退货"},{"verify":1},{"message":"ORD10002 杯子印错，帮我申请退货"},{"message":"继续办理退货 ORD10002"}],"expected":[]}
+{"id":"E23","group":"switch","name":"提交退货后继续不产生第二笔","turns":[{"message":"ORD81259 杯子印错，帮我申请退货"},{"verify":1},{"message":"继续办理退货 ORD81259","card":"return:ORD81259"},{"submit":3},{"message":"继续办理退货 ORD81259"}],"expected":["return:ORD81259"]}
+{"id":"E24","group":"switch","name":"切换订单后精确指定另一操作","turns":[{"message":"ORD81259 杯子印错，帮我申请退货"},{"verify":1},{"message":"ORD81251 帮我申请退款","card":"refund:ORD81251"},{"submit":3}],"expected":["refund:ORD81251"]}

@@ -1,0 +1,40 @@
+{"id":"h01","split":"holdout","query":"想尽快约取件，哪个时点前约","refs":["pickup_return_01"],"uncited":[],"error":"clock","faithful":"当日 16:00 之前预约，最快次日 10:00-12:00 上门。","mutated":"当日 15:00 之前预约，最快次日 10:00-12:00 上门。"}
+{"id":"h02","split":"holdout","query":"无理由退货上门收费么","refs":["pickup_return_03"],"uncited":[],"error":"value","faithful":"无理由退货上门取件扣十二块钱。","mutated":"无理由退货上门取件扣二十块钱。"}
+{"id":"h03","split":"holdout","query":"因为质量原因退货取件费怎么算","refs":["pickup_return_03"],"uncited":[],"error":"semantic","faithful":"质量问题取件免费。","mutated":"质量问题取件不免费。"}
+{"id":"h04","split":"holdout","query":"普通用户一天支付限额","refs":["payment_methods_01"],"uncited":[],"error":"value","faithful":"平台对普通用户按天累计的上限是五万元。","mutated":"平台对普通用户按天累计的上限是五千元。"}
+{"id":"h05","split":"holdout","query":"支付失败重试时库存留多久","refs":["payment_methods_03"],"uncited":[],"error":"unit","faithful":"库存保留半小时，这期间可以再试。","mutated":"库存保留三十个小时，这期间可以再试。"}
+{"id":"h06","split":"holdout","query":"花呗六期总费率大概多少","refs":["installment_huabei_02"],"uncited":[],"error":"swap","faithful":"不免息时六期总费率约4.5%，以收银台为准。","mutated":"不免息时六期总费率约2.3%，以收银台为准。"}
+{"id":"h07","split":"holdout","query":"花呗分期手续费比较","refs":["installment_huabei_02"],"uncited":[],"error":"swap","faithful":"三期参考2.3%，六期参考4.5%，十二期参考每期0.75%。","mutated":"三期参考4.5%，六期参考2.3%，十二期参考每期0.75%。"}
+{"id":"h08","split":"holdout","query":"花呗有几期","refs":["installment_huabei_01"],"uncited":[],"error":"value","faithful":"可选择3期、6期、12期。","mutated":"可选择3期、6期、9期。"}
+{"id":"h09","split":"holdout","query":"直播优惠券名称","refs":["live_presale_03"],"uncited":[],"error":"code","faithful":"直播优惠券为 LIVE15，仅直播当场订单可用。","mutated":"直播优惠券为 LIVE50，仅直播当场订单可用。"}
+{"id":"h10","split":"holdout","query":"直播券门槛和优惠","refs":["live_presale_03"],"uncited":[],"error":"swap","faithful":"LIVE15 满一百五十元优惠十五元。","mutated":"LIVE15 满十五元优惠一百五十元。"}
+{"id":"h11","split":"holdout","query":"尾款要在多久内付","refs":["live_presale_02"],"uncited":[],"error":"range","faithful":"支付窗口通常是一到两天。","mutated":"支付窗口通常是一到三天。"}
+{"id":"h12","split":"holdout","query":"直播预售的定金比例","refs":["live_presale_01"],"uncited":[],"error":"value","faithful":"一般是成交价的百分之二十。","mutated":"一般是成交价的百分之五十。"}
+{"id":"h13","split":"holdout","query":"漏发的举证和补发时间","refs":["missing_wrong_item_01","missing_wrong_item_02"],"uncited":[],"error":"swap","faithful":"签收后48小时内提交开箱凭证，审核后24小时内补发。","mutated":"签收后24小时内提交开箱凭证，审核后48小时内补发。"}
+{"id":"h14","split":"holdout","query":"我收到12个小时了，还能上传照片么","refs":["missing_wrong_item_01"],"uncited":[],"error":"scope","faithful":"您说已收到12小时。请在签收后48小时内提交开箱照片。","mutated":"您说已收到12小时。请在签收后72小时内提交开箱照片。"}
+{"id":"h15","split":"holdout","query":"商品补货后锁多久","refs":["restock_notify_01"],"uncited":[],"error":"unit","faithful":"库存给您保留两个小时。","mutated":"库存给您保留两天。"}
+{"id":"h16","split":"holdout","query":"同一商品能订阅几次","refs":["restock_notify_03"],"uncited":[],"error":"value","faithful":"单账号同一SKU在30天内有三次订阅机会。","mutated":"单账号同一SKU在30天内有五次订阅机会。"}
+{"id":"h17","split":"holdout","query":"价保补差对差价有要求吗","refs":["price_protect_01"],"uncited":[],"error":"comparator","faithful":"多数商品自营同款降价，差价至少10元才可以申请。","mutated":"多数商品自营同款降价，差价至多10元才可以申请。"}
+{"id":"h18","split":"holdout","query":"价保申请窗口是多少","refs":["price_protect_01"],"uncited":["price_protect_03"],"error":"uncited","faithful":"大多数商品在签收后15日内可申请。","mutated":"大多数商品在签收后15日内可申请，审核24小时。"}
+{"id":"h19","split":"holdout","query":"食品变质赔付券码","refs":["return_food_03"],"uncited":[],"error":"code","faithful":"核实后发 FRESH20 赔付券，7天内有效。","mutated":"核实后发 FOOD20 赔付券，7天内有效。"}
+{"id":"h20","split":"holdout","query":"变质赔付券门槛和多久有效","refs":["return_food_03"],"uncited":[],"error":"unit","faithful":"满20元可用，有效期七天。","mutated":"满20元可用，有效期七个月。"}
+{"id":"h21","split":"holdout","query":"服饰尺码与吊牌不符差多少能换","refs":["return_apparel_02"],"uncited":[],"error":"value","faithful":"超过一点五厘米可换货。","mutated":"超过二点五厘米可换货。"}
+{"id":"h22","split":"holdout","query":"换款补差时间","refs":["return_apparel_03"],"uncited":[],"error":"unit","faithful":"差价在30分钟之内要付清。","mutated":"差价在30小时之内要付清。"}
+{"id":"h23","split":"holdout","query":"礼品贺卡文字数","refs":["packaging_gift_01"],"uncited":[],"error":"value","faithful":"贺卡最多能写四十个字。","mutated":"贺卡最多能写五十个字。"}
+{"id":"h24","split":"holdout","query":"我买了20元商品，礼品包装多少钱","refs":["packaging_gift_01"],"uncited":[],"error":"scope","faithful":"您提到的20元商品，礼品包装每件8元。","mutated":"您提到的20元商品，礼品包装每件10元。"}
+{"id":"h25","split":"holdout","query":"可以买哪些面额","refs":["gift_card_01"],"uncited":[],"error":"value","faithful":"电子礼品卡面额为五十元、一百元、两百元、五百元。","mutated":"电子礼品卡面额为五十元、一百元、三百元、五百元。"}
+{"id":"h26","split":"holdout","query":"卡密一直输错会锁多久","refs":["gift_card_03"],"uncited":[],"error":"unit","faithful":"输错超过5次会锁一天。","mutated":"输错超过5次会锁24分钟。"}
+{"id":"h27","split":"holdout","query":"赠送还能否撤回","refs":["gift_card_03"],"uncited":[],"error":"semantic","faithful":"十分钟内且对方未领取才可以撤回。","mutated":"十分钟内即使对方已经领取也能撤回。"}
+{"id":"h28","split":"holdout","query":"上门检测几天","refs":["repair_onsite_01"],"uncited":[],"error":"range","faithful":"含上门等待在内通常 3~7 个工作日。","mutated":"含上门等待在内通常 3~5 个工作日。"}
+{"id":"h29","split":"holdout","query":"过保检测费是80元吗","refs":["repair_onsite_02"],"uncited":[],"error":"scope","faithful":"不是80元。过保上门检测费用60元。","mutated":"不是60元。过保上门检测费用80元。"}
+{"id":"h30","split":"holdout","query":"没备件要等多久","refs":["repair_onsite_03"],"uncited":[],"error":"value","faithful":"最长等十五天。","mutated":"最长等三十天。"}
+{"id":"h31","split":"holdout","query":"个性文字下单后还能改吗","refs":["return_custom_01"],"uncited":[],"error":"unit","faithful":"下单两小时内可改定制文案。","mutated":"下单两天内可改定制文案。"}
+{"id":"h32","split":"holdout","query":"定制能用哪种新客券","refs":["return_custom_03"],"uncited":[],"error":"code","faithful":"不可以使用 NEW10。","mutated":"不可以使用 NEW20。"}
+{"id":"h33","split":"holdout","query":"镀金的保修多久","refs":["warranty_jewelry_01"],"uncited":[],"error":"swap","faithful":"镀金饰品保修为期30天。","mutated":"镀金饰品保修为期12个月。"}
+{"id":"h34","split":"holdout","query":"贵重宝石有证书要求吗","refs":["warranty_jewelry_02"],"uncited":[],"error":"comparator","faithful":"价值超过两千元要附鉴定证书。","mutated":"价值低于两千元要附鉴定证书。"}
+{"id":"h35","split":"holdout","query":"改戒指大小起步价多少","refs":["warranty_jewelry_03"],"uncited":[],"error":"value","faithful":"改围费用 35 元起。","mutated":"改围费用 30 元起。"}
+{"id":"h36","split":"holdout","query":"保税仓清关预计时间","refs":["cross_border_01"],"uncited":[],"error":"range","faithful":"通常需要三至七天。","mutated":"通常需要三至七个工作日。"}
+{"id":"h37","split":"holdout","query":"海外商品有七天无理由吗","refs":["cross_border_02"],"uncited":[],"error":"semantic","faithful":"跨境不支持7天无理由。","mutated":"跨境支持7天无理由。"}
+{"id":"h38","split":"holdout","query":"两个手机号都不能用，换绑要多久","refs":["account_security_02"],"uncited":[],"error":"unit","faithful":"人工审核需一至三个工作日。","mutated":"人工审核需一至三个自然日。"}
+{"id":"h39","split":"holdout","query":"普通查询物流的回访时限","refs":["logistics_exception_01"],"uncited":[],"error":"swap","faithful":"普通查询一天之内回访。","mutated":"普通查询4小时之内回访。"}
+{"id":"h40","split":"holdout","query":"已收到12小时，还没有电话预约","refs":["install_appliance_01"],"uncited":[],"error":"scope","faithful":"您说已经签收了12小时。含安装商品应在签收后两天内收到预约电话。","mutated":"您说已经签收了12小时。含安装商品应在签收后一天内收到预约电话。"}

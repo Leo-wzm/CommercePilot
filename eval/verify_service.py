@@ -6,17 +6,19 @@ import asyncio
 import json
 import os
 from statistics import mean
+from unittest.mock import patch
 
 from sqlalchemy import select
 
 from app.agents.nodes.intent import IntentClassifier
 from app.config.settings import get_settings
 from app.core.ids import new_trace_id
+from app.providers.embeddings import BgeM3EmbeddingProvider
 from app.providers.fake import OfflineLLMProvider
 from app.providers.reranker import CrossEncoderRerankProvider
 from app.repositories.models import AgentRunRow, PendingActionRow, RefundRow, ReturnRow, TicketRow
 from app.retrieval.bm25 import BM25Retriever
-from app.retrieval.reranker import DocumentReranker
+from app.retrieval.vector import QdrantVectorStore
 from app.schemas.chat import ChatRequest
 from app.services.container import build_container
 from eval.metrics import mrr, precision_at_k, recall_at_k
@@ -28,6 +30,8 @@ async def main() -> None:
     if (
         os.getenv("ISOLATED_BENCHMARK") != "1"
         or settings.llm_configured
+        or settings.embedding_configured
+        or settings.qdrant_url != "http://qdrant:6333"
         or "@pg:5432/cs" not in str(settings.database_url)
     ):
         raise RuntimeError("Use compose.verify.yaml with ISOLATED_BENCHMARK=1 only")
@@ -44,24 +48,55 @@ async def main() -> None:
         assert app.snapshots is not None
         snap = await app.snapshots.current()
         bm = BM25Retriever(snap.chunks)
-        ce = CrossEncoderRerankProvider(settings)
-        if not ce.available:
-            raise RuntimeError(ce.load_error)
-        rerank = DocumentReranker(ce)
-        scores: dict[str, list] = {k: [] for k in ("bm25", "hybrid_rerank")}
-        for r in load_jsonl(RAG_PATH):
-            q = r["query"]
-            relevant = set(r["relevant_doc_ids"])
-            ranked = await rerank.rerank(q, await snap.retriever.retrieve(q, top_k=8), top_n=5)
-            for name, hits in [("bm25", bm.search(q, top_k=5)), ("hybrid_rerank", ranked)]:
-                docs = _unique_stems(hits)
-                scores[name].append(
-                    (
-                        precision_at_k(relevant, docs, 1),
-                        recall_at_k(relevant, docs, 3),
-                        mrr(relevant, docs),
+        embedder = app.snapshots.embedder
+        rerank = app.chat_service._loop._reranker
+        ce = rerank._provider
+        if not isinstance(embedder, BgeM3EmbeddingProvider) or not embedder.available:
+            raise RuntimeError(
+                "Local BGE weights missing. Populate the verification model volume before benchmarking."
+            )
+        if not isinstance(ce, CrossEncoderRerankProvider) or not ce.available:
+            raise RuntimeError(
+                "Cross-encoder weights unavailable. Lexical fallback cannot represent reranking."
+            )
+        if (
+            not snap.chunks
+            or not isinstance(snap.store, QdrantVectorStore)
+            or snap.store.count() != len(snap.chunks)
+        ):
+            raise RuntimeError("Verification requires a complete, non-empty Qdrant collection.")
+        dense_queries = 0
+        original = snap.retriever._vector.search
+
+        async def checked(query: str, *, top_k: int):
+            nonlocal dense_queries
+            rows = await original(query, top_k=top_k)
+            if rows:
+                dense_queries += 1
+            return rows
+
+        with (
+            patch.object(snap.retriever, "_cache", None),
+            patch.object(snap.retriever._vector, "search", checked),
+        ):
+            scores: dict[str, list] = {k: [] for k in ("bm25", "hybrid_rerank")}
+            for r in load_jsonl(RAG_PATH):
+                q = r["query"]
+                relevant = set(r["relevant_doc_ids"])
+                ranked = await rerank.rerank(q, await snap.retriever.retrieve(q, top_k=8), top_n=5)
+                for name, hits in [("bm25", bm.search(q, top_k=5)), ("hybrid_rerank", ranked)]:
+                    docs = _unique_stems(hits)
+                    scores[name].append(
+                        (
+                            precision_at_k(relevant, docs, 1),
+                            recall_at_k(relevant, docs, 3),
+                            mrr(relevant, docs),
+                        )
                     )
-                )
+        if dense_queries != len(scores["bm25"]) or dense_queries == 0:
+            raise RuntimeError(
+                "Dense branch unavailable for part of this run. No hybrid score published."
+            )
         e2e = []
         for r in load_jsonl(E2E_PATH):
             answer = await app.chat_service.chat(
@@ -137,6 +172,11 @@ async def main() -> None:
                 {
                     "intent": {"n": len(intent), "errors": wrong},
                     "chunks": len(snap.chunks),
+                    "backends": {
+                        "dense": embedder.backend,
+                        "reranker": ce.backend,
+                        "real_dense_queries": dense_queries,
+                    },
                     "retrieval": {
                         k: {
                             "n": len(v),
@@ -156,6 +196,8 @@ async def main() -> None:
                 }
             )
         )
+        if wrong or not e2e or not all(t["pass"] for t in e2e + business) or after != before:
+            raise RuntimeError("Service acceptance failed. Review BENCHMARK before proceeding.")
     finally:
         await app.aclose()
 

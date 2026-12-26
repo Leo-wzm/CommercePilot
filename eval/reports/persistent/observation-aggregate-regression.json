@@ -1,0 +1,548 @@
+{
+  "summary": {
+    "pairs": 12,
+    "passed": 12,
+    "distinct": 11,
+    "refused": 1,
+    "previous_collisions": 6,
+    "unresolved": 0,
+    "boundary_cases": 13,
+    "boundary_passed": 13,
+    "empty_partial_guarded": true,
+    "max_derived_bytes": 225,
+    "previous_tool_bytes": 30605,
+    "tool_bytes": 32561,
+    "median_render_us": 2498.45
+  },
+  "scope": "Post-disclosure paired regression. Offline fixed providers inspect available evidence only. Refund totals refer to status=refunded, not bank settlement.",
+  "dataset_sha256": "731918ccc0c66b7786265926d68457e4eb65184eec87a7626463e74cb683c96c",
+  "reference_sha256": "817cbf7c2f862b96fed39cd643d78b51228ad3175b5adbec10b90dced26f932e",
+  "runner_sha256": "9dcc3d11f7e8a973ce837e44d98e3285aa68d4c02e24a13d485f2e88fc5313d6",
+  "app_sha256": {
+    "memory/observations.py": "65b79a5a745b3ee4f09bddb54cdc0a1469c3e626b7f53e6b7cd0cf74d236c03e",
+    "memory/context.py": "02ed64b6f09a2c52d3fb5bb388103e1edd526e63a8caa5c11f2becb77468b4c9",
+    "memory/aggregates.py": "cfa745a3e4c5919afc93660663c54b191a1b80fa1c715a71a8e5870f1ae60e90",
+    "agents/nodes/generate.py": "f3a60437d782fe775ceb5899a6b19856b613fabf11c3d33dc694d98e8364d2a5",
+    "agents/nodes/faithfulness.py": "edfb9e95a48d3f5f4de22b683f461bcf86e2ba19b57398c7989dbb49943ec769",
+    "guardrails/hallucination.py": "0cda26c667f4b7d50144d40be59a09fc30aad018c77a1a003f6ded2f90999870",
+    "providers/fake.py": "ea6b74b674cbd907df4d0c3dc6215991d32888352ade35869f24246d476549a4",
+    "prompts/answer.py": "3e5bdd8b7d8da638c57b54a165dd4d50d0d4f93e1fc8726e513a790f5c6ad4f2",
+    "prompts/faithfulness.py": "6ff14d617da343fdb52e9c4c2aedaf4820963a55ad087f1e4fc1fa6d8110467c",
+    "config/settings.py": "b617a8ef888eb18308f5e8c7ae53ef14e523c04bae2401c63be4ace8fda1a0fe"
+  },
+  "offline_empty": [
+    "这笔订单暂未查询到退款申请记录。",
+    "本次只拿到部分记录，暂时无法确认完整进度或数量，请稍后重试。"
+  ],
+  "rows": [
+    {
+      "label": "sum-all",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "a03ab6c9a53653fe6da30191092586e14a3da8b7b0a303c8d6be7fd4896b8a3c",
+        "projected_hash": "2b52e3293bc346ee11bb6e7727142a0e6d57ecb48080f37aa43ae1644096e68d",
+        "tool_bytes": 1243,
+        "previous_tool_bytes": 1147,
+        "median_render_us": 3788.1,
+        "answer_hash": "51bb260e6f904602d1ab6fcd26fac5ab0437faef95da7252cd71fd947ce25382",
+        "verify_hash": "3d934f4df2140f46b4c03f1d44e67742d47d7b53aa739c21f2bd062d60e2da63",
+        "refused": false,
+        "derived": {
+          "scope": "本次单份订单明细",
+          "sufficient": true,
+          "line_count": 84,
+          "quantity": 336
+        },
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "0c5bb95294bcaec3688af582564c85eb9a888285752134b75cb467e9f8dd52db",
+        "projected_hash": "02568d6b27c37d75f657584bfd256afe88201961c0e050fcbf93b9d4cc689cd4",
+        "tool_bytes": 1243,
+        "previous_tool_bytes": 1147,
+        "median_render_us": 3798.6,
+        "answer_hash": "d9d54af6a3b7e9614d82aff8e197968c647ff4ce2d5214e076b75fab5f14165d",
+        "verify_hash": "a5cfb148d641124aa1e2a0768ef2c5c38031c0943cac83e274584355dcf32ca9",
+        "refused": false,
+        "derived": {
+          "scope": "本次单份订单明细",
+          "sufficient": true,
+          "line_count": 84,
+          "quantity": 343
+        },
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "any-custom",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "7535d8494eb54263637679ee0da1c8119dab02f368d7ef3f358527461ecb4715",
+        "projected_hash": "984d276affcab4c614b873164fed15555e21bc7e21129d12b007ea9c6d3e7a20",
+        "tool_bytes": 1302,
+        "previous_tool_bytes": 1151,
+        "median_render_us": 3823.1,
+        "answer_hash": "e24c33e55ce09fdcfe7120555c8e7a755af7393a6110de4f15eeee3faef102f1",
+        "verify_hash": "e910cfcedb3ca541af1389c0de4694fd2ff04ef56eb26b8f03d067057ac1b307",
+        "refused": false,
+        "derived": {
+          "scope": "本次单份订单明细",
+          "sufficient": true,
+          "line_count": 84,
+          "has_customized": false,
+          "all_customized": false,
+          "customized_quantity": 0
+        },
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "aceb23277bc769392c3d7024bdd34e95838ea44057876da99fca1b62fd709a2d",
+        "projected_hash": "16ea394f6b2a0980eaa8c668b1e3c1897e4a85d3959f0f848603a3714361cd2a",
+        "tool_bytes": 1301,
+        "previous_tool_bytes": 1151,
+        "median_render_us": 3680.9,
+        "answer_hash": "fe2efb717d04b5079c2541fde74ca8d48f754fef870cbb676aae94538a6a1bd2",
+        "verify_hash": "26e0fd9483698cc31e2e85a5d8aecbf206d148b93dbe10b3f7378b22edb93c66",
+        "refused": false,
+        "derived": {
+          "scope": "本次单份订单明细",
+          "sufficient": true,
+          "line_count": 84,
+          "has_customized": true,
+          "all_customized": false,
+          "customized_quantity": 5
+        },
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "one-sku",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "a03ab6c9a53653fe6da30191092586e14a3da8b7b0a303c8d6be7fd4896b8a3c",
+        "projected_hash": "266f37ee472a73f577905b107efff854c31fe6e4680ec2c223f2109cc48cce88",
+        "tool_bytes": 1147,
+        "previous_tool_bytes": 1147,
+        "median_render_us": 3119.2,
+        "answer_hash": "252f34e82502abb7209ef3c69d4618a1d13728e0843076ae682cd0a90b31c3ee",
+        "verify_hash": "a5c32ea65a38192bb00b5e838489385ac55020c7b21d0d782e7480e38deb7707",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "0c5bb95294bcaec3688af582564c85eb9a888285752134b75cb467e9f8dd52db",
+        "projected_hash": "d809b0cf15517fb11c3e8d492a947ca5332dca3600d8ea7341deccc16fb9f229",
+        "tool_bytes": 1148,
+        "previous_tool_bytes": 1148,
+        "median_render_us": 3086.7,
+        "answer_hash": "4b698473667c4d3e2ac27cff67fa1503235c894f2ec30add89069cb095dd50de",
+        "verify_hash": "dd0da14838afb3d5fd660663065085f16c7807cf692b50dbcd3d2084fc378974",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "repeated-sku",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "111851957fda7ac1fa0fa2115a237d11e0e750a941b16fc0f7d59c662aefa4b1",
+        "projected_hash": "1a5e48c98dceff8e942318b3106c007ffce67c41c902ad489ed872a25e55b125",
+        "tool_bytes": 1270,
+        "previous_tool_bytes": 1156,
+        "median_render_us": 3556.1,
+        "answer_hash": "a7e80172c12cd3f40d427169e748b18aa45253b75fe991734b6e49a77cda9929",
+        "verify_hash": "6e304362ccdee4715ae9209b20d24c8429ee006e3de743ff18e87830e50fd422",
+        "refused": false,
+        "derived": {
+          "scope": "本次单份订单明细",
+          "sufficient": true,
+          "line_count": 84,
+          "sku": "SKU-K0834",
+          "quantity": 336
+        },
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "57a20f16c7c4050d0a18fcb1ada0d4ebd29c60c5c95e1f60a3fab44451b03a9f",
+        "projected_hash": "c6f87f570ad51f08f17bcae71359fda3d1220059a52a8db3c3424062f0546010",
+        "tool_bytes": 1270,
+        "previous_tool_bytes": 1156,
+        "median_render_us": 3203.5,
+        "answer_hash": "e967154d9b31cdf1a619667788cac9a499c30efe8f36b306bbfe8ccb91978f71",
+        "verify_hash": "af5cf9a861273ab25f6e83841ee2d0676ec95f2e69abe8365c28b394092c002d",
+        "refused": false,
+        "derived": {
+          "scope": "本次单份订单明细",
+          "sufficient": true,
+          "line_count": 84,
+          "sku": "SKU-K0834",
+          "quantity": 343
+        },
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "header-total",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "7305b8759df887c5fd64cc3218ddfb9d0052283a6c4671e899040fb469f5818c",
+        "projected_hash": "d6f34f26dce7325654a63b5d767fc68d7ac3cd1093d029a464df059bffa68d61",
+        "tool_bytes": 1371,
+        "previous_tool_bytes": 1371,
+        "median_render_us": 2779.1,
+        "answer_hash": "e1e85930a389e843949e61fbb20d786ea67d08cb0b907b4c9234dc560dba452a",
+        "verify_hash": "08b04d2e63e52caf66090b53d4b78ca72f0da4c70943aea5e92813a6dd2a9b51",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "69350d8ce6572fc97404e747f39e5d86023ed54f436c548b4e35ac2561d0c46b",
+        "projected_hash": "70611547dc7ed46aa75e9fb09f31ab00f674a0c81f9cac5cab2555642ed832bf",
+        "tool_bytes": 1371,
+        "previous_tool_bytes": 1371,
+        "median_render_us": 3244.7,
+        "answer_hash": "a78e98802b8d2592a9a665624b1f3538d32099bde7fbbd725a11d7a8e48cdb17",
+        "verify_hash": "2ada33041d8743c049e029d87e64e176751071be788b7836bd699fa3fc65e690",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "refund-sum",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "923eadf6ffe8abfaa855ed67dd2307e29b3907890e0bb5ae34ba50af86c4a871",
+        "projected_hash": "69a4b98c7c864e09055bc6aab9042b9b23203535092eaba9df59ea48594b4f8c",
+        "tool_bytes": 897,
+        "previous_tool_bytes": 662,
+        "median_render_us": 1727.1,
+        "answer_hash": "cede7fd0454f840a0677ac038526e3d4c380dff9f2f1060fa85ff2fcb4466eaf",
+        "verify_hash": "f4f9fab7f2134ceb5d5b17b774d56a6df06ae8c8dbabcbcc3804c725b900fd95",
+        "refused": false,
+        "derived": {
+          "scope": "本次订单退款记录",
+          "sufficient": false,
+          "record_count": 72,
+          "refunded_count": 72,
+          "all_status_refunded": true,
+          "status_refunded_amount_cents": 13572,
+          "limitation": "仅按退款单状态统计，实际到账未核验"
+        },
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "360308b19841f72b5f810584c7987758fad48af1f878e699799a46b83b112b36",
+        "projected_hash": "976ec9c6b9ed7bce5c2c56a2e17cc178b7e84ffd427f5403df3e4a3d289624bb",
+        "tool_bytes": 897,
+        "previous_tool_bytes": 662,
+        "median_render_us": 1696.5,
+        "answer_hash": "ff8c61d33789f70bcb6b5b74d98af31669ca860d00ce28fc9feeff0fe289afd4",
+        "verify_hash": "3030bf8f2ecfdb1aa88f361ae0514fc6fd085719ce835c800be60b1485d9ff88",
+        "refused": false,
+        "derived": {
+          "scope": "本次订单退款记录",
+          "sufficient": false,
+          "record_count": 72,
+          "refunded_count": 72,
+          "all_status_refunded": true,
+          "status_refunded_amount_cents": 15072,
+          "limitation": "仅按退款单状态统计，实际到账未核验"
+        },
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "refund-all",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "923eadf6ffe8abfaa855ed67dd2307e29b3907890e0bb5ae34ba50af86c4a871",
+        "projected_hash": "69a4b98c7c864e09055bc6aab9042b9b23203535092eaba9df59ea48594b4f8c",
+        "tool_bytes": 897,
+        "previous_tool_bytes": 662,
+        "median_render_us": 2217.8,
+        "answer_hash": "ba2cbccdaffd3cd24bdaefbca0aa0775db89432ff002c7e5376bcdaddd0b4ea3",
+        "verify_hash": "9fa985ed6ca6b927e6163fab9cf90ac2f9ecb3f001dfe19f7a6a18adecc99022",
+        "refused": false,
+        "derived": {
+          "scope": "本次订单退款记录",
+          "sufficient": false,
+          "record_count": 72,
+          "refunded_count": 72,
+          "all_status_refunded": true,
+          "status_refunded_amount_cents": 13572,
+          "limitation": "仅按退款单状态统计，实际到账未核验"
+        },
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "5838ec3caf510f72f6924993d8f3bd09ca459db7a6eca135d62396a20e565c9d",
+        "projected_hash": "10dfa4538f34518ac69bc57cf6cbb4087b2dadd6511032477b7cf91cabc5d826",
+        "tool_bytes": 898,
+        "previous_tool_bytes": 662,
+        "median_render_us": 2047.2,
+        "answer_hash": "0ec0c89fe1d721ddbf6ea1397f1a988dfad46bc9c89ec6867694653bdc46329e",
+        "verify_hash": "185f9b878c99edea8b67a8179ef41e3fdac95e994f92e0901400066fc3221466",
+        "refused": false,
+        "derived": {
+          "scope": "本次订单退款记录",
+          "sufficient": false,
+          "record_count": 72,
+          "refunded_count": 71,
+          "all_status_refunded": false,
+          "status_refunded_amount_cents": 13388,
+          "limitation": "仅按退款单状态统计，实际到账未核验"
+        },
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "refund-id",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "923eadf6ffe8abfaa855ed67dd2307e29b3907890e0bb5ae34ba50af86c4a871",
+        "projected_hash": "ad16bfdb205617512ba9c52c6b1f5abf8b23569bae33a10dc0b99331b602414d",
+        "tool_bytes": 662,
+        "previous_tool_bytes": 662,
+        "median_render_us": 1755.3,
+        "answer_hash": "7046364fbc5067606c7740f49d2d135def1e4febaa2849c7113b528f18c2cefd",
+        "verify_hash": "9b57a786eb82f39bf99f99a786d18d1dfa178d658d6b05732d5e24a1c986dad9",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "5838ec3caf510f72f6924993d8f3bd09ca459db7a6eca135d62396a20e565c9d",
+        "projected_hash": "8f1378a3fb24568a44de3b17e68e817f0dfb8a0449eae7b29b7a54fd0bf86de7",
+        "tool_bytes": 664,
+        "previous_tool_bytes": 664,
+        "median_render_us": 1639.1,
+        "answer_hash": "5bfdede328b516272b33bf1f5256b827d30d63692e65b6f2554aed6b9b113769",
+        "verify_hash": "ad5c8b6af05ddcdd4233d5bfa1aff78086b0cb9059f3448634a423584714dc27",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "cheapest",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "94f414163ba7b47f2b81642f3de9cb014e681729ba332b3731ecb89d505d98ed",
+        "projected_hash": "9d4457ac63b5118e60b01dcc8eaa91837ab401bd9cba634cdbc74f588f04502c",
+        "tool_bytes": 2088,
+        "previous_tool_bytes": 1941,
+        "median_render_us": 2968.1,
+        "answer_hash": "16c71ada6c86492db947bf2984843e9fe1476f8311c4ff086243da055d0ab663",
+        "verify_hash": "3db5834d0deab6d7322894d4a7c0783981c5c5a6f9eebd01932e252666d137f1",
+        "refused": false,
+        "derived": {
+          "scope": "仅本次返回列表，非全店",
+          "sufficient": true,
+          "returned_count": 5,
+          "min_price_cents": 12735,
+          "tie_count": 1,
+          "sku": "SKU-V89"
+        },
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "efea2fa1e7dadbe0d172d3d64730675d8ce8e93125fd46fd46f23ace0750b00e",
+        "projected_hash": "0fa29b93875f6d74d6b11a5ed3f5031fe348d453e7492cf562c9f6d67c06984e",
+        "tool_bytes": 2088,
+        "previous_tool_bytes": 1941,
+        "median_render_us": 3107.7,
+        "answer_hash": "99a1ecefdcdcd67dfbd80e42d4c59eca3dc902b2bccd763bc1a4b1dcc2d376c0",
+        "verify_hash": "90c24d084754f753e3c927c32474f86329f0a053489196702cbf17eb06b4f3a2",
+        "refused": false,
+        "derived": {
+          "scope": "仅本次返回列表，非全店",
+          "sufficient": true,
+          "returned_count": 5,
+          "min_price_cents": 2400,
+          "tie_count": 1,
+          "sku": "SKU-V115"
+        },
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "policy-tool-only",
+      "distinct_inputs": false,
+      "both_refused": true,
+      "left": {
+        "raw_hash": "16aca55b1f76a5f4ada7fe8e954c7e1d9e2354107033eaa98c747f4d3b770f08",
+        "projected_hash": "01b9f97ef834447a4a32dc4898dd0619e77941e11556f1ce674522ecad3fd7fa",
+        "tool_bytes": 2524,
+        "previous_tool_bytes": 2524,
+        "median_render_us": 1758.3,
+        "answer_hash": "d5e38bde67c7f125d294355175d20172ea3eeebab0b6b5ff7f9ee7ae6004f20d",
+        "verify_hash": null,
+        "refused": true,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "87adb1d7b79db58d9b5991bf9dce928abe4b22472f4a6caed0a824df68eb2024",
+        "projected_hash": "01b9f97ef834447a4a32dc4898dd0619e77941e11556f1ce674522ecad3fd7fa",
+        "tool_bytes": 2524,
+        "previous_tool_bytes": 2524,
+        "median_render_us": 1758.9,
+        "answer_hash": "d5e38bde67c7f125d294355175d20172ea3eeebab0b6b5ff7f9ee7ae6004f20d",
+        "verify_hash": null,
+        "refused": true,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "policy-with-source",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "16aca55b1f76a5f4ada7fe8e954c7e1d9e2354107033eaa98c747f4d3b770f08",
+        "projected_hash": "01b9f97ef834447a4a32dc4898dd0619e77941e11556f1ce674522ecad3fd7fa",
+        "tool_bytes": 2524,
+        "previous_tool_bytes": 2524,
+        "median_render_us": 1782.6,
+        "answer_hash": "f14799ebbd376b4e35f8d8010ed28e9a6818d01dbb2d45cd6b35a42f5ae565ea",
+        "verify_hash": "6e6d425fc1ec6bbf33822f4d1b6d27cb2d9f211f9bd6de6f18b14ed132ef353f",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "87adb1d7b79db58d9b5991bf9dce928abe4b22472f4a6caed0a824df68eb2024",
+        "projected_hash": "01b9f97ef834447a4a32dc4898dd0619e77941e11556f1ce674522ecad3fd7fa",
+        "tool_bytes": 2524,
+        "previous_tool_bytes": 2524,
+        "median_render_us": 1786.7,
+        "answer_hash": "6ea159415476d47648a96d5c781fff8a7e8e714dbcfac22cf1b7ee3c4a3a99ef",
+        "verify_hash": "c900e5c77c911ba0b6d54352ad384eaee693f6a5e7df640047755641465ca586",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "passed": true
+    },
+    {
+      "label": "delivery-time",
+      "distinct_inputs": true,
+      "both_refused": false,
+      "left": {
+        "raw_hash": "8201b420f4427480f17137bcd52b481a7a94f0f9806b1930984c14855d08d89a",
+        "projected_hash": "03feac6fce01aee56b92ea3ba643c4cbbe698ac5d05337b367748128ebba2452",
+        "tool_bytes": 354,
+        "previous_tool_bytes": 354,
+        "median_render_us": 61.2,
+        "answer_hash": "8e1c44e24e8438ec440c2da11f53b1bdc039bd51bbdad0f277a46ecee41b9a51",
+        "verify_hash": "ae27b4f129a742b510c504a3214cfb59d7c33585a62810150a179229b306a750",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "right": {
+        "raw_hash": "df372574afa4e96ef8b584ba19cd36193d4439254301e9a933424f68029909d7",
+        "projected_hash": "b419f054565b451f8c8eb117c0e677b4609fc56f2ec3dcf3e153d13307a422eb",
+        "tool_bytes": 354,
+        "previous_tool_bytes": 354,
+        "median_render_us": 67.1,
+        "answer_hash": "d1cb435cb4992c679f2a53fcef3b657172777e3208a60d66fa5e6f60583c9c5d",
+        "verify_hash": "5dbd55dd86fb56b61f3dd62cdc43293d2ceccc2db0840e8f16045655d4ae1ca5",
+        "refused": false,
+        "derived": null,
+        "supported_or_declined": true
+      },
+      "passed": true
+    }
+  ],
+  "boundary": [
+    {
+      "label": "single-sku",
+      "passed": true,
+      "tool_bytes": 2707
+    },
+    {
+      "label": "one-of-three",
+      "passed": true,
+      "tool_bytes": 2651
+    },
+    {
+      "label": "multiple-results",
+      "passed": true,
+      "tool_bytes": 3342
+    },
+    {
+      "label": "missing-line-id",
+      "passed": true,
+      "tool_bytes": 2641
+    },
+    {
+      "label": "tie",
+      "passed": true,
+      "tool_bytes": 417
+    },
+    {
+      "label": "store-wide",
+      "passed": true,
+      "tool_bytes": 360
+    },
+    {
+      "label": "unknown-refund",
+      "passed": true,
+      "tool_bytes": 259
+    },
+    {
+      "label": "wrong-order",
+      "passed": true,
+      "tool_bytes": 250
+    },
+    {
+      "label": "ambiguous-sku",
+      "passed": true,
+      "tool_bytes": 2645
+    },
+    {
+      "label": "no-claim",
+      "passed": true,
+      "tool_bytes": 2542
+    },
+    {
+      "label": "source-gap",
+      "passed": true,
+      "tool_bytes": 2660
+    },
+    {
+      "label": "pagination",
+      "passed": true,
+      "tool_bytes": 2671
+    },
+    {
+      "label": "row-count",
+      "passed": true,
+      "tool_bytes": 2663
+    }
+  ]
+}

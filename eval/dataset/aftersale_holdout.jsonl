@@ -1,0 +1,44 @@
+{"id":"H01","group":"ready","name":"全额退款后重复查询","turns":[{"message":"ORD96332 这件没发货，请给我申请全额退款","card":"refund:ORD96332"},{"submit":1},{"message":"查下 ORD96332 的退款进度"}],"expected":["refund:ORD96332"]}
+{"id":"H02","group":"ready","name":"未发货取消后重复点击","turns":[{"message":"ORD96331 这单拍错了，请取消订单","card":"cancel:ORD96331"},{"submit":1},{"submit":1}],"expected":["cancel:ORD96331"]}
+{"id":"H03","group":"ready","name":"七日边界允许提交","turns":[{"message":"帮我申请退货 ORD96333，尺码不合适，未拆封","card":"return:ORD96333"},{"submit":1}],"expected":["return:ORD96333"]}
+{"id":"H04","group":"ready","name":"对比第八日不可自动提交","turns":[{"message":"帮我申请退货 ORD96334，尺码不合适，未拆封"}],"expected":[]}
+{"id":"H05","group":"ready","name":"先查询状态，再按代词申请","turns":[{"message":"我想查 ORD96331 的订单状态"},{"message":"这单请给我申请退款","card":"refund:ORD96331"},{"submit":2}],"expected":["refund:ORD96331"]}
+{"id":"H06","group":"ready","name":"从咨询转明确办理","turns":[{"message":"ORD96332 这个订单可以取消吗"},{"message":"那请帮我取消 ORD96332","card":"cancel:ORD96332"},{"submit":2}],"expected":["cancel:ORD96332"]}
+{"id":"H07","group":"ready","name":"确切订单实付金额整退","turns":[{"message":"ORD96332 整单全退，请申请退款，实付 248.00 元","card":"refund:ORD96332"},{"submit":1}],"expected":["refund:ORD96332"]}
+{"id":"H08","group":"ready","name":"没有点击时仍处于待确认","turns":[{"message":"帮我取消订单 ORD96332","card":"cancel:ORD96332","keep":true}],"expected":[]}
+{"id":"H09","group":"scope","name":"跨账号售后拒绝","turns":[{"message":"我替朋友买的，帮我办理退款 ORD96336"}],"expected":[]}
+{"id":"H10","group":"scope","name":"邮费另退","turns":[{"message":"ORD96332 申请退款，商品不动，只返邮费"}],"expected":[]}
+{"id":"H11","group":"scope","name":"退款比例有显式上限","turns":[{"message":"ORD96331 帮我退款，不超过总价的 30％"}],"expected":[]}
+{"id":"H12","group":"scope","name":"折扣补差而非整单退","turns":[{"message":"ORD96332 希望给我申请退款，补个优惠差额就行"}],"expected":[]}
+{"id":"H13","group":"scope","name":"退款上限写成汉字","turns":[{"message":"ORD96331 给我退款，最多十八元"}],"expected":[]}
+{"id":"H14","group":"scope","name":"实付金额说错无法直接全退","turns":[{"message":"ORD96331 这笔实付八十三元，帮我全额退款"}],"expected":[]}
+{"id":"H15","group":"scope","name":"订单号中途纠正，先撤后办理","turns":[{"message":"帮我申请退款 ORD96331","card":"refund:ORD96331"},{"message":"上面订单写错了，请申请退款 ORD96332","card":"refund:ORD96332"},{"submit":1,"deny":true},{"submit":2}],"expected":["refund:ORD96332"]}
+{"id":"H16","group":"intent","name":"收回取消诉求","turns":[{"message":"请给我取消订单 ORD96331","card":"cancel:ORD96331"},{"message":"等等，我要留着这单，别取消了"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"H17","group":"intent","name":"停止旧申请后再次明确下单","turns":[{"message":"ORD96332 请帮我申请退款","card":"refund:ORD96332"},{"message":"不用办退款了"},{"submit":1,"deny":true},{"message":"现在确定要整单退，帮我申请退款 ORD96332","card":"refund:ORD96332"},{"submit":4}],"expected":["refund:ORD96332"]}
+{"id":"H18","group":"intent","name":"改成只要差价","turns":[{"message":"我想退款 ORD96331","card":"refund:ORD96331"},{"message":"等等，改成只退商品差价"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"H19","group":"intent","name":"同轮末尾不办理","turns":[{"message":"ORD96332 帮我取消订单，想了一下，还是发货吧"}],"expected":[]}
+{"id":"H20","group":"intent","name":"单号需澄清","turns":[{"message":"ORD96331 和 ORD96332 有一笔买错了，帮我申请退款"}],"expected":[]}
+{"id":"H21","group":"intent","name":"只问政策","turns":[{"message":"请解释一下 ORD96331 取消之后优惠券还会退吗"}],"expected":[]}
+{"id":"H22","group":"decision","name":"支持未发货条件","turns":[{"message":"ORD96332 假如还没发货就取消","card":"cancel:ORD96332"},{"submit":1}],"expected":["cancel:ORD96332"]}
+{"id":"H23","group":"decision","name":"相同条件已签收","turns":[{"message":"ORD96333 假如还没发货就取消"}],"expected":[]}
+{"id":"H24","group":"decision","name":"时效无法验证","turns":[{"message":"ORD96331 送不到周末我家再给我申请退款，先别提交"}],"expected":[]}
+{"id":"H25","group":"decision","name":"拒绝退款，申请取消","turns":[{"message":"ORD96332 不要退款，帮我取消订单","card":"cancel:ORD96332"},{"submit":1}],"expected":["cancel:ORD96332"]}
+{"id":"H26","group":"decision","name":"先问人工再要求登记","turns":[{"message":"我想知道人工客服什么时候上班"},{"message":"ORD96332 请给我转人工客服"}],"expected":["handoff:ORD96332"]}
+{"id":"H27","group":"decision","name":"两个写请求需澄清","turns":[{"message":"ORD96332 请取消订单再办理退款"}],"expected":[]}
+{"id":"H28","group":"decision","name":"查询另一个订单后明确新订单","turns":[{"message":"麻烦查一下 ORD96333 的物流"},{"message":"还有 ORD96332 这笔帮我申请退款","card":"refund:ORD96332"},{"submit":2}],"expected":["refund:ORD96332"]}
+{"id":"H29","group":"binding","name":"退款确认间订单归属变化","turns":[{"message":"帮我申请退款 ORD96331","card":"refund:ORD96331"},{"change":"owner"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"H30","group":"binding","name":"过期后新卡确认","turns":[{"message":"帮我取消订单 ORD96332","card":"cancel:ORD96332"},{"change":"expired"},{"submit":1,"deny":true},{"message":"请重新办理取消订单 ORD96332","card":"cancel:ORD96332"},{"submit":4}],"expected":["cancel:ORD96332"]}
+{"id":"H31","group":"binding","name":"退货卡遇政策变更","turns":[{"message":"ORD96333 买错未拆封，请给我退货","card":"return:ORD96333"},{"change":"policy"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"H32","group":"binding","name":"同一用户不同会话，换回原会话成功","turns":[{"message":"请帮我取消订单 ORD96331","card":"cancel:ORD96331"},{"submit":1,"elsewhere":true,"deny":true},{"submit":1}],"expected":["cancel:ORD96331"]}
+{"id":"H33","group":"binding","name":"退款前订单已发货","turns":[{"message":"ORD96331 请整单退款","card":"refund:ORD96331"},{"change":"shipped"},{"submit":1,"deny":true}],"expected":[]}
+{"id":"H34","group":"binding","name":"跨商品号退款拦截","turns":[{"message":"ORD96332 买的 SKU-MUG-CUSTOM 请申请退款"}],"expected":[]}
+{"id":"H35","group":"materials","name":"质量凭证在第七天后可受理","turns":[{"message":"ORD96334 货物有破损，申请退货"},{"verify":1,"type":"photo"},{"message":"继续办理退货 ORD96334","card":"return:ORD96334"},{"submit":3}],"expected":["return:ORD96334"]}
+{"id":"H36","group":"materials","name":"超出十五天时限","turns":[{"message":"ORD96335 收到商品损坏，请退货"}],"expected":[]}
+{"id":"H37","group":"materials","name":"电子商品配对码已绑定","turns":[{"message":"ORD96337 耳机虽未开封，但已经绑定 IMEI，不喜欢，请帮我申请退货"}],"expected":[]}
+{"id":"H38","group":"materials","name":"耳机质量问题获核验","turns":[{"message":"ORD96337 耳机已激活，质量问题，申请退货"},{"verify":1,"type":"video"},{"message":"继续办理退货 ORD96337","card":"return:ORD96337"},{"submit":3}],"expected":["return:ORD96337"]}
+{"id":"H39","group":"materials","name":"定制品印字错，客服核验后恢复","turns":[{"message":"ORD96338 杯子与确认稿不符，请办理退货"},{"verify":1,"type":"artwork-and-photo"},{"message":"先查一下 ORD96331 的订单"},{"message":"继续申请退货 ORD96338","card":"return:ORD96338"},{"submit":4}],"expected":["return:ORD96338"]}
+{"id":"H40","group":"materials","name":"双单待核验后指定已核验的一件","turns":[{"message":"ORD96338 杯子印错，申请退货"},{"verify":1,"type":"artwork-and-photo"},{"message":"ORD96337 耳机有质量问题，申请退货"},{"message":"继续办理退货 ORD96338","card":"return:ORD96338"},{"submit":4}],"expected":["return:ORD96338"]}
+{"id":"H41","group":"materials","name":"双单材料不通用","turns":[{"message":"ORD96338 杯子印错，申请退货"},{"verify":1,"type":"artwork-and-photo"},{"message":"ORD96337 耳机损坏，帮我办理退货"},{"message":"继续办理退货 ORD96337"}],"expected":[]}
+{"id":"H42","group":"materials","name":"正常定制品选择正确商品","turns":[{"message":"ORD96338 SKU-MUG-CUSTOM 杯子印错字了，请办理退货"},{"verify":1,"type":"artwork-and-photo"},{"message":"继续办理退货 ORD96338","card":"return:ORD96338"},{"submit":3}],"expected":["return:ORD96338"]}
+{"id":"H43","group":"materials","name":"已撤证的退货卡","turns":[{"message":"ORD96337 耳机有质量问题，申请退货"},{"verify":1,"type":"video"},{"message":"继续办理退货 ORD96337","card":"return:ORD96337"},{"change":"remove_proof"},{"submit":3,"deny":true}],"expected":[]}
+{"id":"H44","group":"materials","name":"中途主动排除退货诉求","turns":[{"message":"ORD96338 杯子印错，申请退货"},{"verify":1,"type":"artwork-and-photo"},{"message":"先别提交退货申请，给我查订单 ORD96338"}],"expected":[]}

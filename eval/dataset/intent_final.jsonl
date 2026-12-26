@@ -1,0 +1,112 @@
+{"id":"ifinal001","query":"发我下这件的快递单号，我好去驿站问","intent":"logistics"}
+{"id":"ifinal002","query":"只要退差额，货我不寄回去，能给我办部分退款吗","intent":"refund"}
+{"id":"ifinal003","query":"我改主意了，今天刚买的那件别发了，订单直接作废吧","intent":"cancel_order"}
+{"id":"ifinal004","query":"Hello，能收到消息吗","intent":"greeting"}
+{"id":"ifinal005","query":"别再发自动回复了，找位工作人员跟我对一下","intent":"human_handoff"}
+{"id":"ifinal006","query":"黑色 XL 现在还有几件现货","intent":"product_consult"}
+{"id":"ifinal007","query":"优惠卷已经选了店铺的，平台发的那张还能再勾上吗","intent":"coupon"}
+{"id":"ifinal008","query":"家里人喝茶用的杯子，你们店卖得好的能挑两款让我比比吗","intent":"recommendation"}
+{"id":"ifinal009","query":"想参加朋友婚礼，帮我写一段证婚词","intent":"out_of_scope"}
+{"id":"ifinal010","query":"待付款的这个，我不打算买了，在哪点取消呀","intent":"cancel_order"}
+{"id":"ifinal011","query":"结算显示用不了 SHIP0，是不是没到门槛","intent":"coupon"}
+{"id":"ifinal012","query":"开出来的电子发漂上能把两件东西拆开列成两张吗","intent":"faq_policy"}
+{"id":"ifinal013","query":"刚下的 order 请帮我 cancel 掉","intent":"cancel_order"}
+{"id":"ifinal014","query":"投拆一下，外包装都压扁了，配送员还让我自己认了","intent":"complaint"}
+{"id":"ifinal015","query":"昨晚下单那副耳机，后台显示我付上钱没","intent":"order_inquiry"}
+{"id":"ifinal016","query":"麻烦查查尾号 003 那张定单还在待付款吗","intent":"order_inquiry"}
+{"id":"ifinal017","query":"我不是来投诉的，帮我转个真人客服就行","intent":"human_handoff"}
+{"id":"ifinal018","query":"给我办下退换货吧，寄来的根本不是我选的款","intent":"return_exchange"}
+{"id":"ifinal019","query":"仓库那边麻烦催催，周末前我得用","intent":"logistics"}
+{"id":"ifinal020","query":"写个 Python 程序帮我统计一下电脑里有多少张照片","intent":"out_of_scope"}
+{"id":"ifinal021","query":"机器人先歇会儿吧，我想跟真人说","intent":"human_handoff"}
+{"id":"ifinal022","query":"那副耳机开不了机，怎么把坏的退给你们","intent":"return_exchange"}
+{"id":"ifinal023","query":"喂喂，有人在线么","intent":"greeting"}
+{"id":"ifinal024","query":"耳机盒里标配充电线吗","intent":"product_consult"}
+{"id":"ifinal025","query":"手机里的通讯录怎么导到另一台手机上，给我操作步骤","intent":"out_of_scope"}
+{"id":"ifinal026","query":"哪款当生日礼物拿得出手，最好还能做点个性化的","intent":"recommendation"}
+{"id":"ifinal027","query":"你家标着含安装的净水器，师傅多打几个孔钱给谁呀","intent":"faq_policy"}
+{"id":"ifinal028","query":"收银台能选云闪付不","intent":"faq_policy"}
+{"id":"ifinal029","query":"SKU-HEADSET 那款带麦吗，开会得用","intent":"product_consult"}
+{"id":"ifinal030","query":"东西我留着，多收那笔运费能单独退给我吗","intent":"refund"}
+{"id":"ifinal031","query":"真是服了，说好今天送又改明天，我要投诉这家快递","intent":"complaint"}
+{"id":"ifinal032","query":"同一款我拍了两次，能不能只取消没有发货的那笔","intent":"cancel_order"}
+{"id":"ifinal033","query":"我想核实一下刚拍那笔，实付是多少钱","intent":"order_inquiry"}
+{"id":"ifinal034","query":"到中转站以后三天没动静了，快帮我看下卡哪了","intent":"logistics"}
+{"id":"ifinal035","query":"要是能放个长假，你最想去哪玩","intent":"chitchat"}
+{"id":"ifinal036","query":"给我的读书会设计个招新海报文案吧","intent":"out_of_scope"}
+{"id":"ifinal037","query":"上回换小了，这次能接着换吗","intent":"return_exchange"}
+{"id":"ifinal038","query":"早呀，客服小哥","intent":"greeting"}
+{"id":"ifinal039","query":"把这道高数题的详细解题过程列出来","intent":"out_of_scope"}
+{"id":"ifinal040","query":"不要换地址了，整笔订单都给我撤了吧","intent":"cancel_order"}
+{"id":"ifinal041","query":"另一箱是哪家快递在送啊","intent":"logistics"}
+{"id":"ifinal042","query":"快递显示签收了，我却没拿到，能让配送那边核实下吗","intent":"logistics"}
+{"id":"ifinal043","query":"中午好，客服亲","intent":"greeting"}
+{"id":"ifinal044","query":"退货已经审核通过了，寄回去的地址在哪里看","intent":"return_exchange"}
+{"id":"ifinal045","query":"页面说派送中，那今天还来得及送到单位吗","intent":"logistics"}
+{"id":"ifinal046","query":"马克杯内胆是什么材质呀","intent":"product_consult"}
+{"id":"ifinal047","query":"我不会搭衣服，有没有适合配深色牛仔裤的上衣呀","intent":"recommendation"}
+{"id":"ifinal048","query":"我家猫又趴键盘上了哈哈哈","intent":"chitchat"}
+{"id":"ifinal049","query":"我昨天拍的那件，订单上选的尺码是 M 还是 L","intent":"order_inquiry"}
+{"id":"ifinal050","query":"你帮我看下退的钱究竟进了哪张卡，寄回去的地址我知道","intent":"refund"}
+{"id":"ifinal051","query":"之前没在这下过单，第一单的优惠在哪儿领啊","intent":"coupon"}
+{"id":"ifinal052","query":"入耳的我戴久了难受，帮忙选个别的款呗","intent":"recommendation"}
+{"id":"ifinal053","query":"找不到上个月买那件短袖的订单编号了，能帮忙翻一下么","intent":"order_inquiry"}
+{"id":"ifinal054","query":"哈啰，第一次来你们店","intent":"greeting"}
+{"id":"ifinal055","query":"这充电电池才买了四个月，满三百次循环了还在保么","intent":"faq_policy"}
+{"id":"ifinal056","query":"保税仓寄出来的东西标价里包税了没","intent":"faq_policy"}
+{"id":"ifinal057","query":"图二这款耳机能同时连电脑和手机么","intent":"product_consult"}
+{"id":"ifinal058","query":"排队也可以，麻烦把我接到人工那边","intent":"human_handoff"}
+{"id":"ifinal059","query":"我不想退钱，收到的杯子有裂纹，想换个好的","intent":"return_exchange"}
+{"id":"ifinal060","query":"你说话还挺有意思的，跟谁学的呀","intent":"chitchat"}
+{"id":"ifinal061","query":"不是让你推荐，我就想知道页面上这件白 T 透不透","intent":"product_consult"}
+{"id":"ifinal062","query":"退款这块我想让人工复核一下","intent":"human_handoff"}
+{"id":"ifinal063","query":"这事儿能请你们主管接手吗","intent":"human_handoff"}
+{"id":"ifinal064","query":"嗨，又见面啦","intent":"greeting"}
+{"id":"ifinal065","query":"在不在呀，冒个泡呗","intent":"greeting"}
+{"id":"ifinal066","query":"网页上写着已取消，你那边这笔订单也这么显示吗","intent":"order_inquiry"}
+{"id":"ifinal067","query":"要是半夜才有空来问，真人客服几点开始上班","intent":"faq_policy"}
+{"id":"ifinal068","query":"这服务我得给个差评，一问就让人等","intent":"complaint"}
+{"id":"ifinal069","query":"能教教我怎么给阳台上的兰花换盆吗","intent":"out_of_scope"}
+{"id":"ifinal070","query":"ORD10002 那个退款单审核过了没有","intent":"refund"}
+{"id":"ifinal071","query":"要是原来那款没货，换别的颜色还得补差吗","intent":"return_exchange"}
+{"id":"ifinal072","query":"麻烦取销刚付的订单，尺码点错了","intent":"cancel_order"}
+{"id":"ifinal073","query":"满三百减五十那张，买秒杀的能用上吗","intent":"coupon"}
+{"id":"ifinal074","query":"你也会有心情不好的时候吗","intent":"chitchat"}
+{"id":"ifinal075","query":"给公司走报销，专票抬头最晚啥时候填","intent":"faq_policy"}
+{"id":"ifinal076","query":"能不能给我转个人工客付啊","intent":"human_handoff"}
+{"id":"ifinal077","query":"不看参数了，直接给我挑件适合夏天通勤穿的","intent":"recommendation"}
+{"id":"ifinal078","query":"退款页面说材料不齐，我要等多久才会看到具体原因","intent":"refund"}
+{"id":"ifinal079","query":"你猜我现在在干嘛","intent":"chitchat"}
+{"id":"ifinal080","query":"帮我把这篇英语作文改得地道一点","intent":"out_of_scope"}
+{"id":"ifinal081","query":"花呗分期买的，退款成功后额度啥时恢复","intent":"refund"}
+{"id":"ifinal082","query":"这张写着免邮，寄岛上多出来那笔也能抵吗","intent":"coupon"}
+{"id":"ifinal083","query":"刚才买的马克杯重复点了两下，名下到底出了几笔订单","intent":"order_inquiry"}
+{"id":"ifinal084","query":"这票 shipment 昨晚出分拨中心了没有","intent":"logistics"}
+{"id":"ifinal085","query":"跟我正在看的这件差不多、但再厚实一点的有吗","intent":"recommendation"}
+{"id":"ifinal086","query":"直播间领的那张券离开直播间了还能用不","intent":"coupon"}
+{"id":"ifinal087","query":"试过一次没洗也没剪吊牌，这件还能退回去吗","intent":"return_exchange"}
+{"id":"ifinal088","query":"跟你聊了半天，你会觉得累吗","intent":"chitchat"}
+{"id":"ifinal089","query":"晚上好啊，打扰一下","intent":"greeting"}
+{"id":"ifinal090","query":"裤腿有点短，能把这条换成长一码的么","intent":"return_exchange"}
+{"id":"ifinal091","query":"前天登记的投诉过了两天还没人联系，想反馈你们处理超时","intent":"complaint"}
+{"id":"ifinal092","query":"同事要离职了，想挑个能刻名字的小物件送他，给点主意","intent":"recommendation"}
+{"id":"ifinal093","query":"页面写着全新，送来却像是别人用过的，这算不算欺骗消费者啊","intent":"complaint"}
+{"id":"ifinal094","query":"我挂失了原来的手机号，换绑都要核对些什么","intent":"faq_policy"}
+{"id":"ifinal095","query":"麻烦接个人工坐席，订单我跟他讲","intent":"human_handoff"}
+{"id":"ifinal096","query":"我要反映个问题，刚刚那个坐席话没说完就把我挂了","intent":"complaint"}
+{"id":"ifinal097","query":"我这边订单页刷不出来，能看下 ORD10003 还处在什么状态吗","intent":"order_inquiry"}
+{"id":"ifinal098","query":"如果仓库还没打包，就替我撤掉 ORD10003 吧","intent":"cancel_order"}
+{"id":"ifinal099","query":"我对这次售后处理结果不满意，要正式提个申诉","intent":"complaint"}
+{"id":"ifinal100","query":"新人那张减十块的能抵刻字杯的钱吗","intent":"coupon"}
+{"id":"ifinal101","query":"钱等了三天还没回卡里，能查下退到哪一步了吗","intent":"refund"}
+{"id":"ifinal102","query":"这款短袖的面料成份能发我看看不","intent":"product_consult"}
+{"id":"ifinal103","query":"来个三天两晚的重庆旅游攻略，别安排太多景点","intent":"out_of_scope"}
+{"id":"ifinal104","query":"你们平时也过周末吗","intent":"chitchat"}
+{"id":"ifinal105","query":"刚下班，陪我唠两句呗","intent":"chitchat"}
+{"id":"ifinal106","query":"刚刚手滑多拍了一单，后面那笔帮我关掉","intent":"cancel_order"}
+{"id":"ifinal107","query":"预算两百以内，坐地铁用，耳机哪款比较合适","intent":"recommendation"}
+{"id":"ifinal108","query":"查下 ORD10001 最新一条物流记录，别光说已发货","intent":"logistics"}
+{"id":"ifinal109","query":"我是会员，送的运费券能跟新客那张一起核销不","intent":"coupon"}
+{"id":"ifinal110","query":"不用转人，我就是要把客服辱骂顾客这件事登记为投诉","intent":"complaint"}
+{"id":"ifinal111","query":"你家这个定做的杯子最大能装多少毫升","intent":"product_consult"}
+{"id":"ifinal112","query":"昨天就显示退款成功了，微信里咋还没到账","intent":"refund"}

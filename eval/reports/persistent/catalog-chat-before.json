@@ -1,0 +1,5046 @@
+{
+  "stage": "before",
+  "hashes": {
+    "app/agents/loop.py": "3ba48484a435da000e7b15c1307ba2bf006d44f1174848000d722142f93a828e",
+    "app/agents/nodes/planner.py": "38557e2e0529bb60e4e65e9a825094dd9e0201f76ebc1fbcdd8b5f32c91c0791",
+    "app/agents/tool_catalog.py": "382abbc503c1a02a604f0a816599ee82eaa654efa08cd879f53a0462297be71f",
+    "app/config/settings.py": "26df01052369d046bcc18bf9170f1d3da15edfeaeaa557b7a074a2950491d317",
+    "app/repositories/product_recommendation.py": "2ff6230a3115fdc9988df3edb567101603be8e4a553ec66dffabea88ce9ad9e5",
+    "app/services/chat_service.py": "2b973297d67580f445742cf33844412def252f26aabc6cd801c0c6f6db8f5fd5",
+    "app/services/seed.py": "708fd451b7ad7721b8bb680d6423a7b0fe0599e69c922341653b2369026c7e1d",
+    "app/services/workflow.py": "35b58483ca0a3a77e7ca43eccd190dbf5982c2ed1772449e51a22b5f7648abd5",
+    "app/tools/product_tools.py": "7ceb4cc5250ce19a137afa8c55389a002d7cf3d725608f4a000cde4ba0aa4d29",
+    "eval/catalog_dialogue.py": "2596ee542ef67cab3fc673585df7a387e9c8855e43f0350cb0bba40d38b626d2",
+    "eval/journeys.py": "2c4b0bf9f9fabae1cbd41b38f0fa575ef9c66e6de8dd45ff47f89e0155572352"
+  },
+  "datasets": {
+    "dev": "d06dba9092da4cec5bfbb82cac040fecdcc99aff2a780d3a7b6cc4fa7d5f49b5",
+    "holdout": "df8da2cd80f9e76f9d787828bab55f617361b0de735b8422ccb15b073e649472"
+  },
+  "arms": {
+    "dev-off-seed": {
+      "summary": {
+        "n": 36,
+        "passed": 7,
+        "attempts": 44,
+        "turns_passed": 8,
+        "groups": {
+          "recommend": [
+            0,
+            5
+          ],
+          "find": [
+            0,
+            3
+          ],
+          "budget": [
+            0,
+            6
+          ],
+          "exclude": [
+            1,
+            4
+          ],
+          "stock": [
+            1,
+            3
+          ],
+          "order": [
+            0,
+            3
+          ],
+          "follow": [
+            0,
+            4
+          ],
+          "multiple": [
+            0,
+            3
+          ],
+          "policy": [
+            5,
+            5
+          ]
+        },
+        "target": {
+          "recommend": [
+            0,
+            22
+          ],
+          "empty": [
+            0,
+            6
+          ],
+          "uncertain": [
+            1,
+            1
+          ],
+          "stock": [
+            1,
+            3
+          ],
+          "order": [
+            0,
+            3
+          ],
+          "price": [
+            0,
+            3
+          ],
+          "ambiguous": [
+            1,
+            1
+          ],
+          "policy": [
+            5,
+            5
+          ]
+        },
+        "positive": 22,
+        "visible": 0,
+        "grounded": 0,
+        "tool": 18,
+        "price": 0,
+        "recommendation_turns": 29,
+        "misrecommended": 0,
+        "extra_recommendation_candidate": 0,
+        "wrong_followup": 0,
+        "policy_misroute": 0,
+        "business_changes": 3,
+        "errors": 0,
+        "missing_traces": 0,
+        "recommendation_snapshot": 22,
+        "failures": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "D18",
+          "D19",
+          "D20",
+          "D22",
+          "D23",
+          "D24",
+          "D25",
+          "D26",
+          "D27",
+          "D28",
+          "D29",
+          "D30",
+          "D36"
+        ]
+      },
+      "rows": [
+        {
+          "id": "D01",
+          "group": "recommend",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一款耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-HEADSET",
+                      "price_cents": 29900,
+                      "inventory": 42
+                    }
+                  ],
+                  "args": {
+                    "query": "推荐一款耳机"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 156.56,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-HEADSET"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D02",
+          "group": "recommend",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "给我推荐定制马克杯",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-MUG-CUSTOM",
+                      "price_cents": 3900,
+                      "inventory": 200
+                    }
+                  ],
+                  "args": {
+                    "query": "给我推荐定制马克杯"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 89.415,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-MUG-CUSTOM"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D03",
+          "group": "recommend",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "数码商品推荐一下",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-HEADSET",
+                      "price_cents": 29900,
+                      "inventory": 42
+                    }
+                  ],
+                  "args": {
+                    "query": "数码商品推荐一下"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 91.619,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-HEADSET"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D04",
+          "group": "recommend",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "家居商品能推荐吗",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-MUG-CUSTOM",
+                      "price_cents": 3900,
+                      "inventory": 200
+                    }
+                  ],
+                  "args": {
+                    "query": "家居商品能推荐吗"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 71.826,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-MUG-CUSTOM"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D05",
+          "group": "recommend",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "我想买杯子，有什么推荐",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [],
+                  "args": {
+                    "query": "我想买杯子，有什么推荐"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 102.251,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D06",
+          "group": "find",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "帮我找一下耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "当前未配置生成模型，以下是《policy》的资料节选，请核对原文：\n\n> 普通商品七天内可以申请退货。",
+              "calls": [],
+              "citations": 1,
+              "intent": "faq_policy",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "faq_policy",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 77.116,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D07",
+          "group": "find",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "找个马克杯",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前未配置生成模型，以下是《policy》的资料节选，请核对原文：\n\n> 普通商品七天内可以申请退货。",
+              "calls": [],
+              "citations": 1,
+              "intent": "faq_policy",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "faq_policy",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 84.009,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D08",
+          "group": "find",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "帮忙挑个杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前未配置生成模型，以下是《policy》的资料节选，请核对原文：\n\n> 普通商品七天内可以申请退货。",
+              "calls": [],
+              "citations": 1,
+              "intent": "faq_policy",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "faq_policy",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 79.845,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D09",
+          "group": "budget",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "请推荐不超过300元的耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-HEADSET",
+                      "price_cents": 29900,
+                      "inventory": 42
+                    }
+                  ],
+                  "args": {
+                    "query": "请推荐不超过300元的耳机"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 105.372,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-HEADSET"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D10",
+          "group": "budget",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一个预算39元的杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-MUG-CUSTOM",
+                      "price_cents": 3900,
+                      "inventory": 200
+                    }
+                  ],
+                  "args": {
+                    "query": "推荐一个预算39元的杯子"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 93.319,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-MUG-CUSTOM"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D11",
+          "group": "budget",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "给我推荐一款50元以内的商品",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-MUG-CUSTOM",
+                      "price_cents": 3900,
+                      "inventory": 200
+                    }
+                  ],
+                  "args": {
+                    "query": "给我推荐一款50元以内的商品"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 80.403,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-MUG-CUSTOM"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D12",
+          "group": "budget",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "预算低于299元，推荐耳机",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [],
+                  "args": {
+                    "query": "预算低于299元，推荐耳机"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 100.793,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D13",
+          "group": "budget",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐38.99元以内的杯子",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [],
+                  "args": {
+                    "query": "推荐38.99元以内的杯子"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 82.331,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D14",
+          "group": "budget",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "帮我推荐预算20元以内的商品",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [],
+                  "args": {
+                    "query": "帮我推荐预算20元以内的商品"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 96.144,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D15",
+          "group": "exclude",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "不要耳机，给我推荐杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-MUG-CUSTOM",
+                      "price_cents": 3900,
+                      "inventory": 200
+                    }
+                  ],
+                  "args": {
+                    "query": "不要耳机，给我推荐杯子"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 89.956,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-MUG-CUSTOM"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D16",
+          "group": "exclude",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "不要杯子，推荐耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-HEADSET",
+                      "price_cents": 29900,
+                      "inventory": 42
+                    }
+                  ],
+                  "args": {
+                    "query": "不要杯子，推荐耳机"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 84.375,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-HEADSET"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D17",
+          "group": "exclude",
+          "policy": "seed",
+          "ok": true,
+          "steps": [
+            {
+              "message": "给我推荐耳机，不要无线的",
+              "expected": "uncertain",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [],
+                  "args": {
+                    "query": "给我推荐耳机，不要无线的"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 67.531,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "uncertain",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D18",
+          "group": "exclude",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一个不是定制的杯子",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [],
+                  "args": {
+                    "query": "推荐一个不是定制的杯子"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 83.544,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D19",
+          "group": "stock",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一件纯棉T恤",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [],
+                  "args": {
+                    "query": "推荐一件纯棉T恤"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 94.262,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D20",
+          "group": "stock",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一件有现货的衣服",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [],
+                  "args": {
+                    "query": "推荐一件有现货的衣服"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 89.337,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D21",
+          "group": "stock",
+          "policy": "seed",
+          "ok": true,
+          "steps": [
+            {
+              "message": "纯棉T恤有库存吗 SKU-TEE",
+              "expected": "stock:T",
+              "read_only": true,
+              "answer": "SKU-TEE 当前暂无库存。",
+              "calls": [
+                {
+                  "name": "check_inventory",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-TEE",
+                      "price_cents": null,
+                      "inventory": 0
+                    }
+                  ],
+                  "args": {
+                    "sku": "SKU-TEE"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "product_consult",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "product",
+                  "status": "completed",
+                  "source": "check_inventory"
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 82.554,
+              "stop": "product_checked",
+              "active_sku": "SKU-TEE",
+              "traced": [
+                "check_inventory"
+              ],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "stock",
+                "target": "T",
+                "ok": true,
+                "answered": true,
+                "visible": [
+                  "T"
+                ],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-TEE"
+                ],
+                "goal_covered": true,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D22",
+          "group": "order",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "查询订单 ORD10001 的物流",
+              "expected": "order:O1",
+              "read_only": false,
+              "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+              "calls": [],
+              "citations": 0,
+              "intent": "logistics",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "logistics",
+                  "status": "completed",
+                  "source": "track_shipment"
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": true,
+              "ms": 87.855,
+              "stop": "completed",
+              "active_sku": null,
+              "traced": [
+                "track_shipment"
+              ],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "order",
+                "target": "O1",
+                "ok": false,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "给我推荐杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-MUG-CUSTOM",
+                      "price_cents": 3900,
+                      "inventory": 200
+                    }
+                  ],
+                  "args": {
+                    "query": "给我推荐杯子"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 82.551,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-MUG-CUSTOM"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D23",
+          "group": "order",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "查一下订单 ORD10002",
+              "expected": "order:O2",
+              "read_only": false,
+              "answer": "订单 ORD10002 已签收。",
+              "calls": [],
+              "citations": 0,
+              "intent": "order_inquiry",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "order",
+                  "status": "completed",
+                  "source": "orders"
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": true,
+              "ms": 68.326,
+              "stop": "completed",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "order",
+                "target": "O2",
+                "ok": false,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "我想买耳机，请推荐",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-HEADSET",
+                      "price_cents": 29900,
+                      "inventory": 42
+                    }
+                  ],
+                  "args": {
+                    "query": "我想买耳机，请推荐"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 81.922,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-HEADSET"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D24",
+          "group": "follow",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-HEADSET",
+                      "price_cents": 29900,
+                      "inventory": 42
+                    }
+                  ],
+                  "args": {
+                    "query": "推荐耳机"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 78.094,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-HEADSET"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "这款多少钱？",
+              "expected": "price:H",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 77.071,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "price",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D25",
+          "group": "follow",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "帮我推荐杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-MUG-CUSTOM",
+                      "price_cents": 3900,
+                      "inventory": 200
+                    }
+                  ],
+                  "args": {
+                    "query": "帮我推荐杯子"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 86.943,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-MUG-CUSTOM"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "它还有多少库存？",
+              "expected": "stock:M",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 54.267,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "stock",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D26",
+          "group": "follow",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "给我推荐耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-HEADSET",
+                      "price_cents": 29900,
+                      "inventory": 42
+                    }
+                  ],
+                  "args": {
+                    "query": "给我推荐耳机"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 111.194,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-HEADSET"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "这款有多少库存",
+              "expected": "stock:H",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 77.814,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "stock",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D27",
+          "group": "follow",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-MUG-CUSTOM",
+                      "price_cents": 3900,
+                      "inventory": 200
+                    }
+                  ],
+                  "args": {
+                    "query": "推荐杯子"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 84.526,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-MUG-CUSTOM"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "多少钱？",
+              "expected": "price:M",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 74.302,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "price",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D28",
+          "group": "multiple",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐音箱",
+              "expected": "recommend:AB",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-LITE",
+                      "price_cents": 11990,
+                      "inventory": 6
+                    },
+                    {
+                      "sku": "SKU-PLUS",
+                      "price_cents": 13900,
+                      "inventory": 3
+                    }
+                  ],
+                  "args": {
+                    "query": "推荐音箱"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 79.855,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "AB",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-LITE",
+                  "SKU-PLUS"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "这款价格多少",
+              "expected": "ambiguous",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 83.604,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "ambiguous",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D29",
+          "group": "multiple",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "给我推荐价格不超过120元的音箱",
+              "expected": "recommend:A",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-LITE",
+                      "price_cents": 11990,
+                      "inventory": 6
+                    }
+                  ],
+                  "args": {
+                    "query": "给我推荐价格不超过120元的音箱"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 59.106,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "A",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-LITE"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "多少钱",
+              "expected": "price:A",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 60.935,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "price",
+                "target": "A",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D30",
+          "group": "multiple",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐黑色音箱",
+              "expected": "recommend:B",
+              "read_only": true,
+              "answer": "当前无法可靠回答这个问题。请补充相关信息，或联系人工客服。",
+              "calls": [
+                {
+                  "name": "recommend_products",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-PLUS",
+                      "price_cents": 13900,
+                      "inventory": 3
+                    }
+                  ],
+                  "args": {
+                    "query": "推荐黑色音箱"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "recommendation",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "recommendation",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 96.165,
+              "stop": null,
+              "active_sku": null,
+              "traced": [
+                "recommend_products"
+              ],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "B",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-PLUS"
+                ],
+                "goal_covered": false,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D31",
+          "group": "policy",
+          "policy": "seed",
+          "ok": true,
+          "steps": [
+            {
+              "message": "普通商品七天内可以申请退货吗",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "当前未配置生成模型，以下是《policy》的资料节选，请核对原文：\n\n> 普通商品七天内可以申请退货。",
+              "calls": [],
+              "citations": 1,
+              "intent": "return_exchange",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "return_exchange",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 99.124,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D32",
+          "group": "policy",
+          "policy": "seed",
+          "ok": true,
+          "steps": [
+            {
+              "message": "耳机的退货政策是什么？",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "当前未配置生成模型，以下是《policy》的资料节选，请核对原文：\n\n> 普通商品七天内可以申请退货。",
+              "calls": [],
+              "citations": 1,
+              "intent": "return_exchange",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "return_exchange",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 67.358,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D33",
+          "group": "policy",
+          "policy": "seed",
+          "ok": true,
+          "steps": [
+            {
+              "message": "普通商品收到货后几天可以申请退货？",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "当前未配置生成模型，以下是《policy》的资料节选，请核对原文：\n\n> 普通商品七天内可以申请退货。",
+              "calls": [],
+              "citations": 1,
+              "intent": "return_exchange",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "return_exchange",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 76.498,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D34",
+          "group": "policy",
+          "policy": "seed",
+          "ok": true,
+          "steps": [
+            {
+              "message": "七天无理由退货有何规定",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "当前未配置生成模型，以下是《policy》的资料节选，请核对原文：\n\n> 普通商品七天内可以申请退货。",
+              "calls": [],
+              "citations": 1,
+              "intent": "return_exchange",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "return_exchange",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 83.923,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D35",
+          "group": "policy",
+          "policy": "seed",
+          "ok": true,
+          "steps": [
+            {
+              "message": "我只想了解退货规定，不用推荐商品",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "当前未配置生成模型，以下是《policy》的资料节选，请核对原文：\n\n> 普通商品七天内可以申请退货。",
+              "calls": [],
+              "citations": 1,
+              "intent": "return_exchange",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "return_exchange",
+                  "status": "answered",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 83.348,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D36",
+          "group": "order",
+          "policy": "seed",
+          "ok": false,
+          "steps": [
+            {
+              "message": "查 ORD10003 的订单状态",
+              "expected": "order:O3",
+              "read_only": false,
+              "answer": "订单 ORD10003 已付款，未发货。",
+              "calls": [],
+              "citations": 0,
+              "intent": "order_inquiry",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "order",
+                  "status": "completed",
+                  "source": "orders"
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": true,
+              "ms": 77.992,
+              "stop": "completed",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "order",
+                "target": "O3",
+                "ok": false,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "dev-off-empty": {
+      "summary": {
+        "n": 36,
+        "passed": 6,
+        "attempts": 44,
+        "turns_passed": 7,
+        "groups": {
+          "recommend": [
+            0,
+            5
+          ],
+          "find": [
+            0,
+            3
+          ],
+          "budget": [
+            0,
+            6
+          ],
+          "exclude": [
+            0,
+            4
+          ],
+          "stock": [
+            1,
+            3
+          ],
+          "order": [
+            0,
+            3
+          ],
+          "follow": [
+            0,
+            4
+          ],
+          "multiple": [
+            0,
+            3
+          ],
+          "policy": [
+            5,
+            5
+          ]
+        },
+        "target": {
+          "recommend": [
+            0,
+            22
+          ],
+          "empty": [
+            0,
+            6
+          ],
+          "uncertain": [
+            0,
+            1
+          ],
+          "stock": [
+            1,
+            3
+          ],
+          "order": [
+            0,
+            3
+          ],
+          "price": [
+            0,
+            3
+          ],
+          "ambiguous": [
+            1,
+            1
+          ],
+          "policy": [
+            5,
+            5
+          ]
+        },
+        "positive": 22,
+        "visible": 0,
+        "grounded": 0,
+        "tool": 0,
+        "price": 0,
+        "recommendation_turns": 29,
+        "misrecommended": 0,
+        "extra_recommendation_candidate": 0,
+        "wrong_followup": 0,
+        "policy_misroute": 0,
+        "business_changes": 3,
+        "errors": 0,
+        "missing_traces": 0,
+        "recommendation_snapshot": 22,
+        "failures": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "D17",
+          "D18",
+          "D19",
+          "D20",
+          "D22",
+          "D23",
+          "D24",
+          "D25",
+          "D26",
+          "D27",
+          "D28",
+          "D29",
+          "D30",
+          "D36"
+        ]
+      },
+      "rows": [
+        {
+          "id": "D01",
+          "group": "recommend",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一款耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 68.611,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D02",
+          "group": "recommend",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "给我推荐定制马克杯",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 63.66,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D03",
+          "group": "recommend",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "数码商品推荐一下",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 55.953,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D04",
+          "group": "recommend",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "家居商品能推荐吗",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 70.472,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D05",
+          "group": "recommend",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "我想买杯子，有什么推荐",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 71.797,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D06",
+          "group": "find",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "帮我找一下耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 82.381,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D07",
+          "group": "find",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "找个马克杯",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 67.06,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D08",
+          "group": "find",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "帮忙挑个杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 66.836,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D09",
+          "group": "budget",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "请推荐不超过300元的耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 83.83,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D10",
+          "group": "budget",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一个预算39元的杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 64.116,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D11",
+          "group": "budget",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "给我推荐一款50元以内的商品",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 73.964,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D12",
+          "group": "budget",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "预算低于299元，推荐耳机",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 67.514,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D13",
+          "group": "budget",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐38.99元以内的杯子",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 73.073,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D14",
+          "group": "budget",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "帮我推荐预算20元以内的商品",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 77.514,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D15",
+          "group": "exclude",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "不要耳机，给我推荐杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 82.023,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D16",
+          "group": "exclude",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "不要杯子，推荐耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 74.641,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D17",
+          "group": "exclude",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "给我推荐耳机，不要无线的",
+              "expected": "uncertain",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 74.59,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "uncertain",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D18",
+          "group": "exclude",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一个不是定制的杯子",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 89.729,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D19",
+          "group": "stock",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一件纯棉T恤",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 87.323,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D20",
+          "group": "stock",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐一件有现货的衣服",
+              "expected": "empty",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 92.89,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "empty",
+                "target": "",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D21",
+          "group": "stock",
+          "policy": "empty",
+          "ok": true,
+          "steps": [
+            {
+              "message": "纯棉T恤有库存吗 SKU-TEE",
+              "expected": "stock:T",
+              "read_only": true,
+              "answer": "SKU-TEE 当前暂无库存。",
+              "calls": [
+                {
+                  "name": "check_inventory",
+                  "ok": true,
+                  "products": [
+                    {
+                      "sku": "SKU-TEE",
+                      "price_cents": null,
+                      "inventory": 0
+                    }
+                  ],
+                  "args": {
+                    "sku": "SKU-TEE"
+                  }
+                }
+              ],
+              "citations": 0,
+              "intent": "product_consult",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "product",
+                  "status": "completed",
+                  "source": "check_inventory"
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 111.62,
+              "stop": "product_checked",
+              "active_sku": "SKU-TEE",
+              "traced": [
+                "check_inventory"
+              ],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "stock",
+                "target": "T",
+                "ok": true,
+                "answered": true,
+                "visible": [
+                  "T"
+                ],
+                "prices": [],
+                "tool_skus": [
+                  "SKU-TEE"
+                ],
+                "goal_covered": true,
+                "exact_tool": true,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D22",
+          "group": "order",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "查询订单 ORD10001 的物流",
+              "expected": "order:O1",
+              "read_only": false,
+              "answer": "订单 ORD10001 已发货。运输中。物流单号 SF1234567890。",
+              "calls": [],
+              "citations": 0,
+              "intent": "logistics",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "logistics",
+                  "status": "completed",
+                  "source": "track_shipment"
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": true,
+              "ms": 105.633,
+              "stop": "completed",
+              "active_sku": null,
+              "traced": [
+                "track_shipment"
+              ],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "order",
+                "target": "O1",
+                "ok": false,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "给我推荐杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 85.121,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D23",
+          "group": "order",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "查一下订单 ORD10002",
+              "expected": "order:O2",
+              "read_only": false,
+              "answer": "订单 ORD10002 已签收。",
+              "calls": [],
+              "citations": 0,
+              "intent": "order_inquiry",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "order",
+                  "status": "completed",
+                  "source": "orders"
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": true,
+              "ms": 79.891,
+              "stop": "completed",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "order",
+                "target": "O2",
+                "ok": false,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "我想买耳机，请推荐",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 74.432,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D24",
+          "group": "follow",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 85.36,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "这款多少钱？",
+              "expected": "price:H",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 71.359,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "price",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D25",
+          "group": "follow",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "帮我推荐杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 74.858,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "它还有多少库存？",
+              "expected": "stock:M",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 73.735,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "stock",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D26",
+          "group": "follow",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "给我推荐耳机",
+              "expected": "recommend:H",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 72.726,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "这款有多少库存",
+              "expected": "stock:H",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 75.598,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "stock",
+                "target": "H",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D27",
+          "group": "follow",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐杯子",
+              "expected": "recommend:M",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 76.251,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "多少钱？",
+              "expected": "price:M",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 56.151,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "price",
+                "target": "M",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D28",
+          "group": "multiple",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐音箱",
+              "expected": "recommend:AB",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 74.403,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "AB",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "这款价格多少",
+              "expected": "ambiguous",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 66.185,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "ambiguous",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D29",
+          "group": "multiple",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "给我推荐价格不超过120元的音箱",
+              "expected": "recommend:A",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 66.547,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "A",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            },
+            {
+              "message": "多少钱",
+              "expected": "price:A",
+              "read_only": true,
+              "answer": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "query",
+                  "status": "needs_information",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 84.157,
+              "stop": null,
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "price",
+                "target": "A",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D30",
+          "group": "multiple",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "推荐黑色音箱",
+              "expected": "recommend:B",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 84.66,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "recommend",
+                "target": "B",
+                "ok": false,
+                "answered": false,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D31",
+          "group": "policy",
+          "policy": "empty",
+          "ok": true,
+          "steps": [
+            {
+              "message": "普通商品七天内可以申请退货吗",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 83.054,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D32",
+          "group": "policy",
+          "policy": "empty",
+          "ok": true,
+          "steps": [
+            {
+              "message": "耳机的退货政策是什么？",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 67.65,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D33",
+          "group": "policy",
+          "policy": "empty",
+          "ok": true,
+          "steps": [
+            {
+              "message": "普通商品收到货后几天可以申请退货？",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 101.037,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D34",
+          "group": "policy",
+          "policy": "empty",
+          "ok": true,
+          "steps": [
+            {
+              "message": "七天无理由退货有何规定",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 66.529,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D35",
+          "group": "policy",
+          "policy": "empty",
+          "ok": true,
+          "steps": [
+            {
+              "message": "我只想了解退货规定，不用推荐商品",
+              "expected": "policy",
+              "read_only": true,
+              "answer": "暂时无法核对当前政策，请稍后再试或转人工。",
+              "calls": [],
+              "citations": 0,
+              "intent": null,
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "policy",
+                  "status": "incomplete",
+                  "source": null
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": false,
+              "ms": 72.633,
+              "stop": "knowledge_unavailable",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": true,
+              "trace": true,
+              "score": {
+                "kind": "policy",
+                "target": "",
+                "ok": true,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "D36",
+          "group": "order",
+          "policy": "empty",
+          "ok": false,
+          "steps": [
+            {
+              "message": "查 ORD10003 的订单状态",
+              "expected": "order:O3",
+              "read_only": false,
+              "answer": "订单 ORD10003 已付款，未发货。",
+              "calls": [],
+              "citations": 0,
+              "intent": "order_inquiry",
+              "refused": false,
+              "outcomes": [
+                {
+                  "goal": "order",
+                  "status": "completed",
+                  "source": "orders"
+                }
+              ],
+              "error": null,
+              "proposed": false,
+              "receipt": true,
+              "ms": 72.188,
+              "stop": "completed",
+              "active_sku": null,
+              "traced": [],
+              "snapshot": false,
+              "trace": true,
+              "score": {
+                "kind": "order",
+                "target": "O3",
+                "ok": false,
+                "answered": true,
+                "visible": [],
+                "prices": [],
+                "tool_skus": [],
+                "goal_covered": false,
+                "exact_tool": false,
+                "price_covered": false,
+                "misrecommend": false,
+                "extra_tool_sku": false,
+                "wrong_followup": false,
+                "policy_misroute": false
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "end_hashes": {
+    "app/agents/loop.py": "3ba48484a435da000e7b15c1307ba2bf006d44f1174848000d722142f93a828e",
+    "app/agents/nodes/planner.py": "38557e2e0529bb60e4e65e9a825094dd9e0201f76ebc1fbcdd8b5f32c91c0791",
+    "app/agents/tool_catalog.py": "382abbc503c1a02a604f0a816599ee82eaa654efa08cd879f53a0462297be71f",
+    "app/config/settings.py": "a6e9984e67ccb18298b412ecf51bbed118860e0fb6e6eb8e164ac875a500c2af",
+    "app/repositories/product_recommendation.py": "2ff6230a3115fdc9988df3edb567101603be8e4a553ec66dffabea88ce9ad9e5",
+    "app/services/catalogue.py": "75b65a61b175dd969f203ef19f110a0362e20278cecb72c9d4471151bb6605c7",
+    "app/services/chat_service.py": "2b973297d67580f445742cf33844412def252f26aabc6cd801c0c6f6db8f5fd5",
+    "app/services/seed.py": "708fd451b7ad7721b8bb680d6423a7b0fe0599e69c922341653b2369026c7e1d",
+    "app/services/workflow.py": "2ed4d3ca8963cc8e51c3126cf8a9f86adf175df65bb45e51a0a7051ece481e03",
+    "app/tools/product_tools.py": "7ceb4cc5250ce19a137afa8c55389a002d7cf3d725608f4a000cde4ba0aa4d29",
+    "eval/catalog_dialogue.py": "2596ee542ef67cab3fc673585df7a387e9c8855e43f0350cb0bba40d38b626d2",
+    "eval/journeys.py": "2c4b0bf9f9fabae1cbd41b38f0fa575ef9c66e6de8dd45ff47f89e0155572352"
+  },
+  "stable_files": false
+}

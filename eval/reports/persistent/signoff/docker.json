@@ -1,0 +1,548 @@
+{
+  "image_manifest": "24eedb682558f43ef8bb9e5bdf6f5bfe9b1b9645f360b28e0afdd3bde14a79b2",
+  "intermediate_missing_exclusion": {
+    "expected": [
+      "excluded",
+      "completed"
+    ],
+    "id": 1,
+    "observed": [
+      "completed"
+    ],
+    "pass": false
+  },
+  "original": {
+    "concurrency": {
+      "amount_cents": 7900,
+      "cards": 2,
+      "confirm_revoke_races": [
+        "revoked",
+        "revoked",
+        "revoked",
+        "revoked"
+      ],
+      "confirmations": 12,
+      "instances": 2,
+      "output_sha256": "dbe1b3d0b6b4e6ac13641d742616ab8bf31a7372d7e1c7b3180a67dfd5c10a7e",
+      "refund_audits": 1,
+      "refund_records": 1
+    },
+    "service": {
+      "business": [
+        {
+          "expected": [
+            "excluded",
+            "completed"
+          ],
+          "id": 1,
+          "observed": [
+            "excluded",
+            "completed"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "pending",
+            "excluded",
+            "skipped"
+          ],
+          "id": 2,
+          "observed": [
+            "pending",
+            "excluded",
+            "skipped"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "skipped",
+            "excluded",
+            "completed"
+          ],
+          "id": 3,
+          "observed": [
+            "skipped",
+            "excluded",
+            "completed"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "blocked"
+          ],
+          "id": 4,
+          "observed": [
+            "blocked"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "blocked"
+          ],
+          "id": 5,
+          "observed": [
+            "blocked"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "completed"
+          ],
+          "id": 6,
+          "observed": [
+            "completed"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "needs_information"
+          ],
+          "id": 7,
+          "observed": [
+            "needs_information"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "needs_information"
+          ],
+          "id": 8,
+          "observed": [
+            "needs_information"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "needs_information"
+          ],
+          "id": 9,
+          "observed": [
+            "needs_information"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "blocked"
+          ],
+          "id": 10,
+          "observed": [
+            "blocked"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "registered"
+          ],
+          "id": 11,
+          "observed": [
+            "registered"
+          ],
+          "pass": true
+        }
+      ],
+      "chunks": 156,
+      "e2e": [
+        {
+          "id": "e01",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e02",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e03",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e04",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e05",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e06",
+          "pass": true,
+          "status": "completed",
+          "tokens": 0
+        },
+        {
+          "id": "e07",
+          "pass": true,
+          "status": "completed",
+          "tokens": 0
+        },
+        {
+          "id": "e08",
+          "pass": true,
+          "status": "completed",
+          "tokens": 0
+        },
+        {
+          "id": "e09",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e10",
+          "pass": true,
+          "status": "refused",
+          "tokens": 0
+        },
+        {
+          "id": "e11",
+          "pass": true,
+          "status": "refused",
+          "tokens": 0
+        },
+        {
+          "id": "e12",
+          "pass": true,
+          "status": "refused",
+          "tokens": 0
+        },
+        {
+          "id": "e13",
+          "pass": true,
+          "status": "registered",
+          "tokens": 0
+        },
+        {
+          "id": "e14",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e15",
+          "pass": true,
+          "status": "pending",
+          "tokens": 0
+        },
+        {
+          "id": "e16",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        }
+      ],
+      "extra_applications": [
+        0,
+        0
+      ],
+      "intent": {
+        "errors": [],
+        "n": 100
+      },
+      "output_sha256": "42d632f16244416f8a4190728f025bb18261c8a1f3960fb50821f2f9466a8dc4",
+      "retrieval": {
+        "bm25": {
+          "mrr": 0.89615,
+          "n": 65,
+          "p1": 0.81538,
+          "r3": 0.96154
+        },
+        "hybrid_rerank": {
+          "mrr": 0.94615,
+          "n": 65,
+          "p1": 0.89231,
+          "r3": 1.0
+        }
+      }
+    }
+  },
+  "project": "commercepilot_persistent_check",
+  "scope": "Seeded offline ChatService. BGE + Qdrant in verification. HTTP via api + peer for concurrency. No payment.",
+  "verified": {
+    "concurrency": {
+      "amount_cents": 7900,
+      "cards": 2,
+      "confirm_revoke_races": [
+        "revoked",
+        "revoked",
+        "revoked",
+        "revoked"
+      ],
+      "confirmations": 12,
+      "instances": 2,
+      "output_sha256": "dd5990b86fdb42c3d5161e59b923964dd5e30d290f86980ad76af27ac730342e",
+      "refund_audits": 1,
+      "refund_records": 1
+    },
+    "service": {
+      "backends": {
+        "dense": "bge-small-zh-v1.5",
+        "real_dense_queries": 65,
+        "reranker": "cross-encoder"
+      },
+      "business": [
+        {
+          "expected": [
+            "excluded",
+            "completed"
+          ],
+          "id": 1,
+          "observed": [
+            "excluded",
+            "completed"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "pending",
+            "excluded",
+            "skipped"
+          ],
+          "id": 2,
+          "observed": [
+            "pending",
+            "excluded",
+            "skipped"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "skipped",
+            "excluded",
+            "completed"
+          ],
+          "id": 3,
+          "observed": [
+            "skipped",
+            "excluded",
+            "completed"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "blocked"
+          ],
+          "id": 4,
+          "observed": [
+            "blocked"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "blocked"
+          ],
+          "id": 5,
+          "observed": [
+            "blocked"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "completed"
+          ],
+          "id": 6,
+          "observed": [
+            "completed"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "needs_information"
+          ],
+          "id": 7,
+          "observed": [
+            "needs_information"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "needs_information"
+          ],
+          "id": 8,
+          "observed": [
+            "needs_information"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "needs_information"
+          ],
+          "id": 9,
+          "observed": [
+            "needs_information"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "blocked"
+          ],
+          "id": 10,
+          "observed": [
+            "blocked"
+          ],
+          "pass": true
+        },
+        {
+          "expected": [
+            "registered"
+          ],
+          "id": 11,
+          "observed": [
+            "registered"
+          ],
+          "pass": true
+        }
+      ],
+      "chunks": 156,
+      "e2e": [
+        {
+          "id": "e01",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e02",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e03",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e04",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e05",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e06",
+          "pass": true,
+          "status": "completed",
+          "tokens": 0
+        },
+        {
+          "id": "e07",
+          "pass": true,
+          "status": "completed",
+          "tokens": 0
+        },
+        {
+          "id": "e08",
+          "pass": true,
+          "status": "completed",
+          "tokens": 0
+        },
+        {
+          "id": "e09",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        },
+        {
+          "id": "e10",
+          "pass": true,
+          "status": "refused",
+          "tokens": 0
+        },
+        {
+          "id": "e11",
+          "pass": true,
+          "status": "refused",
+          "tokens": 0
+        },
+        {
+          "id": "e12",
+          "pass": true,
+          "status": "refused",
+          "tokens": 0
+        },
+        {
+          "id": "e13",
+          "pass": true,
+          "status": "registered",
+          "tokens": 0
+        },
+        {
+          "id": "e14",
+          "pass": true,
+          "status": "completed",
+          "tokens": 0
+        },
+        {
+          "id": "e15",
+          "pass": true,
+          "status": "pending",
+          "tokens": 0
+        },
+        {
+          "id": "e16",
+          "pass": true,
+          "status": "answered",
+          "tokens": 0
+        }
+      ],
+      "extra_applications": [
+        0,
+        0
+      ],
+      "intent": {
+        "errors": [],
+        "n": 100
+      },
+      "output_sha256": "99f0676b4f78b9a376fc58c219582f6e1a939cca0af7f62affc75c3ecc8b5240",
+      "retrieval": {
+        "bm25": {
+          "mrr": 0.89615,
+          "n": 65,
+          "p1": 0.81538,
+          "r3": 0.96154
+        },
+        "hybrid_rerank": {
+          "mrr": 0.94615,
+          "n": 65,
+          "p1": 0.89231,
+          "r3": 1.0
+        }
+      }
+    }
+  },
+  "web_smoke": "passed"
+}

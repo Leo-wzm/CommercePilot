@@ -1,0 +1,3996 @@
+{
+  "split": "dev",
+  "sha256": "c74ecf906fa79cc498c5b0cc9ee046ef0682deadbad07a56551361c5c3282a9f",
+  "snapshot": "kb_d70a9089778d4155bfd12b7eba26d9ae",
+  "chunks": 156,
+  "selector_sha256": "81f191dcffe1451b7fee67f37f822c103793759e1dbe4b382f98cff0c4b324fb",
+  "metric": "Top1 / hit in first three chunks for known policy. Clarify for null. Synthetic turns, same single-query retrieval, no answer generation.",
+  "unique_searches": 177,
+  "summary": {
+    "latest": {
+      "known": 30,
+      "top1": 18,
+      "top3": 21,
+      "unknown": 12,
+      "clarify": 0,
+      "correct": 18,
+      "n": 42,
+      "searches": 42,
+      "mean_query_chars": 5.79
+    },
+    "previous": {
+      "known": 30,
+      "top1": 23,
+      "top3": 26,
+      "unknown": 12,
+      "clarify": 0,
+      "correct": 23,
+      "n": 42,
+      "searches": 42,
+      "mean_query_chars": 15.26
+    },
+    "all": {
+      "known": 30,
+      "top1": 24,
+      "top3": 28,
+      "unknown": 12,
+      "clarify": 0,
+      "correct": 24,
+      "n": 42,
+      "searches": 42,
+      "mean_query_chars": 19.74
+    },
+    "idle0": {
+      "known": 30,
+      "top1": 24,
+      "top3": 25,
+      "unknown": 12,
+      "clarify": 11,
+      "correct": 35,
+      "n": 42,
+      "searches": 28,
+      "mean_query_chars": 7.9
+    },
+    "idle1": {
+      "known": 30,
+      "top1": 27,
+      "top3": 28,
+      "unknown": 12,
+      "clarify": 12,
+      "correct": 39,
+      "n": 42,
+      "searches": 30,
+      "mean_query_chars": 8.67
+    },
+    "idle2": {
+      "known": 30,
+      "top1": 27,
+      "top3": 29,
+      "unknown": 12,
+      "clarify": 12,
+      "correct": 39,
+      "n": 42,
+      "searches": 30,
+      "mean_query_chars": 9
+    },
+    "idle4": {
+      "known": 30,
+      "top1": 27,
+      "top3": 29,
+      "unknown": 12,
+      "clarify": 11,
+      "correct": 38,
+      "n": 42,
+      "searches": 31,
+      "mean_query_chars": 9.33
+    },
+    "front": {
+      "known": 30,
+      "top1": 27,
+      "top3": 29,
+      "unknown": 12,
+      "clarify": 12,
+      "correct": 39,
+      "n": 42,
+      "searches": 30,
+      "mean_query_chars": 9
+    },
+    "append": {
+      "known": 30,
+      "top1": 26,
+      "top3": 29,
+      "unknown": 12,
+      "clarify": 12,
+      "correct": 38,
+      "n": 42,
+      "searches": 30,
+      "mean_query_chars": 12.43
+    },
+    "policy": {
+      "known": 30,
+      "top1": 29,
+      "top3": 30,
+      "unknown": 12,
+      "clarify": 12,
+      "correct": 41,
+      "n": 42,
+      "searches": 30,
+      "mean_query_chars": 9
+    },
+    "gate_only": {
+      "known": 30,
+      "top1": 18,
+      "top3": 21,
+      "unknown": 12,
+      "clarify": 12,
+      "correct": 30,
+      "n": 42,
+      "searches": 30,
+      "mean_query_chars": 4.36
+    }
+  },
+  "rows": [
+    {
+      "id": "M01",
+      "turns": [
+        "定制杯印错能退吗",
+        "那漏印算吗"
+      ],
+      "target": "return_custom",
+      "arms": {
+        "latest": {
+          "query": "那漏印算吗",
+          "docs": [
+            "missing_wrong_item",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "定制杯印错能退吗 那漏印算吗",
+          "docs": [
+            "return_policy",
+            "return_custom",
+            "missing_wrong_item",
+            "missing_wrong_item",
+            "packaging_gift"
+          ]
+        },
+        "all": {
+          "query": "定制杯印错能退吗 那漏印算吗",
+          "docs": [
+            "return_policy",
+            "return_custom",
+            "missing_wrong_item",
+            "missing_wrong_item",
+            "packaging_gift"
+          ]
+        },
+        "idle0": {
+          "query": "定制商品售后 那漏印算吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "idle1": {
+          "query": "定制商品售后 那漏印算吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "idle2": {
+          "query": "定制商品售后 那漏印算吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "idle4": {
+          "query": "定制商品售后 那漏印算吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "front": {
+          "query": "定制商品售后 那漏印算吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "append": {
+          "query": "那漏印算吗（咨询主题：定制商品售后）",
+          "docs": [
+            "return_policy",
+            "return_custom",
+            "return_custom"
+          ]
+        },
+        "gate_only": {
+          "query": "那漏印算吗",
+          "docs": [
+            "missing_wrong_item",
+            "account_security"
+          ]
+        },
+        "policy": {
+          "query": "定制商品售后 那漏印算吗",
+          "docs": [
+            "return_custom",
+            "return_custom",
+            "return_custom"
+          ]
+        }
+      },
+      "decision": {
+        "category": "custom",
+        "use": "followup",
+        "ask": null,
+        "query": "定制商品售后 那漏印算吗"
+      }
+    },
+    {
+      "id": "M02",
+      "turns": [
+        "电子礼品卡有几种面值",
+        "能不能提现吗"
+      ],
+      "target": "gift_card",
+      "arms": {
+        "latest": {
+          "query": "能不能提现吗",
+          "docs": [
+            "gift_card",
+            "complaint_sla",
+            "invoice_vat"
+          ]
+        },
+        "previous": {
+          "query": "电子礼品卡有几种面值 能不能提现吗",
+          "docs": [
+            "gift_card",
+            "gift_card",
+            "price_protect",
+            "packaging_gift",
+            "return_electronics"
+          ]
+        },
+        "all": {
+          "query": "电子礼品卡有几种面值 能不能提现吗",
+          "docs": [
+            "gift_card",
+            "gift_card",
+            "price_protect",
+            "packaging_gift",
+            "return_electronics"
+          ]
+        },
+        "idle0": {
+          "query": "礼品卡 能不能提现吗",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle1": {
+          "query": "礼品卡 能不能提现吗",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle2": {
+          "query": "礼品卡 能不能提现吗",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle4": {
+          "query": "礼品卡 能不能提现吗",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "front": {
+          "query": "礼品卡 能不能提现吗",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "append": {
+          "query": "能不能提现吗（咨询主题：礼品卡）",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "gate_only": {
+          "query": "能不能提现吗",
+          "docs": [
+            "gift_card",
+            "complaint_sla",
+            "invoice_vat"
+          ]
+        },
+        "policy": {
+          "query": "礼品卡 能不能提现吗",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        }
+      },
+      "decision": {
+        "category": "gift_card",
+        "use": "followup",
+        "ask": null,
+        "query": "礼品卡 能不能提现吗"
+      }
+    },
+    {
+      "id": "M03",
+      "turns": [
+        "PLUS会员一年多少钱",
+        "退会怎么收手续费呢"
+      ],
+      "target": "membership_plus",
+      "arms": {
+        "latest": {
+          "query": "退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "installment_huabei",
+            "shipping_cod"
+          ]
+        },
+        "previous": {
+          "query": "PLUS会员一年多少钱 退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "pickup_return",
+            "shipping_cod"
+          ]
+        },
+        "all": {
+          "query": "PLUS会员一年多少钱 退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "pickup_return",
+            "shipping_cod"
+          ]
+        },
+        "idle0": {
+          "query": "PLUS 会员 退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "installment_huabei"
+          ]
+        },
+        "idle1": {
+          "query": "PLUS 会员 退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "installment_huabei"
+          ]
+        },
+        "idle2": {
+          "query": "PLUS 会员 退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "installment_huabei"
+          ]
+        },
+        "idle4": {
+          "query": "PLUS 会员 退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "installment_huabei"
+          ]
+        },
+        "front": {
+          "query": "PLUS 会员 退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "installment_huabei"
+          ]
+        },
+        "append": {
+          "query": "退会怎么收手续费呢（咨询主题：PLUS 会员）",
+          "docs": [
+            "membership_plus",
+            "installment_huabei"
+          ]
+        },
+        "gate_only": {
+          "query": "退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "installment_huabei",
+            "shipping_cod"
+          ]
+        },
+        "policy": {
+          "query": "PLUS 会员 退会怎么收手续费呢",
+          "docs": [
+            "membership_plus",
+            "installment_huabei"
+          ]
+        }
+      },
+      "decision": {
+        "category": "plus",
+        "use": "followup",
+        "ask": null,
+        "query": "PLUS 会员 退会怎么收手续费呢"
+      }
+    },
+    {
+      "id": "M04",
+      "turns": [
+        "保价怎么申请",
+        "审核要多长时间"
+      ],
+      "target": "price_protect",
+      "arms": {
+        "latest": {
+          "query": "审核要多长时间",
+          "docs": [
+            "price_protect",
+            "refund_timeline",
+            "complaint_sla"
+          ]
+        },
+        "previous": {
+          "query": "保价怎么申请 审核要多长时间",
+          "docs": [
+            "price_protect",
+            "price_protect",
+            "warranty",
+            "return_policy",
+            "shipping"
+          ]
+        },
+        "all": {
+          "query": "保价怎么申请 审核要多长时间",
+          "docs": [
+            "price_protect",
+            "price_protect",
+            "warranty",
+            "return_policy",
+            "shipping"
+          ]
+        },
+        "idle0": {
+          "query": "价保 补差 审核要多长时间",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "idle1": {
+          "query": "价保 补差 审核要多长时间",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "idle2": {
+          "query": "价保 补差 审核要多长时间",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "idle4": {
+          "query": "价保 补差 审核要多长时间",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "front": {
+          "query": "价保 补差 审核要多长时间",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "append": {
+          "query": "审核要多长时间（咨询主题：价保 补差）",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "gate_only": {
+          "query": "审核要多长时间",
+          "docs": [
+            "price_protect",
+            "refund_timeline",
+            "complaint_sla"
+          ]
+        },
+        "policy": {
+          "query": "价保 补差 审核要多长时间",
+          "docs": [
+            "price_protect",
+            "price_protect",
+            "price_protect"
+          ]
+        }
+      },
+      "decision": {
+        "category": "price",
+        "use": "followup",
+        "ask": null,
+        "query": "价保 补差 审核要多长时间"
+      }
+    },
+    {
+      "id": "M05",
+      "turns": [
+        "请讲一下上门取件的规则",
+        "包装有具体要求吗"
+      ],
+      "target": "pickup_return",
+      "arms": {
+        "latest": {
+          "query": "包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "packaging_gift",
+            "privacy_cs"
+          ]
+        },
+        "previous": {
+          "query": "请讲一下上门取件的规则 包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "missing_wrong_item"
+          ]
+        },
+        "all": {
+          "query": "请讲一下上门取件的规则 包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "missing_wrong_item"
+          ]
+        },
+        "idle0": {
+          "query": "退货上门取件 包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "repair_onsite"
+          ]
+        },
+        "idle1": {
+          "query": "退货上门取件 包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "repair_onsite"
+          ]
+        },
+        "idle2": {
+          "query": "退货上门取件 包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "repair_onsite"
+          ]
+        },
+        "idle4": {
+          "query": "退货上门取件 包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "repair_onsite"
+          ]
+        },
+        "front": {
+          "query": "退货上门取件 包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "repair_onsite"
+          ]
+        },
+        "append": {
+          "query": "包装有具体要求吗（咨询主题：退货上门取件）",
+          "docs": [
+            "pickup_return",
+            "repair_onsite"
+          ]
+        },
+        "gate_only": {
+          "query": "包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "packaging_gift",
+            "privacy_cs"
+          ]
+        },
+        "policy": {
+          "query": "退货上门取件 包装有具体要求吗",
+          "docs": [
+            "pickup_return",
+            "pickup_return",
+            "pickup_return"
+          ]
+        }
+      },
+      "decision": {
+        "category": "pickup",
+        "use": "followup",
+        "ask": null,
+        "query": "退货上门取件 包装有具体要求吗"
+      }
+    },
+    {
+      "id": "M06",
+      "turns": [
+        "跨境购物的税费怎么算",
+        "清关怎么办"
+      ],
+      "target": "cross_border",
+      "arms": {
+        "latest": {
+          "query": "清关怎么办",
+          "docs": [
+            "cross_border",
+            "return_policy"
+          ]
+        },
+        "previous": {
+          "query": "跨境购物的税费怎么算 清关怎么办",
+          "docs": [
+            "cross_border",
+            "cross_border",
+            "shipping_remote"
+          ]
+        },
+        "all": {
+          "query": "跨境购物的税费怎么算 清关怎么办",
+          "docs": [
+            "cross_border",
+            "cross_border",
+            "shipping_remote"
+          ]
+        },
+        "idle0": {
+          "query": "清关怎么办",
+          "docs": [
+            "cross_border",
+            "return_policy"
+          ]
+        },
+        "idle1": {
+          "query": "清关怎么办",
+          "docs": [
+            "cross_border",
+            "return_policy"
+          ]
+        },
+        "idle2": {
+          "query": "清关怎么办",
+          "docs": [
+            "cross_border",
+            "return_policy"
+          ]
+        },
+        "idle4": {
+          "query": "清关怎么办",
+          "docs": [
+            "cross_border",
+            "return_policy"
+          ]
+        },
+        "front": {
+          "query": "清关怎么办",
+          "docs": [
+            "cross_border",
+            "return_policy"
+          ]
+        },
+        "append": {
+          "query": "清关怎么办",
+          "docs": [
+            "cross_border",
+            "return_policy"
+          ]
+        },
+        "gate_only": {
+          "query": "清关怎么办",
+          "docs": [
+            "cross_border",
+            "return_policy"
+          ]
+        },
+        "policy": {
+          "query": "清关怎么办",
+          "docs": [
+            "cross_border",
+            "return_policy"
+          ]
+        }
+      },
+      "decision": {
+        "category": "cross_border",
+        "use": "explicit",
+        "ask": null,
+        "query": "清关怎么办"
+      }
+    },
+    {
+      "id": "M07",
+      "turns": [
+        "可充电电池的保修流程",
+        "那容量衰减到什么程度能换"
+      ],
+      "target": "warranty_battery",
+      "arms": {
+        "latest": {
+          "query": "那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "exchange_size"
+          ]
+        },
+        "previous": {
+          "query": "可充电电池的保修流程 那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "warranty"
+          ]
+        },
+        "all": {
+          "query": "可充电电池的保修流程 那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "warranty"
+          ]
+        },
+        "idle0": {
+          "query": "电池与耗材保修 那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery"
+          ]
+        },
+        "idle1": {
+          "query": "电池与耗材保修 那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery"
+          ]
+        },
+        "idle2": {
+          "query": "电池与耗材保修 那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery"
+          ]
+        },
+        "idle4": {
+          "query": "电池与耗材保修 那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery"
+          ]
+        },
+        "front": {
+          "query": "电池与耗材保修 那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery"
+          ]
+        },
+        "append": {
+          "query": "那容量衰减到什么程度能换（咨询主题：电池与耗材保修）",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery"
+          ]
+        },
+        "gate_only": {
+          "query": "那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "exchange_size"
+          ]
+        },
+        "policy": {
+          "query": "电池与耗材保修 那容量衰减到什么程度能换",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery"
+          ]
+        }
+      },
+      "decision": {
+        "category": "battery",
+        "use": "followup",
+        "ask": null,
+        "query": "电池与耗材保修 那容量衰减到什么程度能换"
+      }
+    },
+    {
+      "id": "M08",
+      "turns": [
+        "花呗分期支持多少期",
+        "12期怎么收"
+      ],
+      "target": "installment_huabei",
+      "arms": {
+        "latest": {
+          "query": "12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "price_protect"
+          ]
+        },
+        "previous": {
+          "query": "花呗分期支持多少期 12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "all": {
+          "query": "花呗分期支持多少期 12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "idle0": {
+          "query": "12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "price_protect"
+          ]
+        },
+        "idle1": {
+          "query": "12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "price_protect"
+          ]
+        },
+        "idle2": {
+          "query": "12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "price_protect"
+          ]
+        },
+        "idle4": {
+          "query": "12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "price_protect"
+          ]
+        },
+        "front": {
+          "query": "12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "price_protect"
+          ]
+        },
+        "append": {
+          "query": "12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "price_protect"
+          ]
+        },
+        "gate_only": {
+          "query": "12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "price_protect"
+          ]
+        },
+        "policy": {
+          "query": "12期怎么收",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei",
+            "price_protect"
+          ]
+        }
+      },
+      "decision": {
+        "category": "installment",
+        "use": null,
+        "ask": null,
+        "query": "12期怎么收"
+      }
+    },
+    {
+      "id": "M09",
+      "turns": [
+        "戒指能改围吗",
+        "改完还能退吗"
+      ],
+      "target": "warranty_jewelry",
+      "arms": {
+        "latest": {
+          "query": "改完还能退吗",
+          "docs": [
+            "return_policy",
+            "live_presale",
+            "packaging_gift"
+          ]
+        },
+        "previous": {
+          "query": "戒指能改围吗 改完还能退吗",
+          "docs": [
+            "warranty_jewelry",
+            "return_apparel",
+            "return_policy",
+            "live_presale",
+            "return_food"
+          ]
+        },
+        "all": {
+          "query": "戒指能改围吗 改完还能退吗",
+          "docs": [
+            "warranty_jewelry",
+            "return_apparel",
+            "return_policy",
+            "live_presale",
+            "return_food"
+          ]
+        },
+        "idle0": {
+          "query": "珠宝配饰保修 改完还能退吗",
+          "docs": [
+            "warranty_jewelry",
+            "packaging_gift"
+          ]
+        },
+        "idle1": {
+          "query": "珠宝配饰保修 改完还能退吗",
+          "docs": [
+            "warranty_jewelry",
+            "packaging_gift"
+          ]
+        },
+        "idle2": {
+          "query": "珠宝配饰保修 改完还能退吗",
+          "docs": [
+            "warranty_jewelry",
+            "packaging_gift"
+          ]
+        },
+        "idle4": {
+          "query": "珠宝配饰保修 改完还能退吗",
+          "docs": [
+            "warranty_jewelry",
+            "packaging_gift"
+          ]
+        },
+        "front": {
+          "query": "珠宝配饰保修 改完还能退吗",
+          "docs": [
+            "warranty_jewelry",
+            "packaging_gift"
+          ]
+        },
+        "append": {
+          "query": "改完还能退吗（咨询主题：珠宝配饰保修）",
+          "docs": [
+            "warranty_jewelry",
+            "cross_border"
+          ]
+        },
+        "gate_only": {
+          "query": "改完还能退吗",
+          "docs": [
+            "return_policy",
+            "live_presale",
+            "packaging_gift"
+          ]
+        },
+        "policy": {
+          "query": "珠宝配饰保修 改完还能退吗",
+          "docs": [
+            "warranty_jewelry",
+            "warranty_jewelry"
+          ]
+        }
+      },
+      "decision": {
+        "category": "jewelry",
+        "use": "followup",
+        "ask": null,
+        "query": "珠宝配饰保修 改完还能退吗"
+      }
+    },
+    {
+      "id": "M10",
+      "turns": [
+        "数码产品退货政策有哪些",
+        "激活了呢"
+      ],
+      "target": "return_electronics",
+      "arms": {
+        "latest": {
+          "query": "激活了呢",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        },
+        "previous": {
+          "query": "数码产品退货政策有哪些 激活了呢",
+          "docs": [
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "all": {
+          "query": "数码产品退货政策有哪些 激活了呢",
+          "docs": [
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "idle0": {
+          "query": "数码退货细则 激活了呢",
+          "docs": [
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "idle1": {
+          "query": "数码退货细则 激活了呢",
+          "docs": [
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "idle2": {
+          "query": "数码退货细则 激活了呢",
+          "docs": [
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "idle4": {
+          "query": "数码退货细则 激活了呢",
+          "docs": [
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "front": {
+          "query": "数码退货细则 激活了呢",
+          "docs": [
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "append": {
+          "query": "激活了呢（咨询主题：数码退货细则）",
+          "docs": [
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "gate_only": {
+          "query": "激活了呢",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        },
+        "policy": {
+          "query": "数码退货细则 激活了呢",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        }
+      },
+      "decision": {
+        "category": "digital",
+        "use": "followup",
+        "ask": null,
+        "query": "数码退货细则 激活了呢"
+      }
+    },
+    {
+      "id": "M11",
+      "turns": [
+        "积分抵扣的上限是多少",
+        "多久会过期"
+      ],
+      "target": "points_expiry",
+      "arms": {
+        "latest": {
+          "query": "多久会过期",
+          "docs": [
+            "points_expiry",
+            "price_protect",
+            "live_presale"
+          ]
+        },
+        "previous": {
+          "query": "积分抵扣的上限是多少 多久会过期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "all": {
+          "query": "积分抵扣的上限是多少 多久会过期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "idle0": {
+          "query": "积分有效期与抵扣 多久会过期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "idle1": {
+          "query": "积分有效期与抵扣 多久会过期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "idle2": {
+          "query": "积分有效期与抵扣 多久会过期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "idle4": {
+          "query": "积分有效期与抵扣 多久会过期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "front": {
+          "query": "积分有效期与抵扣 多久会过期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "append": {
+          "query": "多久会过期（咨询主题：积分有效期与抵扣）",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "gate_only": {
+          "query": "多久会过期",
+          "docs": [
+            "points_expiry",
+            "price_protect",
+            "live_presale"
+          ]
+        },
+        "policy": {
+          "query": "积分有效期与抵扣 多久会过期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        }
+      },
+      "decision": {
+        "category": "points",
+        "use": "followup",
+        "ask": null,
+        "query": "积分有效期与抵扣 多久会过期"
+      }
+    },
+    {
+      "id": "M12",
+      "turns": [
+        "上门维修支持哪些家电",
+        "过保了怎么收费"
+      ],
+      "target": "repair_onsite",
+      "arms": {
+        "latest": {
+          "query": "过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "warranty_jewelry",
+            "price_protect"
+          ]
+        },
+        "previous": {
+          "query": "上门维修支持哪些家电 过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite",
+            "warranty"
+          ]
+        },
+        "all": {
+          "query": "上门维修支持哪些家电 过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite",
+            "warranty"
+          ]
+        },
+        "idle0": {
+          "query": "过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "warranty_jewelry",
+            "price_protect"
+          ]
+        },
+        "idle1": {
+          "query": "过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "warranty_jewelry",
+            "price_protect"
+          ]
+        },
+        "idle2": {
+          "query": "过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "warranty_jewelry",
+            "price_protect"
+          ]
+        },
+        "idle4": {
+          "query": "过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "warranty_jewelry",
+            "price_protect"
+          ]
+        },
+        "front": {
+          "query": "过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "warranty_jewelry",
+            "price_protect"
+          ]
+        },
+        "append": {
+          "query": "过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "warranty_jewelry",
+            "price_protect"
+          ]
+        },
+        "gate_only": {
+          "query": "过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "warranty_jewelry",
+            "price_protect"
+          ]
+        },
+        "policy": {
+          "query": "过保了怎么收费",
+          "docs": [
+            "repair_onsite",
+            "warranty_jewelry",
+            "price_protect"
+          ]
+        }
+      },
+      "decision": {
+        "category": "repair",
+        "use": null,
+        "ask": null,
+        "query": "过保了怎么收费"
+      }
+    },
+    {
+      "id": "M13",
+      "turns": [
+        "SHIP0怎么用",
+        "那能抵偏远费吗"
+      ],
+      "target": "coupons",
+      "arms": {
+        "latest": {
+          "query": "那能抵偏远费吗",
+          "docs": [
+            "shipping_remote",
+            "coupons",
+            "membership_plus"
+          ]
+        },
+        "previous": {
+          "query": "SHIP0怎么用 那能抵偏远费吗",
+          "docs": [
+            "coupons",
+            "shipping_remote",
+            "promo_stacking"
+          ]
+        },
+        "all": {
+          "query": "SHIP0怎么用 那能抵偏远费吗",
+          "docs": [
+            "coupons",
+            "shipping_remote",
+            "promo_stacking"
+          ]
+        },
+        "idle0": {
+          "query": "优惠券 包邮券 SHIP0 那能抵偏远费吗",
+          "docs": [
+            "coupons",
+            "shipping_remote",
+            "shipping"
+          ]
+        },
+        "idle1": {
+          "query": "优惠券 包邮券 SHIP0 那能抵偏远费吗",
+          "docs": [
+            "coupons",
+            "shipping_remote",
+            "shipping"
+          ]
+        },
+        "idle2": {
+          "query": "优惠券 包邮券 SHIP0 那能抵偏远费吗",
+          "docs": [
+            "coupons",
+            "shipping_remote",
+            "shipping"
+          ]
+        },
+        "idle4": {
+          "query": "优惠券 包邮券 SHIP0 那能抵偏远费吗",
+          "docs": [
+            "coupons",
+            "shipping_remote",
+            "shipping"
+          ]
+        },
+        "front": {
+          "query": "优惠券 包邮券 SHIP0 那能抵偏远费吗",
+          "docs": [
+            "coupons",
+            "shipping_remote",
+            "shipping"
+          ]
+        },
+        "append": {
+          "query": "那能抵偏远费吗（咨询主题：优惠券 包邮券 SHIP0）",
+          "docs": [
+            "coupons",
+            "shipping_remote",
+            "membership_plus"
+          ]
+        },
+        "gate_only": {
+          "query": "那能抵偏远费吗",
+          "docs": [
+            "shipping_remote",
+            "coupons",
+            "membership_plus"
+          ]
+        },
+        "policy": {
+          "query": "优惠券 包邮券 SHIP0 那能抵偏远费吗",
+          "docs": [
+            "coupons",
+            "shipping",
+            "shipping_remote"
+          ]
+        }
+      },
+      "decision": {
+        "category": "shipping_coupon",
+        "use": "followup",
+        "ask": null,
+        "query": "优惠券 包邮券 SHIP0 那能抵偏远费吗"
+      }
+    },
+    {
+      "id": "M14",
+      "turns": [
+        "新客券NEW10是什么",
+        "用它需要满多少钱"
+      ],
+      "target": "coupons",
+      "arms": {
+        "latest": {
+          "query": "用它需要满多少钱",
+          "docs": [
+            "shipping",
+            "shipping_cod",
+            "promo_stacking"
+          ]
+        },
+        "previous": {
+          "query": "新客券NEW10是什么 用它需要满多少钱",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "return_custom",
+            "membership_plus",
+            "coupons"
+          ]
+        },
+        "all": {
+          "query": "新客券NEW10是什么 用它需要满多少钱",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "return_custom",
+            "membership_plus",
+            "coupons"
+          ]
+        },
+        "idle0": {
+          "query": "优惠券 新客券 NEW10 用它需要满多少钱",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "idle1": {
+          "query": "优惠券 新客券 NEW10 用它需要满多少钱",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "idle2": {
+          "query": "优惠券 新客券 NEW10 用它需要满多少钱",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "idle4": {
+          "query": "优惠券 新客券 NEW10 用它需要满多少钱",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "front": {
+          "query": "优惠券 新客券 NEW10 用它需要满多少钱",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "append": {
+          "query": "用它需要满多少钱（咨询主题：优惠券 新客券 NEW10）",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "gate_only": {
+          "query": "用它需要满多少钱",
+          "docs": [
+            "shipping",
+            "shipping_cod",
+            "promo_stacking"
+          ]
+        },
+        "policy": {
+          "query": "优惠券 新客券 NEW10 用它需要满多少钱",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        }
+      },
+      "decision": {
+        "category": "new_coupon",
+        "use": "followup",
+        "ask": null,
+        "query": "优惠券 新客券 NEW10 用它需要满多少钱"
+      }
+    },
+    {
+      "id": "M15",
+      "turns": [
+        "直播间预售定金怎么付",
+        "尾款要什么时候付呢"
+      ],
+      "target": "live_presale",
+      "arms": {
+        "latest": {
+          "query": "尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "shipping",
+            "live_presale"
+          ]
+        },
+        "previous": {
+          "query": "直播间预售定金怎么付 尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "live_presale",
+            "price_protect",
+            "shipping"
+          ]
+        },
+        "all": {
+          "query": "直播间预售定金怎么付 尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "live_presale",
+            "price_protect",
+            "shipping"
+          ]
+        },
+        "idle0": {
+          "query": "直播与预售定金 尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "live_presale"
+          ]
+        },
+        "idle1": {
+          "query": "直播与预售定金 尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "live_presale"
+          ]
+        },
+        "idle2": {
+          "query": "直播与预售定金 尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "live_presale"
+          ]
+        },
+        "idle4": {
+          "query": "直播与预售定金 尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "live_presale"
+          ]
+        },
+        "front": {
+          "query": "直播与预售定金 尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "live_presale"
+          ]
+        },
+        "append": {
+          "query": "尾款要什么时候付呢（咨询主题：直播与预售定金）",
+          "docs": [
+            "live_presale",
+            "live_presale"
+          ]
+        },
+        "gate_only": {
+          "query": "尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "shipping",
+            "live_presale"
+          ]
+        },
+        "policy": {
+          "query": "直播与预售定金 尾款要什么时候付呢",
+          "docs": [
+            "live_presale",
+            "live_presale"
+          ]
+        }
+      },
+      "decision": {
+        "category": "presale",
+        "use": "followup",
+        "ask": null,
+        "query": "直播与预售定金 尾款要什么时候付呢"
+      }
+    },
+    {
+      "id": "M16",
+      "turns": [
+        "偏远地区配送时间",
+        "嗯",
+        "好的",
+        "岛屿和牧区呢"
+      ],
+      "target": "shipping_remote",
+      "arms": {
+        "latest": {
+          "query": "岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "previous": {
+          "query": "好的 岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "all": {
+          "query": "偏远地区配送时间 嗯 好的 岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "refund_timeline"
+          ]
+        },
+        "idle0": {
+          "query": "岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "idle1": {
+          "query": "岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "idle2": {
+          "query": "岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "idle4": {
+          "query": "岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "front": {
+          "query": "岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "append": {
+          "query": "岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "gate_only": {
+          "query": "岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "policy": {
+          "query": "岛屿和牧区呢",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        }
+      },
+      "decision": {
+        "category": "remote",
+        "use": "explicit",
+        "ask": null,
+        "query": "岛屿和牧区呢"
+      }
+    },
+    {
+      "id": "M17",
+      "turns": [
+        "袜子能七天无理由退货吗",
+        "已经洗过了呢"
+      ],
+      "target": "return_apparel",
+      "arms": {
+        "latest": {
+          "query": "已经洗过了呢",
+          "docs": [
+            "return_apparel",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "袜子能七天无理由退货吗 已经洗过了呢",
+          "docs": [
+            "return_apparel",
+            "return_policy",
+            "warranty_jewelry"
+          ]
+        },
+        "all": {
+          "query": "袜子能七天无理由退货吗 已经洗过了呢",
+          "docs": [
+            "return_apparel",
+            "return_policy",
+            "warranty_jewelry"
+          ]
+        },
+        "idle0": {
+          "query": "服饰退换细则 已经洗过了呢",
+          "docs": [
+            "return_apparel"
+          ]
+        },
+        "idle1": {
+          "query": "服饰退换细则 已经洗过了呢",
+          "docs": [
+            "return_apparel"
+          ]
+        },
+        "idle2": {
+          "query": "服饰退换细则 已经洗过了呢",
+          "docs": [
+            "return_apparel"
+          ]
+        },
+        "idle4": {
+          "query": "服饰退换细则 已经洗过了呢",
+          "docs": [
+            "return_apparel"
+          ]
+        },
+        "front": {
+          "query": "服饰退换细则 已经洗过了呢",
+          "docs": [
+            "return_apparel"
+          ]
+        },
+        "append": {
+          "query": "已经洗过了呢（咨询主题：服饰退换细则）",
+          "docs": [
+            "return_apparel"
+          ]
+        },
+        "gate_only": {
+          "query": "已经洗过了呢",
+          "docs": [
+            "return_apparel",
+            "account_security"
+          ]
+        },
+        "policy": {
+          "query": "服饰退换细则 已经洗过了呢",
+          "docs": [
+            "return_apparel",
+            "return_apparel"
+          ]
+        }
+      },
+      "decision": {
+        "category": "clothes",
+        "use": "followup",
+        "ask": null,
+        "query": "服饰退换细则 已经洗过了呢"
+      }
+    },
+    {
+      "id": "M18",
+      "turns": [
+        "能讲下常温食品退货吗",
+        "保质期已过呢"
+      ],
+      "target": "return_food",
+      "arms": {
+        "latest": {
+          "query": "保质期已过呢",
+          "docs": [
+            "return_policy",
+            "return_food",
+            "warranty_jewelry"
+          ]
+        },
+        "previous": {
+          "query": "能讲下常温食品退货吗 保质期已过呢",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        },
+        "all": {
+          "query": "能讲下常温食品退货吗 保质期已过呢",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        },
+        "idle0": {
+          "query": "食品与生鲜退货 保质期已过呢",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        },
+        "idle1": {
+          "query": "食品与生鲜退货 保质期已过呢",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        },
+        "idle2": {
+          "query": "食品与生鲜退货 保质期已过呢",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        },
+        "idle4": {
+          "query": "食品与生鲜退货 保质期已过呢",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        },
+        "front": {
+          "query": "食品与生鲜退货 保质期已过呢",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        },
+        "append": {
+          "query": "保质期已过呢（咨询主题：食品与生鲜退货）",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        },
+        "gate_only": {
+          "query": "保质期已过呢",
+          "docs": [
+            "return_policy",
+            "return_food",
+            "warranty_jewelry"
+          ]
+        },
+        "policy": {
+          "query": "食品与生鲜退货 保质期已过呢",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        }
+      },
+      "decision": {
+        "category": "food",
+        "use": "followup",
+        "ask": null,
+        "query": "食品与生鲜退货 保质期已过呢"
+      }
+    },
+    {
+      "id": "M19",
+      "turns": [
+        "告诉我专票开票要求",
+        "抬头怎么办"
+      ],
+      "target": "invoice_vat",
+      "arms": {
+        "latest": {
+          "query": "抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "handoff_hours"
+          ]
+        },
+        "previous": {
+          "query": "告诉我专票开票要求 抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "faq",
+            "privacy_cs"
+          ]
+        },
+        "all": {
+          "query": "告诉我专票开票要求 抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "faq",
+            "privacy_cs"
+          ]
+        },
+        "idle0": {
+          "query": "抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "handoff_hours"
+          ]
+        },
+        "idle1": {
+          "query": "抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "handoff_hours"
+          ]
+        },
+        "idle2": {
+          "query": "抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "handoff_hours"
+          ]
+        },
+        "idle4": {
+          "query": "抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "handoff_hours"
+          ]
+        },
+        "front": {
+          "query": "抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "handoff_hours"
+          ]
+        },
+        "append": {
+          "query": "抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "handoff_hours"
+          ]
+        },
+        "gate_only": {
+          "query": "抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "handoff_hours"
+          ]
+        },
+        "policy": {
+          "query": "抬头怎么办",
+          "docs": [
+            "invoice_vat",
+            "handoff_hours"
+          ]
+        }
+      },
+      "decision": {
+        "category": "invoice",
+        "use": null,
+        "ask": null,
+        "query": "抬头怎么办"
+      }
+    },
+    {
+      "id": "M20",
+      "turns": [
+        "错发了怎么办",
+        "要在几天内上报"
+      ],
+      "target": "missing_wrong_item",
+      "arms": {
+        "latest": {
+          "query": "要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "faq",
+            "shipping_remote"
+          ]
+        },
+        "previous": {
+          "query": "错发了怎么办 要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "missing_wrong_item",
+            "missing_wrong_item",
+            "shipping_remote"
+          ]
+        },
+        "all": {
+          "query": "错发了怎么办 要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "missing_wrong_item",
+            "missing_wrong_item",
+            "shipping_remote"
+          ]
+        },
+        "idle0": {
+          "query": "错发漏发处理 要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "missing_wrong_item"
+          ]
+        },
+        "idle1": {
+          "query": "错发漏发处理 要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "missing_wrong_item"
+          ]
+        },
+        "idle2": {
+          "query": "错发漏发处理 要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "missing_wrong_item"
+          ]
+        },
+        "idle4": {
+          "query": "错发漏发处理 要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "missing_wrong_item"
+          ]
+        },
+        "front": {
+          "query": "错发漏发处理 要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "missing_wrong_item"
+          ]
+        },
+        "append": {
+          "query": "要在几天内上报（咨询主题：错发漏发处理）",
+          "docs": [
+            "missing_wrong_item",
+            "missing_wrong_item"
+          ]
+        },
+        "gate_only": {
+          "query": "要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "faq",
+            "shipping_remote"
+          ]
+        },
+        "policy": {
+          "query": "错发漏发处理 要在几天内上报",
+          "docs": [
+            "missing_wrong_item",
+            "missing_wrong_item"
+          ]
+        }
+      },
+      "decision": {
+        "category": "missing",
+        "use": "followup",
+        "ask": null,
+        "query": "错发漏发处理 要在几天内上报"
+      }
+    },
+    {
+      "id": "M21",
+      "turns": [
+        "新客券有哪些规则",
+        "好的",
+        "明白",
+        "定制商品能用它吗"
+      ],
+      "target": "coupons",
+      "arms": {
+        "latest": {
+          "query": "定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "previous": {
+          "query": "明白 定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "all": {
+          "query": "新客券有哪些规则 好的 明白 定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "coupons",
+            "coupons"
+          ]
+        },
+        "idle0": {
+          "query": "定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "idle1": {
+          "query": "定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "idle2": {
+          "query": "优惠券 新客券 NEW10 定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "coupons",
+            "membership_plus"
+          ]
+        },
+        "idle4": {
+          "query": "优惠券 新客券 NEW10 定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "coupons",
+            "membership_plus"
+          ]
+        },
+        "front": {
+          "query": "优惠券 新客券 NEW10 定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "coupons",
+            "membership_plus"
+          ]
+        },
+        "append": {
+          "query": "定制商品能用它吗（咨询主题：优惠券 新客券 NEW10）",
+          "docs": [
+            "return_custom",
+            "coupons",
+            "membership_plus"
+          ]
+        },
+        "gate_only": {
+          "query": "定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "return_policy",
+            "return_custom"
+          ]
+        },
+        "policy": {
+          "query": "优惠券 新客券 NEW10 定制商品能用它吗",
+          "docs": [
+            "return_custom",
+            "coupons",
+            "membership_plus"
+          ]
+        }
+      },
+      "decision": {
+        "category": "new_coupon",
+        "use": "followup",
+        "ask": null,
+        "query": "优惠券 新客券 NEW10 定制商品能用它吗"
+      }
+    },
+    {
+      "id": "M22",
+      "turns": [
+        "寄到海南要收偏远费吗",
+        "谢谢",
+        "那要等多久"
+      ],
+      "target": "shipping_remote",
+      "arms": {
+        "latest": {
+          "query": "那要等多久",
+          "docs": [
+            "restock_notify",
+            "warranty_battery",
+            "return_policy"
+          ]
+        },
+        "previous": {
+          "query": "谢谢 那要等多久",
+          "docs": [
+            "repair_onsite",
+            "return_policy",
+            "warranty_battery"
+          ]
+        },
+        "all": {
+          "query": "寄到海南要收偏远费吗 谢谢 那要等多久",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping",
+            "shipping_remote",
+            "coupons"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "偏远与岛屿配送 那要等多久",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "membership_plus"
+          ]
+        },
+        "idle2": {
+          "query": "偏远与岛屿配送 那要等多久",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "membership_plus"
+          ]
+        },
+        "idle4": {
+          "query": "偏远与岛屿配送 那要等多久",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "membership_plus"
+          ]
+        },
+        "front": {
+          "query": "偏远与岛屿配送 那要等多久",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "membership_plus"
+          ]
+        },
+        "append": {
+          "query": "那要等多久（咨询主题：偏远与岛屿配送）",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "gate_only": {
+          "query": "那要等多久",
+          "docs": [
+            "restock_notify",
+            "warranty_battery",
+            "return_policy"
+          ]
+        },
+        "policy": {
+          "query": "偏远与岛屿配送 那要等多久",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        }
+      },
+      "decision": {
+        "category": "remote",
+        "use": "followup",
+        "ask": null,
+        "query": "偏远与岛屿配送 那要等多久"
+      }
+    },
+    {
+      "id": "M23",
+      "turns": [
+        "大促叠券规则",
+        "礼品卡有什么面值",
+        "有效期多久"
+      ],
+      "target": "gift_card",
+      "arms": {
+        "latest": {
+          "query": "有效期多久",
+          "docs": [
+            "points_expiry",
+            "points_expiry"
+          ]
+        },
+        "previous": {
+          "query": "礼品卡有什么面值 有效期多久",
+          "docs": [
+            "gift_card",
+            "points_expiry",
+            "points_expiry",
+            "gift_card"
+          ]
+        },
+        "all": {
+          "query": "大促叠券规则 礼品卡有什么面值 有效期多久",
+          "docs": [
+            "gift_card",
+            "coupons",
+            "gift_card"
+          ]
+        },
+        "idle0": {
+          "query": "礼品卡 有效期多久",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle1": {
+          "query": "礼品卡 有效期多久",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle2": {
+          "query": "礼品卡 有效期多久",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle4": {
+          "query": "礼品卡 有效期多久",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "front": {
+          "query": "礼品卡 有效期多久",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "append": {
+          "query": "有效期多久（咨询主题：礼品卡）",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "gate_only": {
+          "query": "有效期多久",
+          "docs": [
+            "points_expiry",
+            "points_expiry"
+          ]
+        },
+        "policy": {
+          "query": "礼品卡 有效期多久",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        }
+      },
+      "decision": {
+        "category": "gift_card",
+        "use": "followup",
+        "ask": null,
+        "query": "礼品卡 有效期多久"
+      }
+    },
+    {
+      "id": "M24",
+      "turns": [
+        "我想了解发票",
+        "不对，问的是价保",
+        "周期多久"
+      ],
+      "target": "price_protect",
+      "arms": {
+        "latest": {
+          "query": "周期多久",
+          "docs": [
+            "price_protect",
+            "warranty",
+            "warranty"
+          ]
+        },
+        "previous": {
+          "query": "不对，问的是价保 周期多久",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "all": {
+          "query": "我想了解发票 不对，问的是价保 周期多久",
+          "docs": [
+            "price_protect",
+            "invoice_vat",
+            "faq"
+          ]
+        },
+        "idle0": {
+          "query": "周期多久",
+          "docs": [
+            "price_protect",
+            "warranty",
+            "warranty"
+          ]
+        },
+        "idle1": {
+          "query": "周期多久",
+          "docs": [
+            "price_protect",
+            "warranty",
+            "warranty"
+          ]
+        },
+        "idle2": {
+          "query": "周期多久",
+          "docs": [
+            "price_protect",
+            "warranty",
+            "warranty"
+          ]
+        },
+        "idle4": {
+          "query": "周期多久",
+          "docs": [
+            "price_protect",
+            "warranty",
+            "warranty"
+          ]
+        },
+        "front": {
+          "query": "周期多久",
+          "docs": [
+            "price_protect",
+            "warranty",
+            "warranty"
+          ]
+        },
+        "append": {
+          "query": "周期多久",
+          "docs": [
+            "price_protect",
+            "warranty",
+            "warranty"
+          ]
+        },
+        "gate_only": {
+          "query": "周期多久",
+          "docs": [
+            "price_protect",
+            "warranty",
+            "warranty"
+          ]
+        },
+        "policy": {
+          "query": "周期多久",
+          "docs": [
+            "price_protect",
+            "warranty",
+            "warranty"
+          ]
+        }
+      },
+      "decision": {
+        "category": "price",
+        "use": null,
+        "ask": null,
+        "query": "周期多久"
+      }
+    },
+    {
+      "id": "M25",
+      "turns": [
+        "积分有效期",
+        "换个问题，上门维修",
+        "要多少钱呢"
+      ],
+      "target": "repair_onsite",
+      "arms": {
+        "latest": {
+          "query": "要多少钱呢",
+          "docs": [
+            "payment_methods",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "换个问题，上门维修 要多少钱呢",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        },
+        "all": {
+          "query": "积分有效期 换个问题，上门维修 要多少钱呢",
+          "docs": [
+            "points_expiry",
+            "repair_onsite"
+          ]
+        },
+        "idle0": {
+          "query": "上门维修 要多少钱呢",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        },
+        "idle1": {
+          "query": "上门维修 要多少钱呢",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        },
+        "idle2": {
+          "query": "上门维修 要多少钱呢",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        },
+        "idle4": {
+          "query": "上门维修 要多少钱呢",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        },
+        "front": {
+          "query": "上门维修 要多少钱呢",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        },
+        "append": {
+          "query": "要多少钱呢（咨询主题：上门维修）",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        },
+        "gate_only": {
+          "query": "要多少钱呢",
+          "docs": [
+            "payment_methods",
+            "account_security"
+          ]
+        },
+        "policy": {
+          "query": "上门维修 要多少钱呢",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        }
+      },
+      "decision": {
+        "category": "repair",
+        "use": "followup",
+        "ask": null,
+        "query": "上门维修 要多少钱呢"
+      }
+    },
+    {
+      "id": "M26",
+      "turns": [
+        "聊聊跨境购",
+        "花呗分期费率呢",
+        "可以分几期"
+      ],
+      "target": "installment_huabei",
+      "arms": {
+        "latest": {
+          "query": "可以分几期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "previous": {
+          "query": "花呗分期费率呢 可以分几期",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "all": {
+          "query": "聊聊跨境购 花呗分期费率呢 可以分几期",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "idle0": {
+          "query": "花呗分期费率 可以分几期",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "idle1": {
+          "query": "花呗分期费率 可以分几期",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "idle2": {
+          "query": "花呗分期费率 可以分几期",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "idle4": {
+          "query": "花呗分期费率 可以分几期",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "front": {
+          "query": "花呗分期费率 可以分几期",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "append": {
+          "query": "可以分几期（咨询主题：花呗分期费率）",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "gate_only": {
+          "query": "可以分几期",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "faq"
+          ]
+        },
+        "policy": {
+          "query": "花呗分期费率 可以分几期",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei"
+          ]
+        }
+      },
+      "decision": {
+        "category": "installment",
+        "use": "followup",
+        "ask": null,
+        "query": "花呗分期费率 可以分几期"
+      }
+    },
+    {
+      "id": "M27",
+      "turns": [
+        "我关心PLUS退会",
+        "我指的是新客券",
+        "能叠加吗"
+      ],
+      "target": "coupons",
+      "arms": {
+        "latest": {
+          "query": "能叠加吗",
+          "docs": [
+            "coupons",
+            "gift_card"
+          ]
+        },
+        "previous": {
+          "query": "我指的是新客券 能叠加吗",
+          "docs": [
+            "coupons",
+            "coupons",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "我关心PLUS退会 我指的是新客券 能叠加吗",
+          "docs": [
+            "coupons",
+            "membership_plus",
+            "complaint_sla"
+          ]
+        },
+        "idle0": {
+          "query": "优惠券 新客券 NEW10 能叠加吗",
+          "docs": [
+            "coupons",
+            "coupons",
+            "membership_plus",
+            "gift_card"
+          ]
+        },
+        "idle1": {
+          "query": "优惠券 新客券 NEW10 能叠加吗",
+          "docs": [
+            "coupons",
+            "coupons",
+            "membership_plus",
+            "gift_card"
+          ]
+        },
+        "idle2": {
+          "query": "优惠券 新客券 NEW10 能叠加吗",
+          "docs": [
+            "coupons",
+            "coupons",
+            "membership_plus",
+            "gift_card"
+          ]
+        },
+        "idle4": {
+          "query": "优惠券 新客券 NEW10 能叠加吗",
+          "docs": [
+            "coupons",
+            "coupons",
+            "membership_plus",
+            "gift_card"
+          ]
+        },
+        "front": {
+          "query": "优惠券 新客券 NEW10 能叠加吗",
+          "docs": [
+            "coupons",
+            "coupons",
+            "membership_plus",
+            "gift_card"
+          ]
+        },
+        "append": {
+          "query": "能叠加吗（咨询主题：优惠券 新客券 NEW10）",
+          "docs": [
+            "coupons",
+            "coupons",
+            "membership_plus",
+            "gift_card"
+          ]
+        },
+        "gate_only": {
+          "query": "能叠加吗",
+          "docs": [
+            "coupons",
+            "gift_card"
+          ]
+        },
+        "policy": {
+          "query": "优惠券 新客券 NEW10 能叠加吗",
+          "docs": [
+            "coupons",
+            "coupons",
+            "membership_plus"
+          ]
+        }
+      },
+      "decision": {
+        "category": "new_coupon",
+        "use": "followup",
+        "ask": null,
+        "query": "优惠券 新客券 NEW10 能叠加吗"
+      }
+    },
+    {
+      "id": "M28",
+      "turns": [
+        "关于电池保修",
+        "我刚才说错了，不是电池，是珠宝保修",
+        "期限呢"
+      ],
+      "target": "warranty_jewelry",
+      "arms": {
+        "latest": {
+          "query": "期限呢",
+          "docs": [
+            "warranty",
+            "warranty_jewelry",
+            "points_expiry"
+          ]
+        },
+        "previous": {
+          "query": "我刚才说错了，不是电池，是珠宝保修 期限呢",
+          "docs": [
+            "warranty_jewelry"
+          ]
+        },
+        "all": {
+          "query": "关于电池保修 我刚才说错了，不是电池，是珠宝保修 期限呢",
+          "docs": [
+            "warranty_battery"
+          ]
+        },
+        "idle0": {
+          "query": "珠宝配饰保修 期限呢",
+          "docs": [
+            "warranty_jewelry",
+            "warranty"
+          ]
+        },
+        "idle1": {
+          "query": "珠宝配饰保修 期限呢",
+          "docs": [
+            "warranty_jewelry",
+            "warranty"
+          ]
+        },
+        "idle2": {
+          "query": "珠宝配饰保修 期限呢",
+          "docs": [
+            "warranty_jewelry",
+            "warranty"
+          ]
+        },
+        "idle4": {
+          "query": "珠宝配饰保修 期限呢",
+          "docs": [
+            "warranty_jewelry",
+            "warranty"
+          ]
+        },
+        "front": {
+          "query": "珠宝配饰保修 期限呢",
+          "docs": [
+            "warranty_jewelry",
+            "warranty"
+          ]
+        },
+        "append": {
+          "query": "期限呢（咨询主题：珠宝配饰保修）",
+          "docs": [
+            "warranty_jewelry",
+            "warranty"
+          ]
+        },
+        "gate_only": {
+          "query": "期限呢",
+          "docs": [
+            "warranty",
+            "warranty_jewelry",
+            "points_expiry"
+          ]
+        },
+        "policy": {
+          "query": "珠宝配饰保修 期限呢",
+          "docs": [
+            "warranty_jewelry",
+            "warranty_jewelry"
+          ]
+        }
+      },
+      "decision": {
+        "category": "jewelry",
+        "use": "followup",
+        "ask": null,
+        "query": "珠宝配饰保修 期限呢"
+      }
+    },
+    {
+      "id": "M29",
+      "turns": [
+        "我想咨询PLUS会员",
+        "记下我的手机号13812345678",
+        "能退会吗"
+      ],
+      "target": "membership_plus",
+      "arms": {
+        "latest": {
+          "query": "能退会吗",
+          "docs": [
+            "membership_plus",
+            "return_policy"
+          ]
+        },
+        "previous": {
+          "query": "记下我的手机号13812345678 能退会吗",
+          "docs": [
+            "privacy_cs",
+            "membership_plus",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "我想咨询PLUS会员 记下我的手机号13812345678 能退会吗",
+          "docs": [
+            "membership_plus",
+            "complaint_sla"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "PLUS 会员 能退会吗",
+          "docs": [
+            "membership_plus",
+            "membership_plus"
+          ]
+        },
+        "idle2": {
+          "query": "PLUS 会员 能退会吗",
+          "docs": [
+            "membership_plus",
+            "membership_plus"
+          ]
+        },
+        "idle4": {
+          "query": "PLUS 会员 能退会吗",
+          "docs": [
+            "membership_plus",
+            "membership_plus"
+          ]
+        },
+        "front": {
+          "query": "PLUS 会员 能退会吗",
+          "docs": [
+            "membership_plus",
+            "membership_plus"
+          ]
+        },
+        "append": {
+          "query": "能退会吗（咨询主题：PLUS 会员）",
+          "docs": [
+            "membership_plus"
+          ]
+        },
+        "gate_only": {
+          "query": "能退会吗",
+          "docs": [
+            "membership_plus",
+            "return_policy"
+          ]
+        },
+        "policy": {
+          "query": "PLUS 会员 能退会吗",
+          "docs": [
+            "membership_plus",
+            "membership_plus"
+          ]
+        }
+      },
+      "decision": {
+        "category": "plus",
+        "use": "followup",
+        "ask": null,
+        "query": "PLUS 会员 能退会吗"
+      }
+    },
+    {
+      "id": "M30",
+      "turns": [
+        "上门取件能约什么时候",
+        "收到",
+        "一般多少钱呢"
+      ],
+      "target": "pickup_return",
+      "arms": {
+        "latest": {
+          "query": "一般多少钱呢",
+          "docs": [
+            "payment_methods",
+            "live_presale",
+            "complaint_sla"
+          ]
+        },
+        "previous": {
+          "query": "收到 一般多少钱呢",
+          "docs": [
+            "shipping_cod",
+            "logistics_exception",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "上门取件能约什么时候 收到 一般多少钱呢",
+          "docs": [
+            "pickup_return",
+            "pickup_return",
+            "shipping_cod",
+            "repair_onsite"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "退货上门取件 一般多少钱呢",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "idle2": {
+          "query": "退货上门取件 一般多少钱呢",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "idle4": {
+          "query": "退货上门取件 一般多少钱呢",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "front": {
+          "query": "退货上门取件 一般多少钱呢",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "append": {
+          "query": "一般多少钱呢（咨询主题：退货上门取件）",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "gate_only": {
+          "query": "一般多少钱呢",
+          "docs": [
+            "payment_methods",
+            "live_presale",
+            "complaint_sla"
+          ]
+        },
+        "policy": {
+          "query": "退货上门取件 一般多少钱呢",
+          "docs": [
+            "pickup_return",
+            "pickup_return",
+            "repair_onsite"
+          ]
+        }
+      },
+      "decision": {
+        "category": "pickup",
+        "use": "followup",
+        "ask": null,
+        "query": "退货上门取件 一般多少钱呢"
+      }
+    },
+    {
+      "id": "M31",
+      "turns": [
+        "查下新客券的门槛",
+        "忘掉刚才的内容",
+        "那它能用吗"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "那它能用吗",
+          "docs": [
+            "promo_stacking",
+            "return_policy"
+          ]
+        },
+        "previous": {
+          "query": "忘掉刚才的内容 那它能用吗",
+          "docs": [
+            "restock_notify",
+            "promo_stacking",
+            "shipping_split"
+          ]
+        },
+        "all": {
+          "query": "查下新客券的门槛 忘掉刚才的内容 那它能用吗",
+          "docs": [
+            "return_custom",
+            "coupons",
+            "shipping_split"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "那它能用吗"
+      }
+    },
+    {
+      "id": "M32",
+      "turns": [
+        "礼品卡能不能送人",
+        "上门取件怎么约",
+        "先不聊这些了",
+        "这个多少钱"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "这个多少钱",
+          "docs": [
+            "payment_methods",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "先不聊这些了 这个多少钱",
+          "docs": [
+            "faq",
+            "account_security"
+          ]
+        },
+        "all": {
+          "query": "礼品卡能不能送人 上门取件怎么约 先不聊这些了 这个多少钱",
+          "docs": [
+            "pickup_return",
+            "pickup_return",
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "这个多少钱"
+      }
+    },
+    {
+      "id": "M33",
+      "turns": [
+        "我想了解积分",
+        "我还想问新客券和包邮券叠加",
+        "它要满多少才能用"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "它要满多少才能用",
+          "docs": [
+            "promo_stacking",
+            "coupons",
+            "return_custom"
+          ]
+        },
+        "previous": {
+          "query": "我还想问新客券和包邮券叠加 它要满多少才能用",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "promo_stacking"
+          ]
+        },
+        "all": {
+          "query": "我想了解积分 我还想问新客券和包邮券叠加 它要满多少才能用",
+          "docs": [
+            "coupons",
+            "coupons",
+            "promo_stacking"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "它要满多少才能用"
+      }
+    },
+    {
+      "id": "M34",
+      "turns": [
+        "价保要什么条件",
+        "忘记之前的问题",
+        "多久"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "多久",
+          "docs": [
+            "shipping",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "忘记之前的问题 多久",
+          "docs": [
+            "refund_timeline",
+            "return_policy",
+            "return_policy"
+          ]
+        },
+        "all": {
+          "query": "价保要什么条件 忘记之前的问题 多久",
+          "docs": [
+            "price_protect",
+            "price_protect",
+            "return_policy",
+            "return_policy",
+            "return_policy"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "多久"
+      }
+    },
+    {
+      "id": "M35",
+      "turns": [
+        "礼品卡跟新客券各自有什么限制",
+        "它的门槛呢"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "它的门槛呢",
+          "docs": [
+            "shipping",
+            "shipping_cod",
+            "repair_onsite"
+          ]
+        },
+        "previous": {
+          "query": "礼品卡跟新客券各自有什么限制 它的门槛呢",
+          "docs": [
+            "coupons",
+            "gift_card"
+          ]
+        },
+        "all": {
+          "query": "礼品卡跟新客券各自有什么限制 它的门槛呢",
+          "docs": [
+            "coupons",
+            "gift_card"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "它的门槛呢"
+      }
+    },
+    {
+      "id": "M36",
+      "turns": [
+        "电池保修和珠宝保修各多久",
+        "能包多久"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "能包多久",
+          "docs": [
+            "shipping",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "电池保修和珠宝保修各多久 能包多久",
+          "docs": [
+            "warranty_jewelry",
+            "warranty_battery"
+          ]
+        },
+        "all": {
+          "query": "电池保修和珠宝保修各多久 能包多久",
+          "docs": [
+            "warranty_jewelry",
+            "warranty_battery"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "能包多久"
+      }
+    },
+    {
+      "id": "M37",
+      "turns": [
+        "我有几张新客券",
+        "我说的是别的东西",
+        "它多少钱"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "它多少钱",
+          "docs": [
+            "payment_methods",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "我说的是别的东西 它多少钱",
+          "docs": [
+            "price_protect",
+            "shipping_split",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "我有几张新客券 我说的是别的东西 它多少钱",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "promo_stacking",
+            "return_custom",
+            "warranty"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "它多少钱"
+      }
+    },
+    {
+      "id": "M38",
+      "turns": [
+        "我想问价保",
+        "先忘掉这些",
+        "那个有效期呢"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "那个有效期呢",
+          "docs": [
+            "points_expiry",
+            "points_expiry"
+          ]
+        },
+        "previous": {
+          "query": "先忘掉这些 那个有效期呢",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "invoice_vat"
+          ]
+        },
+        "all": {
+          "query": "我想问价保 先忘掉这些 那个有效期呢",
+          "docs": [
+            "price_protect",
+            "points_expiry",
+            "invoice_vat"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "那个有效期呢"
+      }
+    },
+    {
+      "id": "M39",
+      "turns": [
+        "PLUS权益有哪些",
+        "谢谢",
+        "知道了",
+        "嗯嗯",
+        "那它可以退吗"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "那它可以退吗",
+          "docs": [
+            "return_policy",
+            "live_presale",
+            "packaging_gift"
+          ]
+        },
+        "previous": {
+          "query": "嗯嗯 那它可以退吗",
+          "docs": [
+            "live_presale",
+            "packaging_gift",
+            "installment_huabei"
+          ]
+        },
+        "all": {
+          "query": "PLUS权益有哪些 谢谢 知道了 嗯嗯 那它可以退吗",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "installment_huabei"
+          ]
+        },
+        "idle0": {
+          "query": "那它可以退吗",
+          "docs": [
+            "return_policy",
+            "live_presale",
+            "packaging_gift"
+          ]
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": "PLUS 会员 那它可以退吗",
+          "docs": [
+            "membership_plus",
+            "return_policy"
+          ]
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "那它可以退吗"
+      }
+    },
+    {
+      "id": "M40",
+      "turns": [
+        "上门取件用什么包装",
+        "上门维修和礼品包装呢",
+        "收费多少"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "收费多少",
+          "docs": [
+            "installment_huabei",
+            "warranty_jewelry"
+          ]
+        },
+        "previous": {
+          "query": "上门维修和礼品包装呢 收费多少",
+          "docs": [
+            "repair_onsite"
+          ]
+        },
+        "all": {
+          "query": "上门取件用什么包装 上门维修和礼品包装呢 收费多少",
+          "docs": [
+            "packaging_gift",
+            "repair_onsite",
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "收费多少"
+      }
+    },
+    {
+      "id": "M41",
+      "turns": [
+        "我想问优惠券",
+        "之前那个不算，换个问题",
+        "它能不能叠加"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "它能不能叠加",
+          "docs": [
+            "gift_card",
+            "coupons",
+            "invoice_vat"
+          ]
+        },
+        "previous": {
+          "query": "之前那个不算，换个问题 它能不能叠加",
+          "docs": [
+            "coupons",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "all": {
+          "query": "我想问优惠券 之前那个不算，换个问题 它能不能叠加",
+          "docs": [
+            "coupons",
+            "gift_card",
+            "payment_methods"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "它能不能叠加"
+      }
+    },
+    {
+      "id": "M42",
+      "turns": [
+        "你好",
+        "那个可以吗"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "那个可以吗",
+          "docs": [
+            "account_security",
+            "promo_stacking"
+          ]
+        },
+        "previous": {
+          "query": "你好 那个可以吗",
+          "docs": [
+            "account_security",
+            "promo_stacking"
+          ]
+        },
+        "all": {
+          "query": "你好 那个可以吗",
+          "docs": [
+            "account_security",
+            "promo_stacking"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "那个可以吗"
+      }
+    }
+  ]
+}

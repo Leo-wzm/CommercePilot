@@ -2,15 +2,14 @@
 
 from __future__ import annotations
 
-import json
 import time
 
-from pydantic import BaseModel, Field
-
+from app.agents.nodes.policy_evidence import AnswerPayload, fallback_clause
 from app.agents.state import AgentState
 from app.core.enums import RetrievalStrategy
 from app.core.exceptions import LLMOutputError, LLMProviderError
-from app.memory.context import project_result
+from app.memory.aggregates import incomplete
+from app.memory.context import render_observations
 from app.prompts.answer import ANSWER_SYSTEM, ANSWER_USER
 from app.providers.base import LLMProvider
 from app.providers.fake import OfflineLLMProvider
@@ -19,13 +18,9 @@ from app.schemas.common import LatencyBreakdown, TokenUsage
 from app.schemas.retrieval import Citation
 
 
-class AnswerPayload(BaseModel):
-    answer: str
-    citation_chunk_ids: list[str] = Field(default_factory=list)
-    refused: bool = False
-
-
-async def generate_node(state: AgentState, llm: LLMProvider) -> dict:
+async def generate_node(
+    state: AgentState, llm: LLMProvider, *, literal_fallback: bool = True
+) -> dict:
     started = time.perf_counter()
     chunks = (state.get("retrieved_chunks") or [])[:6]
     tools = state.get("tool_results") or []
@@ -49,11 +44,12 @@ async def generate_node(state: AgentState, llm: LLMProvider) -> dict:
             "final_answer": "暂时无法完成该操作或查询，请核对订单信息或转人工。",
             "citations": [],
         }
-    evidence = (
-        "\n\n".join(f"[{c.chunk_id}] {c.title}\n{c.content}" for c in chunks[:6]) or "(无检索结果)"
-    )
+    evidence = "\n\n".join(f"[{c.chunk_id}] {c.index_text}" for c in chunks[:6]) or "(无检索结果)"
     tool_text = (
-        json.dumps(project_result([t.model_dump() for t in tools]), ensure_ascii=False)
+        render_observations(
+            [t.model_dump(mode="json") for t in tools],
+            state.get("resolved_query") or state["user_query"],
+        )
         if tools
         else "(无)"
     )
@@ -79,7 +75,7 @@ async def generate_node(state: AgentState, llm: LLMProvider) -> dict:
         {
             "role": "user",
             "content": ANSWER_USER.format(
-                query=state["user_query"],
+                query=state.get("resolved_query") or state["user_query"],
                 intent=intent.label.value if intent else "unknown",
                 strategy=strategy.value,
                 evidence=evidence,
@@ -87,6 +83,7 @@ async def generate_node(state: AgentState, llm: LLMProvider) -> dict:
             ),
         },
     ]
+    usage = TokenUsage()
     try:
         response = await llm.generate(
             messages,
@@ -94,14 +91,19 @@ async def generate_node(state: AgentState, llm: LLMProvider) -> dict:
             max_tokens=700,
             response_format={"type": "json_object"},
         )
-        payload = parse_model(response.content, AnswerPayload)
         usage = response.usage
+        payload = parse_model(response.content, AnswerPayload)
     except (LLMProviderError, LLMOutputError):
-        payload = AnswerPayload(
-            answer=_extractive_fallback(state["user_query"], evidence, tool_text),
-            citation_chunk_ids=[chunks[0].chunk_id] if chunks else [],
-        )
-        usage = TokenUsage()
+        policy = (
+            strategy in {RetrievalStrategy.SINGLE, RetrievalStrategy.MULTI} or bool(tools)
+        ) and all(t.name == "search_knowledge" for t in tools)
+        if literal_fallback and policy:
+            payload = fallback_clause(state)
+        else:
+            payload = AnswerPayload(
+                answer=_extractive_fallback(state["user_query"], evidence, tool_text),
+                citation_chunk_ids=[chunks[0].chunk_id] if chunks else [],
+            )
     citations = [
         Citation(
             document_id=chunk.document_id,
@@ -158,6 +160,13 @@ def _offline_answer(state: AgentState) -> tuple[str, set[str]]:
         if not result.success:
             continue
         data = result.output
+        if result.name in {
+            "track_shipment",
+            "get_refund_status",
+            "get_order_items",
+            "get_order",
+        } and incomplete(result.model_dump(mode="json")):
+            return "本次只拿到部分记录，暂时无法确认完整进度或数量，请稍后重试。", set()
         if result.name == "cancel_order":
             return f"订单 {data.get('order_id', '')} 已取消。", set()
         if result.name == "create_refund_request":
@@ -215,6 +224,41 @@ def _offline_answer(state: AgentState) -> tuple[str, set[str]]:
     chunks = state.get("retrieved_chunks") or []
     if chunks:
         chunk = chunks[0]
+        # The offline path has no synthesis step. For a duration and a coverage
+        # condition, quote both sections of the same publication together.
+        query = state.get("resolved_query") or state["user_query"]
+        if (
+            ("保修" in query or "质保" in query)
+            and any(
+                word in query
+                for word in (
+                    "多久",
+                    "多长",
+                    "期限",
+                    "几年",
+                    "几个月",
+                    "几天",
+                    "多少天",
+                    "多少年",
+                    "多少个月",
+                )
+            )
+            and chunk.section in {"期限", "范围"}
+            and chunk.knowledge_version
+        ):
+            sibling = "范围" if chunk.section == "期限" else "期限"
+            other = [
+                c
+                for c in chunks[:6]
+                if c.section == sibling
+                and c.document_id == chunk.document_id
+                and c.knowledge_version == chunk.knowledge_version
+                and c.policy_version == chunk.policy_version
+            ]
+            if len(other) == 1 and other[0].chunk_id != chunk.chunk_id:
+                group = sorted([chunk, other[0]], key=lambda c: c.section != "期限")
+                extracts = "\n".join(f"- {c.section} · {c.content[:220]}" for c in group)
+                return "以下为同一份保修政策的原文节选。\n" + extracts, {c.chunk_id for c in group}
         if (
             chunk.section
             and any(c.isdigit() for c in chunk.section)

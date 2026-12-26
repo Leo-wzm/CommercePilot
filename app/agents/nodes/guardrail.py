@@ -9,8 +9,9 @@ from app.guardrails.injection import detect_prompt_injection
 
 async def guardrail_node(state: AgentState) -> dict:
     try:
-        detect_prompt_injection(state["user_query"])
-        assert_in_scope(state["user_query"])
+        original = state.get("original_query") or state["user_query"]
+        detect_prompt_injection(original)
+        assert_in_scope(original)
     except GuardrailError as exc:
         return {
             "refused": True,

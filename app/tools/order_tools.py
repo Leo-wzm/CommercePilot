@@ -53,5 +53,8 @@ class GetOrderItemsTool(RepositoryBackedTool, Tool):
         return ToolResult(
             name=self.name,
             success=True,
-            output={"items": [item.model_dump() for item in order.items]},
+            output={
+                "order_id": order.order_id,
+                "items": [item.model_dump() for item in order.items],
+            },
         )

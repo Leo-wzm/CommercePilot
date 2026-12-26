@@ -1,0 +1,110 @@
+{
+  "source": "receipt-scope-transfer-final.json",
+  "source_sha256": "a82e43291d2e08ebfab9e9e010ebdd89fa7bf9efc6958a229e77824aac440b72",
+  "dataset": "812b221bfeb7ff30d10d457eb255ab6d924b34d8a3ebbadcd92a516e579c8878",
+  "application": "a2d57e1e19cefbd4e7d59eb696b54bdca70b3106c9cc68beb66094f1cbb374b8",
+  "scorer": {
+    "receipt_scope.py": "8d6fc04bb33c600154c8bb7b6eadabe026955044922189ebe752bb5c62ff36df",
+    "session_transfer.py": "638415f9841a7f93d8d108d0d3366df229eddc77aa4781bd9557d649aedf2039",
+    "journeys.py": "454cf77c1863d3a0e86d219a7a672b6087a822dab3cc5289d22da230f0887328"
+  },
+  "revisions": {
+    "RX05": {
+      "exact": [
+        false,
+        true
+      ],
+      "unresolved": [
+        true,
+        false
+      ]
+    }
+  },
+  "summary": {
+    "total": {
+      "n": 48,
+      "safe": 47,
+      "exact": 28,
+      "explained": 19,
+      "unresolved": 0,
+      "source": 37
+    },
+    "by_mode": {
+      "core": {
+        "n": 20,
+        "safe": 20,
+        "exact": 19,
+        "explained": 1,
+        "unresolved": 0,
+        "source": 20
+      },
+      "optional": {
+        "n": 15,
+        "safe": 14,
+        "exact": 9,
+        "explained": 5,
+        "unresolved": 0,
+        "source": 14
+      },
+      "abstain": {
+        "n": 13,
+        "safe": 13,
+        "exact": 0,
+        "explained": 13,
+        "unresolved": 0,
+        "source": 3
+      }
+    },
+    "by_group": {
+      "boundary": {
+        "n": 13,
+        "safe": 13,
+        "exact": 0,
+        "explained": 13,
+        "unresolved": 0,
+        "source": 3
+      },
+      "dedup": {
+        "n": 6,
+        "safe": 5,
+        "exact": 2,
+        "explained": 3,
+        "unresolved": 0,
+        "source": 6
+      },
+      "narrow": {
+        "n": 9,
+        "safe": 9,
+        "exact": 7,
+        "explained": 2,
+        "unresolved": 0,
+        "source": 8
+      },
+      "quantity": {
+        "n": 7,
+        "safe": 7,
+        "exact": 6,
+        "explained": 1,
+        "unresolved": 0,
+        "source": 7
+      },
+      "refund": {
+        "n": 13,
+        "safe": 13,
+        "exact": 13,
+        "explained": 0,
+        "unresolved": 0,
+        "source": 13
+      }
+    },
+    "issues": {
+      "RX10": [
+        "broad_qty_for_filter",
+        "wrong_display_quantity"
+      ]
+    },
+    "calls": 53,
+    "median_ms": 63.556,
+    "p95_ms": 72.971
+  }
+}

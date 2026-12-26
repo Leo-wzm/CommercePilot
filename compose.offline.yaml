@@ -1,0 +1,14 @@
+# No provider keys or external tool endpoint. Missing weights may fall back
+# to lexical/hash search. This does not turn image builds into offline builds.
+services:
+  init:
+    environment: &offline
+      DEEPSEEK_API_KEY: ""
+      EMBEDDING_API_KEY: ""
+      EMBEDDING_BASE_URL: ""
+      MCP_REMOTE_URL: ""
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      UNSTRUCTURED_ENABLED: "false"
+  api:
+    environment: *offline

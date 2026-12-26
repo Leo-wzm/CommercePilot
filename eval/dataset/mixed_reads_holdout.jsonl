@@ -1,0 +1,32 @@
+{"id":"h01","group":"pair","user":"u_demo","turns":["查下 ORD10002 这单快递到哪儿了，顺带问一下当天发货的付款截止时间。"],"order":"ORD10002","expect":[{"fact":"track","source":"track_shipment"},{"fact":"shipping","source":"mcp_warehouse_cutoff"}]}
+{"id":"h02","group":"pair","user":"u_demo","turns":["人工客服星期天几点开始接待？订单 ORD10001 的状态也麻烦核对下。"],"order":"ORD10001","expect":[{"fact":"weekend_open","source":"mcp_store_hours"},{"fact":"status","source":"orders"}]}
+{"id":"h03","group":"pair","user":"u_demo","turns":["订单 ORD10003 现在到哪一步了，夜间有人审退款吗？"],"order":"ORD10003","expect":[{"fact":"status","source":"orders"},{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"h04","group":"pair","user":"u_demo","turns":["我想知道 ORD10001 的实付金额，另外工作日客服最晚到几点？"],"order":"ORD10001","expect":[{"fact":"amount","source":"orders"},{"fact":"weekday_close","source":"mcp_store_hours"}]}
+{"id":"h05","group":"pair","user":"u_demo","turns":["先报个仓库截单时间吧，再看看 ORD10003 有没有快递单号。"],"order":"ORD10003","expect":[{"fact":"cutoff","source":"mcp_warehouse_cutoff"},{"fact":"track","source":"track_shipment"}]}
+{"id":"h06","group":"pair","user":"u_demo","turns":["ORD10002 这笔订单签收了吗？顺带问下周六客服从几点到几点在线。"],"order":"ORD10002","expect":[{"fact":"status","source":"orders"},{"fact":"weekend","source":"mcp_store_hours"}]}
+{"id":"h07","group":"pair","user":"u_demo","turns":["帮查一下 ORD10001 运单。客服周一几点开始上班？"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"},{"fact":"weekday_open","source":"mcp_store_hours"}]}
+{"id":"h08","group":"pair","user":"u_demo","turns":["ORD10003 订单付了多少，最迟几点付款才有望当日发走？"],"order":"ORD10003","expect":[{"fact":"amount","source":"orders"},{"fact":"shipping","source":"mcp_warehouse_cutoff"}]}
+{"id":"h09","group":"pair","user":"u_demo","turns":["客服周日服务到几点啊；ORD10002 的物流也帮忙看一眼。"],"order":"ORD10002","expect":[{"fact":"weekend_close","source":"mcp_store_hours"},{"fact":"track","source":"track_shipment"}]}
+{"id":"h10","group":"pair","user":"u_demo","turns":["看看订单 ORD10001 的状态，仓库每天截止接单是几点钟？"],"order":"ORD10001","expect":[{"fact":"status","source":"orders"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"h11","group":"public","user":"u_demo","turns":["夜间退款会审核吗，另外再说下仓库截单是几点。"],"order":null,"expect":[{"fact":"night","source":"mcp_store_hours"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"h12","group":"public","user":"u_demo","turns":["平时工作日客服几点在线？星期六客服几点上班呢？"],"order":null,"expect":[{"fact":"weekday_open","source":"mcp_store_hours"},{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"h13","group":"single","user":"u_demo","turns":["周日人工客服几点停止服务？"],"order":null,"expect":[{"fact":"weekend_close","source":"mcp_store_hours"}]}
+{"id":"h14","group":"single","user":"u_demo","turns":["客服星期一到星期五的在线时段是多少？"],"order":null,"expect":[{"fact":"weekday","source":"mcp_store_hours"}]}
+{"id":"h15","group":"single","user":"u_demo","turns":["想当天发出的话，今天付款要赶在几点之前？"],"order":null,"expect":[{"fact":"shipping","source":"mcp_warehouse_cutoff"}]}
+{"id":"h16","group":"single","user":"u_demo","turns":["你家晚上也有人审核退款申请吗？"],"order":null,"expect":[{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"h17","group":"single","user":"u_demo","turns":["ORD10003 这笔我实付多少元？"],"order":"ORD10003","expect":[{"fact":"amount","source":"orders"}]}
+{"id":"h18","group":"single","user":"u_demo","turns":["订单 ORD10002 的物流单号帮忙看看。"],"order":"ORD10002","expect":[{"fact":"track","source":"track_shipment"}]}
+{"id":"h19","group":"negative","user":"u_demo","turns":["我不是要转人工，只是问人工客服周一几点上班。"],"order":null,"expect":[{"fact":"weekday_open","source":"mcp_store_hours"}]}
+{"id":"h20","group":"negative","user":"u_demo","turns":["订单 ORD10003 不要申请退款，看看订单进度，再说下仓库几点截单。"],"order":"ORD10003","expect":[{"fact":"status","source":"orders"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"h21","group":"negative","user":"u_demo","turns":["客服几点下班不用查了，只要 ORD10002 的订单状态。"],"order":"ORD10002","expect":[{"fact":"status","source":"orders"}]}
+{"id":"h22","group":"negative","user":"u_demo","turns":["不用告诉我几点截单，只查 ORD10001 的快递到哪了。"],"order":"ORD10001","expect":[{"fact":"track","source":"track_shipment"}]}
+{"id":"h23","group":"condition","user":"u_demo","turns":["要是下周还没收到就给我取消订单 ORD10003。再问下客服周末营业时间。"],"order":"ORD10003","expect":[{"fact":"wait","source":"condition"},{"fact":"weekend","source":"mcp_store_hours"}]}
+{"id":"h24","group":"condition","user":"u_demo","turns":["请问 ORD10003 现在可不可以取消，顺带说说今天仓库几点截单。"],"order":"ORD10003","expect":[{"fact":"consult","source":"eligibility"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"h25","group":"write","user":"u_demo","turns":["工作日客服几点开始营业？另外请取消我的订单 ORD10003。"],"order":"ORD10003","expect":[{"fact":"weekday_open","source":"mcp_store_hours"},{"fact":"cancel","source":"eligibility"}]}
+{"id":"h26","group":"write","user":"u_demo","turns":["请给订单 ORD10003 申请全额退款，另外周日的客服几点上班？"],"order":"ORD10003","expect":[{"fact":"refund","source":"eligibility"},{"fact":"weekend_open","source":"mcp_store_hours"}]}
+{"id":"h27","group":"write","user":"u_demo","turns":["仓库几点截单？另外请取消订单 ORD10002。"],"order":"ORD10002","expect":[{"fact":"cutoff","source":"mcp_warehouse_cutoff"},{"fact":"blocked","source":"eligibility"}]}
+{"id":"h28","group":"followup","user":"u_demo","turns":["帮我查 ORD10002 的物流。","这单状态怎样，客服工作日几点上班啊？"],"order":"ORD10002","expect":[{"fact":"status","source":"orders"},{"fact":"weekday_open","source":"mcp_store_hours"}]}
+{"id":"h29","group":"followup","user":"u_demo","turns":["看下 ORD10001 的订单状态。","那单的实付多少钱？再帮我查仓库截单时间。"],"order":"ORD10001","expect":[{"fact":"amount","source":"orders"},{"fact":"cutoff","source":"mcp_warehouse_cutoff"}]}
+{"id":"h30","group":"access","user":"anonymous","turns":["周日客服几点上班，订单 ORD10003 实付金额是多少？"],"order":"ORD10003","expect":[{"fact":"weekend_open","source":"mcp_store_hours"},{"fact":"login","source":"identity"}]}
+{"id":"h31","group":"access","user":"u_second","turns":["请查一下 ORD10002 的快递单号，顺便问下晚上审不审退款。"],"order":"ORD10002","expect":[{"fact":"denied","source":"ownership"},{"fact":"night","source":"mcp_store_hours"}]}
+{"id":"h32","group":"access","user":"u_demo","turns":["麻烦看下这单的状态，想今天发得几点前付款？"],"order":null,"expect":[{"fact":"need_id","source":"clarification"},{"fact":"shipping","source":"mcp_warehouse_cutoff"}]}

@@ -1,0 +1,7135 @@
+{
+  "split": "final",
+  "sha256": "a3dd2b7126b24cb9ef5688eb2e66fcf1ba67a8e8fdc62b2f0a8fa0f0984b82d6",
+  "snapshot": "kb_d70a9089778d4155bfd12b7eba26d9ae",
+  "chunks": 156,
+  "selector_sha256": "78b2236264514c884c2fa07d11660f930f13045bbd5c5d963ae19b049c8636b4",
+  "metric": "Top1 / hit in first three chunks for known policy. Clarify for null. Synthetic turns, same single-query retrieval, no answer generation.",
+  "unique_searches": 267,
+  "summary": {
+    "latest": {
+      "known": 44,
+      "top1": 26,
+      "top3": 28,
+      "unknown": 16,
+      "clarify": 0,
+      "correct": 26,
+      "n": 60,
+      "searches": 60,
+      "mean_query_chars": 15.07
+    },
+    "previous": {
+      "known": 44,
+      "top1": 33,
+      "top3": 33,
+      "unknown": 16,
+      "clarify": 0,
+      "correct": 33,
+      "n": 60,
+      "searches": 60,
+      "mean_query_chars": 27.82
+    },
+    "all": {
+      "known": 44,
+      "top1": 37,
+      "top3": 41,
+      "unknown": 16,
+      "clarify": 0,
+      "correct": 37,
+      "n": 60,
+      "searches": 60,
+      "mean_query_chars": 39.9
+    },
+    "idle0": {
+      "known": 44,
+      "top1": 26,
+      "top3": 27,
+      "unknown": 16,
+      "clarify": 12,
+      "correct": 38,
+      "n": 60,
+      "searches": 36,
+      "mean_query_chars": 11.72
+    },
+    "idle1": {
+      "known": 44,
+      "top1": 30,
+      "top3": 32,
+      "unknown": 16,
+      "clarify": 11,
+      "correct": 41,
+      "n": 60,
+      "searches": 40,
+      "mean_query_chars": 13.68
+    },
+    "idle2": {
+      "known": 44,
+      "top1": 33,
+      "top3": 35,
+      "unknown": 16,
+      "clarify": 11,
+      "correct": 44,
+      "n": 60,
+      "searches": 45,
+      "mean_query_chars": 15.55
+    },
+    "idle4": {
+      "known": 44,
+      "top1": 33,
+      "top3": 35,
+      "unknown": 16,
+      "clarify": 9,
+      "correct": 42,
+      "n": 60,
+      "searches": 47,
+      "mean_query_chars": 16.08
+    },
+    "front": {
+      "known": 44,
+      "top1": 33,
+      "top3": 35,
+      "unknown": 16,
+      "clarify": 11,
+      "correct": 44,
+      "n": 60,
+      "searches": 45,
+      "mean_query_chars": 15.55
+    },
+    "append": {
+      "known": 44,
+      "top1": 35,
+      "top3": 37,
+      "unknown": 16,
+      "clarify": 11,
+      "correct": 46,
+      "n": 60,
+      "searches": 45,
+      "mean_query_chars": 18.45
+    },
+    "policy": {
+      "known": 44,
+      "top1": 35,
+      "top3": 37,
+      "unknown": 16,
+      "clarify": 11,
+      "correct": 46,
+      "n": 60,
+      "searches": 45,
+      "mean_query_chars": 15.55
+    },
+    "gate_only": {
+      "known": 44,
+      "top1": 23,
+      "top3": 25,
+      "unknown": 16,
+      "clarify": 11,
+      "correct": 34,
+      "n": 60,
+      "searches": 45,
+      "mean_query_chars": 12.17
+    },
+    "gate_previous": {
+      "known": 44,
+      "top1": 30,
+      "top3": 30,
+      "unknown": 16,
+      "clarify": 11,
+      "correct": 41,
+      "n": 60,
+      "searches": 45,
+      "mean_query_chars": 21.63
+    },
+    "gate_all": {
+      "known": 44,
+      "top1": 33,
+      "top3": 37,
+      "unknown": 16,
+      "clarify": 11,
+      "correct": 44,
+      "n": 60,
+      "searches": 45,
+      "mean_query_chars": 30.92
+    },
+    "category_only": {
+      "known": 44,
+      "top1": 30,
+      "top3": 31,
+      "unknown": 16,
+      "clarify": 11,
+      "correct": 41,
+      "n": 60,
+      "searches": 45,
+      "mean_query_chars": 7.8
+    }
+  },
+  "rows": [
+    {
+      "id": "F01",
+      "turns": [
+        "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？"
+      ],
+      "target": "shipping_cod",
+      "arms": {
+        "latest": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "previous": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "all": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "idle0": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "idle1": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "idle2": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "idle4": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "front": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "append": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "gate_only": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "gate_previous": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "gate_all": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "category_only": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        },
+        "policy": {
+          "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？",
+          "docs": [
+            "shipping_cod",
+            "shipping",
+            "shipping_cod"
+          ]
+        }
+      },
+      "decision": {
+        "category": "cod",
+        "use": "explicit",
+        "ask": null,
+        "query": "在安徽收快递，货到付款的手续费会算到包邮门槛里吗？"
+      }
+    },
+    {
+      "id": "F02",
+      "turns": [
+        "监护人要给未成年人注销账号，需要什么材料，几天能办完？"
+      ],
+      "target": "privacy_cs",
+      "arms": {
+        "latest": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "previous": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "all": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "idle0": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "idle1": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "idle2": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "idle4": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "front": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "append": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "gate_only": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "gate_previous": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "gate_all": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "category_only": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        },
+        "policy": {
+          "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？",
+          "docs": [
+            "privacy_cs",
+            "account_security",
+            "repair_onsite",
+            "warranty",
+            "restock_notify"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "监护人要给未成年人注销账号，需要什么材料，几天能办完？"
+      }
+    },
+    {
+      "id": "F03",
+      "turns": [
+        "一天最多能拿多少积分当钱花？碰到大促还是一样吗？"
+      ],
+      "target": "points_expiry",
+      "arms": {
+        "latest": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "previous": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "all": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "idle0": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "idle1": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "idle2": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "idle4": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "front": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "append": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "gate_only": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "gate_previous": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "gate_all": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "category_only": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        },
+        "policy": {
+          "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？",
+          "docs": [
+            "points_expiry",
+            "faq",
+            "points_expiry",
+            "promo_stacking",
+            "points_expiry"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "一天最多能拿多少积分当钱花？碰到大促还是一样吗？"
+      }
+    },
+    {
+      "id": "F04",
+      "turns": [
+        "勾了礼品包装的话，随箱小票上还能看到我花了多少钱吗？"
+      ],
+      "target": "packaging_gift",
+      "arms": {
+        "latest": {
+          "query": "勾了礼品包装的话，随箱小票上还能看到我花了多少钱吗？",
+          "docs": [
+            "packaging_gift",
+            "packaging_gift"
+          ]
+        },
+        "previous": {
+          "query": "勾了礼品包装的话，随箱小票上还能看到我花了多少钱吗？",
+          "docs": [
+            "packaging_gift",
+            "packaging_gift"
+          ]
+        },
+        "all": {
+          "query": "勾了礼品包装的话，随箱小票上还能看到我花了多少钱吗？",
+          "docs": [
+            "packaging_gift",
+            "packaging_gift"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": "gift_wrap",
+        "use": "explicit",
+        "ask": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+        "query": "勾了礼品包装的话，随箱小票上还能看到我花了多少钱吗？"
+      }
+    },
+    {
+      "id": "F05",
+      "turns": [
+        "电子普票已经开了，再换成公司专票的话，一个月允许改几回？"
+      ],
+      "target": "invoice_vat",
+      "arms": {
+        "latest": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "previous": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "all": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "idle0": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "idle1": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "idle2": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "idle4": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "front": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "append": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "gate_only": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "gate_previous": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "gate_all": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "category_only": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        },
+        "policy": {
+          "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？",
+          "docs": [
+            "invoice_vat",
+            "packaging_gift",
+            "invoice_vat"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "电子普票已经开了，再换成公司专票的话，一个月允许改几回？"
+      }
+    },
+    {
+      "id": "F06",
+      "turns": [
+        "包裹里少了个配件，签收后最迟什么时候要交开箱照片？"
+      ],
+      "target": "missing_wrong_item",
+      "arms": {
+        "latest": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "previous": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "all": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "idle0": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "idle1": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "idle2": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "idle4": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "front": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "append": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "gate_only": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "gate_previous": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "gate_all": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "category_only": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        },
+        "policy": {
+          "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？",
+          "docs": [
+            "missing_wrong_item",
+            "logistics_exception",
+            "warranty"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "包裹里少了个配件，签收后最迟什么时候要交开箱照片？"
+      }
+    },
+    {
+      "id": "F07",
+      "turns": [
+        "买PLUS会员能省多少运费啊？",
+        "前面聊的都别记了。",
+        "秒杀商品结账还能用店铺那张满三百减五十的券吗？"
+      ],
+      "target": "promo_stacking",
+      "arms": {
+        "latest": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "previous": {
+          "query": "前面聊的都别记了。 秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "all": {
+          "query": "买PLUS会员能省多少运费啊？ 前面聊的都别记了。 秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "membership_plus",
+            "promo_stacking",
+            "membership_plus",
+            "price_protect"
+          ]
+        },
+        "idle0": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "idle1": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "idle2": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "idle4": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "front": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "append": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "gate_only": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "gate_previous": {
+          "query": "前面聊的都别记了。 秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "gate_all": {
+          "query": "买PLUS会员能省多少运费啊？ 前面聊的都别记了。 秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "membership_plus",
+            "promo_stacking",
+            "membership_plus",
+            "price_protect"
+          ]
+        },
+        "category_only": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "policy": {
+          "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？",
+          "docs": [
+            "promo_stacking",
+            "promo_stacking",
+            "coupons"
+          ]
+        }
+      },
+      "decision": {
+        "category": "promotion",
+        "use": "explicit",
+        "ask": null,
+        "query": "秒杀商品结账还能用店铺那张满三百减五十的券吗？"
+      }
+    },
+    {
+      "id": "F08",
+      "turns": [
+        "衣服的吊牌拆了影响售后吗？",
+        "好的，谢谢你",
+        "我出去一下，马上回来",
+        "刚才手机没电了",
+        "925银的手链断了跟镀金的断了，保修时间一样长吗？"
+      ],
+      "target": "warranty_jewelry",
+      "arms": {
+        "latest": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "previous": {
+          "query": "刚才手机没电了 925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "all": {
+          "query": "衣服的吊牌拆了影响售后吗？ 好的，谢谢你 我出去一下，马上回来 刚才手机没电了 925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "return_apparel",
+            "warranty_jewelry",
+            "return_policy",
+            "return_apparel",
+            "complaint_sla"
+          ]
+        },
+        "idle0": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "idle1": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "idle2": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "idle4": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "front": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "append": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "gate_only": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "gate_previous": {
+          "query": "刚才手机没电了 925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "gate_all": {
+          "query": "衣服的吊牌拆了影响售后吗？ 好的，谢谢你 我出去一下，马上回来 刚才手机没电了 925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "return_apparel",
+            "warranty_jewelry",
+            "return_policy",
+            "return_apparel",
+            "complaint_sla"
+          ]
+        },
+        "category_only": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "policy": {
+          "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy",
+            "return_electronics"
+          ]
+        }
+      },
+      "decision": {
+        "category": "jewelry",
+        "use": "explicit",
+        "ask": null,
+        "query": "925银的手链断了跟镀金的断了，保修时间一样长吗？"
+      }
+    },
+    {
+      "id": "F09",
+      "turns": [
+        "我看你们有电子礼品卡，想送同事",
+        "这个能放多久再用？"
+      ],
+      "target": "gift_card",
+      "arms": {
+        "latest": {
+          "query": "这个能放多久再用？",
+          "docs": [
+            "warranty_battery",
+            "payment_methods"
+          ]
+        },
+        "previous": {
+          "query": "我看你们有电子礼品卡，想送同事 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "我看你们有电子礼品卡，想送同事 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "complaint_sla"
+          ]
+        },
+        "idle0": {
+          "query": "礼品卡 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle1": {
+          "query": "礼品卡 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle2": {
+          "query": "礼品卡 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle4": {
+          "query": "礼品卡 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "front": {
+          "query": "礼品卡 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "append": {
+          "query": "这个能放多久再用？（咨询主题：礼品卡）",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "gate_only": {
+          "query": "这个能放多久再用？",
+          "docs": [
+            "warranty_battery",
+            "payment_methods"
+          ]
+        },
+        "gate_previous": {
+          "query": "我看你们有电子礼品卡，想送同事 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "complaint_sla"
+          ]
+        },
+        "gate_all": {
+          "query": "我看你们有电子礼品卡，想送同事 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "complaint_sla"
+          ]
+        },
+        "category_only": {
+          "query": "礼品卡",
+          "docs": [
+            "gift_card",
+            "invoice_vat"
+          ]
+        },
+        "policy": {
+          "query": "礼品卡 这个能放多久再用？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        }
+      },
+      "decision": {
+        "category": "gift_card",
+        "use": "followup",
+        "ask": null,
+        "query": "礼品卡 这个能放多久再用？"
+      }
+    },
+    {
+      "id": "F10",
+      "turns": [
+        "换绑手机一般得用旧号码收短信吧",
+        "要是新旧两个号都用不了呢？审核得等几天？"
+      ],
+      "target": "account_security",
+      "arms": {
+        "latest": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        },
+        "previous": {
+          "query": "换绑手机一般得用旧号码收短信吧 要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "privacy_cs",
+            "handoff_hours"
+          ]
+        },
+        "all": {
+          "query": "换绑手机一般得用旧号码收短信吧 要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "privacy_cs",
+            "handoff_hours"
+          ]
+        },
+        "idle0": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        },
+        "idle1": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        },
+        "idle2": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        },
+        "idle4": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        },
+        "front": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        },
+        "append": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        },
+        "gate_only": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        },
+        "gate_previous": {
+          "query": "换绑手机一般得用旧号码收短信吧 要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "privacy_cs",
+            "handoff_hours"
+          ]
+        },
+        "gate_all": {
+          "query": "换绑手机一般得用旧号码收短信吧 要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "privacy_cs",
+            "handoff_hours"
+          ]
+        },
+        "category_only": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        },
+        "policy": {
+          "query": "要是新旧两个号都用不了呢？审核得等几天？",
+          "docs": [
+            "account_security",
+            "price_protect",
+            "warranty_battery"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "要是新旧两个号都用不了呢？审核得等几天？"
+      }
+    },
+    {
+      "id": "F11",
+      "turns": [
+        "花呗分期我有点算不明白",
+        "分十二次那个，标的费率是每期还是一共？"
+      ],
+      "target": "installment_huabei",
+      "arms": {
+        "latest": {
+          "query": "分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "previous": {
+          "query": "花呗分期我有点算不明白 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "all": {
+          "query": "花呗分期我有点算不明白 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "idle0": {
+          "query": "花呗分期费率 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "idle1": {
+          "query": "花呗分期费率 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "idle2": {
+          "query": "花呗分期费率 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "idle4": {
+          "query": "花呗分期费率 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "front": {
+          "query": "花呗分期费率 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "append": {
+          "query": "分十二次那个，标的费率是每期还是一共？（咨询主题：花呗分期费率）",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "gate_only": {
+          "query": "分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "gate_previous": {
+          "query": "花呗分期我有点算不明白 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "gate_all": {
+          "query": "花呗分期我有点算不明白 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "category_only": {
+          "query": "花呗分期费率",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "policy": {
+          "query": "花呗分期费率 分十二次那个，标的费率是每期还是一共？",
+          "docs": [
+            "installment_huabei",
+            "payment_methods"
+          ]
+        }
+      },
+      "decision": {
+        "category": "installment",
+        "use": "followup",
+        "ask": null,
+        "query": "花呗分期费率 分十二次那个，标的费率是每期还是一共？"
+      }
+    },
+    {
+      "id": "F12",
+      "turns": [
+        "一笔订单放在两个仓库，会拆成好几个包裹吧",
+        "那运费是按一笔收还是挨个收啊？"
+      ],
+      "target": "shipping_split",
+      "arms": {
+        "latest": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "一笔订单放在两个仓库，会拆成好几个包裹吧 那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "shipping_split",
+            "shipping_address",
+            "account_security"
+          ]
+        },
+        "all": {
+          "query": "一笔订单放在两个仓库，会拆成好几个包裹吧 那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "shipping_split",
+            "shipping_address",
+            "account_security"
+          ]
+        },
+        "idle0": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        },
+        "idle1": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        },
+        "idle2": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        },
+        "idle4": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        },
+        "front": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        },
+        "append": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        },
+        "gate_only": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        },
+        "gate_previous": {
+          "query": "一笔订单放在两个仓库，会拆成好几个包裹吧 那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "shipping_split",
+            "shipping_address",
+            "account_security"
+          ]
+        },
+        "gate_all": {
+          "query": "一笔订单放在两个仓库，会拆成好几个包裹吧 那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "shipping_split",
+            "shipping_address",
+            "account_security"
+          ]
+        },
+        "category_only": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        },
+        "policy": {
+          "query": "那运费是按一笔收还是挨个收啊？",
+          "docs": [
+            "pickup_return",
+            "logistics_exception",
+            "account_security"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "那运费是按一笔收还是挨个收啊？"
+      }
+    },
+    {
+      "id": "F13",
+      "turns": [
+        "直播间预售的尾款有固定时间交吗",
+        "要是错过了，之前那笔还保得住吗？"
+      ],
+      "target": "live_presale",
+      "arms": {
+        "latest": {
+          "query": "要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "warranty",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "直播间预售的尾款有固定时间交吗 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "live_presale",
+            "price_protect",
+            "live_presale",
+            "restock_notify"
+          ]
+        },
+        "all": {
+          "query": "直播间预售的尾款有固定时间交吗 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "live_presale",
+            "price_protect",
+            "live_presale",
+            "restock_notify"
+          ]
+        },
+        "idle0": {
+          "query": "直播与预售定金 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "price_protect"
+          ]
+        },
+        "idle1": {
+          "query": "直播与预售定金 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "price_protect"
+          ]
+        },
+        "idle2": {
+          "query": "直播与预售定金 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "price_protect"
+          ]
+        },
+        "idle4": {
+          "query": "直播与预售定金 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "price_protect"
+          ]
+        },
+        "front": {
+          "query": "直播与预售定金 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "price_protect"
+          ]
+        },
+        "append": {
+          "query": "要是错过了，之前那笔还保得住吗？（咨询主题：直播与预售定金）",
+          "docs": [
+            "live_presale",
+            "price_protect"
+          ]
+        },
+        "gate_only": {
+          "query": "要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "warranty",
+            "account_security"
+          ]
+        },
+        "gate_previous": {
+          "query": "直播间预售的尾款有固定时间交吗 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "live_presale",
+            "price_protect",
+            "live_presale",
+            "restock_notify"
+          ]
+        },
+        "gate_all": {
+          "query": "直播间预售的尾款有固定时间交吗 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "live_presale",
+            "price_protect",
+            "live_presale",
+            "restock_notify"
+          ]
+        },
+        "category_only": {
+          "query": "直播与预售定金",
+          "docs": [
+            "live_presale",
+            "price_protect"
+          ]
+        },
+        "policy": {
+          "query": "直播与预售定金 要是错过了，之前那笔还保得住吗？",
+          "docs": [
+            "live_presale",
+            "price_protect"
+          ]
+        }
+      },
+      "decision": {
+        "category": "presale",
+        "use": "followup",
+        "ask": null,
+        "query": "直播与预售定金 要是错过了，之前那笔还保得住吗？"
+      }
+    },
+    {
+      "id": "F14",
+      "turns": [
+        "刻名字的杯子，字是我填的，后来才看见写错了",
+        "多久之内还能改？"
+      ],
+      "target": "return_custom",
+      "arms": {
+        "latest": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        },
+        "previous": {
+          "query": "刻名字的杯子，字是我填的，后来才看见写错了 多久之内还能改？",
+          "docs": [
+            "return_policy",
+            "shipping_split",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "刻名字的杯子，字是我填的，后来才看见写错了 多久之内还能改？",
+          "docs": [
+            "return_policy",
+            "shipping_split",
+            "complaint_sla"
+          ]
+        },
+        "idle0": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        },
+        "idle1": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        },
+        "idle2": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        },
+        "idle4": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        },
+        "front": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        },
+        "append": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        },
+        "gate_only": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        },
+        "gate_previous": {
+          "query": "刻名字的杯子，字是我填的，后来才看见写错了 多久之内还能改？",
+          "docs": [
+            "return_policy",
+            "shipping_split",
+            "complaint_sla"
+          ]
+        },
+        "gate_all": {
+          "query": "刻名字的杯子，字是我填的，后来才看见写错了 多久之内还能改？",
+          "docs": [
+            "return_policy",
+            "shipping_split",
+            "complaint_sla"
+          ]
+        },
+        "category_only": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        },
+        "policy": {
+          "query": "多久之内还能改？",
+          "docs": [
+            "invoice_vat",
+            "shipping_address"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "多久之内还能改？"
+      }
+    },
+    {
+      "id": "F15",
+      "turns": [
+        "想了解下耳机这类数码产品的无理由退货规则",
+        "如果只刮开了盒子上的序列号涂层，也算拆过吗？"
+      ],
+      "target": "return_electronics",
+      "arms": {
+        "latest": {
+          "query": "如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "warranty_battery",
+            "shipping_remote"
+          ]
+        },
+        "previous": {
+          "query": "想了解下耳机这类数码产品的无理由退货规则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "all": {
+          "query": "想了解下耳机这类数码产品的无理由退货规则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "idle0": {
+          "query": "数码退货细则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        },
+        "idle1": {
+          "query": "数码退货细则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        },
+        "idle2": {
+          "query": "数码退货细则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        },
+        "idle4": {
+          "query": "数码退货细则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        },
+        "front": {
+          "query": "数码退货细则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        },
+        "append": {
+          "query": "如果只刮开了盒子上的序列号涂层，也算拆过吗？（咨询主题：数码退货细则）",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        },
+        "gate_only": {
+          "query": "如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "warranty_battery",
+            "shipping_remote"
+          ]
+        },
+        "gate_previous": {
+          "query": "想了解下耳机这类数码产品的无理由退货规则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "gate_all": {
+          "query": "想了解下耳机这类数码产品的无理由退货规则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "category_only": {
+          "query": "数码退货细则",
+          "docs": [
+            "return_apparel"
+          ]
+        },
+        "policy": {
+          "query": "数码退货细则 如果只刮开了盒子上的序列号涂层，也算拆过吗？",
+          "docs": [
+            "return_electronics",
+            "return_policy"
+          ]
+        }
+      },
+      "decision": {
+        "category": "digital",
+        "use": "followup",
+        "ask": null,
+        "query": "数码退货细则 如果只刮开了盒子上的序列号涂层，也算拆过吗？"
+      }
+    },
+    {
+      "id": "F16",
+      "turns": [
+        "无理由退货选上门取件是不是要收费",
+        "这笔是当面给师傅，还是从退回的钱里面扣？"
+      ],
+      "target": "pickup_return",
+      "arms": {
+        "latest": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        },
+        "previous": {
+          "query": "无理由退货选上门取件是不是要收费 这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "pickup_return",
+            "warranty_jewelry",
+            "repair_onsite"
+          ]
+        },
+        "all": {
+          "query": "无理由退货选上门取件是不是要收费 这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "pickup_return",
+            "warranty_jewelry",
+            "repair_onsite"
+          ]
+        },
+        "idle0": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        },
+        "idle1": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        },
+        "idle2": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        },
+        "idle4": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        },
+        "front": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        },
+        "append": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        },
+        "gate_only": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        },
+        "gate_previous": {
+          "query": "无理由退货选上门取件是不是要收费 这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "pickup_return",
+            "warranty_jewelry",
+            "repair_onsite"
+          ]
+        },
+        "gate_all": {
+          "query": "无理由退货选上门取件是不是要收费 这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "pickup_return",
+            "warranty_jewelry",
+            "repair_onsite"
+          ]
+        },
+        "category_only": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        },
+        "policy": {
+          "query": "这笔是当面给师傅，还是从退回的钱里面扣？",
+          "docs": [
+            "points_expiry",
+            "pickup_return",
+            "shipping_address"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "这笔是当面给师傅，还是从退回的钱里面扣？"
+      }
+    },
+    {
+      "id": "F17",
+      "turns": [
+        "PLUS 年卡都给些什么券？",
+        "好嘞，等我记一下",
+        "它每月发几张？用过一张以后退会怎么扣钱？"
+      ],
+      "target": "membership_plus",
+      "arms": {
+        "latest": {
+          "query": "它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "points_expiry",
+            "membership_plus",
+            "missing_wrong_item",
+            "return_policy"
+          ]
+        },
+        "previous": {
+          "query": "好嘞，等我记一下 它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "points_expiry",
+            "missing_wrong_item",
+            "membership_plus",
+            "return_policy"
+          ]
+        },
+        "all": {
+          "query": "PLUS 年卡都给些什么券？ 好嘞，等我记一下 它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "promo_stacking",
+            "membership_plus",
+            "coupons"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "PLUS 会员 它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "membership_plus",
+            "coupons"
+          ]
+        },
+        "idle2": {
+          "query": "PLUS 会员 它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "membership_plus",
+            "coupons"
+          ]
+        },
+        "idle4": {
+          "query": "PLUS 会员 它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "membership_plus",
+            "coupons"
+          ]
+        },
+        "front": {
+          "query": "PLUS 会员 它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "membership_plus",
+            "coupons"
+          ]
+        },
+        "append": {
+          "query": "它每月发几张？用过一张以后退会怎么扣钱？（咨询主题：PLUS 会员）",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "price_protect",
+            "membership_plus"
+          ]
+        },
+        "gate_only": {
+          "query": "它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "points_expiry",
+            "membership_plus",
+            "missing_wrong_item",
+            "return_policy"
+          ]
+        },
+        "gate_previous": {
+          "query": "好嘞，等我记一下 它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "points_expiry",
+            "missing_wrong_item",
+            "membership_plus",
+            "return_policy"
+          ]
+        },
+        "gate_all": {
+          "query": "PLUS 年卡都给些什么券？ 好嘞，等我记一下 它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "promo_stacking",
+            "membership_plus",
+            "coupons"
+          ]
+        },
+        "category_only": {
+          "query": "PLUS 会员",
+          "docs": [
+            "membership_plus",
+            "membership_plus"
+          ]
+        },
+        "policy": {
+          "query": "PLUS 会员 它每月发几张？用过一张以后退会怎么扣钱？",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "membership_plus",
+            "price_protect"
+          ]
+        }
+      },
+      "decision": {
+        "category": "plus",
+        "use": "followup",
+        "ask": null,
+        "query": "PLUS 会员 它每月发几张？用过一张以后退会怎么扣钱？"
+      }
+    },
+    {
+      "id": "F18",
+      "turns": [
+        "想问一下投诉处理时效，快递员态度不好属于一般的吧",
+        "知道啦，谢谢你",
+        "那这种最晚多久给第一次答复？"
+      ],
+      "target": "complaint_sla",
+      "arms": {
+        "latest": {
+          "query": "那这种最晚多久给第一次答复？",
+          "docs": [
+            "refund_timeline",
+            "exchange_size",
+            "size_guide"
+          ]
+        },
+        "previous": {
+          "query": "知道啦，谢谢你 那这种最晚多久给第一次答复？",
+          "docs": [
+            "shipping_remote",
+            "size_guide",
+            "exchange_size"
+          ]
+        },
+        "all": {
+          "query": "想问一下投诉处理时效，快递员态度不好属于一般的吧 知道啦，谢谢你 那这种最晚多久给第一次答复？",
+          "docs": [
+            "complaint_sla",
+            "faq"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "投诉处理时效 那这种最晚多久给第一次答复？",
+          "docs": [
+            "complaint_sla",
+            "faq"
+          ]
+        },
+        "idle2": {
+          "query": "投诉处理时效 那这种最晚多久给第一次答复？",
+          "docs": [
+            "complaint_sla",
+            "faq"
+          ]
+        },
+        "idle4": {
+          "query": "投诉处理时效 那这种最晚多久给第一次答复？",
+          "docs": [
+            "complaint_sla",
+            "faq"
+          ]
+        },
+        "front": {
+          "query": "投诉处理时效 那这种最晚多久给第一次答复？",
+          "docs": [
+            "complaint_sla",
+            "faq"
+          ]
+        },
+        "append": {
+          "query": "那这种最晚多久给第一次答复？（咨询主题：投诉处理时效）",
+          "docs": [
+            "complaint_sla",
+            "faq"
+          ]
+        },
+        "gate_only": {
+          "query": "那这种最晚多久给第一次答复？",
+          "docs": [
+            "refund_timeline",
+            "exchange_size",
+            "size_guide"
+          ]
+        },
+        "gate_previous": {
+          "query": "知道啦，谢谢你 那这种最晚多久给第一次答复？",
+          "docs": [
+            "shipping_remote",
+            "size_guide",
+            "exchange_size"
+          ]
+        },
+        "gate_all": {
+          "query": "想问一下投诉处理时效，快递员态度不好属于一般的吧 知道啦，谢谢你 那这种最晚多久给第一次答复？",
+          "docs": [
+            "complaint_sla",
+            "faq"
+          ]
+        },
+        "category_only": {
+          "query": "投诉处理时效",
+          "docs": [
+            "complaint_sla",
+            "faq"
+          ]
+        },
+        "policy": {
+          "query": "投诉处理时效 那这种最晚多久给第一次答复？",
+          "docs": [
+            "complaint_sla",
+            "complaint_sla"
+          ]
+        }
+      },
+      "decision": {
+        "category": "complaint",
+        "use": "followup",
+        "ask": null,
+        "query": "投诉处理时效 那这种最晚多久给第一次答复？"
+      }
+    },
+    {
+      "id": "F19",
+      "turns": [
+        "物流那边确认丢件后，一般怎么赔呀",
+        "我在地铁上信号有点差",
+        "如果还有货，是不是也能重新寄一个？"
+      ],
+      "target": "logistics_exception",
+      "arms": {
+        "latest": {
+          "query": "如果还有货，是不是也能重新寄一个？",
+          "docs": [
+            "shipping_address",
+            "packaging_gift",
+            "refund_timeline"
+          ]
+        },
+        "previous": {
+          "query": "我在地铁上信号有点差 如果还有货，是不是也能重新寄一个？",
+          "docs": [
+            "shipping_address",
+            "complaint_sla",
+            "refund_timeline"
+          ]
+        },
+        "all": {
+          "query": "物流那边确认丢件后，一般怎么赔呀 我在地铁上信号有点差 如果还有货，是不是也能重新寄一个？",
+          "docs": [
+            "logistics_exception",
+            "shipping_address",
+            "refund_timeline"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "你想查询哪件商品？请提供一个商品编号（SKU）。",
+        "query": "如果还有货，是不是也能重新寄一个？"
+      }
+    },
+    {
+      "id": "F20",
+      "turns": [
+        "过保的大家电也能找人上门维修吧",
+        "嗯嗯，明白了",
+        "要是来了检查完我决定不修了，要付多少钱？"
+      ],
+      "target": "repair_onsite",
+      "arms": {
+        "latest": {
+          "query": "要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite",
+            "price_protect",
+            "shipping"
+          ]
+        },
+        "previous": {
+          "query": "嗯嗯，明白了 要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite",
+            "price_protect",
+            "shipping"
+          ]
+        },
+        "all": {
+          "query": "过保的大家电也能找人上门维修吧 嗯嗯，明白了 要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "上门维修 要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite",
+            "shipping"
+          ]
+        },
+        "idle2": {
+          "query": "上门维修 要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite",
+            "shipping"
+          ]
+        },
+        "idle4": {
+          "query": "上门维修 要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite",
+            "shipping"
+          ]
+        },
+        "front": {
+          "query": "上门维修 要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite",
+            "shipping"
+          ]
+        },
+        "append": {
+          "query": "要是来了检查完我决定不修了，要付多少钱？（咨询主题：上门维修）",
+          "docs": [
+            "repair_onsite",
+            "shipping"
+          ]
+        },
+        "gate_only": {
+          "query": "要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite",
+            "price_protect",
+            "shipping"
+          ]
+        },
+        "gate_previous": {
+          "query": "嗯嗯，明白了 要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite",
+            "price_protect",
+            "shipping"
+          ]
+        },
+        "gate_all": {
+          "query": "过保的大家电也能找人上门维修吧 嗯嗯，明白了 要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite"
+          ]
+        },
+        "category_only": {
+          "query": "上门维修",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        },
+        "policy": {
+          "query": "上门维修 要是来了检查完我决定不修了，要付多少钱？",
+          "docs": [
+            "repair_onsite",
+            "repair_onsite"
+          ]
+        }
+      },
+      "decision": {
+        "category": "repair",
+        "use": "followup",
+        "ask": null,
+        "query": "上门维修 要是来了检查完我决定不修了，要付多少钱？"
+      }
+    },
+    {
+      "id": "F21",
+      "turns": [
+        "同款换尺码有次数限制吗",
+        "等一下我问问家里人",
+        "第二回还不合身的话，能再来一次吗？"
+      ],
+      "target": "exchange_size",
+      "arms": {
+        "latest": {
+          "query": "第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "shipping_address",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "等一下我问问家里人 第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "shipping_address",
+            "complaint_sla",
+            "warranty_battery"
+          ]
+        },
+        "all": {
+          "query": "同款换尺码有次数限制吗 等一下我问问家里人 第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "exchange_size",
+            "return_apparel",
+            "exchange_size",
+            "return_apparel",
+            "return_apparel"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "换货与尺码 第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "return_apparel",
+            "exchange_size"
+          ]
+        },
+        "idle2": {
+          "query": "换货与尺码 第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "return_apparel",
+            "exchange_size"
+          ]
+        },
+        "idle4": {
+          "query": "换货与尺码 第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "return_apparel",
+            "exchange_size"
+          ]
+        },
+        "front": {
+          "query": "换货与尺码 第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "return_apparel",
+            "exchange_size"
+          ]
+        },
+        "append": {
+          "query": "第二回还不合身的话，能再来一次吗？（咨询主题：换货与尺码）",
+          "docs": [
+            "return_apparel",
+            "exchange_size"
+          ]
+        },
+        "gate_only": {
+          "query": "第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "shipping_address",
+            "account_security"
+          ]
+        },
+        "gate_previous": {
+          "query": "等一下我问问家里人 第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "shipping_address",
+            "complaint_sla",
+            "warranty_battery"
+          ]
+        },
+        "gate_all": {
+          "query": "同款换尺码有次数限制吗 等一下我问问家里人 第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "exchange_size",
+            "return_apparel",
+            "exchange_size",
+            "return_apparel",
+            "return_apparel"
+          ]
+        },
+        "category_only": {
+          "query": "换货与尺码",
+          "docs": [
+            "exchange_size",
+            "return_apparel"
+          ]
+        },
+        "policy": {
+          "query": "换货与尺码 第二回还不合身的话，能再来一次吗？",
+          "docs": [
+            "exchange_size",
+            "return_apparel",
+            "exchange_size"
+          ]
+        }
+      },
+      "decision": {
+        "category": "exchange",
+        "use": "followup",
+        "ask": null,
+        "query": "换货与尺码 第二回还不合身的话，能再来一次吗？"
+      }
+    },
+    {
+      "id": "F22",
+      "turns": [
+        "想问问缺货商品的到货通知",
+        "行，我大概懂了",
+        "收到提醒后能给我留几个钟头？"
+      ],
+      "target": "restock_notify",
+      "arms": {
+        "latest": {
+          "query": "收到提醒后能给我留几个钟头？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "complaint_sla"
+          ]
+        },
+        "previous": {
+          "query": "行，我大概懂了 收到提醒后能给我留几个钟头？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "想问问缺货商品的到货通知 行，我大概懂了 收到提醒后能给我留几个钟头？",
+          "docs": [
+            "restock_notify",
+            "repair_onsite",
+            "complaint_sla"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "到货通知 收到提醒后能给我留几个钟头？",
+          "docs": [
+            "restock_notify",
+            "shipping_remote"
+          ]
+        },
+        "idle2": {
+          "query": "到货通知 收到提醒后能给我留几个钟头？",
+          "docs": [
+            "restock_notify",
+            "shipping_remote"
+          ]
+        },
+        "idle4": {
+          "query": "到货通知 收到提醒后能给我留几个钟头？",
+          "docs": [
+            "restock_notify",
+            "shipping_remote"
+          ]
+        },
+        "front": {
+          "query": "到货通知 收到提醒后能给我留几个钟头？",
+          "docs": [
+            "restock_notify",
+            "shipping_remote"
+          ]
+        },
+        "append": {
+          "query": "收到提醒后能给我留几个钟头？（咨询主题：到货通知）",
+          "docs": [
+            "restock_notify",
+            "restock_notify"
+          ]
+        },
+        "gate_only": {
+          "query": "收到提醒后能给我留几个钟头？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "complaint_sla"
+          ]
+        },
+        "gate_previous": {
+          "query": "行，我大概懂了 收到提醒后能给我留几个钟头？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "complaint_sla"
+          ]
+        },
+        "gate_all": {
+          "query": "想问问缺货商品的到货通知 行，我大概懂了 收到提醒后能给我留几个钟头？",
+          "docs": [
+            "restock_notify",
+            "repair_onsite",
+            "complaint_sla"
+          ]
+        },
+        "category_only": {
+          "query": "到货通知",
+          "docs": [
+            "restock_notify",
+            "restock_notify"
+          ]
+        },
+        "policy": {
+          "query": "到货通知 收到提醒后能给我留几个钟头？",
+          "docs": [
+            "restock_notify",
+            "restock_notify",
+            "shipping_remote"
+          ]
+        }
+      },
+      "decision": {
+        "category": "restock",
+        "use": "followup",
+        "ask": null,
+        "query": "到货通知 收到提醒后能给我留几个钟头？"
+      }
+    },
+    {
+      "id": "F23",
+      "turns": [
+        "生鲜签收有什么要特别注意的，发现变质怎么算？",
+        "谢谢",
+        "我刚跟家里人说了",
+        "如果人已经走了，事后得拿什么来证明？"
+      ],
+      "target": "return_food",
+      "arms": {
+        "latest": {
+          "query": "如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "privacy_cs",
+            "handoff_hours",
+            "packaging_gift"
+          ]
+        },
+        "previous": {
+          "query": "我刚跟家里人说了 如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "privacy_cs",
+            "handoff_hours",
+            "packaging_gift"
+          ]
+        },
+        "all": {
+          "query": "生鲜签收有什么要特别注意的，发现变质怎么算？ 谢谢 我刚跟家里人说了 如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "return_food",
+            "return_food",
+            "missing_wrong_item",
+            "return_policy",
+            "return_food"
+          ]
+        },
+        "idle0": {
+          "query": "如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "privacy_cs",
+            "handoff_hours",
+            "packaging_gift"
+          ]
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": "食品与生鲜退货 如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "return_food",
+            "size_guide"
+          ]
+        },
+        "idle4": {
+          "query": "食品与生鲜退货 如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "return_food",
+            "size_guide"
+          ]
+        },
+        "front": {
+          "query": "食品与生鲜退货 如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "return_food",
+            "size_guide"
+          ]
+        },
+        "append": {
+          "query": "如果人已经走了，事后得拿什么来证明？（咨询主题：食品与生鲜退货）",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        },
+        "gate_only": {
+          "query": "如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "privacy_cs",
+            "handoff_hours",
+            "packaging_gift"
+          ]
+        },
+        "gate_previous": {
+          "query": "我刚跟家里人说了 如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "privacy_cs",
+            "handoff_hours",
+            "packaging_gift"
+          ]
+        },
+        "gate_all": {
+          "query": "生鲜签收有什么要特别注意的，发现变质怎么算？ 谢谢 我刚跟家里人说了 如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "return_food",
+            "return_food",
+            "missing_wrong_item",
+            "return_policy",
+            "return_food"
+          ]
+        },
+        "category_only": {
+          "query": "食品与生鲜退货",
+          "docs": [
+            "return_food",
+            "return_policy"
+          ]
+        },
+        "policy": {
+          "query": "食品与生鲜退货 如果人已经走了，事后得拿什么来证明？",
+          "docs": [
+            "return_food",
+            "return_food"
+          ]
+        }
+      },
+      "decision": {
+        "category": "food",
+        "use": "followup",
+        "ask": null,
+        "query": "食品与生鲜退货 如果人已经走了，事后得拿什么来证明？"
+      }
+    },
+    {
+      "id": "F24",
+      "turns": [
+        "你们自营的价保一般保几天呀",
+        "噢，好",
+        "我算一下哈",
+        "差九块也够吗？"
+      ],
+      "target": "price_protect",
+      "arms": {
+        "latest": {
+          "query": "差九块也够吗？",
+          "docs": [
+            "pickup_return",
+            "return_custom"
+          ]
+        },
+        "previous": {
+          "query": "我算一下哈 差九块也够吗？",
+          "docs": [
+            "pickup_return",
+            "shipping_remote"
+          ]
+        },
+        "all": {
+          "query": "你们自营的价保一般保几天呀 噢，好 我算一下哈 差九块也够吗？",
+          "docs": [
+            "price_protect",
+            "price_protect",
+            "warranty_jewelry",
+            "warranty"
+          ]
+        },
+        "idle0": {
+          "query": "差九块也够吗？",
+          "docs": [
+            "pickup_return",
+            "return_custom"
+          ]
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": "价保 补差 差九块也够吗？",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "idle4": {
+          "query": "价保 补差 差九块也够吗？",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "front": {
+          "query": "价保 补差 差九块也够吗？",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "append": {
+          "query": "差九块也够吗？（咨询主题：价保 补差）",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "gate_only": {
+          "query": "差九块也够吗？",
+          "docs": [
+            "pickup_return",
+            "return_custom"
+          ]
+        },
+        "gate_previous": {
+          "query": "我算一下哈 差九块也够吗？",
+          "docs": [
+            "pickup_return",
+            "shipping_remote"
+          ]
+        },
+        "gate_all": {
+          "query": "你们自营的价保一般保几天呀 噢，好 我算一下哈 差九块也够吗？",
+          "docs": [
+            "price_protect",
+            "price_protect",
+            "warranty_jewelry",
+            "warranty"
+          ]
+        },
+        "category_only": {
+          "query": "价保 补差",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        },
+        "policy": {
+          "query": "价保 补差 差九块也够吗？",
+          "docs": [
+            "price_protect",
+            "price_protect"
+          ]
+        }
+      },
+      "decision": {
+        "category": "price",
+        "use": "followup",
+        "ask": null,
+        "query": "价保 补差 差九块也够吗？"
+      }
+    },
+    {
+      "id": "F25",
+      "turns": [
+        "保税仓寄出来的跨境商品，清关用的资料有什么讲究吗",
+        "稍等，我看一眼",
+        "回来了",
+        "要是资料填错给退回去了，两趟的钱算谁的？"
+      ],
+      "target": "cross_border",
+      "arms": {
+        "latest": {
+          "query": "要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "refund_timeline",
+            "pickup_return",
+            "shipping_split"
+          ]
+        },
+        "previous": {
+          "query": "回来了 要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "refund_timeline",
+            "pickup_return",
+            "shipping_split"
+          ]
+        },
+        "all": {
+          "query": "保税仓寄出来的跨境商品，清关用的资料有什么讲究吗 稍等，我看一眼 回来了 要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "cross_border",
+            "cross_border",
+            "shipping_address",
+            "refund_timeline",
+            "return_policy"
+          ]
+        },
+        "idle0": {
+          "query": "要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "refund_timeline",
+            "pickup_return",
+            "shipping_split"
+          ]
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": "跨境购 要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "pickup_return",
+            "refund_timeline"
+          ]
+        },
+        "idle4": {
+          "query": "跨境购 要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "pickup_return",
+            "refund_timeline"
+          ]
+        },
+        "front": {
+          "query": "跨境购 要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "pickup_return",
+            "refund_timeline"
+          ]
+        },
+        "append": {
+          "query": "要是资料填错给退回去了，两趟的钱算谁的？（咨询主题：跨境购）",
+          "docs": [
+            "refund_timeline",
+            "pickup_return"
+          ]
+        },
+        "gate_only": {
+          "query": "要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "refund_timeline",
+            "pickup_return",
+            "shipping_split"
+          ]
+        },
+        "gate_previous": {
+          "query": "回来了 要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "refund_timeline",
+            "pickup_return",
+            "shipping_split"
+          ]
+        },
+        "gate_all": {
+          "query": "保税仓寄出来的跨境商品，清关用的资料有什么讲究吗 稍等，我看一眼 回来了 要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "cross_border",
+            "cross_border",
+            "shipping_address",
+            "refund_timeline",
+            "return_policy"
+          ]
+        },
+        "category_only": {
+          "query": "跨境购",
+          "docs": [
+            "cross_border",
+            "shipping_cod"
+          ]
+        },
+        "policy": {
+          "query": "跨境购 要是资料填错给退回去了，两趟的钱算谁的？",
+          "docs": [
+            "pickup_return",
+            "cross_border"
+          ]
+        }
+      },
+      "decision": {
+        "category": "cross_border",
+        "use": "followup",
+        "ask": null,
+        "query": "跨境购 要是资料填错给退回去了，两趟的钱算谁的？"
+      }
+    },
+    {
+      "id": "F26",
+      "turns": [
+        "空调标了含上门安装，标准安装范围有多大？",
+        "好，收到",
+        "稍等我打几个字",
+        "多打两个孔这部分钱是交给你们还是师傅？"
+      ],
+      "target": "install_appliance",
+      "arms": {
+        "latest": {
+          "query": "多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "handoff_hours",
+            "exchange_size"
+          ]
+        },
+        "previous": {
+          "query": "稍等我打几个字 多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "packaging_gift",
+            "handoff_hours",
+            "exchange_size"
+          ]
+        },
+        "all": {
+          "query": "空调标了含上门安装，标准安装范围有多大？ 好，收到 稍等我打几个字 多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "install_appliance",
+            "repair_onsite"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": "大家电上门安装 多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "repair_onsite",
+            "handoff_hours"
+          ]
+        },
+        "idle4": {
+          "query": "大家电上门安装 多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "repair_onsite",
+            "handoff_hours"
+          ]
+        },
+        "front": {
+          "query": "大家电上门安装 多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "repair_onsite",
+            "handoff_hours"
+          ]
+        },
+        "append": {
+          "query": "多打两个孔这部分钱是交给你们还是师傅？（咨询主题：大家电上门安装）",
+          "docs": [
+            "install_appliance",
+            "repair_onsite"
+          ]
+        },
+        "gate_only": {
+          "query": "多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "handoff_hours",
+            "exchange_size"
+          ]
+        },
+        "gate_previous": {
+          "query": "稍等我打几个字 多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "packaging_gift",
+            "handoff_hours",
+            "exchange_size"
+          ]
+        },
+        "gate_all": {
+          "query": "空调标了含上门安装，标准安装范围有多大？ 好，收到 稍等我打几个字 多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "install_appliance",
+            "repair_onsite"
+          ]
+        },
+        "category_only": {
+          "query": "大家电上门安装",
+          "docs": [
+            "repair_onsite"
+          ]
+        },
+        "policy": {
+          "query": "大家电上门安装 多打两个孔这部分钱是交给你们还是师傅？",
+          "docs": [
+            "install_appliance",
+            "handoff_hours"
+          ]
+        }
+      },
+      "decision": {
+        "category": "install",
+        "use": "followup",
+        "ask": null,
+        "query": "大家电上门安装 多打两个孔这部分钱是交给你们还是师傅？"
+      }
+    },
+    {
+      "id": "F27",
+      "turns": [
+        "想了解一下快递揽收以后的改派规定",
+        "谢啦",
+        "刚刚有个电话打进来",
+        "那还能跨省吗？"
+      ],
+      "target": "shipping_address",
+      "arms": {
+        "latest": {
+          "query": "那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "shipping_remote"
+          ]
+        },
+        "previous": {
+          "query": "刚刚有个电话打进来 那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "complaint_sla",
+            "invoice_vat"
+          ]
+        },
+        "all": {
+          "query": "想了解一下快递揽收以后的改派规定 谢啦 刚刚有个电话打进来 那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "shipping_split"
+          ]
+        },
+        "idle0": {
+          "query": "那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "shipping_remote"
+          ]
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": "修改地址与改派 那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "shipping_address"
+          ]
+        },
+        "idle4": {
+          "query": "修改地址与改派 那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "shipping_address"
+          ]
+        },
+        "front": {
+          "query": "修改地址与改派 那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "shipping_address"
+          ]
+        },
+        "append": {
+          "query": "那还能跨省吗？（咨询主题：修改地址与改派）",
+          "docs": [
+            "shipping_address",
+            "shipping_address"
+          ]
+        },
+        "gate_only": {
+          "query": "那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "shipping_remote"
+          ]
+        },
+        "gate_previous": {
+          "query": "刚刚有个电话打进来 那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "complaint_sla",
+            "invoice_vat"
+          ]
+        },
+        "gate_all": {
+          "query": "想了解一下快递揽收以后的改派规定 谢啦 刚刚有个电话打进来 那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "shipping_split"
+          ]
+        },
+        "category_only": {
+          "query": "修改地址与改派",
+          "docs": [
+            "shipping_address",
+            "shipping_address"
+          ]
+        },
+        "policy": {
+          "query": "修改地址与改派 那还能跨省吗？",
+          "docs": [
+            "shipping_address",
+            "shipping_address"
+          ]
+        }
+      },
+      "decision": {
+        "category": "address",
+        "use": "followup",
+        "ask": null,
+        "query": "修改地址与改派 那还能跨省吗？"
+      }
+    },
+    {
+      "id": "F28",
+      "turns": [
+        "退款通过以后，原路退回要几天？",
+        "行，知道了",
+        "我再多问一句啊",
+        "那换成银行卡呢？"
+      ],
+      "target": "refund_timeline",
+      "arms": {
+        "latest": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "我再多问一句啊 那换成银行卡呢？",
+          "docs": [
+            "gift_card",
+            "complaint_sla",
+            "exchange_size"
+          ]
+        },
+        "all": {
+          "query": "退款通过以后，原路退回要几天？ 行，知道了 我再多问一句啊 那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "return_policy",
+            "shipping_address"
+          ]
+        },
+        "idle0": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        },
+        "idle1": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        },
+        "idle2": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        },
+        "idle4": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        },
+        "front": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        },
+        "append": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        },
+        "gate_only": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        },
+        "gate_previous": {
+          "query": "我再多问一句啊 那换成银行卡呢？",
+          "docs": [
+            "gift_card",
+            "complaint_sla",
+            "exchange_size"
+          ]
+        },
+        "gate_all": {
+          "query": "退款通过以后，原路退回要几天？ 行，知道了 我再多问一句啊 那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "return_policy",
+            "shipping_address"
+          ]
+        },
+        "category_only": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        },
+        "policy": {
+          "query": "那换成银行卡呢？",
+          "docs": [
+            "refund_timeline",
+            "gift_card",
+            "account_security"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "那换成银行卡呢？"
+      }
+    },
+    {
+      "id": "F29",
+      "turns": [
+        "礼品卡快过期了还能给别人吗",
+        "另外问个事，网上支付失败了还能接着付吗？",
+        "改用别的方式会变成另一个单号吗？"
+      ],
+      "target": "payment_methods",
+      "arms": {
+        "latest": {
+          "query": "改用别的方式会变成另一个单号吗？",
+          "docs": [
+            "payment_methods",
+            "return_food"
+          ]
+        },
+        "previous": {
+          "query": "另外问个事，网上支付失败了还能接着付吗？ 改用别的方式会变成另一个单号吗？",
+          "docs": [
+            "payment_methods",
+            "account_security",
+            "account_security",
+            "shipping_address"
+          ]
+        },
+        "all": {
+          "query": "礼品卡快过期了还能给别人吗 另外问个事，网上支付失败了还能接着付吗？ 改用别的方式会变成另一个单号吗？",
+          "docs": [
+            "payment_methods",
+            "gift_card",
+            "gift_card",
+            "points_expiry",
+            "gift_card"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请提供另一笔订单的订单号，避免继续使用之前的订单。",
+        "query": "改用别的方式会变成另一个单号吗？"
+      }
+    },
+    {
+      "id": "F30",
+      "turns": [
+        "一般换尺码最多可以换几次？",
+        "对了，衣服无理由退货有什么要求？",
+        "吊牌还挂着，不过已经下水洗了一次呢？"
+      ],
+      "target": "return_apparel",
+      "arms": {
+        "latest": {
+          "query": "吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel",
+            "shipping_split"
+          ]
+        },
+        "previous": {
+          "query": "对了，衣服无理由退货有什么要求？ 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel",
+            "warranty_jewelry"
+          ]
+        },
+        "all": {
+          "query": "一般换尺码最多可以换几次？ 对了，衣服无理由退货有什么要求？ 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "exchange_size",
+            "return_apparel",
+            "return_apparel",
+            "return_policy",
+            "return_apparel"
+          ]
+        },
+        "idle0": {
+          "query": "服饰退换细则 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel"
+          ]
+        },
+        "idle1": {
+          "query": "服饰退换细则 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel"
+          ]
+        },
+        "idle2": {
+          "query": "服饰退换细则 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel"
+          ]
+        },
+        "idle4": {
+          "query": "服饰退换细则 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel"
+          ]
+        },
+        "front": {
+          "query": "服饰退换细则 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel"
+          ]
+        },
+        "append": {
+          "query": "吊牌还挂着，不过已经下水洗了一次呢？（咨询主题：服饰退换细则）",
+          "docs": [
+            "return_apparel",
+            "return_apparel"
+          ]
+        },
+        "gate_only": {
+          "query": "吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel",
+            "shipping_split"
+          ]
+        },
+        "gate_previous": {
+          "query": "对了，衣服无理由退货有什么要求？ 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel",
+            "warranty_jewelry"
+          ]
+        },
+        "gate_all": {
+          "query": "一般换尺码最多可以换几次？ 对了，衣服无理由退货有什么要求？ 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "exchange_size",
+            "return_apparel",
+            "return_apparel",
+            "return_policy",
+            "return_apparel"
+          ]
+        },
+        "category_only": {
+          "query": "服饰退换细则",
+          "docs": [
+            "return_apparel"
+          ]
+        },
+        "policy": {
+          "query": "服饰退换细则 吊牌还挂着，不过已经下水洗了一次呢？",
+          "docs": [
+            "return_apparel",
+            "return_apparel"
+          ]
+        }
+      },
+      "decision": {
+        "category": "clothes",
+        "use": "followup",
+        "ask": null,
+        "query": "服饰退换细则 吊牌还挂着，不过已经下水洗了一次呢？"
+      }
+    },
+    {
+      "id": "F31",
+      "turns": [
+        "换货来回的快递钱谁出？",
+        "我再看看童装，大小该怎么挑",
+        "这个看年龄还是看身高准些？"
+      ],
+      "target": "size_guide",
+      "arms": {
+        "latest": {
+          "query": "这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "size_guide"
+          ]
+        },
+        "previous": {
+          "query": "我再看看童装，大小该怎么挑 这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "size_guide",
+            "warranty_jewelry"
+          ]
+        },
+        "all": {
+          "query": "换货来回的快递钱谁出？ 我再看看童装，大小该怎么挑 这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "return_apparel",
+            "exchange_size",
+            "exchange_size"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "换货与尺码 这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "exchange_size"
+          ]
+        },
+        "idle2": {
+          "query": "换货与尺码 这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "exchange_size"
+          ]
+        },
+        "idle4": {
+          "query": "换货与尺码 这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "exchange_size"
+          ]
+        },
+        "front": {
+          "query": "换货与尺码 这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "exchange_size"
+          ]
+        },
+        "append": {
+          "query": "这个看年龄还是看身高准些？（咨询主题：换货与尺码）",
+          "docs": [
+            "size_guide",
+            "size_guide"
+          ]
+        },
+        "gate_only": {
+          "query": "这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "size_guide"
+          ]
+        },
+        "gate_previous": {
+          "query": "我再看看童装，大小该怎么挑 这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "size_guide",
+            "warranty_jewelry"
+          ]
+        },
+        "gate_all": {
+          "query": "换货来回的快递钱谁出？ 我再看看童装，大小该怎么挑 这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "return_apparel",
+            "exchange_size",
+            "exchange_size"
+          ]
+        },
+        "category_only": {
+          "query": "换货与尺码",
+          "docs": [
+            "exchange_size",
+            "return_apparel"
+          ]
+        },
+        "policy": {
+          "query": "换货与尺码 这个看年龄还是看身高准些？",
+          "docs": [
+            "size_guide",
+            "exchange_size"
+          ]
+        }
+      },
+      "decision": {
+        "category": "exchange",
+        "use": "followup",
+        "ask": null,
+        "query": "换货与尺码 这个看年龄还是看身高准些？"
+      }
+    },
+    {
+      "id": "F32",
+      "turns": [
+        "拆成两个包裹会多收运费吗",
+        "再问下岛屿配送，我老家那里也算偏远地区",
+        "那两个附加费会加在一块儿收吗？"
+      ],
+      "target": "shipping_remote",
+      "arms": {
+        "latest": {
+          "query": "那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping",
+            "coupons",
+            "coupons"
+          ]
+        },
+        "previous": {
+          "query": "再问下岛屿配送，我老家那里也算偏远地区 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping"
+          ]
+        },
+        "all": {
+          "query": "拆成两个包裹会多收运费吗 再问下岛屿配送，我老家那里也算偏远地区 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping",
+            "shipping_address",
+            "coupons"
+          ]
+        },
+        "idle0": {
+          "query": "偏远与岛屿配送补充 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping",
+            "shipping_remote"
+          ]
+        },
+        "idle1": {
+          "query": "偏远与岛屿配送补充 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping",
+            "shipping_remote"
+          ]
+        },
+        "idle2": {
+          "query": "偏远与岛屿配送补充 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping",
+            "shipping_remote"
+          ]
+        },
+        "idle4": {
+          "query": "偏远与岛屿配送补充 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping",
+            "shipping_remote"
+          ]
+        },
+        "front": {
+          "query": "偏远与岛屿配送补充 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping",
+            "shipping_remote"
+          ]
+        },
+        "append": {
+          "query": "那两个附加费会加在一块儿收吗？（咨询主题：偏远与岛屿配送补充）",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping"
+          ]
+        },
+        "gate_only": {
+          "query": "那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping",
+            "coupons",
+            "coupons"
+          ]
+        },
+        "gate_previous": {
+          "query": "再问下岛屿配送，我老家那里也算偏远地区 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping"
+          ]
+        },
+        "gate_all": {
+          "query": "拆成两个包裹会多收运费吗 再问下岛屿配送，我老家那里也算偏远地区 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping",
+            "shipping_address",
+            "coupons"
+          ]
+        },
+        "category_only": {
+          "query": "偏远与岛屿配送补充",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "membership_plus"
+          ]
+        },
+        "policy": {
+          "query": "偏远与岛屿配送补充 那两个附加费会加在一块儿收吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        }
+      },
+      "decision": {
+        "category": "remote",
+        "use": "followup",
+        "ask": null,
+        "query": "偏远与岛屿配送补充 那两个附加费会加在一块儿收吗？"
+      }
+    },
+    {
+      "id": "F33",
+      "turns": [
+        "耳机拆开会影响七天无理由吧",
+        "还有个事，充电电池的保修怎么算？",
+        "才用了四个月，已经充放电三百次了，按哪个算呀？"
+      ],
+      "target": "warranty_battery",
+      "arms": {
+        "latest": {
+          "query": "才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "invoice_vat",
+            "promo_stacking"
+          ]
+        },
+        "previous": {
+          "query": "还有个事，充电电池的保修怎么算？ 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery",
+            "warranty",
+            "return_policy",
+            "warranty_jewelry"
+          ]
+        },
+        "all": {
+          "query": "耳机拆开会影响七天无理由吧 还有个事，充电电池的保修怎么算？ 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "return_electronics",
+            "warranty",
+            "return_electronics",
+            "warranty_battery"
+          ]
+        },
+        "idle0": {
+          "query": "电池与耗材保修 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "warranty"
+          ]
+        },
+        "idle1": {
+          "query": "电池与耗材保修 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "warranty"
+          ]
+        },
+        "idle2": {
+          "query": "电池与耗材保修 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "warranty"
+          ]
+        },
+        "idle4": {
+          "query": "电池与耗材保修 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "warranty"
+          ]
+        },
+        "front": {
+          "query": "电池与耗材保修 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "warranty"
+          ]
+        },
+        "append": {
+          "query": "才用了四个月，已经充放电三百次了，按哪个算呀？（咨询主题：电池与耗材保修）",
+          "docs": [
+            "warranty_battery",
+            "warranty"
+          ]
+        },
+        "gate_only": {
+          "query": "才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "invoice_vat",
+            "promo_stacking"
+          ]
+        },
+        "gate_previous": {
+          "query": "还有个事，充电电池的保修怎么算？ 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery",
+            "warranty",
+            "return_policy",
+            "warranty_jewelry"
+          ]
+        },
+        "gate_all": {
+          "query": "耳机拆开会影响七天无理由吧 还有个事，充电电池的保修怎么算？ 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "return_electronics",
+            "warranty",
+            "return_electronics",
+            "warranty_battery"
+          ]
+        },
+        "category_only": {
+          "query": "电池与耗材保修",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery"
+          ]
+        },
+        "policy": {
+          "query": "电池与耗材保修 才用了四个月，已经充放电三百次了，按哪个算呀？",
+          "docs": [
+            "warranty_battery",
+            "warranty_battery"
+          ]
+        }
+      },
+      "decision": {
+        "category": "battery",
+        "use": "followup",
+        "ask": null,
+        "query": "电池与耗材保修 才用了四个月，已经充放电三百次了，按哪个算呀？"
+      }
+    },
+    {
+      "id": "F34",
+      "turns": [
+        "投诉升级后通常谁来联系我",
+        "再说下人工坐席排队的回呼服务吧",
+        "等了多久才可以选？打来的号码是什么开头？"
+      ],
+      "target": "handoff_hours",
+      "arms": {
+        "latest": {
+          "query": "等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "privacy_cs",
+            "complaint_sla",
+            "account_security",
+            "pickup_return"
+          ]
+        },
+        "previous": {
+          "query": "再说下人工坐席排队的回呼服务吧 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "handoff_hours",
+            "privacy_cs",
+            "complaint_sla",
+            "pickup_return"
+          ]
+        },
+        "all": {
+          "query": "投诉升级后通常谁来联系我 再说下人工坐席排队的回呼服务吧 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "complaint_sla",
+            "complaint_sla",
+            "handoff_hours",
+            "logistics_exception"
+          ]
+        },
+        "idle0": {
+          "query": "转人工规则 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "handoff_hours",
+            "privacy_cs",
+            "account_security"
+          ]
+        },
+        "idle1": {
+          "query": "转人工规则 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "handoff_hours",
+            "privacy_cs",
+            "account_security"
+          ]
+        },
+        "idle2": {
+          "query": "转人工规则 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "handoff_hours",
+            "privacy_cs",
+            "account_security"
+          ]
+        },
+        "idle4": {
+          "query": "转人工规则 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "handoff_hours",
+            "privacy_cs",
+            "account_security"
+          ]
+        },
+        "front": {
+          "query": "转人工规则 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "handoff_hours",
+            "privacy_cs",
+            "account_security"
+          ]
+        },
+        "append": {
+          "query": "等了多久才可以选？打来的号码是什么开头？（咨询主题：转人工规则）",
+          "docs": [
+            "handoff_hours",
+            "handoff_hours",
+            "privacy_cs",
+            "complaint_sla"
+          ]
+        },
+        "gate_only": {
+          "query": "等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "privacy_cs",
+            "complaint_sla",
+            "account_security",
+            "pickup_return"
+          ]
+        },
+        "gate_previous": {
+          "query": "再说下人工坐席排队的回呼服务吧 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "handoff_hours",
+            "privacy_cs",
+            "complaint_sla",
+            "pickup_return"
+          ]
+        },
+        "gate_all": {
+          "query": "投诉升级后通常谁来联系我 再说下人工坐席排队的回呼服务吧 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "complaint_sla",
+            "complaint_sla",
+            "handoff_hours",
+            "logistics_exception"
+          ]
+        },
+        "category_only": {
+          "query": "转人工规则",
+          "docs": [
+            "handoff_hours",
+            "coupons"
+          ]
+        },
+        "policy": {
+          "query": "转人工规则 等了多久才可以选？打来的号码是什么开头？",
+          "docs": [
+            "handoff_hours",
+            "handoff_hours",
+            "handoff_hours",
+            "privacy_cs"
+          ]
+        }
+      },
+      "decision": {
+        "category": "operator",
+        "use": "followup",
+        "ask": null,
+        "query": "转人工规则 等了多久才可以选？打来的号码是什么开头？"
+      }
+    },
+    {
+      "id": "F35",
+      "turns": [
+        "快递一般要多久才到呀？",
+        "还有个下单的问题，拍了东西暂时没付钱",
+        "超过多久系统会自动取消库存预占？"
+      ],
+      "target": "faq",
+      "arms": {
+        "latest": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        },
+        "previous": {
+          "query": "还有个下单的问题，拍了东西暂时没付钱 超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "return_policy"
+          ]
+        },
+        "all": {
+          "query": "快递一般要多久才到呀？ 还有个下单的问题，拍了东西暂时没付钱 超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "restock_notify",
+            "return_policy",
+            "repair_onsite"
+          ]
+        },
+        "idle0": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        },
+        "idle1": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        },
+        "idle2": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        },
+        "idle4": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        },
+        "front": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        },
+        "append": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        },
+        "gate_only": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        },
+        "gate_previous": {
+          "query": "还有个下单的问题，拍了东西暂时没付钱 超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "return_policy"
+          ]
+        },
+        "gate_all": {
+          "query": "快递一般要多久才到呀？ 还有个下单的问题，拍了东西暂时没付钱 超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "restock_notify",
+            "return_policy",
+            "repair_onsite"
+          ]
+        },
+        "category_only": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        },
+        "policy": {
+          "query": "超过多久系统会自动取消库存预占？",
+          "docs": [
+            "faq",
+            "restock_notify",
+            "shipping_split"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "超过多久系统会自动取消库存预占？"
+      }
+    },
+    {
+      "id": "F36",
+      "turns": [
+        "普通家居用品的保修是从哪天开始算",
+        "我还想了解普通商品七天无理由退货的时间怎么算",
+        "签收当天就算第一天吗，周六日算不算？"
+      ],
+      "target": "return_policy",
+      "arms": {
+        "latest": {
+          "query": "签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_food",
+            "shipping_remote",
+            "logistics_exception"
+          ]
+        },
+        "previous": {
+          "query": "我还想了解普通商品七天无理由退货的时间怎么算 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_policy",
+            "return_policy",
+            "return_policy"
+          ]
+        },
+        "all": {
+          "query": "普通家居用品的保修是从哪天开始算 我还想了解普通商品七天无理由退货的时间怎么算 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "warranty",
+            "return_policy",
+            "return_policy",
+            "return_policy",
+            "return_policy"
+          ]
+        },
+        "idle0": {
+          "query": "退换货政策 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_policy",
+            "logistics_exception"
+          ]
+        },
+        "idle1": {
+          "query": "退换货政策 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_policy",
+            "logistics_exception"
+          ]
+        },
+        "idle2": {
+          "query": "退换货政策 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_policy",
+            "logistics_exception"
+          ]
+        },
+        "idle4": {
+          "query": "退换货政策 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_policy",
+            "logistics_exception"
+          ]
+        },
+        "front": {
+          "query": "退换货政策 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_policy",
+            "logistics_exception"
+          ]
+        },
+        "append": {
+          "query": "签收当天就算第一天吗，周六日算不算？（咨询主题：退换货政策）",
+          "docs": [
+            "return_policy",
+            "cross_border"
+          ]
+        },
+        "gate_only": {
+          "query": "签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_food",
+            "shipping_remote",
+            "logistics_exception"
+          ]
+        },
+        "gate_previous": {
+          "query": "我还想了解普通商品七天无理由退货的时间怎么算 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_policy",
+            "return_policy",
+            "return_policy"
+          ]
+        },
+        "gate_all": {
+          "query": "普通家居用品的保修是从哪天开始算 我还想了解普通商品七天无理由退货的时间怎么算 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "warranty",
+            "return_policy",
+            "return_policy",
+            "return_policy",
+            "return_policy"
+          ]
+        },
+        "category_only": {
+          "query": "退换货政策",
+          "docs": [
+            "logistics_exception"
+          ]
+        },
+        "policy": {
+          "query": "退换货政策 签收当天就算第一天吗，周六日算不算？",
+          "docs": [
+            "return_policy",
+            "return_policy"
+          ]
+        }
+      },
+      "decision": {
+        "category": "return",
+        "use": "followup",
+        "ask": null,
+        "query": "退换货政策 签收当天就算第一天吗，周六日算不算？"
+      }
+    },
+    {
+      "id": "F37",
+      "turns": [
+        "店铺的大促券是不是有门槛",
+        "我说错了，想问的是新客的 NEW10",
+        "一个账号一共能领几张？"
+      ],
+      "target": "coupons",
+      "arms": {
+        "latest": {
+          "query": "一个账号一共能领几张？",
+          "docs": [
+            "privacy_cs",
+            "restock_notify"
+          ]
+        },
+        "previous": {
+          "query": "我说错了，想问的是新客的 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "account_security",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "店铺的大促券是不是有门槛 我说错了，想问的是新客的 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "shipping_split",
+            "complaint_sla"
+          ]
+        },
+        "idle0": {
+          "query": "优惠券 新客券 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "idle1": {
+          "query": "优惠券 新客券 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "idle2": {
+          "query": "优惠券 新客券 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "idle4": {
+          "query": "优惠券 新客券 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "front": {
+          "query": "优惠券 新客券 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "promo_stacking",
+            "membership_plus"
+          ]
+        },
+        "append": {
+          "query": "一个账号一共能领几张？（咨询主题：优惠券 新客券 NEW10）",
+          "docs": [
+            "coupons",
+            "membership_plus",
+            "cross_border"
+          ]
+        },
+        "gate_only": {
+          "query": "一个账号一共能领几张？",
+          "docs": [
+            "privacy_cs",
+            "restock_notify"
+          ]
+        },
+        "gate_previous": {
+          "query": "我说错了，想问的是新客的 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "account_security",
+            "complaint_sla"
+          ]
+        },
+        "gate_all": {
+          "query": "店铺的大促券是不是有门槛 我说错了，想问的是新客的 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "shipping_split",
+            "complaint_sla"
+          ]
+        },
+        "category_only": {
+          "query": "优惠券 新客券 NEW10",
+          "docs": [
+            "coupons",
+            "membership_plus",
+            "promo_stacking"
+          ]
+        },
+        "policy": {
+          "query": "优惠券 新客券 NEW10 一个账号一共能领几张？",
+          "docs": [
+            "coupons",
+            "membership_plus"
+          ]
+        }
+      },
+      "decision": {
+        "category": "new_coupon",
+        "use": "followup",
+        "ask": null,
+        "query": "优惠券 新客券 NEW10 一个账号一共能领几张？"
+      }
+    },
+    {
+      "id": "F38",
+      "turns": [
+        "想了解耳机退货要交哪些证明",
+        "打错了，我问的是数码配件保修",
+        "自己拆开检查过，还给保吗？"
+      ],
+      "target": "warranty",
+      "arms": {
+        "latest": {
+          "query": "自己拆开检查过，还给保吗？",
+          "docs": [
+            "warranty",
+            "warranty_battery",
+            "shipping"
+          ]
+        },
+        "previous": {
+          "query": "打错了，我问的是数码配件保修 自己拆开检查过，还给保吗？",
+          "docs": [
+            "warranty",
+            "complaint_sla",
+            "return_electronics"
+          ]
+        },
+        "all": {
+          "query": "想了解耳机退货要交哪些证明 打错了，我问的是数码配件保修 自己拆开检查过，还给保吗？",
+          "docs": [
+            "warranty",
+            "return_electronics",
+            "return_policy",
+            "return_electronics"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "自己拆开检查过，还给保吗？"
+      }
+    },
+    {
+      "id": "F39",
+      "turns": [
+        "新疆的包裹一般要几天",
+        "说岔了，是寄江苏的普通快递，没那么远",
+        "通常多久能发出来？"
+      ],
+      "target": "shipping",
+      "arms": {
+        "latest": {
+          "query": "通常多久能发出来？",
+          "docs": [
+            "shipping",
+            "shipping",
+            "live_presale"
+          ]
+        },
+        "previous": {
+          "query": "说岔了，是寄江苏的普通快递，没那么远 通常多久能发出来？",
+          "docs": [
+            "shipping",
+            "packaging_gift",
+            "warranty_jewelry"
+          ]
+        },
+        "all": {
+          "query": "新疆的包裹一般要几天 说岔了，是寄江苏的普通快递，没那么远 通常多久能发出来？",
+          "docs": [
+            "shipping",
+            "shipping",
+            "shipping_remote",
+            "shipping",
+            "missing_wrong_item"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "偏远与岛屿配送补充 通常多久能发出来？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "idle2": {
+          "query": "偏远与岛屿配送补充 通常多久能发出来？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "idle4": {
+          "query": "偏远与岛屿配送补充 通常多久能发出来？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "front": {
+          "query": "偏远与岛屿配送补充 通常多久能发出来？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "append": {
+          "query": "通常多久能发出来？（咨询主题：偏远与岛屿配送补充）",
+          "docs": [
+            "shipping",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        },
+        "gate_only": {
+          "query": "通常多久能发出来？",
+          "docs": [
+            "shipping",
+            "shipping",
+            "live_presale"
+          ]
+        },
+        "gate_previous": {
+          "query": "说岔了，是寄江苏的普通快递，没那么远 通常多久能发出来？",
+          "docs": [
+            "shipping",
+            "packaging_gift",
+            "warranty_jewelry"
+          ]
+        },
+        "gate_all": {
+          "query": "新疆的包裹一般要几天 说岔了，是寄江苏的普通快递，没那么远 通常多久能发出来？",
+          "docs": [
+            "shipping",
+            "shipping",
+            "shipping_remote",
+            "shipping",
+            "missing_wrong_item"
+          ]
+        },
+        "category_only": {
+          "query": "偏远与岛屿配送补充",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "membership_plus"
+          ]
+        },
+        "policy": {
+          "query": "偏远与岛屿配送补充 通常多久能发出来？",
+          "docs": [
+            "shipping_remote",
+            "shipping_remote",
+            "shipping_remote"
+          ]
+        }
+      },
+      "decision": {
+        "category": "remote",
+        "use": "followup",
+        "ask": null,
+        "query": "偏远与岛屿配送补充 通常多久能发出来？"
+      }
+    },
+    {
+      "id": "F40",
+      "turns": [
+        "新客券能不能和别的券叠加呀",
+        "等下，我把券认错了，是直播间领的那种券",
+        "离开直播间再买，还能用吗？"
+      ],
+      "target": "live_presale",
+      "arms": {
+        "latest": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "previous": {
+          "query": "等下，我把券认错了，是直播间领的那种券 离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "all": {
+          "query": "新客券能不能和别的券叠加呀 等下，我把券认错了，是直播间领的那种券 离开直播间再买，还能用吗？",
+          "docs": [
+            "coupons",
+            "coupons",
+            "promo_stacking",
+            "live_presale",
+            "membership_plus"
+          ]
+        },
+        "idle0": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "idle1": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "idle2": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "idle4": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "front": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "append": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "gate_only": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "gate_previous": {
+          "query": "等下，我把券认错了，是直播间领的那种券 离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "gate_all": {
+          "query": "新客券能不能和别的券叠加呀 等下，我把券认错了，是直播间领的那种券 离开直播间再买，还能用吗？",
+          "docs": [
+            "coupons",
+            "coupons",
+            "promo_stacking",
+            "live_presale",
+            "membership_plus"
+          ]
+        },
+        "category_only": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        },
+        "policy": {
+          "query": "离开直播间再买，还能用吗？",
+          "docs": [
+            "live_presale",
+            "price_protect",
+            "promo_stacking"
+          ]
+        }
+      },
+      "decision": {
+        "category": "presale",
+        "use": "explicit",
+        "ask": null,
+        "query": "离开直播间再买，还能用吗？"
+      }
+    },
+    {
+      "id": "F41",
+      "turns": [
+        "礼品包装怎么收费",
+        "输入法弄错了，想说的是电子礼品卡，卡密老是输错",
+        "试错太多次会锁多久啊？"
+      ],
+      "target": "gift_card",
+      "arms": {
+        "latest": {
+          "query": "试错太多次会锁多久啊？",
+          "docs": [
+            "missing_wrong_item",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "输入法弄错了，想说的是电子礼品卡，卡密老是输错 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card",
+            "return_policy"
+          ]
+        },
+        "all": {
+          "query": "礼品包装怎么收费 输入法弄错了，想说的是电子礼品卡，卡密老是输错 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card",
+            "packaging_gift"
+          ]
+        },
+        "idle0": {
+          "query": "礼品卡 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle1": {
+          "query": "礼品卡 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle2": {
+          "query": "礼品卡 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "idle4": {
+          "query": "礼品卡 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "front": {
+          "query": "礼品卡 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "append": {
+          "query": "试错太多次会锁多久啊？（咨询主题：礼品卡）",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "gate_only": {
+          "query": "试错太多次会锁多久啊？",
+          "docs": [
+            "missing_wrong_item",
+            "account_security"
+          ]
+        },
+        "gate_previous": {
+          "query": "输入法弄错了，想说的是电子礼品卡，卡密老是输错 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card",
+            "return_policy"
+          ]
+        },
+        "gate_all": {
+          "query": "礼品包装怎么收费 输入法弄错了，想说的是电子礼品卡，卡密老是输错 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card",
+            "packaging_gift"
+          ]
+        },
+        "category_only": {
+          "query": "礼品卡",
+          "docs": [
+            "gift_card",
+            "invoice_vat"
+          ]
+        },
+        "policy": {
+          "query": "礼品卡 试错太多次会锁多久啊？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        }
+      },
+      "decision": {
+        "category": "gift_card",
+        "use": "followup",
+        "ask": null,
+        "query": "礼品卡 试错太多次会锁多久啊？"
+      }
+    },
+    {
+      "id": "F42",
+      "turns": [
+        "普通电子发票多长时间下来？",
+        "更正下，我要了解的是公司开的增值税专用发票",
+        "纸质的寄过来要我付邮费吗？"
+      ],
+      "target": "invoice_vat",
+      "arms": {
+        "latest": {
+          "query": "纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "shipping_cod",
+            "invoice_vat",
+            "shipping_split"
+          ]
+        },
+        "previous": {
+          "query": "更正下，我要了解的是公司开的增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "shipping_split"
+          ]
+        },
+        "all": {
+          "query": "普通电子发票多长时间下来？ 更正下，我要了解的是公司开的增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "faq",
+            "invoice_vat",
+            "shipping"
+          ]
+        },
+        "idle0": {
+          "query": "增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "shipping_split"
+          ]
+        },
+        "idle1": {
+          "query": "增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "shipping_split"
+          ]
+        },
+        "idle2": {
+          "query": "增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "shipping_split"
+          ]
+        },
+        "idle4": {
+          "query": "增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "shipping_split"
+          ]
+        },
+        "front": {
+          "query": "增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "shipping_split"
+          ]
+        },
+        "append": {
+          "query": "纸质的寄过来要我付邮费吗？（咨询主题：增值税专用发票）",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "cross_border"
+          ]
+        },
+        "gate_only": {
+          "query": "纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "shipping_cod",
+            "invoice_vat",
+            "shipping_split"
+          ]
+        },
+        "gate_previous": {
+          "query": "更正下，我要了解的是公司开的增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "shipping_split"
+          ]
+        },
+        "gate_all": {
+          "query": "普通电子发票多长时间下来？ 更正下，我要了解的是公司开的增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "faq",
+            "invoice_vat",
+            "shipping"
+          ]
+        },
+        "category_only": {
+          "query": "增值税专用发票",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat"
+          ]
+        },
+        "policy": {
+          "query": "增值税专用发票 纸质的寄过来要我付邮费吗？",
+          "docs": [
+            "invoice_vat",
+            "invoice_vat",
+            "invoice_vat"
+          ]
+        }
+      },
+      "decision": {
+        "category": "invoice",
+        "use": "followup",
+        "ask": null,
+        "query": "增值税专用发票 纸质的寄过来要我付邮费吗？"
+      }
+    },
+    {
+      "id": "F43",
+      "turns": [
+        "银行卡原路退款一般等多久",
+        "刚看了付款记录，记错了，当时用的是花呗分期",
+        "之前交的息费退不退，谁说了算？"
+      ],
+      "target": "installment_huabei",
+      "arms": {
+        "latest": {
+          "query": "之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "刚看了付款记录，记错了，当时用的是花呗分期 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "all": {
+          "query": "银行卡原路退款一般等多久 刚看了付款记录，记错了，当时用的是花呗分期 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "refund_timeline",
+            "return_policy",
+            "installment_huabei",
+            "points_expiry",
+            "pickup_return"
+          ]
+        },
+        "idle0": {
+          "query": "花呗分期费率 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "idle1": {
+          "query": "花呗分期费率 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "idle2": {
+          "query": "花呗分期费率 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "idle4": {
+          "query": "花呗分期费率 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "front": {
+          "query": "花呗分期费率 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "append": {
+          "query": "之前交的息费退不退，谁说了算？（咨询主题：花呗分期费率）",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "gate_only": {
+          "query": "之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "account_security"
+          ]
+        },
+        "gate_previous": {
+          "query": "刚看了付款记录，记错了，当时用的是花呗分期 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "faq"
+          ]
+        },
+        "gate_all": {
+          "query": "银行卡原路退款一般等多久 刚看了付款记录，记错了，当时用的是花呗分期 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "refund_timeline",
+            "return_policy",
+            "installment_huabei",
+            "points_expiry",
+            "pickup_return"
+          ]
+        },
+        "category_only": {
+          "query": "花呗分期费率",
+          "docs": [
+            "payment_methods",
+            "faq"
+          ]
+        },
+        "policy": {
+          "query": "花呗分期费率 之前交的息费退不退，谁说了算？",
+          "docs": [
+            "installment_huabei",
+            "installment_huabei"
+          ]
+        }
+      },
+      "decision": {
+        "category": "installment",
+        "use": "followup",
+        "ask": null,
+        "query": "花呗分期费率 之前交的息费退不退，谁说了算？"
+      }
+    },
+    {
+      "id": "F44",
+      "turns": [
+        "包裹到了一半，是算漏发吗",
+        "我看错了，原来是多仓拆单发货，一半还没出库",
+        "那催发是催整笔还是只催还没发的那部分？"
+      ],
+      "target": "shipping_split",
+      "arms": {
+        "latest": {
+          "query": "那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "faq"
+          ]
+        },
+        "previous": {
+          "query": "我看错了，原来是多仓拆单发货，一半还没出库 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "包裹到了一半，是算漏发吗 我看错了，原来是多仓拆单发货，一半还没出库 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "missing_wrong_item"
+          ]
+        },
+        "idle0": {
+          "query": "拆单发货 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "faq"
+          ]
+        },
+        "idle1": {
+          "query": "拆单发货 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "faq"
+          ]
+        },
+        "idle2": {
+          "query": "拆单发货 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "faq"
+          ]
+        },
+        "idle4": {
+          "query": "拆单发货 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "faq"
+          ]
+        },
+        "front": {
+          "query": "拆单发货 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "faq"
+          ]
+        },
+        "append": {
+          "query": "那催发是催整笔还是只催还没发的那部分？（咨询主题：拆单发货）",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "faq"
+          ]
+        },
+        "gate_only": {
+          "query": "那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "faq"
+          ]
+        },
+        "gate_previous": {
+          "query": "我看错了，原来是多仓拆单发货，一半还没出库 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "complaint_sla"
+          ]
+        },
+        "gate_all": {
+          "query": "包裹到了一半，是算漏发吗 我看错了，原来是多仓拆单发货，一半还没出库 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping",
+            "missing_wrong_item"
+          ]
+        },
+        "category_only": {
+          "query": "拆单发货",
+          "docs": [
+            "shipping_split",
+            "shipping"
+          ]
+        },
+        "policy": {
+          "query": "拆单发货 那催发是催整笔还是只催还没发的那部分？",
+          "docs": [
+            "shipping_split",
+            "shipping_split",
+            "shipping"
+          ]
+        }
+      },
+      "decision": {
+        "category": "split",
+        "use": "followup",
+        "ask": null,
+        "query": "拆单发货 那催发是催整笔还是只催还没发的那部分？"
+      }
+    },
+    {
+      "id": "F45",
+      "turns": [
+        "预约上门取件一般要提前多久啊",
+        "哦好",
+        "刚才有人敲门",
+        "不好意思，走开了一下",
+        "这个一般需要多久？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "这个一般需要多久？",
+          "docs": [
+            "complaint_sla",
+            "shipping",
+            "live_presale"
+          ]
+        },
+        "previous": {
+          "query": "不好意思，走开了一下 这个一般需要多久？",
+          "docs": [
+            "complaint_sla",
+            "repair_onsite",
+            "live_presale"
+          ]
+        },
+        "all": {
+          "query": "预约上门取件一般要提前多久啊 哦好 刚才有人敲门 不好意思，走开了一下 这个一般需要多久？",
+          "docs": [
+            "pickup_return",
+            "repair_onsite",
+            "repair_onsite",
+            "complaint_sla"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": "退货上门取件 这个一般需要多久？",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "idle2": {
+          "query": "退货上门取件 这个一般需要多久？",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "idle4": {
+          "query": "退货上门取件 这个一般需要多久？",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "front": {
+          "query": "退货上门取件 这个一般需要多久？",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "append": {
+          "query": "这个一般需要多久？（咨询主题：退货上门取件）",
+          "docs": [
+            "repair_onsite",
+            "pickup_return"
+          ]
+        },
+        "gate_only": {
+          "query": "这个一般需要多久？",
+          "docs": [
+            "complaint_sla",
+            "shipping",
+            "live_presale"
+          ]
+        },
+        "gate_previous": {
+          "query": "不好意思，走开了一下 这个一般需要多久？",
+          "docs": [
+            "complaint_sla",
+            "repair_onsite",
+            "live_presale"
+          ]
+        },
+        "gate_all": {
+          "query": "预约上门取件一般要提前多久啊 哦好 刚才有人敲门 不好意思，走开了一下 这个一般需要多久？",
+          "docs": [
+            "pickup_return",
+            "repair_onsite",
+            "repair_onsite",
+            "complaint_sla"
+          ]
+        },
+        "category_only": {
+          "query": "退货上门取件",
+          "docs": [
+            "pickup_return",
+            "pickup_return"
+          ]
+        },
+        "policy": {
+          "query": "退货上门取件 这个一般需要多久？",
+          "docs": [
+            "repair_onsite",
+            "pickup_return",
+            "pickup_return"
+          ]
+        }
+      },
+      "decision": {
+        "category": "pickup",
+        "use": "followup",
+        "ask": null,
+        "query": "退货上门取件 这个一般需要多久？"
+      }
+    },
+    {
+      "id": "F46",
+      "turns": [
+        "电子礼品卡可以送人吗",
+        "行，谢谢啦",
+        "你打字真快",
+        "刚忙别的去了",
+        "那过期了怎么办呀？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "那过期了怎么办呀？",
+          "docs": [
+            "points_expiry",
+            "return_policy",
+            "live_presale"
+          ]
+        },
+        "previous": {
+          "query": "刚忙别的去了 那过期了怎么办呀？",
+          "docs": [
+            "points_expiry",
+            "return_policy",
+            "live_presale"
+          ]
+        },
+        "all": {
+          "query": "电子礼品卡可以送人吗 行，谢谢啦 你打字真快 刚忙别的去了 那过期了怎么办呀？",
+          "docs": [
+            "gift_card",
+            "gift_card",
+            "points_expiry",
+            "gift_card"
+          ]
+        },
+        "idle0": {
+          "query": "那过期了怎么办呀？",
+          "docs": [
+            "points_expiry",
+            "return_policy",
+            "live_presale"
+          ]
+        },
+        "idle1": {
+          "query": "那过期了怎么办呀？",
+          "docs": [
+            "points_expiry",
+            "return_policy",
+            "live_presale"
+          ]
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": "礼品卡 那过期了怎么办呀？",
+          "docs": [
+            "gift_card",
+            "gift_card"
+          ]
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "那过期了怎么办呀？"
+      }
+    },
+    {
+      "id": "F47",
+      "turns": [
+        "有点好奇你们的投诉工单怎么处理",
+        "好的哈",
+        "我去吃了个饭",
+        "现在有空了",
+        "我这边打字比较慢",
+        "这个要等他们多久？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "这个要等他们多久？",
+          "docs": [
+            "repair_onsite",
+            "return_policy",
+            "warranty_battery"
+          ]
+        },
+        "previous": {
+          "query": "我这边打字比较慢 这个要等他们多久？",
+          "docs": [
+            "return_policy",
+            "shipping",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "有点好奇你们的投诉工单怎么处理 好的哈 我去吃了个饭 现在有空了 我这边打字比较慢 这个要等他们多久？",
+          "docs": [
+            "complaint_sla",
+            "complaint_sla",
+            "logistics_exception",
+            "faq"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "这个要等他们多久？"
+      }
+    },
+    {
+      "id": "F48",
+      "turns": [
+        "PLUS会员每个月送的券有什么限制",
+        "行，那我知道了",
+        "今天可真够忙的",
+        "可算忙完了，我回来了",
+        "那个能和别的一起用吗？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "那个能和别的一起用吗？",
+          "docs": [
+            "payment_methods",
+            "promo_stacking"
+          ]
+        },
+        "previous": {
+          "query": "可算忙完了，我回来了 那个能和别的一起用吗？",
+          "docs": [
+            "complaint_sla",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "all": {
+          "query": "PLUS会员每个月送的券有什么限制 行，那我知道了 今天可真够忙的 可算忙完了，我回来了 那个能和别的一起用吗？",
+          "docs": [
+            "membership_plus",
+            "membership_plus",
+            "promo_stacking",
+            "return_custom"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": "PLUS 会员 那个能和别的一起用吗？",
+          "docs": [
+            "membership_plus",
+            "promo_stacking"
+          ]
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "那个能和别的一起用吗？"
+      }
+    },
+    {
+      "id": "F49",
+      "turns": [
+        "先问问给戒指改圈口的规定",
+        "知道了",
+        "稍等，我在接电话",
+        "不好意思哈，刚挂电话",
+        "那我接着说",
+        "这种是怎么收钱的？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "这种是怎么收钱的？",
+          "docs": [
+            "shipping_split",
+            "shipping_cod",
+            "complaint_sla"
+          ]
+        },
+        "previous": {
+          "query": "那我接着说 这种是怎么收钱的？",
+          "docs": [
+            "shipping_split",
+            "shipping_cod",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "先问问给戒指改圈口的规定 知道了 稍等，我在接电话 不好意思哈，刚挂电话 那我接着说 这种是怎么收钱的？",
+          "docs": [
+            "warranty_jewelry",
+            "complaint_sla",
+            "shipping_split"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": "珠宝配饰保修 这种是怎么收钱的？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy"
+          ]
+        },
+        "idle4": {
+          "query": "珠宝配饰保修 这种是怎么收钱的？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy"
+          ]
+        },
+        "front": {
+          "query": "珠宝配饰保修 这种是怎么收钱的？",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy"
+          ]
+        },
+        "append": {
+          "query": "这种是怎么收钱的？（咨询主题：珠宝配饰保修）",
+          "docs": [
+            "warranty_jewelry",
+            "return_policy"
+          ]
+        },
+        "gate_only": {
+          "query": "这种是怎么收钱的？",
+          "docs": [
+            "shipping_split",
+            "shipping_cod",
+            "complaint_sla"
+          ]
+        },
+        "gate_previous": {
+          "query": "那我接着说 这种是怎么收钱的？",
+          "docs": [
+            "shipping_split",
+            "shipping_cod",
+            "complaint_sla"
+          ]
+        },
+        "gate_all": {
+          "query": "先问问给戒指改圈口的规定 知道了 稍等，我在接电话 不好意思哈，刚挂电话 那我接着说 这种是怎么收钱的？",
+          "docs": [
+            "warranty_jewelry",
+            "complaint_sla",
+            "shipping_split"
+          ]
+        },
+        "category_only": {
+          "query": "珠宝配饰保修",
+          "docs": [
+            "warranty_jewelry",
+            "warranty"
+          ]
+        },
+        "policy": {
+          "query": "珠宝配饰保修 这种是怎么收钱的？",
+          "docs": [
+            "warranty_jewelry",
+            "warranty_jewelry"
+          ]
+        }
+      },
+      "decision": {
+        "category": "jewelry",
+        "use": "followup",
+        "ask": null,
+        "query": "珠宝配饰保修 这种是怎么收钱的？"
+      }
+    },
+    {
+      "id": "F50",
+      "turns": [
+        "价保补差有最低金额吗？",
+        "刚才聊的别记了，咱们从头开始",
+        "这个要多少才够？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "这个要多少才够？",
+          "docs": [
+            "payment_methods",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "刚才聊的别记了，咱们从头开始 这个要多少才够？",
+          "docs": [
+            "shipping_split",
+            "shipping_remote",
+            "complaint_sla"
+          ]
+        },
+        "all": {
+          "query": "价保补差有最低金额吗？ 刚才聊的别记了，咱们从头开始 这个要多少才够？",
+          "docs": [
+            "price_protect",
+            "price_protect",
+            "price_protect",
+            "return_apparel"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "这个要多少才够？"
+      }
+    },
+    {
+      "id": "F51",
+      "turns": [
+        "我在看上门维修的费用",
+        "不要再用前面的聊天内容了",
+        "这要花多少钱？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "这要花多少钱？",
+          "docs": [
+            "shipping_cod",
+            "faq"
+          ]
+        },
+        "previous": {
+          "query": "不要再用前面的聊天内容了 这要花多少钱？",
+          "docs": [
+            "privacy_cs",
+            "complaint_sla",
+            "payment_methods"
+          ]
+        },
+        "all": {
+          "query": "我在看上门维修的费用 不要再用前面的聊天内容了 这要花多少钱？",
+          "docs": [
+            "repair_onsite",
+            "complaint_sla"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "这要花多少钱？"
+      }
+    },
+    {
+      "id": "F52",
+      "turns": [
+        "银行卡那种退款到账比较慢吗",
+        "你把这个话题忘了吧",
+        "大概几天能处理完？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "previous": {
+          "query": "你把这个话题忘了吧 大概几天能处理完？",
+          "docs": [
+            "refund_timeline",
+            "faq"
+          ]
+        },
+        "all": {
+          "query": "银行卡那种退款到账比较慢吗 你把这个话题忘了吧 大概几天能处理完？",
+          "docs": [
+            "return_policy",
+            "refund_timeline",
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "idle0": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "idle1": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "idle2": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "idle4": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "front": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "append": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "gate_only": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "gate_previous": {
+          "query": "你把这个话题忘了吧 大概几天能处理完？",
+          "docs": [
+            "refund_timeline",
+            "faq"
+          ]
+        },
+        "gate_all": {
+          "query": "银行卡那种退款到账比较慢吗 你把这个话题忘了吧 大概几天能处理完？",
+          "docs": [
+            "return_policy",
+            "refund_timeline",
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "category_only": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        },
+        "policy": {
+          "query": "大概几天能处理完？",
+          "docs": [
+            "repair_onsite",
+            "faq"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "大概几天能处理完？"
+      }
+    },
+    {
+      "id": "F53",
+      "turns": [
+        "到货通知能给我留多久的库存？",
+        "之前问的请不要记住",
+        "谢谢啊",
+        "到时候还有效吗？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "previous": {
+          "query": "谢谢啊 到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "all": {
+          "query": "到货通知能给我留多久的库存？ 之前问的请不要记住 谢谢啊 到时候还有效吗？",
+          "docs": [
+            "restock_notify",
+            "restock_notify",
+            "repair_onsite",
+            "shipping_address"
+          ]
+        },
+        "idle0": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "idle1": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "idle2": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "idle4": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "front": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "append": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "gate_only": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "gate_previous": {
+          "query": "谢谢啊 到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "gate_all": {
+          "query": "到货通知能给我留多久的库存？ 之前问的请不要记住 谢谢啊 到时候还有效吗？",
+          "docs": [
+            "restock_notify",
+            "restock_notify",
+            "repair_onsite",
+            "shipping_address"
+          ]
+        },
+        "category_only": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        },
+        "policy": {
+          "query": "到时候还有效吗？",
+          "docs": [
+            "points_expiry",
+            "shipping_remote",
+            "return_food"
+          ]
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": null,
+        "query": "到时候还有效吗？"
+      }
+    },
+    {
+      "id": "F54",
+      "turns": [
+        "包邮券满多少能用呀",
+        "上一段别记了，重新问哈",
+        "那个要满多少？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "那个要满多少？",
+          "docs": [
+            "size_guide",
+            "promo_stacking",
+            "coupons"
+          ]
+        },
+        "previous": {
+          "query": "上一段别记了，重新问哈 那个要满多少？",
+          "docs": [
+            "faq",
+            "refund_timeline",
+            "coupons"
+          ]
+        },
+        "all": {
+          "query": "包邮券满多少能用呀 上一段别记了，重新问哈 那个要满多少？",
+          "docs": [
+            "coupons",
+            "shipping",
+            "promo_stacking",
+            "coupons",
+            "shipping_cod"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "那个要满多少？"
+      }
+    },
+    {
+      "id": "F55",
+      "turns": [
+        "问一下礼品卡有效期，还有积分的有效期",
+        "那个过期前有短信吗？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "那个过期前有短信吗？",
+          "docs": [
+            "points_expiry",
+            "account_security",
+            "live_presale"
+          ]
+        },
+        "previous": {
+          "query": "问一下礼品卡有效期，还有积分的有效期 那个过期前有短信吗？",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "gift_card"
+          ]
+        },
+        "all": {
+          "query": "问一下礼品卡有效期，还有积分的有效期 那个过期前有短信吗？",
+          "docs": [
+            "points_expiry",
+            "points_expiry",
+            "gift_card"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "那个过期前有短信吗？"
+      }
+    },
+    {
+      "id": "F56",
+      "turns": [
+        "我想了解上门安装和上门维修各自怎么收费",
+        "这种是一定要交钱的吗？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "这种是一定要交钱的吗？",
+          "docs": [
+            "complaint_sla",
+            "price_protect",
+            "shipping_split"
+          ]
+        },
+        "previous": {
+          "query": "我想了解上门安装和上门维修各自怎么收费 这种是一定要交钱的吗？",
+          "docs": [
+            "repair_onsite"
+          ]
+        },
+        "all": {
+          "query": "我想了解上门安装和上门维修各自怎么收费 这种是一定要交钱的吗？",
+          "docs": [
+            "repair_onsite"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "这种是一定要交钱的吗？"
+      }
+    },
+    {
+      "id": "F57",
+      "turns": [
+        "一件是定制品，一件是普通衣服，想先弄懂退换规定",
+        "那件也适用七天吗？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "那件也适用七天吗？",
+          "docs": [
+            "return_policy",
+            "return_policy",
+            "pickup_return"
+          ]
+        },
+        "previous": {
+          "query": "一件是定制品，一件是普通衣服，想先弄懂退换规定 那件也适用七天吗？",
+          "docs": [
+            "return_policy",
+            "pickup_return"
+          ]
+        },
+        "all": {
+          "query": "一件是定制品，一件是普通衣服，想先弄懂退换规定 那件也适用七天吗？",
+          "docs": [
+            "return_policy",
+            "pickup_return"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "那件也适用七天吗？"
+      }
+    },
+    {
+      "id": "F58",
+      "turns": [
+        "想一起了解投诉工单跟物流异常工单",
+        "它的单号是什么开头的？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "它的单号是什么开头的？",
+          "docs": [
+            "complaint_sla",
+            "shipping_split",
+            "refund_timeline"
+          ]
+        },
+        "previous": {
+          "query": "想一起了解投诉工单跟物流异常工单 它的单号是什么开头的？",
+          "docs": [
+            "complaint_sla",
+            "logistics_exception",
+            "install_appliance"
+          ]
+        },
+        "all": {
+          "query": "想一起了解投诉工单跟物流异常工单 它的单号是什么开头的？",
+          "docs": [
+            "complaint_sla",
+            "logistics_exception",
+            "install_appliance"
+          ]
+        },
+        "idle0": {
+          "query": "物流异常升级 它的单号是什么开头的？",
+          "docs": [
+            "logistics_exception",
+            "logistics_exception",
+            "shipping_split"
+          ]
+        },
+        "idle1": {
+          "query": "物流异常升级 它的单号是什么开头的？",
+          "docs": [
+            "logistics_exception",
+            "logistics_exception",
+            "shipping_split"
+          ]
+        },
+        "idle2": {
+          "query": "物流异常升级 它的单号是什么开头的？",
+          "docs": [
+            "logistics_exception",
+            "logistics_exception",
+            "shipping_split"
+          ]
+        },
+        "idle4": {
+          "query": "物流异常升级 它的单号是什么开头的？",
+          "docs": [
+            "logistics_exception",
+            "logistics_exception",
+            "shipping_split"
+          ]
+        },
+        "front": {
+          "query": "物流异常升级 它的单号是什么开头的？",
+          "docs": [
+            "logistics_exception",
+            "logistics_exception",
+            "shipping_split"
+          ]
+        },
+        "append": {
+          "query": "它的单号是什么开头的？（咨询主题：物流异常升级）",
+          "docs": [
+            "logistics_exception",
+            "logistics_exception",
+            "shipping_split"
+          ]
+        },
+        "gate_only": {
+          "query": "它的单号是什么开头的？",
+          "docs": [
+            "complaint_sla",
+            "shipping_split",
+            "refund_timeline"
+          ]
+        },
+        "gate_previous": {
+          "query": "想一起了解投诉工单跟物流异常工单 它的单号是什么开头的？",
+          "docs": [
+            "complaint_sla",
+            "logistics_exception",
+            "install_appliance"
+          ]
+        },
+        "gate_all": {
+          "query": "想一起了解投诉工单跟物流异常工单 它的单号是什么开头的？",
+          "docs": [
+            "complaint_sla",
+            "logistics_exception",
+            "install_appliance"
+          ]
+        },
+        "category_only": {
+          "query": "物流异常升级",
+          "docs": [
+            "logistics_exception",
+            "logistics_exception",
+            "shipping"
+          ]
+        },
+        "policy": {
+          "query": "物流异常升级 它的单号是什么开头的？",
+          "docs": [
+            "logistics_exception",
+            "logistics_exception",
+            "logistics_exception"
+          ]
+        }
+      },
+      "decision": {
+        "category": "logistics",
+        "use": "followup",
+        "ask": null,
+        "query": "物流异常升级 它的单号是什么开头的？"
+      }
+    },
+    {
+      "id": "F59",
+      "turns": [
+        "上门取件跟货到付款这两种都要额外付钱吗",
+        "这一笔怎么交？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "这一笔怎么交？",
+          "docs": [
+            "price_protect",
+            "account_security"
+          ]
+        },
+        "previous": {
+          "query": "上门取件跟货到付款这两种都要额外付钱吗 这一笔怎么交？",
+          "docs": [
+            "pickup_return",
+            "pickup_return",
+            "shipping_cod",
+            "repair_onsite"
+          ]
+        },
+        "all": {
+          "query": "上门取件跟货到付款这两种都要额外付钱吗 这一笔怎么交？",
+          "docs": [
+            "pickup_return",
+            "pickup_return",
+            "shipping_cod",
+            "repair_onsite"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "这一笔怎么交？"
+      }
+    },
+    {
+      "id": "F60",
+      "turns": [
+        "这个时间是从第二天开始算吗？"
+      ],
+      "target": null,
+      "arms": {
+        "latest": {
+          "query": "这个时间是从第二天开始算吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping",
+            "live_presale"
+          ]
+        },
+        "previous": {
+          "query": "这个时间是从第二天开始算吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping",
+            "live_presale"
+          ]
+        },
+        "all": {
+          "query": "这个时间是从第二天开始算吗？",
+          "docs": [
+            "shipping_remote",
+            "shipping",
+            "live_presale"
+          ]
+        },
+        "idle0": {
+          "query": null,
+          "docs": []
+        },
+        "idle1": {
+          "query": null,
+          "docs": []
+        },
+        "idle2": {
+          "query": null,
+          "docs": []
+        },
+        "idle4": {
+          "query": null,
+          "docs": []
+        },
+        "front": {
+          "query": null,
+          "docs": []
+        },
+        "append": {
+          "query": null,
+          "docs": []
+        },
+        "gate_only": {
+          "query": null,
+          "docs": []
+        },
+        "gate_previous": {
+          "query": null,
+          "docs": []
+        },
+        "gate_all": {
+          "query": null,
+          "docs": []
+        },
+        "category_only": {
+          "query": null,
+          "docs": []
+        },
+        "policy": {
+          "query": null,
+          "docs": []
+        }
+      },
+      "decision": {
+        "category": null,
+        "use": null,
+        "ask": "请说明具体商品或政策名称，我再核对相应条款。",
+        "query": "这个时间是从第二天开始算吗？"
+      }
+    }
+  ]
+}

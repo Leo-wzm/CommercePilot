@@ -1,4 +1,4 @@
-"""Interactive terminal chat client for the Adaptive-RAG API.
+"""Interactive terminal chat client for the CommercePilot API.
 
 The CLI is split into three focused modules:
 

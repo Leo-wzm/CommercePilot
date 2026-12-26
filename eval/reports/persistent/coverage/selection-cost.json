@@ -1,0 +1,58 @@
+{
+  "python": "3.12.15",
+  "system": "Windows",
+  "repeats": 5,
+  "scope": "selector only after shared policy_bundle. Warmup excluded. No search, LLM or DB.",
+  "splits": {
+    "fit": {
+      "n": 255,
+      "rank_agreements": 510,
+      "source": "bae850b6bbb1298548b1d3217e7408b2d6214a067898e19417ded55ea8001e98",
+      "scope_index": {
+        "p50_us": 5065.3,
+        "p95_us": 6986.7
+      },
+      "post_bundle": {
+        "current": {
+          "p50_us": 0.7,
+          "p95_us": 1.0,
+          "measurements": 1275,
+          "returned": 1043,
+          "max": 5
+        },
+        "anchor": {
+          "p50_us": 224.0,
+          "p95_us": 345.8,
+          "measurements": 1275,
+          "returned": 755,
+          "max": 3
+        }
+      }
+    },
+    "hidden": {
+      "n": 72,
+      "rank_agreements": 144,
+      "source": "49aa969293a7dd7c40b16841f933171314038ded141250ff402294e296a7c7c2",
+      "scope_index": {
+        "p50_us": 4928.3,
+        "p95_us": 5474.0
+      },
+      "post_bundle": {
+        "current": {
+          "p50_us": 0.7,
+          "p95_us": 1.0,
+          "measurements": 360,
+          "returned": 329,
+          "max": 5
+        },
+        "anchor": {
+          "p50_us": 243.75,
+          "p95_us": 364.2,
+          "measurements": 360,
+          "returned": 216,
+          "max": 3
+        }
+      }
+    }
+  }
+}

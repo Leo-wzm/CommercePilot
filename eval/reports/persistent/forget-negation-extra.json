@@ -1,0 +1,84 @@
+{
+  "scope": "Six non-scoring probes of negated statements after the first negation fix. Empty text facts do not represent a new business case. One coupon/product contrast still dropped proof.",
+  "rows": [
+    {
+      "q": "我没说这只杯子有破损。",
+      "reason": "印错",
+      "stage": "needs_information",
+      "proof": true,
+      "merchandise": "",
+      "change": false,
+      "facts": "",
+      "review": null,
+      "result": [
+        null
+      ]
+    },
+    {
+      "q": "我刚才说的是印错了，不是要你给我提交。",
+      "reason": "印错",
+      "stage": "needs_information",
+      "proof": true,
+      "merchandise": "我刚才说的是印错了，不是要你给我提交",
+      "change": true,
+      "facts": "印错",
+      "review": true,
+      "result": [
+        "goal"
+      ]
+    },
+    {
+      "q": "这单杯子没有破损，我说的是图案印错。",
+      "reason": "印错",
+      "stage": "needs_information",
+      "proof": true,
+      "merchandise": "这单杯子，我说的是图案印错",
+      "change": true,
+      "facts": "印错",
+      "review": true,
+      "result": [
+        "goal"
+      ]
+    },
+    {
+      "q": "我没说杯子缺配件。",
+      "reason": "印错",
+      "stage": "needs_information",
+      "proof": true,
+      "merchandise": "",
+      "change": false,
+      "facts": "",
+      "review": null,
+      "result": [
+        null
+      ]
+    },
+    {
+      "q": "我没说我已经用过杯子。",
+      "reason": "印错",
+      "stage": "needs_information",
+      "proof": true,
+      "merchandise": "",
+      "change": false,
+      "facts": "",
+      "review": null,
+      "result": [
+        null
+      ]
+    },
+    {
+      "q": "杯子用了优惠券，不是杯子用过了。",
+      "reason": "印错 已拆封",
+      "stage": "needs_information",
+      "proof": false,
+      "merchandise": "杯子，不是杯子用过了",
+      "change": true,
+      "facts": "已拆封",
+      "review": true,
+      "result": [
+        "proof"
+      ]
+    }
+  ],
+  "replay_python": "from eval.forget_study import *\nfrom app.services.eligibility import current_product_change,state_facts\nfrom app.core.merchandise import merchandise_text\nasync def probe():\n out=[]\n with TemporaryDirectory(prefix=\"forget-study-\") as tmp:\n  folder=Path(tmp).resolve()\n  with chdir(folder):\n   app=await boot(folder)\n   try:\n    for text in [\"我没说这只杯子有破损。\",\"我刚才说的是印错了，不是要你给我提交。\",\"这单杯子没有破损，我说的是图案印错。\",\"我没说杯子缺配件。\",\"我没说我已经用过杯子。\",\"杯子用了优惠券，不是杯子用过了。\"]:\n     await reset(app)\n     cid=await open_case(app)\n     reply=await ask(app,text)\n     task=(await read_session(app))[\"task\"]\n     after=await profile(app,cid)\n     out.append(dict(q=text,reason=after[1],stage=after[4],proof=bool(after[2]),merchandise=merchandise_text(text),change=current_product_change(text),facts=state_facts(text),answer=reply.answer,review=task.get(\"review_fact\"),goals=task.get(\"goals\"),result=[o.get(\"next\") for o in reply.outcomes]))\n   finally:await app.aclose()\n print(json.dumps({\"rows\":out},ensure_ascii=False))\nasyncio.run(probe())\n"
+}

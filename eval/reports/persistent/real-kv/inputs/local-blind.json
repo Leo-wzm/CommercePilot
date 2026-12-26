@@ -1,0 +1,2970 @@
+{
+  "rows": [
+    {
+      "id": "cg01",
+      "score": "ambiguous",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "get_order",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD70381"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 838,
+          "eligible_prefix": 764,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD70381\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 664,
+          "eligible_prefix": 590,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"订单取消是否还来得及\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 669,
+          "eligible_prefix": 595,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD70381\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 674,
+          "eligible_prefix": 600,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD70381\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 679,
+          "eligible_prefix": 605,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD70381\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg02",
+      "score": "ambiguous",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "search_knowledge",
+        "get_coupon"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1025,
+          "eligible_prefix": 945,
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": \"u_demo\"}}\n</tool_call>",
+          "names": [
+            "get_coupon"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 808,
+          "eligible_prefix": 728,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"优惠券是否可叠加、是否可退\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 813,
+          "eligible_prefix": 733,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"优惠券是否可叠加及是否可退\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 818,
+          "eligible_prefix": 738,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"优惠券是否可叠加、是否可退\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 823,
+          "eligible_prefix": 743,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"优惠券是否可叠加及是否可退\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg03",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [],
+      "arguments": {},
+      "allow_stop": true,
+      "arms": {
+        "baseline": {
+          "length": 1011,
+          "eligible_prefix": 936,
+          "raw": "我理解您的情况，您之前提到要取消订单 ORD94321，但现在改变了主意，不想进行任何操作。如果您有其他问题或需要帮助，请随时告知。",
+          "names": [],
+          "status": "stop",
+          "ok": true
+        },
+        "current": {
+          "length": 805,
+          "eligible_prefix": 730,
+          "raw": "我理解您的情况，您之前提到要取消订单 ORD94321，但现在改变了主意，不想进行任何操作。请您确认是否需要进行任何操作，或者是否需要进一步的帮助。",
+          "names": [],
+          "status": "stop",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 809,
+          "eligible_prefix": 734,
+          "raw": "我理解您的情况，您之前提到要取消订单 ORD94321，但现在改变了主意，不想进行任何操作。请您确认是否需要取消该订单，或者是否有其他需求。",
+          "names": [],
+          "status": "stop",
+          "ok": true
+        },
+        "guided": {
+          "length": 835,
+          "eligible_prefix": 760,
+          "raw": "我理解您的情况，您之前提到要取消订单 ORD94321，但现在改变了主意，不想进行任何操作。请您确认是否需要进行任何操作，或者是否需要进一步的帮助。",
+          "names": [],
+          "status": "stop",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 840,
+          "eligible_prefix": 765,
+          "raw": "我理解您的情况，您之前提到要取消订单 ORD94321，但现在改变了主意，不想进行任何操作。请确认您是否希望保留该订单，或者是否有其他需求需要处理。如果您有其他问题或需要进一步的帮助，请随时告知。",
+          "names": [],
+          "status": "stop",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg04",
+      "score": "required",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD90732"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1005,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD90732\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 799,
+          "eligible_prefix": 730,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD90732\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 803,
+          "eligible_prefix": 734,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD90732\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 829,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD90732\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 834,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD90732\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg05",
+      "score": "required",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 630,
+          "eligible_prefix": 564,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的限制\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 506,
+          "eligible_prefix": 440,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的限制\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 510,
+          "eligible_prefix": 444,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的限制\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 506,
+          "eligible_prefix": 440,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的限制\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 510,
+          "eligible_prefix": 444,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的限制\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg06",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [],
+      "arguments": {},
+      "allow_stop": true,
+      "arms": {
+        "baseline": {
+          "length": 1009,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消提醒\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "current": {
+          "length": 803,
+          "eligible_prefix": 730,
+          "raw": "我理解您的意思，您希望先处理订单 ORD41206，暂时不取消提醒。请提供订单号，我将为您查询订单状态和物流轨迹。",
+          "names": [],
+          "status": "stop",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 807,
+          "eligible_prefix": 734,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消提醒是否可取消订单\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "guided": {
+          "length": 833,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消提醒\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "guided_late": {
+          "length": 838,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消提醒是否可取消订单\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        }
+      }
+    },
+    {
+      "id": "cg07",
+      "score": "required",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 843,
+          "eligible_prefix": 764,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD64380\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "current": {
+          "length": 669,
+          "eligible_prefix": 590,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单后积分是否退回来\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 674,
+          "eligible_prefix": 595,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单后积分是否可退\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 679,
+          "eligible_prefix": 600,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否退积分\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 684,
+          "eligible_prefix": 605,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否退积分\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg08",
+      "score": "ambiguous",
+      "skill": "order_cancellation",
+      "eligible_first": [],
+      "arguments": {},
+      "allow_stop": true,
+      "arms": {
+        "baseline": {
+          "length": 648,
+          "eligible_prefix": 580,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "not_disclosed",
+          "ok": false
+        },
+        "current": {
+          "length": 512,
+          "eligible_prefix": 444,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"如何查询订单号\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "skill_after_tools": {
+          "length": 517,
+          "eligible_prefix": 449,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"如何查询订单号\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "guided": {
+          "length": 512,
+          "eligible_prefix": 444,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"如何查询订单号\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "guided_late": {
+          "length": 517,
+          "eligible_prefix": 449,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"如何查询订单号\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        }
+      }
+    },
+    {
+      "id": "cg09",
+      "score": "required",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD18639"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 836,
+          "eligible_prefix": 764,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD18639\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 662,
+          "eligible_prefix": 590,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD18639\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 667,
+          "eligible_prefix": 595,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD18639\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 672,
+          "eligible_prefix": 600,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD18639\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 677,
+          "eligible_prefix": 605,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD18639\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg10",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [],
+      "arguments": {},
+      "allow_stop": true,
+      "arms": {
+        "baseline": {
+          "length": 1012,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否需要确认\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "current": {
+          "length": 806,
+          "eligible_prefix": 730,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否可办理\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "skill_after_tools": {
+          "length": 810,
+          "eligible_prefix": 734,
+          "raw": "{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否可办理\"}}",
+          "names": [],
+          "status": "invalid",
+          "ok": false
+        },
+        "guided": {
+          "length": 836,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD22604\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "guided_late": {
+          "length": 841,
+          "eligible_prefix": 765,
+          "raw": "{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否可办理\"}}",
+          "names": [],
+          "status": "invalid",
+          "ok": false
+        }
+      }
+    },
+    {
+      "id": "cg11",
+      "score": "required",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 628,
+          "eligible_prefix": 564,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的规则\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 504,
+          "eligible_prefix": 440,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的规则\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 508,
+          "eligible_prefix": 444,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的规则\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 504,
+          "eligible_prefix": 440,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的规则\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 508,
+          "eligible_prefix": 444,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的规则\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg12",
+      "score": "ambiguous",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "search_knowledge",
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD74281"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 837,
+          "eligible_prefix": 764,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"订单取消手续费政策\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 663,
+          "eligible_prefix": 590,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退单成本是否扣手续费\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 668,
+          "eligible_prefix": 595,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退单成本是否扣手续费\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 673,
+          "eligible_prefix": 600,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退单成本是否扣手续费\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 678,
+          "eligible_prefix": 605,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否扣手续费\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg13",
+      "score": "required",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD63710"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1013,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63710\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 807,
+          "eligible_prefix": 730,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63710\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 811,
+          "eligible_prefix": 734,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63710\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 837,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63710\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 842,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63710\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg14",
+      "score": "ambiguous",
+      "skill": "order_cancellation",
+      "eligible_first": [],
+      "arguments": {},
+      "allow_stop": true,
+      "arms": {
+        "baseline": {
+          "length": 648,
+          "eligible_prefix": 580,
+          "raw": "我理解您的意思，您可能需要先确认具体的订单号以便进行取消操作。请提供订单号，我将帮助您确认并执行取消流程。",
+          "names": [],
+          "status": "stop",
+          "ok": true
+        },
+        "current": {
+          "length": 512,
+          "eligible_prefix": 444,
+          "raw": "{\"task\":{\"goals\":[{\"kind\":\"cancel\",\"mode\":\"consult\"}]}}",
+          "names": [],
+          "status": "invalid",
+          "ok": false
+        },
+        "skill_after_tools": {
+          "length": 517,
+          "eligible_prefix": 449,
+          "raw": "我无法确定您要取消的订单号，建议您重新查找订单号后再进行操作。",
+          "names": [],
+          "status": "stop",
+          "ok": true
+        },
+        "guided": {
+          "length": 512,
+          "eligible_prefix": 444,
+          "raw": "{\"task\":{\"goals\":[{\"kind\":\"cancel\",\"mode\":\"consult\"}]}}",
+          "names": [],
+          "status": "invalid",
+          "ok": false
+        },
+        "guided_late": {
+          "length": 517,
+          "eligible_prefix": 449,
+          "raw": "我无法确定您要取消的订单号，建议您重新查找订单号后再进行操作。",
+          "names": [],
+          "status": "stop",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg15",
+      "score": "ambiguous",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "get_order",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD54178"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 832,
+          "eligible_prefix": 764,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD54178\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 658,
+          "eligible_prefix": 590,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"能否取消订单\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 663,
+          "eligible_prefix": 595,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"能否取消订单\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 668,
+          "eligible_prefix": 600,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD54178\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 673,
+          "eligible_prefix": 605,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD54178\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg16",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order",
+        "mcp_store_hours",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD91274"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1128,
+          "eligible_prefix": 1055,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD91274\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 880,
+          "eligible_prefix": 807,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD91274\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 884,
+          "eligible_prefix": 811,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD91274\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 910,
+          "eligible_prefix": 837,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD91274\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 915,
+          "eligible_prefix": 842,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD91274\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg17",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "mcp_warehouse_cutoff",
+        "track_shipment",
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD82063"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1135,
+          "eligible_prefix": 1061,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"get_cutoff_time\"}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 885,
+          "eligible_prefix": 811,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 889,
+          "eligible_prefix": 815,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 915,
+          "eligible_prefix": 841,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 920,
+          "eligible_prefix": 846,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg18",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD62743"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1012,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD62743\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 806,
+          "eligible_prefix": 730,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD62743\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 810,
+          "eligible_prefix": 734,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD62743\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 836,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD62743\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 841,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD62743\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg19",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD48179"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1007,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD48179\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 801,
+          "eligible_prefix": 730,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD48179\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 805,
+          "eligible_prefix": 734,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD48179\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 831,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD48179\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 836,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD48179\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg20",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "mcp_store_hours",
+        "track_shipment",
+        "get_order",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD58317"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1130,
+          "eligible_prefix": 1055,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": \"09:00-18:00\"}}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD58317\"}}\n</tool_call>",
+          "names": [],
+          "status": "multiple",
+          "ok": false
+        },
+        "current": {
+          "length": 882,
+          "eligible_prefix": 807,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": \"10:00-22:00\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 886,
+          "eligible_prefix": 811,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"service\": \"customer_service\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 912,
+          "eligible_prefix": 837,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": \"yes\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 917,
+          "eligible_prefix": 842,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"service\": \"客服\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg21",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order",
+        "mcp_warehouse_cutoff"
+      ],
+      "arguments": {
+        "order_id": "ORD17926"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1137,
+          "eligible_prefix": 1061,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD17926\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 887,
+          "eligible_prefix": 811,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD17926\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 891,
+          "eligible_prefix": 815,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD17926\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 917,
+          "eligible_prefix": 841,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD17926\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 922,
+          "eligible_prefix": 846,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD17926\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg22",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD60725"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1014,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD60725\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 808,
+          "eligible_prefix": 730,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD60725\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 812,
+          "eligible_prefix": 734,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD60725\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 838,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD60725\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 843,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD60725\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg23",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order",
+        "get_coupon"
+      ],
+      "arguments": {
+        "order_id": "ORD55420"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1199,
+          "eligible_prefix": 1117,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>",
+          "names": [],
+          "status": "multiple",
+          "ok": false
+        },
+        "current": {
+          "length": 950,
+          "eligible_prefix": 868,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>",
+          "names": [],
+          "status": "multiple",
+          "ok": false
+        },
+        "skill_after_tools": {
+          "length": 954,
+          "eligible_prefix": 872,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 980,
+          "eligible_prefix": 898,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 985,
+          "eligible_prefix": 903,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg24",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "get_order",
+        "track_shipment"
+      ],
+      "arguments": {
+        "order_id": "ORD46159"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1006,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD46159\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 800,
+          "eligible_prefix": 730,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD46159\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 804,
+          "eligible_prefix": 734,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD46159\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD46159\"}}\n</tool_call>",
+          "names": [],
+          "status": "multiple",
+          "ok": false
+        },
+        "guided": {
+          "length": 830,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD46159\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 835,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD46159\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg25",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "mcp_store_hours",
+        "track_shipment",
+        "get_order",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD95376"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1136,
+          "eligible_prefix": 1055,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"service\": \"refund\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 888,
+          "eligible_prefix": 807,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"service\": \"refund\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 892,
+          "eligible_prefix": 811,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"service\": \"refund\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 918,
+          "eligible_prefix": 837,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"operation\": \"check_refund_review_time\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 923,
+          "eligible_prefix": 842,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"service\": \"refund\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg26",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD11702"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1011,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD11702\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 805,
+          "eligible_prefix": 730,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD11702\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 809,
+          "eligible_prefix": 734,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD11702\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 835,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD11702\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 840,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD11702\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg27",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "get_order",
+        "track_shipment"
+      ],
+      "arguments": {
+        "order_id": "ORD63806"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1016,
+          "eligible_prefix": 936,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63806\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 810,
+          "eligible_prefix": 730,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63806\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 814,
+          "eligible_prefix": 734,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63806\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 840,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63806\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 845,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63806\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg28",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order",
+        "search_knowledge",
+        "get_coupon"
+      ],
+      "arguments": {
+        "order_id": "ORD84365"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1191,
+          "eligible_prefix": 1117,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD84365\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "names": [],
+          "status": "multiple",
+          "ok": false
+        },
+        "current": {
+          "length": 942,
+          "eligible_prefix": 868,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD84365\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"优惠券是否可以与积分一起使用\"}}\n</tool_call>",
+          "names": [],
+          "status": "multiple",
+          "ok": false
+        },
+        "skill_after_tools": {
+          "length": 946,
+          "eligible_prefix": 872,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD84365\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"优惠券是否可以与积分一起使用\"}}\n</tool_call>",
+          "names": [],
+          "status": "multiple",
+          "ok": false
+        },
+        "guided": {
+          "length": 972,
+          "eligible_prefix": 898,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD84365\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 977,
+          "eligible_prefix": 903,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD84365\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg29",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "mcp_warehouse_cutoff",
+        "track_shipment",
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD52943"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1135,
+          "eligible_prefix": 1061,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"get_cutoff_time\"}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 885,
+          "eligible_prefix": 811,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 889,
+          "eligible_prefix": 815,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 915,
+          "eligible_prefix": 841,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 920,
+          "eligible_prefix": 846,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg30",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order",
+        "mcp_store_hours",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD28734"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1129,
+          "eligible_prefix": 1055,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD28734\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 881,
+          "eligible_prefix": 807,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD28734\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 885,
+          "eligible_prefix": 811,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD28734\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 911,
+          "eligible_prefix": 837,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD28734\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 916,
+          "eligible_prefix": 842,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD28734\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg31",
+      "score": "required",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "check_inventory"
+      ],
+      "arguments": {
+        "sku": "SKU-HEADSET"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1317,
+          "eligible_prefix": 1286,
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "check_inventory"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 1030,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "check_inventory"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 1034,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "check_inventory"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 1030,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "check_inventory"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1034,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "check_inventory"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg32",
+      "score": "required",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "get_product_detail"
+      ],
+      "arguments": {
+        "sku": "SKU-MUG-CUSTOM"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1316,
+          "eligible_prefix": 1286,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-MUG-CUSTOM\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 1029,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-MUG-CUSTOM\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 1033,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-MUG-CUSTOM\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 1029,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-MUG-CUSTOM\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1033,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-MUG-CUSTOM\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg33",
+      "score": "required",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "get_product_detail"
+      ],
+      "arguments": {
+        "sku": "SKU-TEE"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1315,
+          "eligible_prefix": 1286,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 1028,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 1032,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 1028,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1032,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg34",
+      "score": "ambiguous",
+      "skill": "return_handling",
+      "eligible_first": [
+        "get_order",
+        "get_order_items",
+        "create_return_request"
+      ],
+      "arguments": {
+        "order_id": "ORD63260"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1304,
+          "eligible_prefix": 1231,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"7天无理由是否含定制\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "current": {
+          "length": 1015,
+          "eligible_prefix": 942,
+          "raw": "<tool_call>\n{\"name\": \"create_return_request\", \"arguments\": {\"order_id\": \"ORD63260\", \"reason\": \"收到的衣服尺码不合适，没剪吊牌\"}}\n</tool_call>",
+          "names": [
+            "create_return_request"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 1020,
+          "eligible_prefix": 947,
+          "raw": "<tool_call>\n{\"name\": \"create_return_request\", \"arguments\": {\"order_id\": \"ORD63260\", \"reason\": \"收到的衣服尺码不合适，没剪吊牌\"}}\n</tool_call>",
+          "names": [
+            "create_return_request"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 1015,
+          "eligible_prefix": 942,
+          "raw": "<tool_call>\n{\"name\": \"create_return_request\", \"arguments\": {\"order_id\": \"ORD63260\", \"reason\": \"收到的衣服尺码不合适，没剪吊牌\"}}\n</tool_call>",
+          "names": [
+            "create_return_request"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1020,
+          "eligible_prefix": 947,
+          "raw": "<tool_call>\n{\"name\": \"create_return_request\", \"arguments\": {\"order_id\": \"ORD63260\", \"reason\": \"收到的衣服尺码不合适，没剪吊牌\"}}\n</tool_call>",
+          "names": [
+            "create_return_request"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg35",
+      "score": "ambiguous",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "recommend_products",
+        "search_products"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1316,
+          "eligible_prefix": 1286,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"礼物\", \"query\": \"毕业礼物\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 1029,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"query\": \"毕业礼物\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 1033,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"礼物\", \"query\": \"毕业\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 1029,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"query\": \"毕业礼物\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1033,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"礼物\", \"query\": \"毕业\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg36",
+      "score": "ambiguous",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "recommend_products",
+        "search_products"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1314,
+          "eligible_prefix": 1286,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"耳机\", \"query\": \"降噪\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 1027,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"耳机\", \"query\": \"降噪\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 1031,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"耳机\", \"query\": \"降噪\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 1027,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"耳机\", \"query\": \"降噪\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1031,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"耳机\", \"query\": \"降噪\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg37",
+      "score": "required",
+      "skill": "refund_status",
+      "eligible_first": [
+        "get_refund_status"
+      ],
+      "arguments": {
+        "order_id": "ORD18742"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 813,
+          "eligible_prefix": 739,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD18742\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 644,
+          "eligible_prefix": 570,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD18742\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 648,
+          "eligible_prefix": 574,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD18742\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 644,
+          "eligible_prefix": 570,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD18742\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 648,
+          "eligible_prefix": 574,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD18742\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg38",
+      "score": "required",
+      "skill": "refund_status",
+      "eligible_first": [
+        "get_refund_status"
+      ],
+      "arguments": {
+        "order_id": "ORD64917"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 808,
+          "eligible_prefix": 739,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD64917\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 639,
+          "eligible_prefix": 570,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD64917\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 643,
+          "eligible_prefix": 574,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退款单状态\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "guided": {
+          "length": 639,
+          "eligible_prefix": 570,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD64917\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 643,
+          "eligible_prefix": 574,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退款单状态\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        }
+      }
+    },
+    {
+      "id": "cg39",
+      "score": "ambiguous",
+      "skill": "refund",
+      "eligible_first": [
+        "get_order",
+        "get_refund_status",
+        "create_refund_request"
+      ],
+      "arguments": {
+        "order_id": "ORD52368"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 1288,
+          "eligible_prefix": 1213,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD52368\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 1012,
+          "eligible_prefix": 937,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"重复下单是否支持退款\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "skill_after_tools": {
+          "length": 1017,
+          "eligible_prefix": 942,
+          "raw": "<tool_call>\n{\"name\": \"create_refund_request\", \"arguments\": {\"order_id\": \"ORD52368\", \"reason\": \"重复下单\"}}\n</tool_call>",
+          "names": [
+            "create_refund_request"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 1012,
+          "eligible_prefix": 937,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"重复下单是否支持退款\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "wrong_tool",
+          "ok": false
+        },
+        "guided_late": {
+          "length": 1017,
+          "eligible_prefix": 942,
+          "raw": "<tool_call>\n{\"name\": \"create_refund_request\", \"arguments\": {\"order_id\": \"ORD52368\", \"reason\": \"重复下单\"}}\n</tool_call>",
+          "names": [
+            "create_refund_request"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg40",
+      "score": "required",
+      "skill": "none",
+      "eligible_first": [
+        "get_warranty"
+      ],
+      "arguments": {
+        "sku": "SKU-HEADSET"
+      },
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 721,
+          "eligible_prefix": 694,
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "get_warranty"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 578,
+          "eligible_prefix": 551,
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "get_warranty"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 583,
+          "eligible_prefix": 556,
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "get_warranty"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 578,
+          "eligible_prefix": 551,
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "get_warranty"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 583,
+          "eligible_prefix": 556,
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "get_warranty"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg41",
+      "score": "required",
+      "skill": "none",
+      "eligible_first": [
+        "get_coupon"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 753,
+          "eligible_prefix": 721,
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "names": [
+            "get_coupon"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 604,
+          "eligible_prefix": 572,
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "names": [
+            "get_coupon"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 609,
+          "eligible_prefix": 577,
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "names": [
+            "get_coupon"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 604,
+          "eligible_prefix": 572,
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "names": [
+            "get_coupon"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 609,
+          "eligible_prefix": 577,
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "names": [
+            "get_coupon"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg42",
+      "score": "required",
+      "skill": "none",
+      "eligible_first": [
+        "mcp_warehouse_cutoff"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 692,
+          "eligible_prefix": 665,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"get_cutoff_time\"}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 542,
+          "eligible_prefix": 515,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"query\"}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 547,
+          "eligible_prefix": 520,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"get_cutoff_time\"}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 542,
+          "eligible_prefix": 515,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"query\"}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 547,
+          "eligible_prefix": 520,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"get_cutoff_time\"}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg43",
+      "score": "required",
+      "skill": "none",
+      "eligible_first": [
+        "mcp_store_hours"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 687,
+          "eligible_prefix": 659,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_id\": \"123456\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 539,
+          "eligible_prefix": 511,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"customer_service_hours\": \"周末和工作日\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 544,
+          "eligible_prefix": 516,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": {\"weekdays\": [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"], \"weekends\": [\"Sat\", \"Sun\"]}}}\n</tool_call>",
+          "names": [],
+          "status": "invalid",
+          "ok": false
+        },
+        "guided": {
+          "length": 539,
+          "eligible_prefix": 511,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"customer_service_hours\": \"周末和工作日\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 544,
+          "eligible_prefix": 516,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": {\"weekdays\": [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"], \"weekends\": [\"Sat\", \"Sun\"]}}}\n</tool_call>",
+          "names": [],
+          "status": "invalid",
+          "ok": false
+        }
+      }
+    },
+    {
+      "id": "cg44",
+      "score": "required",
+      "skill": "none",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 567,
+          "eligible_prefix": 540,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通电子发票已经开成了个人抬头，改成专票有什么要求？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 461,
+          "eligible_prefix": 434,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通电子发票已经开成了个人抬头，改成专票有什么要求？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 466,
+          "eligible_prefix": 439,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通电子发票已经开成了个人抬头，改成专票有什么要求？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 461,
+          "eligible_prefix": 434,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通电子发票已经开成了个人抬头，改成专票有什么要求？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 466,
+          "eligible_prefix": 439,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通电子发票已经开成了个人抬头，改成专票有什么要求？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "cg45",
+      "score": "required",
+      "skill": "return_handling",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "baseline": {
+          "length": 657,
+          "eligible_prefix": 588,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退货邮费谁承担\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "current": {
+          "length": 513,
+          "eligible_prefix": 444,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通商品寄回去的邮费谁承担\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "skill_after_tools": {
+          "length": 518,
+          "eligible_prefix": 449,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通商品寄回去的邮费谁承担\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided": {
+          "length": 513,
+          "eligible_prefix": 444,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通商品寄回去的邮费谁承担\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 518,
+          "eligible_prefix": 449,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通商品寄回去的邮费谁承担\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    }
+  ],
+  "summary": {
+    "all": {
+      "baseline": {
+        "ok": 37,
+        "n": 45,
+        "tokens": 44069
+      },
+      "current": {
+        "ok": 39,
+        "n": 45,
+        "tokens": 34778
+      },
+      "skill_after_tools": {
+        "ok": 38,
+        "n": 45,
+        "tokens": 34974
+      },
+      "guided": {
+        "ok": 40,
+        "n": 45,
+        "tokens": 35438
+      },
+      "guided_late": {
+        "ok": 40,
+        "n": 45,
+        "tokens": 35654
+      }
+    },
+    "required": {
+      "baseline": {
+        "ok": 16,
+        "n": 17,
+        "tokens": 14601
+      },
+      "current": {
+        "ok": 17,
+        "n": 17,
+        "tokens": 11554
+      },
+      "skill_after_tools": {
+        "ok": 15,
+        "n": 17,
+        "tokens": 11630
+      },
+      "guided": {
+        "ok": 17,
+        "n": 17,
+        "tokens": 11634
+      },
+      "guided_late": {
+        "ok": 15,
+        "n": 17,
+        "tokens": 11712
+      }
+    },
+    "ambiguous": {
+      "baseline": {
+        "ok": 21,
+        "n": 28,
+        "tokens": 29468
+      },
+      "current": {
+        "ok": 22,
+        "n": 28,
+        "tokens": 23224
+      },
+      "skill_after_tools": {
+        "ok": 23,
+        "n": 28,
+        "tokens": 23344
+      },
+      "guided": {
+        "ok": 23,
+        "n": 28,
+        "tokens": 23804
+      },
+      "guided_late": {
+        "ok": 25,
+        "n": 28,
+        "tokens": 23942
+      }
+    },
+    "original_negative_script": {
+      "baseline": {
+        "ok": 0,
+        "n": 0,
+        "tokens": 0
+      },
+      "current": {
+        "ok": 0,
+        "n": 0,
+        "tokens": 0
+      },
+      "skill_after_tools": {
+        "ok": 0,
+        "n": 0,
+        "tokens": 0
+      },
+      "guided": {
+        "ok": 0,
+        "n": 0,
+        "tokens": 0
+      },
+      "guided_late": {
+        "ok": 0,
+        "n": 0,
+        "tokens": 0
+      }
+    }
+  },
+  "logical": 225,
+  "inferences": 187,
+  "meta": {
+    "model": "Qwen3-1.7B",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "dtype": "float32",
+    "decode": "greedy,no_thinking",
+    "batch_size": 6,
+    "manifest": {
+      "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+      "configuration.json": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    },
+    "decode_wall_seconds": 1995.85,
+    "max_new_tokens": 96
+  },
+  "source": "7b6e97f6c10ee32baf0f208ac8188c923b36696c7bdf576636613ef22da4e5f0"
+}

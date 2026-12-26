@@ -1,0 +1,64 @@
+{
+  "application_modules": 179,
+  "application_sha256": "2df122719d6a64081cbc99bf9abb6b4ce7f8f5cb5c20a4c182a88773c9af1f68",
+  "backend": {
+    "coverage_targets": [
+      "app",
+      "eval"
+    ],
+    "minimum_coverage": 70,
+    "offline": {
+      "passed": 2026,
+      "seconds": 364.42,
+      "skipped": 15,
+      "statement_coverage": 75.05,
+      "summary": [
+        "TOTAL                                        30212   7539    75%",
+        "Required test coverage of 70% reached. Total coverage: 75.05%",
+        "2026 passed, 15 skipped in 364.42s (0:06:04)"
+      ]
+    },
+    "real_pg_qdrant": {
+      "passed": 2041,
+      "seconds": 407.17,
+      "skipped": 0,
+      "statement_coverage": 76.13,
+      "summary": [
+        "TOTAL                                        30212   7212    76%",
+        "Required test coverage of 70% reached. Total coverage: 76.13%",
+        "2041 passed in 407.17s (0:06:47)"
+      ]
+    }
+  },
+  "baseline_check": {
+    "baseline_files": 16096,
+    "extra": 0,
+    "modified_or_missing": 0
+  },
+  "frontend": {
+    "build": true,
+    "edge_headless_passed": 9,
+    "summary": [
+      "✓ built in 333ms",
+      "Test Files  2 passed (2)",
+      "Tests  8 passed (8)",
+      "9 passed (14.8s)"
+    ],
+    "unit_passed": 8
+  },
+  "log_sha256": {
+    "docker-verified.log": "7de0e737a081c69c269eb2a2dc0dfb48814be488b21d380f2e9cc7830737fe81",
+    "frontend-signoff.log": "e6b667d937d7c05839b29d3c2fdaa0983be5e5f9277618c99132387afca9dc88",
+    "full-signoff09.log": "d7936014caca968d859ecc82a44ab30b4c57ae8bdcbf2de839197fe45cca148c",
+    "noext09.log": "5fb78a229ff41bc4a0b3ce2a56cde3dd56d40262bafc53eaca3a8d94d8ae1d2c",
+    "policy-signoff.log": "ffc24efa8e45effc3c602655ff25e9404662052120928d337a850a7242b2c161",
+    "quality-signoff.log": "f0ed0df45c125f47d11e49b55558aa159463da7d14d96cc391199e46a59c3e30",
+    "type-close99.txt": "c82473ae422a67a1f2ae6ef40e01f55ac820770109f84260c8b5bbc9ecd2afa5"
+  },
+  "mypy": "Success: no issues found in 286 source files",
+  "ruff": [
+    "405 files already formatted",
+    "All checks passed!"
+  ],
+  "scope": "Local validation on Windows, Python 3.12; final tests. Checksums are normalized only where marked."
+}

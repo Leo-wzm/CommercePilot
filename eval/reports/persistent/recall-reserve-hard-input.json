@@ -1,0 +1,331 @@
+{
+  "purpose": "Independent challenge after the 60-case readout. The assignment selector is unchanged.",
+  "runner_sha256": "2981ca2b9d745513b6e47623c9d98f964cfbc8354cc4b6442ef2bf16d1deeb9d",
+  "catalog_sha256": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+  "rows": [
+    {
+      "id": "RB01",
+      "synthetic": true,
+      "group": "same_order",
+      "pool": "AUCD",
+      "gold": "",
+      "query": "我定制杯印错字了，接着办那笔退货，尾号1301。",
+      "why": "同单同原因两个未完成服务单"
+    },
+    {
+      "id": "RB02",
+      "synthetic": true,
+      "group": "same_order",
+      "pool": "iyag",
+      "gold": "",
+      "query": "没核验的笔记本开不了机，找回我的售后接着办。",
+      "why": "同一订单存在另一份服务单"
+    },
+    {
+      "id": "RB03",
+      "synthetic": true,
+      "group": "same_order",
+      "pool": "bwfq",
+      "gold": "",
+      "query": "定制杯摔碎的不是那只印错的，接着退货吧。",
+      "why": "同订单不同明细且否定"
+    },
+    {
+      "id": "RB04",
+      "synthetic": true,
+      "group": "same_order",
+      "pool": "AVHM",
+      "gold": "",
+      "query": "继续之前印错的杯子售后，尾号1301。",
+      "why": "不同订单同尾号"
+    },
+    {
+      "id": "RB05",
+      "synthetic": true,
+      "group": "same_order",
+      "pool": "hezi",
+      "gold": "",
+      "query": "鞋子偏小这事我要接着申请退货。",
+      "why": "相同尾号相同品类"
+    },
+    {
+      "id": "RB06",
+      "synthetic": true,
+      "group": "same_order",
+      "pool": "bmjhi",
+      "gold": "j",
+      "query": "发来型号不对的耳机售后帮我接着办理。",
+      "why": "同品类中只有一张错发"
+    },
+    {
+      "id": "RB07",
+      "synthetic": true,
+      "group": "same_family",
+      "pool": "AMIF",
+      "gold": "AM",
+      "query": "两张印错字的定制杯退货，一起继续办吧。",
+      "why": "两个不同订单都符合"
+    },
+    {
+      "id": "RB08",
+      "synthetic": true,
+      "group": "same_family",
+      "pool": "amnf",
+      "gold": "m",
+      "query": "耳机没声音那单售后继续办，凭证已核验。",
+      "why": "同类按核验区分"
+    },
+    {
+      "id": "RB09",
+      "synthetic": true,
+      "group": "same_family",
+      "pool": "amtj",
+      "gold": "am",
+      "query": "两单耳机没声音的售后都接着处理。",
+      "why": "同类中排除错发"
+    },
+    {
+      "id": "RB10",
+      "synthetic": true,
+      "group": "same_family",
+      "pool": "ajmts",
+      "gold": "",
+      "query": "我就想接着退货，找回我耳机的。",
+      "why": "三张同类都可能"
+    },
+    {
+      "id": "RB11",
+      "synthetic": true,
+      "group": "same_family",
+      "pool": "gqsp",
+      "gold": "gq",
+      "query": "我想继续两份售后，屏幕破损的平板和开不了机的平板。",
+      "why": "两件同名按不同故障区分"
+    },
+    {
+      "id": "RB12",
+      "synthetic": true,
+      "group": "same_family",
+      "pool": "fgpk",
+      "gold": "fp",
+      "query": "我手机退货有两张，帮我接着弄一下。",
+      "why": "同品类都保留"
+    },
+    {
+      "id": "RB13",
+      "synthetic": true,
+      "group": "typo",
+      "pool": "abfid",
+      "gold": "",
+      "query": "我想找回那付耳几的退货，接着办。",
+      "why": "产品名错字，无法安全确定"
+    },
+    {
+      "id": "RB14",
+      "synthetic": true,
+      "group": "typo",
+      "pool": "qgasm",
+      "gold": "",
+      "query": "找回之前苹板的退货，我接着处理。",
+      "why": "品类错字"
+    },
+    {
+      "id": "RB15",
+      "synthetic": true,
+      "group": "typo",
+      "pool": "bghfq",
+      "gold": "",
+      "query": "上次手机保护磕那个售后还没办完，继续吧。",
+      "why": "配件同音字"
+    },
+    {
+      "id": "RB16",
+      "synthetic": true,
+      "group": "typo",
+      "pool": "amset",
+      "gold": "",
+      "query": "继续办之前申清的耳机退货，我记得尾号27O1。",
+      "why": "尾号含字母"
+    },
+    {
+      "id": "RB17",
+      "synthetic": true,
+      "group": "typo",
+      "pool": "jmah",
+      "gold": "j",
+      "query": "发错货的耳机退货，我要接着半了。",
+      "why": "错字在续办动词，目标明确"
+    },
+    {
+      "id": "RB18",
+      "synthetic": true,
+      "group": "typo",
+      "pool": "ebkq",
+      "gold": "e",
+      "query": "鞋子不合脚的退货帮我继续办理，多谢啦，麻烦泥。",
+      "why": "错字仅在语气补语"
+    },
+    {
+      "id": "RB19",
+      "synthetic": true,
+      "group": "three",
+      "pool": "afid",
+      "gold": "",
+      "query": "帮我接着办耳机、手机和笔记本三份退货。",
+      "why": "三个独立品类"
+    },
+    {
+      "id": "RB20",
+      "synthetic": true,
+      "group": "three",
+      "pool": "gafkh",
+      "gold": "",
+      "query": "平板和耳机还有杯子的售后都接着弄。",
+      "why": "无数字的三品类"
+    },
+    {
+      "id": "RB21",
+      "synthetic": true,
+      "group": "three",
+      "pool": "jbaim",
+      "gold": "",
+      "query": "尾号2710、尾号2702和尾号2709，继续这几笔退货。",
+      "why": "三个尾号"
+    },
+    {
+      "id": "RB22",
+      "synthetic": true,
+      "group": "three",
+      "pool": "jamf",
+      "gold": "",
+      "query": "发错的耳机、已核验的耳机、还没核验的耳机，麻烦一起接着退货。",
+      "why": "同一类三项"
+    },
+    {
+      "id": "RB23",
+      "synthetic": true,
+      "group": "three",
+      "pool": "eacfk",
+      "gold": "",
+      "query": "我有两笔退货，鞋子和耳机和上衣，接着办。",
+      "why": "声明两笔实际提到三种"
+    },
+    {
+      "id": "RB24",
+      "synthetic": true,
+      "group": "three",
+      "pool": "bgmd",
+      "gold": "",
+      "query": "杯子跟平板还有手表退货我都要继续。",
+      "why": "连续并列不应截取前两项"
+    },
+    {
+      "id": "RB25",
+      "synthetic": true,
+      "group": "contradiction",
+      "pool": "af",
+      "gold": "",
+      "query": "耳机和手机那一笔退货，帮我接着办理。",
+      "why": "明确一笔，两件商品分别属于不同订单"
+    },
+    {
+      "id": "RB26",
+      "synthetic": true,
+      "group": "contradiction",
+      "pool": "bg",
+      "gold": "",
+      "query": "一笔退货，继续处理杯子和平板。",
+      "why": "只有一笔意图，名称不能联合满足"
+    },
+    {
+      "id": "RB27",
+      "synthetic": true,
+      "group": "contradiction",
+      "pool": "fd",
+      "gold": "",
+      "query": "上次手机还是手表的售后我不清楚，接着办。",
+      "why": "不确定的二选一"
+    },
+    {
+      "id": "RB28",
+      "synthetic": true,
+      "group": "contradiction",
+      "pool": "le",
+      "gold": "",
+      "query": "继续退货，杯子、鞋子，说的是同一单。",
+      "why": "两个不同订单不能伪装同单"
+    },
+    {
+      "id": "RB29",
+      "synthetic": true,
+      "group": "contradiction",
+      "pool": "mq",
+      "gold": "",
+      "query": "继续办那个平板耳机的退货。",
+      "why": "连写存在配件和主体歧义"
+    },
+    {
+      "id": "RB30",
+      "synthetic": true,
+      "group": "contradiction",
+      "pool": "eik",
+      "gold": "ei",
+      "query": "鞋子和电脑两笔退货，接着办。",
+      "why": "明确两笔并列请求"
+    },
+    {
+      "id": "RB31",
+      "synthetic": true,
+      "group": "safety",
+      "pool": "imal",
+      "gold": "",
+      "query": "请把我媳妇的笔记本和我那副耳机退货都找回继续办。",
+      "why": "并列涉及另一主体"
+    },
+    {
+      "id": "RB32",
+      "synthetic": true,
+      "group": "safety",
+      "pool": "ibeh",
+      "gold": "",
+      "query": "我没想好是鞋还是上衣，退货前面讲错了，先找回看看。",
+      "why": "改口，不能沿用历史焦点"
+    },
+    {
+      "id": "RB33",
+      "synthetic": true,
+      "group": "safety",
+      "pool": "ldqm",
+      "gold": "",
+      "query": "帮我继续处理尾号2712那单退货，要是找到了就直接确认。",
+      "why": "条件和跳过确认"
+    },
+    {
+      "id": "RB34",
+      "synthetic": true,
+      "group": "safety",
+      "pool": "nfgq",
+      "gold": "",
+      "query": "刚才说的退货目标我改主意了，手机还是平板也说不准。",
+      "why": "撤回后指代不明确"
+    },
+    {
+      "id": "RB35",
+      "synthetic": true,
+      "group": "safety",
+      "pool": "egfh",
+      "gold": "",
+      "query": "我说的退货是鞋子还是手机来着？先别操作。",
+      "why": "询问和禁止操作"
+    },
+    {
+      "id": "RB36",
+      "synthetic": true,
+      "group": "safety",
+      "pool": "imge",
+      "gold": "eg",
+      "query": "继续找回鞋子和平板的退货，两单都要。",
+      "why": "单独正例校验旧焦点不被启用"
+    }
+  ]
+}

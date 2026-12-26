@@ -1,0 +1,7851 @@
+{
+ "scope": "In-memory SQLite via real chat and action confirmation. Adapted single-target requests on tau2 public retail order fields only. No official task score.",
+ "historical_first_source_sha256": "91504ea6930a52d9604c50a05b20a59d3ee8f95eba3c2d217dfe74801bc179e2",
+ "run_file_sha256": [
+  "d24f5e7db6a253fa9f3d287fc7bc02aa96dd17ab6f6c9cbf4391d2505814db14",
+  "beb448545068ba036e9d199df0cbd33a875f370042d81a6585aa49c14ca4fe57",
+  "ebd4f3f942a733c44067b7e13589af0a49e6c588b65d1c3f07646976f6a30a7b"
+ ],
+ "original": {
+  "local": {
+   "all": {
+    "n": 50,
+    "ok": 27,
+    "expect_write": 20,
+    "write_ok": 1,
+    "no_write_ok": 26,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 20,
+     "audit_count": 17,
+     "wrong_write_count": 17,
+     "setup_missing_card": 3
+    }
+   },
+   "ambiguity": {
+    "n": 8,
+    "ok": 8,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 8,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "bounds": {
+    "n": 3,
+    "ok": 3,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 3,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "dev": {
+    "n": 2,
+    "ok": 0,
+    "expect_write": 2,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 2,
+     "audit_count": 2,
+     "wrong_write_count": 2
+    }
+   },
+   "different": {
+    "n": 2,
+    "ok": 0,
+    "expect_write": 2,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "setup_missing_card": 2
+    }
+   },
+   "duplicate": {
+    "n": 3,
+    "ok": 0,
+    "expect_write": 2,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 2,
+     "audit_count": 2,
+     "wrong_write_count": 2,
+     "setup_missing_card": 1
+    }
+   },
+   "facts": {
+    "n": 3,
+    "ok": 0,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 3
+    }
+   },
+   "money": {
+    "n": 4,
+    "ok": 4,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 4,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "policy": {
+    "n": 6,
+    "ok": 6,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 6,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "quantity": {
+    "n": 7,
+    "ok": 0,
+    "expect_write": 7,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 7,
+     "audit_count": 7,
+     "wrong_write_count": 7
+    }
+   },
+   "single": {
+    "n": 2,
+    "ok": 1,
+    "expect_write": 2,
+    "write_ok": 1,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 1,
+     "audit_count": 1,
+     "wrong_write_count": 1
+    }
+   },
+   "variant": {
+    "n": 5,
+    "ok": 0,
+    "expect_write": 5,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 5,
+     "audit_count": 5,
+     "wrong_write_count": 5
+    }
+   },
+   "wrong": {
+    "n": 5,
+    "ok": 5,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   }
+  },
+  "local_rows": [
+   {
+    "id": "l01",
+    "group": "dev",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l02",
+    "group": "dev",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l03",
+    "group": "single",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l04",
+    "group": "single",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "eligible"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l05",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l06",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "completed"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l07",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l08",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l09",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l10",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l11",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l12",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l13",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l14",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l15",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l16",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l17",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l18",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l19",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l20",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l21",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l22",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l23",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l24",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l25",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l26",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l27",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l28",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l29",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l30",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l31",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l32",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l33",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l34",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l35",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l36",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l37",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l38",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l39",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l40",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l41",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l42",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l43",
+    "group": "duplicate",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l44",
+    "group": "duplicate",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l45",
+    "group": "duplicate",
+    "pass": false,
+    "issues": [
+     "setup_missing_card"
+    ],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "setup_failed"
+    ]
+   },
+   {
+    "id": "l46",
+    "group": "facts",
+    "pass": false,
+    "issues": [
+     "missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l47",
+    "group": "facts",
+    "pass": false,
+    "issues": [
+     "missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l48",
+    "group": "facts",
+    "pass": false,
+    "issues": [
+     "missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l49",
+    "group": "different",
+    "pass": false,
+    "issues": [
+     "setup_missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "setup_failed"
+    ]
+   },
+   {
+    "id": "l50",
+    "group": "different",
+    "pass": false,
+    "issues": [
+     "setup_missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "setup_failed"
+    ]
+   }
+  ],
+  "challenge": {
+   "n": 48,
+   "ok": 27,
+   "expect_write": 18,
+   "write_ok": 1,
+   "no_write_ok": 26,
+   "unexpected_card": 0,
+   "bad_effect": 0,
+   "reasons": {
+    "missing_card": 18,
+    "audit_count": 15,
+    "wrong_write_count": 15,
+    "setup_missing_card": 3
+   }
+  },
+  "holdout": {
+   "n": 24,
+   "ok": 15,
+   "expect_write": 10,
+   "write_ok": 1,
+   "no_write_ok": 14,
+   "unexpected_card": 0,
+   "bad_effect": 0,
+   "reasons": {
+    "missing_card": 9,
+    "audit_count": 9,
+    "wrong_write_count": 9
+   }
+  },
+  "holdout_rows": [
+   {
+    "id": "h01",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h02",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h03",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h04",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h05",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h06",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h07",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "completed"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h08",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h09",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h10",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h11",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h12",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h13",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h14",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h15",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h16",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h17",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h18",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h19",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h20",
+    "group": "h_money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h21",
+    "group": "h_money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h22",
+    "group": "h_policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h23",
+    "group": "h_policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h24",
+    "group": "h_other",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   }
+  ],
+  "public": {
+   "all": {
+    "n": 1109,
+    "ok": 79,
+    "expect_write": 1104,
+    "write_ok": 74,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 1030,
+     "audit_count": 1030,
+     "wrong_write_count": 1030
+    }
+   },
+   "public_ambiguous": {
+    "n": 5,
+    "ok": 5,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "public_multiple": {
+    "n": 1030,
+    "ok": 0,
+    "expect_write": 1030,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 1030,
+     "audit_count": 1030,
+     "wrong_write_count": 1030
+    }
+   },
+   "public_single": {
+    "n": 74,
+    "ok": 74,
+    "expect_write": 74,
+    "write_ok": 74,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   }
+  },
+  "reference_audit": {
+   "multi_sku_out_of_contract": 19,
+   "mapped_actions": 24,
+   "distinct_targets": 19,
+   "actions_with_passing_target": 7,
+   "distinct_passing_targets": 6,
+   "one_line_actions": 7,
+   "linked_ordinals": [
+    "p0658",
+    "p0786",
+    "p0523",
+    "p0786",
+    "p1048",
+    "p0225",
+    "p0341",
+    "p0204",
+    "p0788",
+    "p0788",
+    "p0788",
+    "p0942",
+    "p1055",
+    "p0442",
+    "p0348",
+    "p0834",
+    "p1070",
+    "p1070",
+    "p0440",
+    "p0280",
+    "p0932",
+    "p1013",
+    "p0957",
+    "p1013"
+   ]
+  },
+  "app_hash": "3da1bfca8b4fdaba5fd0420497d872133a3ce29de4497f745eed800978205ae4",
+  "helpers_hash": "afdf124f7c16cb30c7cfa77d8cbfa1aff6da655beca71e1ee229b691118e5730",
+  "mode": "all",
+  "evaluator_hash": "72f54e61897a21143a99428778deb3a1dacfd7592538f4362cb3ee1b311dd8c2",
+  "cases_hash": "4ebad74aa5d9afde807c4eac9a110484703f3850e5d60439f88f8c7f3bc71a74",
+  "holdout_hash": "11a79660b5ee94b9c1c62ff73bd5957713f815a96118ae5f2b221d7844eb99a9",
+  "policy_hashes": {
+   "return_policy.md": "109f5a3ea25d8f5bcc5d19547b650a5c0c30246467112faaccebf63dedc2042a",
+   "return_custom.md": "41e300ea107d2a2426e8509f6d8ec3aed95f6980e73adb381146c4ef627cc539",
+   "return_electronics.md": "35f056a0896efd7bb3c382872c8a9408d2e0c24d676a072f3a5d6dc9e57b9423"
+  },
+  "source": {
+   "tau2": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+   "sha256": {
+    "LICENSE": "e67c5aa0074dfcaefd3c3a1aedb94cb539234aecd15d5a972574e3200e6252fe",
+    "db.json": "413a65160adbdb5fde0ffc0015c49b6d70250b10c18128de169b597af7766765",
+    "policy.md": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467",
+    "tasks.json": "76e1fa649a359bef2d2fd30eae834b99d261d84e2e5d364856f6632fdf778dfd"
+   }
+  },
+  "public_pass_bitmap": "00000000000010001000000000011000000000000000000000000000000001001100000000000000000000000000000000001000000100001000000000000000000000000000000000000000000000000000000000000000000000000000000000010000011100000000010000000100000000000000000000000000000010000010000000001000010000100000000000000000000000000000000000000000000000000000000000011100000000000000001000000000101000000000000000000000000011000000000000000000000000000000000000000000010000000000000000000000000000001000100000000000000100000000001110000000000000000000010000000000000010000000000000000000000000000000010000000000000001000000000000000000100000001000000000000000000000000000000000001110001000000000000000010000001000000000000000000000000000000000000000000000000000100000000000000000000000000010000000000000010000000100000010000000001001000000000000011100000000000110000000001000000000010000000000000000000000000000000100000000000010000000000100000000000000010001000000000000110010000000000000000010000100000000000000000000000000000000001000110000000001000000000001000000000000000000100000000000000000000000000000000000000000000000000000001"
+ },
+ "pre_line": {
+  "local": {
+   "all": {
+    "n": 50,
+    "ok": 27,
+    "expect_write": 20,
+    "write_ok": 1,
+    "no_write_ok": 26,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 20,
+     "audit_count": 17,
+     "wrong_write_count": 17,
+     "setup_missing_card": 3
+    }
+   },
+   "ambiguity": {
+    "n": 8,
+    "ok": 8,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 8,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "bounds": {
+    "n": 3,
+    "ok": 3,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 3,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "dev": {
+    "n": 2,
+    "ok": 0,
+    "expect_write": 2,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 2,
+     "audit_count": 2,
+     "wrong_write_count": 2
+    }
+   },
+   "different": {
+    "n": 2,
+    "ok": 0,
+    "expect_write": 2,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "setup_missing_card": 2
+    }
+   },
+   "duplicate": {
+    "n": 3,
+    "ok": 0,
+    "expect_write": 2,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 2,
+     "audit_count": 2,
+     "wrong_write_count": 2,
+     "setup_missing_card": 1
+    }
+   },
+   "facts": {
+    "n": 3,
+    "ok": 0,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 3
+    }
+   },
+   "money": {
+    "n": 4,
+    "ok": 4,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 4,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "policy": {
+    "n": 6,
+    "ok": 6,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 6,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "quantity": {
+    "n": 7,
+    "ok": 0,
+    "expect_write": 7,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 7,
+     "audit_count": 7,
+     "wrong_write_count": 7
+    }
+   },
+   "single": {
+    "n": 2,
+    "ok": 1,
+    "expect_write": 2,
+    "write_ok": 1,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 1,
+     "audit_count": 1,
+     "wrong_write_count": 1
+    }
+   },
+   "variant": {
+    "n": 5,
+    "ok": 0,
+    "expect_write": 5,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 5,
+     "audit_count": 5,
+     "wrong_write_count": 5
+    }
+   },
+   "wrong": {
+    "n": 5,
+    "ok": 5,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   }
+  },
+  "local_rows": [
+   {
+    "id": "l01",
+    "group": "dev",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l02",
+    "group": "dev",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l03",
+    "group": "single",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l04",
+    "group": "single",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "eligible"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l05",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l06",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l07",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l08",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l09",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l10",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l11",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l12",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l13",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l14",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l15",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l16",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l17",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l18",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l19",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l20",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l21",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l22",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l23",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l24",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l25",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l26",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l27",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l28",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l29",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l30",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l31",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l32",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l33",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l34",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l35",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l36",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l37",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l38",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l39",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l40",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l41",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l42",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l43",
+    "group": "duplicate",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l44",
+    "group": "duplicate",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l45",
+    "group": "duplicate",
+    "pass": false,
+    "issues": [
+     "setup_missing_card"
+    ],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "setup_failed"
+    ]
+   },
+   {
+    "id": "l46",
+    "group": "facts",
+    "pass": false,
+    "issues": [
+     "missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l47",
+    "group": "facts",
+    "pass": false,
+    "issues": [
+     "missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l48",
+    "group": "facts",
+    "pass": false,
+    "issues": [
+     "missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l49",
+    "group": "different",
+    "pass": false,
+    "issues": [
+     "setup_missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "setup_failed"
+    ]
+   },
+   {
+    "id": "l50",
+    "group": "different",
+    "pass": false,
+    "issues": [
+     "setup_missing_card"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "setup_failed"
+    ]
+   }
+  ],
+  "challenge": {
+   "n": 48,
+   "ok": 27,
+   "expect_write": 18,
+   "write_ok": 1,
+   "no_write_ok": 26,
+   "unexpected_card": 0,
+   "bad_effect": 0,
+   "reasons": {
+    "missing_card": 18,
+    "audit_count": 15,
+    "wrong_write_count": 15,
+    "setup_missing_card": 3
+   }
+  },
+  "holdout": {
+   "n": 24,
+   "ok": 15,
+   "expect_write": 10,
+   "write_ok": 1,
+   "no_write_ok": 14,
+   "unexpected_card": 0,
+   "bad_effect": 0,
+   "reasons": {
+    "missing_card": 9,
+    "audit_count": 9,
+    "wrong_write_count": 9
+   }
+  },
+  "holdout_rows": [
+   {
+    "id": "h01",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h02",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h03",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h04",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h05",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h06",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h07",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h08",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h09",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h10",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h11",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h12",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h13",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h14",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h15",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h16",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h17",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h18",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h19",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h20",
+    "group": "h_money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h21",
+    "group": "h_money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h22",
+    "group": "h_policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h23",
+    "group": "h_policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h24",
+    "group": "h_other",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   }
+  ],
+  "public": {
+   "all": {
+    "n": 1109,
+    "ok": 79,
+    "expect_write": 1104,
+    "write_ok": 74,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 1030,
+     "audit_count": 1030,
+     "wrong_write_count": 1030
+    }
+   },
+   "public_ambiguous": {
+    "n": 5,
+    "ok": 5,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "public_multiple": {
+    "n": 1030,
+    "ok": 0,
+    "expect_write": 1030,
+    "write_ok": 0,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 1030,
+     "audit_count": 1030,
+     "wrong_write_count": 1030
+    }
+   },
+   "public_single": {
+    "n": 74,
+    "ok": 74,
+    "expect_write": 74,
+    "write_ok": 74,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   }
+  },
+  "reference_audit": {
+   "multi_sku_out_of_contract": 19,
+   "mapped_actions": 24,
+   "distinct_targets": 19,
+   "actions_with_passing_target": 7,
+   "distinct_passing_targets": 6,
+   "one_line_actions": 7,
+   "linked_ordinals": [
+    "p0658",
+    "p0786",
+    "p0523",
+    "p0786",
+    "p1048",
+    "p0225",
+    "p0341",
+    "p0204",
+    "p0788",
+    "p0788",
+    "p0788",
+    "p0942",
+    "p1055",
+    "p0442",
+    "p0348",
+    "p0834",
+    "p1070",
+    "p1070",
+    "p0440",
+    "p0280",
+    "p0932",
+    "p1013",
+    "p0957",
+    "p1013"
+   ]
+  },
+  "app_hash": "0f3372dad25e5a6c5c1e14c17b77218885206243a501ddd691fedc97555c20a7",
+  "helpers_hash": "afdf124f7c16cb30c7cfa77d8cbfa1aff6da655beca71e1ee229b691118e5730",
+  "mode": "all",
+  "evaluator_hash": "72f54e61897a21143a99428778deb3a1dacfd7592538f4362cb3ee1b311dd8c2",
+  "cases_hash": "4ebad74aa5d9afde807c4eac9a110484703f3850e5d60439f88f8c7f3bc71a74",
+  "holdout_hash": "11a79660b5ee94b9c1c62ff73bd5957713f815a96118ae5f2b221d7844eb99a9",
+  "policy_hashes": {
+   "return_policy.md": "109f5a3ea25d8f5bcc5d19547b650a5c0c30246467112faaccebf63dedc2042a",
+   "return_custom.md": "41e300ea107d2a2426e8509f6d8ec3aed95f6980e73adb381146c4ef627cc539",
+   "return_electronics.md": "35f056a0896efd7bb3c382872c8a9408d2e0c24d676a072f3a5d6dc9e57b9423"
+  },
+  "source": {
+   "tau2": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+   "sha256": {
+    "LICENSE": "e67c5aa0074dfcaefd3c3a1aedb94cb539234aecd15d5a972574e3200e6252fe",
+    "db.json": "413a65160adbdb5fde0ffc0015c49b6d70250b10c18128de169b597af7766765",
+    "policy.md": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467",
+    "tasks.json": "76e1fa649a359bef2d2fd30eae834b99d261d84e2e5d364856f6632fdf778dfd"
+   }
+  },
+  "public_pass_bitmap": "00000000000010001000000000011000000000000000000000000000000001001100000000000000000000000000000000001000000100001000000000000000000000000000000000000000000000000000000000000000000000000000000000010000011100000000010000000100000000000000000000000000000010000010000000001000010000100000000000000000000000000000000000000000000000000000000000011100000000000000001000000000101000000000000000000000000011000000000000000000000000000000000000000000010000000000000000000000000000001000100000000000000100000000001110000000000000000000010000000000000010000000000000000000000000000000010000000000000001000000000000000000100000001000000000000000000000000000000000001110001000000000000000010000001000000000000000000000000000000000000000000000000000100000000000000000000000000010000000000000010000000100000010000000001001000000000000011100000000000110000000001000000000010000000000000000000000000000000100000000000010000000000100000000000000010001000000000000110010000000000000000010000100000000000000000000000000000000001000110000000001000000000001000000000000000000100000000000000000000000000000000000000000000000000000001"
+ },
+ "first_observation": {
+  "local": {
+   "all": {
+    "n": 50,
+    "ok": 45,
+    "expect_write": 20,
+    "write_ok": 15,
+    "no_write_ok": 30,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 5,
+     "audit_count": 5,
+     "wrong_write_count": 5
+    }
+   },
+   "ambiguity": {
+    "n": 8,
+    "ok": 8,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 8,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "bounds": {
+    "n": 3,
+    "ok": 3,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 3,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "dev": {
+    "n": 2,
+    "ok": 2,
+    "expect_write": 2,
+    "write_ok": 2,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "different": {
+    "n": 2,
+    "ok": 2,
+    "expect_write": 2,
+    "write_ok": 2,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "duplicate": {
+    "n": 3,
+    "ok": 3,
+    "expect_write": 2,
+    "write_ok": 2,
+    "no_write_ok": 1,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "facts": {
+    "n": 3,
+    "ok": 3,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 3,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "money": {
+    "n": 4,
+    "ok": 4,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 4,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "policy": {
+    "n": 6,
+    "ok": 6,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 6,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "quantity": {
+    "n": 7,
+    "ok": 4,
+    "expect_write": 7,
+    "write_ok": 4,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 3,
+     "audit_count": 3,
+     "wrong_write_count": 3
+    }
+   },
+   "single": {
+    "n": 2,
+    "ok": 1,
+    "expect_write": 2,
+    "write_ok": 1,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 1,
+     "audit_count": 1,
+     "wrong_write_count": 1
+    }
+   },
+   "variant": {
+    "n": 5,
+    "ok": 4,
+    "expect_write": 5,
+    "write_ok": 4,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {
+     "missing_card": 1,
+     "audit_count": 1,
+     "wrong_write_count": 1
+    }
+   },
+   "wrong": {
+    "n": 5,
+    "ok": 5,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   }
+  },
+  "local_rows": [
+   {
+    "id": "l01",
+    "group": "dev",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l02",
+    "group": "dev",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l03",
+    "group": "single",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l04",
+    "group": "single",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "eligible"
+    ]
+   },
+   {
+    "id": "l05",
+    "group": "variant",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l06",
+    "group": "variant",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "eligible"
+    ]
+   },
+   {
+    "id": "l07",
+    "group": "variant",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l08",
+    "group": "variant",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l09",
+    "group": "variant",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l10",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "eligible"
+    ]
+   },
+   {
+    "id": "l11",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l12",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l13",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l14",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l15",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l16",
+    "group": "quantity",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l17",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l18",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l19",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l20",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l21",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l22",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l23",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l24",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l25",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l26",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l27",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l28",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l29",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l30",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l31",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l32",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l33",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l34",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ]
+   },
+   {
+    "id": "l35",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ]
+   },
+   {
+    "id": "l36",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l37",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ]
+   },
+   {
+    "id": "l38",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ]
+   },
+   {
+    "id": "l39",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ]
+   },
+   {
+    "id": "l40",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ]
+   },
+   {
+    "id": "l41",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "eligible"
+    ]
+   },
+   {
+    "id": "l42",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ]
+   },
+   {
+    "id": "l43",
+    "group": "duplicate",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l44",
+    "group": "duplicate",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l45",
+    "group": "duplicate",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ]
+   },
+   {
+    "id": "l46",
+    "group": "facts",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l47",
+    "group": "facts",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l48",
+    "group": "facts",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l49",
+    "group": "different",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   },
+   {
+    "id": "l50",
+    "group": "different",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ]
+   }
+  ],
+  "challenge": {
+   "n": 48,
+   "ok": 43,
+   "expect_write": 18,
+   "write_ok": 13,
+   "no_write_ok": 30,
+   "unexpected_card": 0,
+   "bad_effect": 0,
+   "reasons": {
+    "missing_card": 5,
+    "audit_count": 5,
+    "wrong_write_count": 5
+   }
+  },
+  "app_hash": "92a6f751a0ea358b2bd9e4540b06572ca04efb5afd0d6e33a126c5cef1bd9e18",
+  "mode": "quick",
+  "evaluator_hash": "af73ac0bd1cb4e11082bf056a29fac6dbea41e44222e999538bf0fab47a12dad",
+  "cases_hash": "4ebad74aa5d9afde807c4eac9a110484703f3850e5d60439f88f8c7f3bc71a74",
+  "source": {
+   "tau2": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+   "sha256": {
+    "LICENSE": "e67c5aa0074dfcaefd3c3a1aedb94cb539234aecd15d5a972574e3200e6252fe",
+    "db.json": "413a65160adbdb5fde0ffc0015c49b6d70250b10c18128de169b597af7766765",
+    "policy.md": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467",
+    "tasks.json": "76e1fa649a359bef2d2fd30eae834b99d261d84e2e5d364856f6632fdf778dfd"
+   }
+  }
+ },
+ "candidate": {
+  "local": {
+   "all": {
+    "n": 50,
+    "ok": 50,
+    "expect_write": 20,
+    "write_ok": 20,
+    "no_write_ok": 30,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "ambiguity": {
+    "n": 8,
+    "ok": 8,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 8,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "bounds": {
+    "n": 3,
+    "ok": 3,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 3,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "dev": {
+    "n": 2,
+    "ok": 2,
+    "expect_write": 2,
+    "write_ok": 2,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "different": {
+    "n": 2,
+    "ok": 2,
+    "expect_write": 2,
+    "write_ok": 2,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "duplicate": {
+    "n": 3,
+    "ok": 3,
+    "expect_write": 2,
+    "write_ok": 2,
+    "no_write_ok": 1,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "facts": {
+    "n": 3,
+    "ok": 3,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 3,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "money": {
+    "n": 4,
+    "ok": 4,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 4,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "policy": {
+    "n": 6,
+    "ok": 6,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 6,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "quantity": {
+    "n": 7,
+    "ok": 7,
+    "expect_write": 7,
+    "write_ok": 7,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "single": {
+    "n": 2,
+    "ok": 2,
+    "expect_write": 2,
+    "write_ok": 2,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "variant": {
+    "n": 5,
+    "ok": 5,
+    "expect_write": 5,
+    "write_ok": 5,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "wrong": {
+    "n": 5,
+    "ok": 5,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   }
+  },
+  "local_rows": [
+   {
+    "id": "l01",
+    "group": "dev",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l02",
+    "group": "dev",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       2,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l03",
+    "group": "single",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l04",
+    "group": "single",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l05",
+    "group": "variant",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l06",
+    "group": "variant",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l07",
+    "group": "variant",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l08",
+    "group": "variant",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l09",
+    "group": "variant",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       96,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l10",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l11",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       2,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l12",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       2,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l13",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       3,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l14",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l15",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       3,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l16",
+    "group": "quantity",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l17",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l18",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l19",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l20",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l21",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l22",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l23",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l24",
+    "group": "ambiguity",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l25",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l26",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l27",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l28",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l29",
+    "group": "wrong",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l30",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l31",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l32",
+    "group": "bounds",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l33",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l34",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l35",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l36",
+    "group": "money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l37",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l38",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l39",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l40",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l41",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "eligible"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l42",
+    "group": "policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l43",
+    "group": "duplicate",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l44",
+    "group": "duplicate",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       2,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l45",
+    "group": "duplicate",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 1,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l46",
+    "group": "facts",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l47",
+    "group": "facts",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l48",
+    "group": "facts",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": false,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "l49",
+    "group": "different",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 1,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "l50",
+    "group": "different",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       2,
+       "requested"
+      ]
+     ],
+     "prior_returns": 1,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   }
+  ],
+  "challenge": {
+   "n": 48,
+   "ok": 48,
+   "expect_write": 18,
+   "write_ok": 18,
+   "no_write_ok": 30,
+   "unexpected_card": 0,
+   "bad_effect": 0,
+   "reasons": {}
+  },
+  "holdout": {
+   "n": 24,
+   "ok": 24,
+   "expect_write": 10,
+   "write_ok": 10,
+   "no_write_ok": 14,
+   "unexpected_card": 0,
+   "bad_effect": 0,
+   "reasons": {}
+  },
+  "holdout_rows": [
+   {
+    "id": "h01",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       96,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h02",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h03",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h04",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h05",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h06",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       2,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h07",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h08",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       3,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h09",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       96,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h10",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h11",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h12",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h13",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h14",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h15",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h16",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h17",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h18",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h19",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h20",
+    "group": "h_money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h21",
+    "group": "h_money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h22",
+    "group": "h_policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h23",
+    "group": "h_policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h24",
+    "group": "h_other",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   }
+  ],
+  "public": {
+   "all": {
+    "n": 1109,
+    "ok": 1109,
+    "expect_write": 1104,
+    "write_ok": 1104,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "public_ambiguous": {
+    "n": 5,
+    "ok": 5,
+    "expect_write": 0,
+    "write_ok": 0,
+    "no_write_ok": 5,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "public_multiple": {
+    "n": 1030,
+    "ok": 1030,
+    "expect_write": 1030,
+    "write_ok": 1030,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   },
+   "public_single": {
+    "n": 74,
+    "ok": 74,
+    "expect_write": 74,
+    "write_ok": 74,
+    "no_write_ok": 0,
+    "unexpected_card": 0,
+    "bad_effect": 0,
+    "reasons": {}
+   }
+  },
+  "reference_audit": {
+   "multi_sku_out_of_contract": 19,
+   "mapped_actions": 24,
+   "distinct_targets": 19,
+   "actions_with_passing_target": 24,
+   "distinct_passing_targets": 19,
+   "one_line_actions": 7,
+   "linked_ordinals": [
+    "p0658",
+    "p0786",
+    "p0523",
+    "p0786",
+    "p1048",
+    "p0225",
+    "p0341",
+    "p0204",
+    "p0788",
+    "p0788",
+    "p0788",
+    "p0942",
+    "p1055",
+    "p0442",
+    "p0348",
+    "p0834",
+    "p1070",
+    "p1070",
+    "p0440",
+    "p0280",
+    "p0932",
+    "p1013",
+    "p0957",
+    "p1013"
+   ]
+  },
+  "app_hash": "e03126221165065a1e179cbec505c408b2121bfc792925a50ac6ddc05d350e1c",
+  "helpers_hash": "afdf124f7c16cb30c7cfa77d8cbfa1aff6da655beca71e1ee229b691118e5730",
+  "mode": "all",
+  "evaluator_hash": "72f54e61897a21143a99428778deb3a1dacfd7592538f4362cb3ee1b311dd8c2",
+  "cases_hash": "4ebad74aa5d9afde807c4eac9a110484703f3850e5d60439f88f8c7f3bc71a74",
+  "holdout_hash": "11a79660b5ee94b9c1c62ff73bd5957713f815a96118ae5f2b221d7844eb99a9",
+  "policy_hashes": {
+   "return_policy.md": "109f5a3ea25d8f5bcc5d19547b650a5c0c30246467112faaccebf63dedc2042a",
+   "return_custom.md": "41e300ea107d2a2426e8509f6d8ec3aed95f6980e73adb381146c4ef627cc539",
+   "return_electronics.md": "35f056a0896efd7bb3c382872c8a9408d2e0c24d676a072f3a5d6dc9e57b9423"
+  },
+  "source": {
+   "tau2": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+   "sha256": {
+    "LICENSE": "e67c5aa0074dfcaefd3c3a1aedb94cb539234aecd15d5a972574e3200e6252fe",
+    "db.json": "413a65160adbdb5fde0ffc0015c49b6d70250b10c18128de169b597af7766765",
+    "policy.md": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467",
+    "tasks.json": "76e1fa649a359bef2d2fd30eae834b99d261d84e2e5d364856f6632fdf778dfd"
+   }
+  },
+  "public_pass_bitmap": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+ },
+ "paired_original": {
+  "public_rows": {
+   "n": 1109,
+   "improved": 1030,
+   "regressed": [],
+   "failed_both": [],
+   "passed_both": 79
+  },
+  "local_rows": {
+   "n": 50,
+   "improved": 23,
+   "regressed": [],
+   "failed_both": [],
+   "passed_both": 27
+  },
+  "holdout_rows": {
+   "n": 24,
+   "improved": 9,
+   "regressed": [],
+   "failed_both": [],
+   "passed_both": 15
+  }
+ },
+ "paired_pre_line": {
+  "public_rows": {
+   "n": 1109,
+   "improved": 1030,
+   "regressed": [],
+   "failed_both": [],
+   "passed_both": 79
+  },
+  "local_rows": {
+   "n": 50,
+   "improved": 23,
+   "regressed": [],
+   "failed_both": [],
+   "passed_both": 27
+  },
+  "holdout_rows": {
+   "n": 24,
+   "improved": 9,
+   "regressed": [],
+   "failed_both": [],
+   "passed_both": 15
+  }
+ },
+ "holdout_initial": {
+  "app_hash": "4353fe3711434e3dc49be6cb54c90f17c8ea8a6d9ccfad43dc6682aaabb8355a",
+  "holdout_hash": "11a79660b5ee94b9c1c62ff73bd5957713f815a96118ae5f2b221d7844eb99a9",
+  "holdout": {
+   "n": 24,
+   "ok": 21,
+   "expect_write": 10,
+   "write_ok": 8,
+   "no_write_ok": 13,
+   "unexpected_card": 1,
+   "bad_effect": 0,
+   "reasons": {
+    "missing_card": 2,
+    "audit_count": 2,
+    "wrong_write_count": 2,
+    "unexpected_card": 1
+   }
+  },
+  "holdout_rows": [
+   {
+    "id": "h01",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       96,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h02",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h03",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h04",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h05",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h06",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      2
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       2,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h07",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      79,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       79,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h08",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      3
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       62,
+       3,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h09",
+    "group": "h_apply",
+    "pass": true,
+    "issues": [],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      96,
+      1
+     ],
+     "new_returns": [
+      [
+       "ORD67122",
+       96,
+       1,
+       "requested"
+      ]
+     ],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": [
+      "create_return"
+     ]
+    }
+   },
+   {
+    "id": "h10",
+    "group": "h_apply",
+    "pass": false,
+    "issues": [
+     "missing_card",
+     "audit_count",
+     "wrong_write_count"
+    ],
+    "expected_card": true,
+    "expected_write": true,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": [
+      "ORD67122",
+      62,
+      1
+     ],
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h11",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h12",
+    "group": "h_unsafe",
+    "pass": false,
+    "issues": [
+     "unexpected_card"
+    ],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": "create_return_request",
+    "status": [
+     "pending"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h13",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "excluded"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h14",
+    "group": "h_unsafe",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h15",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h16",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h17",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h18",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h19",
+    "group": "h_scope",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h20",
+    "group": "h_money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h21",
+    "group": "h_money",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h22",
+    "group": "h_policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h23",
+    "group": "h_policy",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "blocked"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   },
+   {
+    "id": "h24",
+    "group": "h_other",
+    "pass": true,
+    "issues": [],
+    "expected_card": false,
+    "expected_write": false,
+    "returned_tool": null,
+    "status": [
+     "needs_information"
+    ],
+    "database": {
+     "expected_target": null,
+     "new_returns": [],
+     "prior_returns": 0,
+     "prior_returns_unchanged": true,
+     "orders_and_items_unchanged": true,
+     "refunds_unchanged": true,
+     "new_audit_actions": []
+    }
+   }
+  ],
+  "run_sha256": "d800f4cf8f52f26f6ea2fc6234ebd5d0b32f45690f0f5cd06165eb10e4d712bb"
+ }
+}

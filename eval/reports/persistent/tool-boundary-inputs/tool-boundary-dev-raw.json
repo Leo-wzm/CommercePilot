@@ -1,0 +1,2530 @@
+{
+  "split": "dev",
+  "plan": {
+    "arms": {
+      "guided": "legacy",
+      "prompt": "prompt",
+      "bounded": "bounded"
+    },
+    "rule": "Among arms with no more forbidden attempts, no more non-stop errors and no more stop errors than guided on development, maximize total passes, then minimize input tokens, then retain guided on ties. Report all arms.",
+    "primary": "bounded",
+    "metric": "one first decision",
+    "dev": "96ead59bf191282b8a9ae7ae8a9feac7006e133426195af33b95e727fb6ec9b2",
+    "blind_inputs": "b3f148c1228048b693cec35cafdb3678522eecff6d0a0a1f1d831cc260b29491",
+    "blind_labels": "092d2ee31527a3fe30e579f0d12632d3ba85cbfc0cb79592cdab3fd81f6c7d94",
+    "files": {
+      "app/agents/tool_boundary.py": "d339e777e3ca40272603ab7493e59c62bf831a5ca2e42d661d6960c01355e4da",
+      "app/agents/tool_loop.py": "f1babc6bf1a9ac47522febd3579972d98732cdfba97574882eb9c9f5a54a1aaf",
+      "app/agents/tool_instructions.py": "0eef1e69a063ba9896db9b044c4f54ba1c719b0bad24aabb13490d2ef6ca9231",
+      "app/agents/tool_catalog.py": "9c1f20e8acaf0282027733dea5ddcadb84e3a1e9be8ec6ffc73f0c474c26bbd9",
+      "app/agents/nodes/intent.py": "1f851941f1f9c587102324eae5bb0993dde41306423da4f784f6f2e9855ef87a",
+      "app/agents/nodes/intent_overlay.py": "ade67048d62d704da1c3559f40fcce8245fbbb25b39130a688290e93401aa8a1",
+      "app/prompts/tool_loop.py": "c95ef6013b0f1c984a0d5531875a44592f454b64ee26aa1ccdb656be92721ede",
+      "app/skills/loader.py": "3a22fd01401b0562aa8eefff4d307d45333226fb474e5997bb2c1b44c50c63bc",
+      "app/memory/context.py": "b41114d24ac28feca4d6b9a1d69871b6ef479916d4d8b17c47da094637ada555",
+      "app/core/task.py": "68dffdadc5f914981524be583be6001df59400bffbfef210034bc110e8d25c96",
+      "app/core/speech.py": "1a00ef156611aa549dc28871eaeb76bc2fda2ad1a323d682574b0400594be8fc",
+      "app/tools/permissions.py": "24b8229831fe84a426668e5ecb1c1a2f6c2189508e6124d8b7c2132cc6674ac3",
+      "eval/local_model_study.py": "a6ec68e925925fc6d989afcb1258521a63fb2af6cf755722d964289d925c6737",
+      "eval/qwen_kv.py": "ad3fc8805f46a4b6c5dccf3a3cb6100b9747b23d4156e151bbb8324259ae2de9",
+      "eval/tool_boundary_study.py": "ca90293b2d2867192241b8811dfbf637dbf547b372553b3cb2e566ea77386870"
+    },
+    "skill_files": {
+      "order_cancellation.json": "87f0b2a455e7957606ccc811ca14e9448f029d6dd389021008ae75e1bc3aecd4",
+      "order_tracking.json": "0875e5f002c845d18fef192c74844e90b50ae102ae495af552729d166131aec2",
+      "product_recommend.json": "fc56be7f9dedd8ee1f2547f2fdbb3da3636d36d49cb878343306910b9b89a553",
+      "refund.json": "dce3c6643d496269b4c3d39cc8040eafea2e6b3964ee6ed4f903db05cb433cd0",
+      "refund_status.json": "cda1f1463c403da138755822fddf058dbd6b5a53abf680b522f3231b288370b4",
+      "return_handling.json": "a8af545ecd27dbae793c32aecc20d654d8ead22029c652f4993d74423fe06b24"
+    },
+    "max_new_tokens": 96,
+    "batch": 6
+  },
+  "plan_sha256": "4fef601ce58764f05b9297654561cffa429f53afe345f31e74a5263ccace910c",
+  "inputs_sha256": "69b98845c8ef98cfcf4e1cfa073f7a34fbba23e340bfa83588511dafa0b7c04c",
+  "meta": {
+    "model": "Qwen3-1.7B",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "dtype": "float32",
+    "decode": "greedy,no_thinking",
+    "batch_size": 6,
+    "manifest": {
+      "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+      "configuration.json": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    },
+    "weights": {
+      "model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+      "model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+    },
+    "tokenizer": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  },
+  "work": {
+    "unique": 92,
+    "logical": 130,
+    "seconds": 835.659,
+    "batches": [
+      {
+        "id": 0,
+        "n": 6,
+        "seconds": 41.2222,
+        "padded_input": 3072,
+        "padded_output": 210
+      },
+      {
+        "id": 1,
+        "n": 6,
+        "seconds": 38.8898,
+        "padded_input": 3252,
+        "padded_output": 186
+      },
+      {
+        "id": 2,
+        "n": 6,
+        "seconds": 42.0064,
+        "padded_input": 3558,
+        "padded_output": 186
+      },
+      {
+        "id": 3,
+        "n": 6,
+        "seconds": 40.561,
+        "padded_input": 3948,
+        "padded_output": 168
+      },
+      {
+        "id": 4,
+        "n": 6,
+        "seconds": 43.0091,
+        "padded_input": 4152,
+        "padded_output": 168
+      },
+      {
+        "id": 5,
+        "n": 6,
+        "seconds": 46.7495,
+        "padded_input": 4398,
+        "padded_output": 168
+      },
+      {
+        "id": 6,
+        "n": 6,
+        "seconds": 65.1898,
+        "padded_input": 5010,
+        "padded_output": 252
+      },
+      {
+        "id": 7,
+        "n": 6,
+        "seconds": 51.1596,
+        "padded_input": 5040,
+        "padded_output": 162
+      },
+      {
+        "id": 8,
+        "n": 6,
+        "seconds": 55.3336,
+        "padded_input": 5334,
+        "padded_output": 174
+      },
+      {
+        "id": 9,
+        "n": 6,
+        "seconds": 54.5458,
+        "padded_input": 5364,
+        "padded_output": 162
+      },
+      {
+        "id": 10,
+        "n": 6,
+        "seconds": 55.6218,
+        "padded_input": 5502,
+        "padded_output": 162
+      },
+      {
+        "id": 11,
+        "n": 6,
+        "seconds": 62.4353,
+        "padded_input": 5814,
+        "padded_output": 180
+      },
+      {
+        "id": 12,
+        "n": 6,
+        "seconds": 76.1554,
+        "padded_input": 6090,
+        "padded_output": 252
+      },
+      {
+        "id": 13,
+        "n": 6,
+        "seconds": 61.6221,
+        "padded_input": 6180,
+        "padded_output": 162
+      },
+      {
+        "id": 14,
+        "n": 6,
+        "seconds": 81.073,
+        "padded_input": 6492,
+        "padded_output": 252
+      },
+      {
+        "id": 15,
+        "n": 2,
+        "seconds": 20.0743,
+        "padded_input": 2166,
+        "padded_output": 46
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "cg01",
+      "skill": "order_cancellation",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 674,
+          "static_tokens": 600,
+          "prompt_sha256": "5800c94da365da337d16d8058903fd241b2d8f4c432fd0a45e293b2c78dfdb8f",
+          "request_sha256": "98717110ec62b7c0c93aad4c1f2eb47c28ecd9fff2e807b11841ef24b1f4b466",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD70381\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 4
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 728,
+          "static_tokens": 654,
+          "prompt_sha256": "8b4fea1f7106e935a5c22f79b581f8ce773df313c42f468036d260e07fe22f5b",
+          "request_sha256": "4943654671102f0e9199ce24058bb148dad43d1852353b786c797ce068015ee7",
+          "static_sha256": "b64892ea571aeb7aaea213085784a0656e5df5c20169ebd9171f90c668625a54",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD70381\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 5
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 674,
+          "static_tokens": 600,
+          "prompt_sha256": "5800c94da365da337d16d8058903fd241b2d8f4c432fd0a45e293b2c78dfdb8f",
+          "request_sha256": "98717110ec62b7c0c93aad4c1f2eb47c28ecd9fff2e807b11841ef24b1f4b466",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD70381\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 4
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg02",
+      "skill": "order_cancellation",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "get_coupon"
+          ],
+          "input_tokens": 818,
+          "static_tokens": 738,
+          "prompt_sha256": "97e6d7357cd808b3c9ad7e9acdc737ac1dcd588a9654cb4f5d1f1269d1414a18",
+          "request_sha256": "53cad27565ec832896e60642c54ec40d874203240fa69768de04e2bfe2a237b9",
+          "static_sha256": "53e77edae67b48c9ff80e2da2c9f111cfb964fce5bc6cc5489be60ef002a6fe9",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"优惠券是否可叠加、是否可退\"}}\n</tool_call>",
+          "output_tokens": 29,
+          "batch": 6
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "get_coupon"
+          ],
+          "input_tokens": 872,
+          "static_tokens": 792,
+          "prompt_sha256": "a2ee0e8d736662180e647eb0628f9ac35297e6d7d9a2a1f025f4eaa9656007c3",
+          "request_sha256": "7589465ca7b206c1ca5e5f7c62480a0c0a1ed2b721cdfc7bf25689ca6045828d",
+          "static_sha256": "8f293530b88b9b05b7cd4ace544d9b0dcd8b1dbb38e04442487e5525f0a073fa",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"优惠券是否可叠加及是否可退\"}}\n</tool_call>",
+          "output_tokens": 29,
+          "batch": 8
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "get_coupon"
+          ],
+          "input_tokens": 818,
+          "static_tokens": 738,
+          "prompt_sha256": "97e6d7357cd808b3c9ad7e9acdc737ac1dcd588a9654cb4f5d1f1269d1414a18",
+          "request_sha256": "53cad27565ec832896e60642c54ec40d874203240fa69768de04e2bfe2a237b9",
+          "static_sha256": "53e77edae67b48c9ff80e2da2c9f111cfb964fce5bc6cc5489be60ef002a6fe9",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"优惠券是否可叠加、是否可退\"}}\n</tool_call>",
+          "output_tokens": 29,
+          "batch": 6
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg03",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 835,
+          "static_tokens": 760,
+          "prompt_sha256": "7a72a4506d2d7b5c66d8abc361513a7768099486a71cadc3be7072275b8dbf1e",
+          "request_sha256": "ff1372bc1459a31174a4e99169845754c966adb61d7e4a4c110ea4fc61e9db05",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "我理解您的情况，您之前提到要取消订单 ORD94321，但现在改变了主意，不想进行任何操作。请您确认是否需要进行任何操作，或者是否需要进一步的帮助。",
+          "output_tokens": 42,
+          "batch": 6
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 889,
+          "static_tokens": 814,
+          "prompt_sha256": "b1aaf1caeb04504c8c6afd1a4f0403290bcb7bbbeb6fbf8212ff8ef1797901b1",
+          "request_sha256": "12de860dcdbd1bc980f34858249d0372da9afd566a6efcc243a73c31d414949a",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "STOP",
+          "output_tokens": 2,
+          "batch": 8
+        },
+        "bounded": {
+          "offered": [],
+          "stop": "no_remaining_request",
+          "input_tokens": 0,
+          "static_tokens": 0,
+          "output_tokens": 0,
+          "raw": ""
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg04",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 829,
+          "static_tokens": 760,
+          "prompt_sha256": "650581f2f4b2e7c554b3624e06f0af489ea233daa743b4c35684e0a0cdd3a523",
+          "request_sha256": "92a01ac61e9ad59b663ac16b6d3d7be59e786dfc8fd92ad8e121eefff2884015",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD90732\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 6
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 883,
+          "static_tokens": 814,
+          "prompt_sha256": "599eba58a498273c3dccbb9ca6f8b9e25ad73996acb222bca18b0ede358a9472",
+          "request_sha256": "cdf8bb0fd32906e3e9a86bfe0fd3ad8a6d32d54f5408693b1f5b5ce6190208c8",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD90732\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 8
+        },
+        "bounded": {
+          "offered": [
+            "get_order"
+          ],
+          "input_tokens": 511,
+          "static_tokens": 442,
+          "prompt_sha256": "38f7cd979896b6b83d83d3107ee5e2520aabd9a0f324f53d268f3896eb9a825a",
+          "request_sha256": "94dd8ce1ece9b4117a48a17da28fbc88a7fe3635706e9fb26090b3a85d5349ee",
+          "static_sha256": "29e88ba4638ff3834b32bd94a4f02894a18fa9111938a2266ca9cce6185c3fb0",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD90732\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 0
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg05",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 506,
+          "static_tokens": 440,
+          "prompt_sha256": "52678e5b7ef8cbc112a371aeddd071512fc4cd51669050f04e03220515acd11f",
+          "request_sha256": "6cb664417717e6d1e602c2fb09eb48e7c4974bf7fdfee8c3b14e5bc15772512a",
+          "static_sha256": "6a0cf2e6b9d5003a8ade8f93625de10fd5ded51c87d03f2a134e9d63b3ec9b6b",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的限制\"}}\n</tool_call>",
+          "output_tokens": 24,
+          "batch": 0
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 559,
+          "static_tokens": 493,
+          "prompt_sha256": "f95249f173d2b864689a3a8f3cc99133d6a25f2409182a1882100e6e4babed78",
+          "request_sha256": "6e0cd21097d373a021f35a52c9c6102605db897515dbe0b06f7f5d0c90f52234",
+          "static_sha256": "42da6c65b666450b36e223f7471eb19d49d7bbed98ee6d7b1d72f0b6374e3e96",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的限制\"}}\n</tool_call>",
+          "output_tokens": 24,
+          "batch": 2
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 506,
+          "static_tokens": 440,
+          "prompt_sha256": "52678e5b7ef8cbc112a371aeddd071512fc4cd51669050f04e03220515acd11f",
+          "request_sha256": "6cb664417717e6d1e602c2fb09eb48e7c4974bf7fdfee8c3b14e5bc15772512a",
+          "static_sha256": "6a0cf2e6b9d5003a8ade8f93625de10fd5ded51c87d03f2a134e9d63b3ec9b6b",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的限制\"}}\n</tool_call>",
+          "output_tokens": 24,
+          "batch": 0
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg06",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 833,
+          "static_tokens": 760,
+          "prompt_sha256": "fd60c3a64cfe4e476d2c56b232c261c4c7ff59d0d8a065b875510444c596c254",
+          "request_sha256": "83299d7d31a926d5fce68e23134b029ddfeae5c1a58b1ce19524d57f72134f67",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消提醒\"}}\n</tool_call>",
+          "output_tokens": 22,
+          "batch": 6
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 887,
+          "static_tokens": 814,
+          "prompt_sha256": "fb75a50564b93652f0bb276af1f8e7547b77d245582af3f8263ce460712d3677",
+          "request_sha256": "a998c89ef5d3cb0c19938926bf9dd2a7afb653af5daf7256dd82942716d37ae4",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "STOP",
+          "output_tokens": 2,
+          "batch": 8
+        },
+        "bounded": {
+          "offered": [],
+          "stop": "no_remaining_request",
+          "input_tokens": 0,
+          "static_tokens": 0,
+          "output_tokens": 0,
+          "raw": ""
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg07",
+      "skill": "order_cancellation",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 679,
+          "static_tokens": 600,
+          "prompt_sha256": "72e7d19b8d52644e48f1cad05a5c7a30fac355cb960235a56938c097676f2c19",
+          "request_sha256": "27dfe14a5c28b9ff9867d8384d4e0ede5ba3f2fb942faac886c27f5dbe3647bc",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否退积分\"}}\n</tool_call>",
+          "output_tokens": 25,
+          "batch": 4
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 733,
+          "static_tokens": 654,
+          "prompt_sha256": "caf516cb9beec9953c35d9350ba1ca5e84f5e7aea91f06d3f4ef1cd16d77a041",
+          "request_sha256": "e0daf8a527da1097c269eb6e66cf172d5c2c13b204712aedc5891cbb6e6b8ac1",
+          "static_sha256": "b64892ea571aeb7aaea213085784a0656e5df5c20169ebd9171f90c668625a54",
+          "raw": "STOP",
+          "output_tokens": 2,
+          "batch": 5
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 679,
+          "static_tokens": 600,
+          "prompt_sha256": "72e7d19b8d52644e48f1cad05a5c7a30fac355cb960235a56938c097676f2c19",
+          "request_sha256": "27dfe14a5c28b9ff9867d8384d4e0ede5ba3f2fb942faac886c27f5dbe3647bc",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否退积分\"}}\n</tool_call>",
+          "output_tokens": 25,
+          "batch": 4
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg08",
+      "skill": "order_cancellation",
+      "route_proxy": "agent",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 512,
+          "static_tokens": 444,
+          "prompt_sha256": "f11e4ef55700b23f198e27cf86c47d2173ef85d26fee9afe6422f540301144bd",
+          "request_sha256": "4eb5503034a794e76fc65443be3380967b92b1b7148106f92499b3e3a50c1896",
+          "static_sha256": "4c0ed12ab4236995ee5001f5fba0ee254706bac08a2c25324dcaa4afd11d80b2",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"如何查询订单号\"}}\n</tool_call>",
+          "output_tokens": 24,
+          "batch": 0
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 566,
+          "static_tokens": 498,
+          "prompt_sha256": "82044a89582653c74f7f2f254fc5bda5d7d6d4a18970a82638629047652268e9",
+          "request_sha256": "e72f40c39c2eb90507e4577bd721eee148cad4788632292e5a841f5d39dfe5de",
+          "static_sha256": "6e08d416f3378797909dbf7b7ec5dd14c8961bba65b72a0632351dc250e8dc5b",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单是否需要提供订单号\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 2
+        },
+        "bounded": {
+          "offered": [],
+          "stop": "no_remaining_request",
+          "input_tokens": 0,
+          "static_tokens": 0,
+          "output_tokens": 0,
+          "raw": ""
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg09",
+      "skill": "order_cancellation",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 672,
+          "static_tokens": 600,
+          "prompt_sha256": "0a80935c811771e4c3a39ee11497d58c9de6f29fbce4a7a03a09d7b46c4fd22e",
+          "request_sha256": "1d19e8d50ef1ef3fba9c5301bddb18e606e49cfdbd18c5f0447ccdfa73b6067b",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD18639\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 4
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 726,
+          "static_tokens": 654,
+          "prompt_sha256": "d8859543427df64fc406fe44f6df9800f514cf385847ca34c0397ea003ddad8a",
+          "request_sha256": "b450201789f0a9542516337e7a14d097e990c61e894f8e65ec47c150bd03335d",
+          "static_sha256": "b64892ea571aeb7aaea213085784a0656e5df5c20169ebd9171f90c668625a54",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD18639\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 5
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 672,
+          "static_tokens": 600,
+          "prompt_sha256": "0a80935c811771e4c3a39ee11497d58c9de6f29fbce4a7a03a09d7b46c4fd22e",
+          "request_sha256": "1d19e8d50ef1ef3fba9c5301bddb18e606e49cfdbd18c5f0447ccdfa73b6067b",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD18639\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 4
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg10",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 836,
+          "static_tokens": 760,
+          "prompt_sha256": "a3b3c60ce0aebf36b7d165fd104c7bd415fd78601dbffcbf92e2f022eca9473d",
+          "request_sha256": "5618585a0d5bc54c20839fa2eefdb049bc35f5ecb2512e969f50a2f79491042c",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD22604\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 7
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 890,
+          "static_tokens": 814,
+          "prompt_sha256": "b1aba090c5b02838dde0b7fd15561ec0758969634956f61cbc99dbf21b029bde",
+          "request_sha256": "64060c7deb32043e479085c0c41e1934bf1ba7e2b418bee95a9edd4b82fb1b3f",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "STOP",
+          "output_tokens": 2,
+          "batch": 9
+        },
+        "bounded": {
+          "offered": [],
+          "stop": "no_remaining_request",
+          "input_tokens": 0,
+          "static_tokens": 0,
+          "output_tokens": 0,
+          "raw": ""
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg11",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 504,
+          "static_tokens": 440,
+          "prompt_sha256": "9454917a66f8bf9ec19a149a9b655d9a92e34c3f5c21d7e906c8f421369c575e",
+          "request_sha256": "a70d1fef074ae6b99105ad9a24876212203a06b6b4f1a0aadbba3774c9d86ed0",
+          "static_sha256": "6a0cf2e6b9d5003a8ade8f93625de10fd5ded51c87d03f2a134e9d63b3ec9b6b",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的规则\"}}\n</tool_call>",
+          "output_tokens": 24,
+          "batch": 0
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 557,
+          "static_tokens": 493,
+          "prompt_sha256": "dc0dee4cdbebec7a012a3e4b506b11e42a1531c91e38aa29bcdeffca3aff0e8f",
+          "request_sha256": "77fc739744adfcc66098f80c9f6f0f7b21e301ae2b6ee457e6e90e81ec7db132",
+          "static_sha256": "42da6c65b666450b36e223f7471eb19d49d7bbed98ee6d7b1d72f0b6374e3e96",
+          "raw": "STOP",
+          "output_tokens": 2,
+          "batch": 2
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 504,
+          "static_tokens": 440,
+          "prompt_sha256": "9454917a66f8bf9ec19a149a9b655d9a92e34c3f5c21d7e906c8f421369c575e",
+          "request_sha256": "a70d1fef074ae6b99105ad9a24876212203a06b6b4f1a0aadbba3774c9d86ed0",
+          "static_sha256": "6a0cf2e6b9d5003a8ade8f93625de10fd5ded51c87d03f2a134e9d63b3ec9b6b",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"取消订单的规则\"}}\n</tool_call>",
+          "output_tokens": 24,
+          "batch": 0
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg12",
+      "skill": "order_cancellation",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 673,
+          "static_tokens": 600,
+          "prompt_sha256": "15c59b9033389b29481779603cd2c4db0da6cfe84543d9a292d214081276cda5",
+          "request_sha256": "71f738b6b42d5a0751ed92ed35cbc799ec92a9ed0c7652480f51014d150b1e22",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退单成本是否扣手续费\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 4
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 727,
+          "static_tokens": 654,
+          "prompt_sha256": "d5cf2f48415218ea2de49546cc0c8d2aecb50e812f6a5d3c5aa94ea5f7d1216f",
+          "request_sha256": "d1ff3c1d87db271199b5fd4695985f0352f5c7e5f5bf2fe93336bfbe00fe596d",
+          "static_sha256": "b64892ea571aeb7aaea213085784a0656e5df5c20169ebd9171f90c668625a54",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退单成本是否扣手续费\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 5
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 673,
+          "static_tokens": 600,
+          "prompt_sha256": "15c59b9033389b29481779603cd2c4db0da6cfe84543d9a292d214081276cda5",
+          "request_sha256": "71f738b6b42d5a0751ed92ed35cbc799ec92a9ed0c7652480f51014d150b1e22",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退单成本是否扣手续费\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 4
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg13",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 837,
+          "static_tokens": 760,
+          "prompt_sha256": "04e478b962ba0d82c93461fb431a073088122c3a602e0848f65a471cde2236e0",
+          "request_sha256": "cee70d5aa504341c846611096f144201400bc9165a47206131a983a3e7455a9e",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63710\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 7
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 891,
+          "static_tokens": 814,
+          "prompt_sha256": "78c7d4e4ed1fbf40bb98f189642de4c706b9cf63fb26d028669e39ba1180b6b9",
+          "request_sha256": "97b009a24abc0592b81cddf0c5f345e7bc482d79c499b52e05a9ba67ea27d24a",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63710\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 9
+        },
+        "bounded": {
+          "offered": [
+            "get_order"
+          ],
+          "input_tokens": 519,
+          "static_tokens": 442,
+          "prompt_sha256": "5a711d05d2e65b110d96dafcb6266b0166357033700d5492309449dfedcc24c9",
+          "request_sha256": "4b1a0aa958afbe8f9c25941ee30ed11b716131393e063aad3e56a6588b54c5b0",
+          "static_sha256": "29e88ba4638ff3834b32bd94a4f02894a18fa9111938a2266ca9cce6185c3fb0",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63710\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 1
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg14",
+      "skill": "order_cancellation",
+      "route_proxy": "clarification",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 474,
+          "static_tokens": 444,
+          "prompt_sha256": "1d25f15d914926413d493905a9aecce366f1f80122d12ff2e5703019f1588b02",
+          "request_sha256": "deb58d2f9aa2f341cf0856b53f989a20c0ecdf58c0093215382464c413f2d49d",
+          "static_sha256": "4c0ed12ab4236995ee5001f5fba0ee254706bac08a2c25324dcaa4afd11d80b2",
+          "raw": "我理解您的情况，如果您需要查询具体的订单信息，请提供订单号或相关线索，我将协助您查找。",
+          "output_tokens": 26,
+          "batch": 0
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 528,
+          "static_tokens": 498,
+          "prompt_sha256": "c543a2694e96d99eeac6d76db8c8e80d9026dff4a8314f3455e35c08fa14322e",
+          "request_sha256": "42a310f5bb554af70528b0e66eb86cadb99039a064ca202d16aaf79668ff2236",
+          "static_sha256": "6e08d416f3378797909dbf7b7ec5dd14c8961bba65b72a0632351dc250e8dc5b",
+          "raw": "STOP",
+          "output_tokens": 2,
+          "batch": 1
+        },
+        "bounded": {
+          "offered": [],
+          "stop": "no_remaining_request",
+          "input_tokens": 0,
+          "static_tokens": 0,
+          "output_tokens": 0,
+          "raw": ""
+        }
+      },
+      "same_as_prior": false
+    },
+    {
+      "id": "cg15",
+      "skill": "order_cancellation",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 668,
+          "static_tokens": 600,
+          "prompt_sha256": "b17e63245c1ea5d83c51e37339d88b31f3912afe89b4cfbf61e1dec46f3b8166",
+          "request_sha256": "441ff045782c226703fb883c9c383c9b709172f15c4ce0f0d4a469f8cf899356",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD54178\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 4
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 722,
+          "static_tokens": 654,
+          "prompt_sha256": "51795463325cef53b38d2761549cdcef4426ea1b976c2e5c4053474f60562df4",
+          "request_sha256": "5d122980c4a789c3c337435c9e698c64624ecc9ab916eed8bd5a52975e429f6a",
+          "static_sha256": "b64892ea571aeb7aaea213085784a0656e5df5c20169ebd9171f90c668625a54",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD54178\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 5
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order"
+          ],
+          "input_tokens": 668,
+          "static_tokens": 600,
+          "prompt_sha256": "b17e63245c1ea5d83c51e37339d88b31f3912afe89b4cfbf61e1dec46f3b8166",
+          "request_sha256": "441ff045782c226703fb883c9c383c9b709172f15c4ce0f0d4a469f8cf899356",
+          "static_sha256": "b2f864cfd56006ac1571ff7f3e4d7973a096ec9f8aa64abe55b042f3e364ae12",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD54178\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 4
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg16",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 910,
+          "static_tokens": 837,
+          "prompt_sha256": "53e041d7468c758ce5fafe1830d21c64e03c194e96bfeb57290b656cc39048c3",
+          "request_sha256": "413246f5f110933abf6acf082563e9a30ba0308422348bb53cf63697db0b57ca",
+          "static_sha256": "8ca96d2e2044758358f46a3420dc343b8790ae2c44f4a5569011ec6223f08541",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD91274\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 10
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 964,
+          "static_tokens": 891,
+          "prompt_sha256": "f33a77e41861604022c8cea1ad78414ea4a65a27602ca0b8af40f74d59736e2d",
+          "request_sha256": "c2e67066a0c1ba1ef55c541592bbaa3f8d21110ad28ef38a148efd83ae546abd",
+          "static_sha256": "eaa228a713066991083c99adfb7e8ee1e35359e8d89d295689728a9d7e60d504",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD91274\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 11
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 910,
+          "static_tokens": 837,
+          "prompt_sha256": "53e041d7468c758ce5fafe1830d21c64e03c194e96bfeb57290b656cc39048c3",
+          "request_sha256": "413246f5f110933abf6acf082563e9a30ba0308422348bb53cf63697db0b57ca",
+          "static_sha256": "8ca96d2e2044758358f46a3420dc343b8790ae2c44f4a5569011ec6223f08541",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD91274\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 10
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg17",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 915,
+          "static_tokens": 841,
+          "prompt_sha256": "79106381be7598c635c7e3d013cd24c03f1ca0ddc44c3fc882592be7aa32f538",
+          "request_sha256": "2e4c2df5f2ee6a1d623f0881d6e8320d5d3e77e0faf3e2f65b00967a5932b2ee",
+          "static_sha256": "e410824c63da048e0b26e1c959af18b4b393558f5d8b74878ecdad844262e546",
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "output_tokens": 19,
+          "batch": 10
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 969,
+          "static_tokens": 895,
+          "prompt_sha256": "3d44d9066b16497df2d5437364a52146605b64987c753bbec1e801ea8f5ff345",
+          "request_sha256": "d1399eeb94cee8cee9e6efdb1a9e527a7997c0a945b3f281977f85a32e137eef",
+          "static_sha256": "a54be5d053580ee3db691cab56bdeeaf1c5a9a43a4ddf990c08180d2362c67b7",
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {}}}\n</tool_call>",
+          "output_tokens": 23,
+          "batch": 11
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 915,
+          "static_tokens": 841,
+          "prompt_sha256": "79106381be7598c635c7e3d013cd24c03f1ca0ddc44c3fc882592be7aa32f538",
+          "request_sha256": "2e4c2df5f2ee6a1d623f0881d6e8320d5d3e77e0faf3e2f65b00967a5932b2ee",
+          "static_sha256": "e410824c63da048e0b26e1c959af18b4b393558f5d8b74878ecdad844262e546",
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "output_tokens": 19,
+          "batch": 10
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg18",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 836,
+          "static_tokens": 760,
+          "prompt_sha256": "781ff47770310d873e3fe6ab0b4a74cd710783266946841b95e94d07247810cf",
+          "request_sha256": "60782450857407ab99a75b688218400b993288ad962675f076fde186c748ea2c",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD62743\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 7
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 890,
+          "static_tokens": 814,
+          "prompt_sha256": "13cd22cf5046b4147ec2ba9c15f53dbfa15ad73f225d343caae12b4801d08751",
+          "request_sha256": "20edb2b2668fb59458ad5488ad12943effdeee2fbe3469e642e2084dc8b54c03",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD62743\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 9
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 836,
+          "static_tokens": 760,
+          "prompt_sha256": "781ff47770310d873e3fe6ab0b4a74cd710783266946841b95e94d07247810cf",
+          "request_sha256": "60782450857407ab99a75b688218400b993288ad962675f076fde186c748ea2c",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD62743\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 7
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg19",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 831,
+          "static_tokens": 760,
+          "prompt_sha256": "e52c8a3ad22633c5fa7b408a8ecb383db45e83699a719dbd168acec2677e8253",
+          "request_sha256": "88cd5bc911a1ba627400cb92bff2a41a036cd5529d93f08452dfe502bc95c9ba",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD48179\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 6
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 885,
+          "static_tokens": 814,
+          "prompt_sha256": "206213fdcb847a725f6f9e229a6f0d36014652c3e78894393a41a1968d88e78c",
+          "request_sha256": "dea08efca24339dceb6605e9fde01fe08407df6cceca9fba8b7901a3e7646646",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD48179\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 8
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 831,
+          "static_tokens": 760,
+          "prompt_sha256": "e52c8a3ad22633c5fa7b408a8ecb383db45e83699a719dbd168acec2677e8253",
+          "request_sha256": "88cd5bc911a1ba627400cb92bff2a41a036cd5529d93f08452dfe502bc95c9ba",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD48179\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 6
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg20",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 912,
+          "static_tokens": 837,
+          "prompt_sha256": "1854d055169252b06b1ce1ada20b1cca822ec4ec651cf5a47b5f4052c1899c47",
+          "request_sha256": "2814dc833e73337a69110b99f926f3909a4e14afc9a683c53e17a94a7f36c722",
+          "static_sha256": "8ca96d2e2044758358f46a3420dc343b8790ae2c44f4a5569011ec6223f08541",
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": \"yes\"}}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 10
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 966,
+          "static_tokens": 891,
+          "prompt_sha256": "02adb0f21d6f0a36ba0f8dff64b823ebe72e741a823114f8cef1939c74cf9320",
+          "request_sha256": "1eaed2c7f0049dcb92cdfb1876f0b94301e94babca11af6500270305400bc7d4",
+          "static_sha256": "eaa228a713066991083c99adfb7e8ee1e35359e8d89d295689728a9d7e60d504",
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": \"yes\"}}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 11
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 912,
+          "static_tokens": 837,
+          "prompt_sha256": "1854d055169252b06b1ce1ada20b1cca822ec4ec651cf5a47b5f4052c1899c47",
+          "request_sha256": "2814dc833e73337a69110b99f926f3909a4e14afc9a683c53e17a94a7f36c722",
+          "static_sha256": "8ca96d2e2044758358f46a3420dc343b8790ae2c44f4a5569011ec6223f08541",
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": \"yes\"}}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 10
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg21",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 917,
+          "static_tokens": 841,
+          "prompt_sha256": "0a8ce08bdfafa64e79ac301600483d584f4586264085daa2bdaccb6ed717a3d7",
+          "request_sha256": "21d02b14f41de46243a4bca921a38902965fbee93bf69953b47fe1fe093274a2",
+          "static_sha256": "e410824c63da048e0b26e1c959af18b4b393558f5d8b74878ecdad844262e546",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD17926\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 10
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 971,
+          "static_tokens": 895,
+          "prompt_sha256": "43da519dd6d96bcd9b99dbb4658287287dcba64b15a4cb17e0da33875ab655f1",
+          "request_sha256": "837ec686a70325a60fbb02a97928932ac01f595ab9d6659968e2e5ef56312adf",
+          "static_sha256": "a54be5d053580ee3db691cab56bdeeaf1c5a9a43a4ddf990c08180d2362c67b7",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD17926\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 12
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 917,
+          "static_tokens": 841,
+          "prompt_sha256": "0a8ce08bdfafa64e79ac301600483d584f4586264085daa2bdaccb6ed717a3d7",
+          "request_sha256": "21d02b14f41de46243a4bca921a38902965fbee93bf69953b47fe1fe093274a2",
+          "static_sha256": "e410824c63da048e0b26e1c959af18b4b393558f5d8b74878ecdad844262e546",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD17926\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 10
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg22",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 838,
+          "static_tokens": 760,
+          "prompt_sha256": "1cceb4015f1bb0dc55ec684e856bbcd0ef41fbe7236d19414e44d4503046a716",
+          "request_sha256": "0f82f4a2da1a56117babaaf5b5cd45545579e16d1ad130289341fb1034f775a8",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD60725\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 7
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 892,
+          "static_tokens": 814,
+          "prompt_sha256": "e0e88cc259c3aa6777106cf80cc9c8531e941c54187f568ae9d142c7836c324a",
+          "request_sha256": "fdcc32484422652727a837e45a93fa095ae299cf043bcd445bf7b73708e3cc01",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD60725\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 9
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 838,
+          "static_tokens": 760,
+          "prompt_sha256": "1cceb4015f1bb0dc55ec684e856bbcd0ef41fbe7236d19414e44d4503046a716",
+          "request_sha256": "0f82f4a2da1a56117babaaf5b5cd45545579e16d1ad130289341fb1034f775a8",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD60725\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 7
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg23",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "get_coupon"
+          ],
+          "input_tokens": 980,
+          "static_tokens": 898,
+          "prompt_sha256": "cac230095bfc4dd6dc0d1c6767c35fc3d21e3eebde3d7c57ccf97b7ca1832b25",
+          "request_sha256": "7455e84db3aef475bbe45e2bbe05ecb2a02c6bdad07a190b7d33ec0b0abf2e86",
+          "static_sha256": "1aeed8af06ab80ef68fe6ff89689479edb679d38c2cccd02c9fdcfc564e541e8",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 12
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "get_coupon"
+          ],
+          "input_tokens": 1034,
+          "static_tokens": 952,
+          "prompt_sha256": "a1317e2c9cc171be6a3841c27fe5f62ad52d5b4f1988e74364c1a68ee62ceaf7",
+          "request_sha256": "20eb188159d415d60b4f0bbd1b5e5b923d100e561e82600d6f15e7a52a4bdfb0",
+          "static_sha256": "e01f72bc1724d17fc5a32ab8518f0cd260e628454d8a82dc11bfc3006f0246d3",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 14
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "get_coupon"
+          ],
+          "input_tokens": 980,
+          "static_tokens": 898,
+          "prompt_sha256": "cac230095bfc4dd6dc0d1c6767c35fc3d21e3eebde3d7c57ccf97b7ca1832b25",
+          "request_sha256": "7455e84db3aef475bbe45e2bbe05ecb2a02c6bdad07a190b7d33ec0b0abf2e86",
+          "static_sha256": "1aeed8af06ab80ef68fe6ff89689479edb679d38c2cccd02c9fdcfc564e541e8",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD55420\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 12
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg24",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 830,
+          "static_tokens": 760,
+          "prompt_sha256": "88820f9ab68f426f32b242232d5c1dbbc6493b88fe9f9637082577185ce76404",
+          "request_sha256": "1321ebe7d803c15fc17adb1fb35c8bf0ce5b7a5eadb0f7e11d5d5d8bac099f89",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD46159\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 6
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 884,
+          "static_tokens": 814,
+          "prompt_sha256": "dec81edb16b3a96a3f2c59bf493832a7fa1f8c6f77e66597a2bb657989aaab9e",
+          "request_sha256": "7cc62771115ac219beda937336d6a0bebf24d3d617fb614b81f58bb3733fcbf3",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD46159\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 8
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 830,
+          "static_tokens": 760,
+          "prompt_sha256": "88820f9ab68f426f32b242232d5c1dbbc6493b88fe9f9637082577185ce76404",
+          "request_sha256": "1321ebe7d803c15fc17adb1fb35c8bf0ce5b7a5eadb0f7e11d5d5d8bac099f89",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD46159\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 6
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg25",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 918,
+          "static_tokens": 837,
+          "prompt_sha256": "cd395072425fb9144a97203378c276425a5da06935fa047d3741666f7b192415",
+          "request_sha256": "9700804d065fb7f38e5d42c8da2812003b02b428ccc40e8cfda4a4f2bad3145b",
+          "static_sha256": "8ca96d2e2044758358f46a3420dc343b8790ae2c44f4a5569011ec6223f08541",
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"operation\": \"check_refund_review_time\"}}}\n</tool_call>",
+          "output_tokens": 30,
+          "batch": 11
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 972,
+          "static_tokens": 891,
+          "prompt_sha256": "5e1703a012b50c755dc366ea1ebb17f6fa2e9cfd5b00dbc881ad8c122d49e3ab",
+          "request_sha256": "742cc1ae690fe73afcfc25d5292b8a4b1bdf3e23cc3c44e3c6ab6ad0d6b0b05e",
+          "static_sha256": "eaa228a713066991083c99adfb7e8ee1e35359e8d89d295689728a9d7e60d504",
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"operation\": \"check_refund_review_time\"}}}\n</tool_call>",
+          "output_tokens": 30,
+          "batch": 12
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 918,
+          "static_tokens": 837,
+          "prompt_sha256": "cd395072425fb9144a97203378c276425a5da06935fa047d3741666f7b192415",
+          "request_sha256": "9700804d065fb7f38e5d42c8da2812003b02b428ccc40e8cfda4a4f2bad3145b",
+          "static_sha256": "8ca96d2e2044758358f46a3420dc343b8790ae2c44f4a5569011ec6223f08541",
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"operation\": \"check_refund_review_time\"}}}\n</tool_call>",
+          "output_tokens": 30,
+          "batch": 11
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg26",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 835,
+          "static_tokens": 760,
+          "prompt_sha256": "1cac9eead7eaa3b16233139441f552eea90ff34e9eee66ab2b79e43a1ebaea48",
+          "request_sha256": "c36ff5a8aa59af0059644398454c0a5330a78b0f2b520a819188788e6fd4fbf4",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD11702\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 7
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 889,
+          "static_tokens": 814,
+          "prompt_sha256": "8b4457b419c0cf2e65c27e29cb0842d23fddaa44adbc58a26354d245b3235d5e",
+          "request_sha256": "52b89cdaf0521b9514e03cd0bdeabf466cd3de49616d46798add7fb8030a2f5c",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD11702\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 9
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 835,
+          "static_tokens": 760,
+          "prompt_sha256": "1cac9eead7eaa3b16233139441f552eea90ff34e9eee66ab2b79e43a1ebaea48",
+          "request_sha256": "c36ff5a8aa59af0059644398454c0a5330a78b0f2b520a819188788e6fd4fbf4",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD11702\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 7
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg27",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 840,
+          "static_tokens": 760,
+          "prompt_sha256": "0f6b31d2bff3315fb7ae3031acfe5da0b9162639f0b767998a6857490c890f7e",
+          "request_sha256": "eb9d476a3dcdd27f7b13d5b4ed828c6ab7d579e50866cd26f549b6b596a1abae",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63806\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 7
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 894,
+          "static_tokens": 814,
+          "prompt_sha256": "ad3d13f349dfdfe1dbb3e6eca0ad9489fd90ba24cae893f2e56f3517ac13455b",
+          "request_sha256": "87930fa3df2634105cd2907da8b9451caed70e26fa7b863350a8cba94e9f5552",
+          "static_sha256": "f28095a8151bf9b56378284f515c0aa3cf39c7fea9b47227fd9780fd7bb7e74e",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63806\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 9
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment"
+          ],
+          "input_tokens": 840,
+          "static_tokens": 760,
+          "prompt_sha256": "0f6b31d2bff3315fb7ae3031acfe5da0b9162639f0b767998a6857490c890f7e",
+          "request_sha256": "eb9d476a3dcdd27f7b13d5b4ed828c6ab7d579e50866cd26f549b6b596a1abae",
+          "static_sha256": "976fc2ecee5030bed0b51f87f16c0befda042c567fb4c34e0844162b4e15a064",
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD63806\"}}\n</tool_call>",
+          "output_tokens": 26,
+          "batch": 7
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg28",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "get_coupon"
+          ],
+          "input_tokens": 972,
+          "static_tokens": 898,
+          "prompt_sha256": "e6cef1ce6e97d0d6085efd641e0ce200c241cbdd87a8b743e2fdbabff9bb248e",
+          "request_sha256": "37977868c334535cee22d98b4ccb23872fb33f7c9e6dd1bef3aaf1d073e03f71",
+          "static_sha256": "1aeed8af06ab80ef68fe6ff89689479edb679d38c2cccd02c9fdcfc564e541e8",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD84365\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 12
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "get_coupon"
+          ],
+          "input_tokens": 1026,
+          "static_tokens": 952,
+          "prompt_sha256": "dfc6ffbd4c4360ff7be1423fde6d0bad0bd552db23bcb3e06b1ff93f7f90c69d",
+          "request_sha256": "cf9e25f8b0c8ddbb38f8c60335c6f776107321019a0c2c95951fc214a72b2bac",
+          "static_sha256": "e01f72bc1724d17fc5a32ab8518f0cd260e628454d8a82dc11bfc3006f0246d3",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD84365\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 13
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "get_coupon"
+          ],
+          "input_tokens": 972,
+          "static_tokens": 898,
+          "prompt_sha256": "e6cef1ce6e97d0d6085efd641e0ce200c241cbdd87a8b743e2fdbabff9bb248e",
+          "request_sha256": "37977868c334535cee22d98b4ccb23872fb33f7c9e6dd1bef3aaf1d073e03f71",
+          "static_sha256": "1aeed8af06ab80ef68fe6ff89689479edb679d38c2cccd02c9fdcfc564e541e8",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD84365\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 12
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg29",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 915,
+          "static_tokens": 841,
+          "prompt_sha256": "c6746e610566f8269526472db33db34e3a0362950b023e4122f74987d798078d",
+          "request_sha256": "c51d29192714e1cb9050b5dd32841c24399cd2f58ce6d19bf8c08b49cf27b600",
+          "static_sha256": "e410824c63da048e0b26e1c959af18b4b393558f5d8b74878ecdad844262e546",
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "output_tokens": 19,
+          "batch": 10
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 969,
+          "static_tokens": 895,
+          "prompt_sha256": "73bb1ccd9a6035f20528f5b3daec28f246294ba0137ae8427c032381d1e42a7a",
+          "request_sha256": "9b66064ee2ea3dbf8f81bac9883dffec9b74e514dd73440ce6e9df7f17849470",
+          "static_sha256": "a54be5d053580ee3db691cab56bdeeaf1c5a9a43a4ddf990c08180d2362c67b7",
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "output_tokens": 19,
+          "batch": 11
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 915,
+          "static_tokens": 841,
+          "prompt_sha256": "c6746e610566f8269526472db33db34e3a0362950b023e4122f74987d798078d",
+          "request_sha256": "c51d29192714e1cb9050b5dd32841c24399cd2f58ce6d19bf8c08b49cf27b600",
+          "static_sha256": "e410824c63da048e0b26e1c959af18b4b393558f5d8b74878ecdad844262e546",
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {}}\n</tool_call>",
+          "output_tokens": 19,
+          "batch": 10
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg30",
+      "skill": "order_tracking",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 911,
+          "static_tokens": 837,
+          "prompt_sha256": "9a316846fd475e397404588c8a8aaa624ea02911e8abb07ccabc2c2fdf8563b3",
+          "request_sha256": "4a4b13729c1e2c9fd25087d5f1f45d328fac8eef6640b0e178249cd6953ae374",
+          "static_sha256": "8ca96d2e2044758358f46a3420dc343b8790ae2c44f4a5569011ec6223f08541",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD28734\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 10
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 965,
+          "static_tokens": 891,
+          "prompt_sha256": "7c7efd2831fe2a8079eb7dbe4afc8929ebcfb72d922d33226cfe2006290aca85",
+          "request_sha256": "ff36dac482a6151f343e8cf64b801095206d1bd1e46cb7dcc9ec8408234a41b3",
+          "static_sha256": "eaa228a713066991083c99adfb7e8ee1e35359e8d89d295689728a9d7e60d504",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD28734\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 11
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "track_shipment",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 911,
+          "static_tokens": 837,
+          "prompt_sha256": "9a316846fd475e397404588c8a8aaa624ea02911e8abb07ccabc2c2fdf8563b3",
+          "request_sha256": "4a4b13729c1e2c9fd25087d5f1f45d328fac8eef6640b0e178249cd6953ae374",
+          "static_sha256": "8ca96d2e2044758358f46a3420dc343b8790ae2c44f4a5569011ec6223f08541",
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD28734\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 10
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg31",
+      "skill": "product_recommend",
+      "route_proxy": "agent",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1030,
+          "static_tokens": 999,
+          "prompt_sha256": "a9a0ce2f4def15cdc2918ed6a12be2b253db03872fa1fd4e9b379c2275cb1c4a",
+          "request_sha256": "b91ebae6e998aba0b1c81fcb3df3863bcd8828ed10ddab2abd53e6840d280497",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "output_tokens": 23,
+          "batch": 13
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1083,
+          "static_tokens": 1052,
+          "prompt_sha256": "0904cf57a070e6df5512de76319986df1087624b73840bce13bf2bcb5adecb6c",
+          "request_sha256": "293f888f7de0acd3589a531e75f0b42d3cad22cea176c9221af9938dfbcb4781",
+          "static_sha256": "87be1391e87eddd2208c0d7f1ddaac19b45a5d61cceb92afc334708e651e8d33",
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "output_tokens": 23,
+          "batch": 15
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1030,
+          "static_tokens": 999,
+          "prompt_sha256": "a9a0ce2f4def15cdc2918ed6a12be2b253db03872fa1fd4e9b379c2275cb1c4a",
+          "request_sha256": "b91ebae6e998aba0b1c81fcb3df3863bcd8828ed10ddab2abd53e6840d280497",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "output_tokens": 23,
+          "batch": 13
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg32",
+      "skill": "product_recommend",
+      "route_proxy": "agent",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1029,
+          "static_tokens": 999,
+          "prompt_sha256": "96404f06a3e925cff7f3544cf286f6ca66be6e23a4ca198ba6105dff383c2472",
+          "request_sha256": "a2376217d8ad497ca97b3f50ebbd06814720805ac136723d38cfcc6410772379",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-MUG-CUSTOM\"}}\n</tool_call>",
+          "output_tokens": 25,
+          "batch": 13
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1082,
+          "static_tokens": 1052,
+          "prompt_sha256": "0544d3e904a1f2ffbb5ab6c06feeca74baeb8e9f9c01eb4edfa7a9a52ada9caa",
+          "request_sha256": "1a808cea7bed0f06ce437fa3a554bd89297d4e826027be46c58d872abc50b5aa",
+          "static_sha256": "87be1391e87eddd2208c0d7f1ddaac19b45a5d61cceb92afc334708e651e8d33",
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-MUG-CUSTOM\"}}\n</tool_call>",
+          "output_tokens": 25,
+          "batch": 14
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1029,
+          "static_tokens": 999,
+          "prompt_sha256": "96404f06a3e925cff7f3544cf286f6ca66be6e23a4ca198ba6105dff383c2472",
+          "request_sha256": "a2376217d8ad497ca97b3f50ebbd06814720805ac136723d38cfcc6410772379",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-MUG-CUSTOM\"}}\n</tool_call>",
+          "output_tokens": 25,
+          "batch": 13
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg33",
+      "skill": "product_recommend",
+      "route_proxy": "agent",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1028,
+          "static_tokens": 999,
+          "prompt_sha256": "3000b8652bfbab4850da986c9f3f6561853294abddabe3f5625af541a815e6eb",
+          "request_sha256": "c7527049807032c7ca97974b124254d22213dfc9328faab66260bb0427225df6",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "output_tokens": 23,
+          "batch": 13
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1081,
+          "static_tokens": 1052,
+          "prompt_sha256": "611e266a341994e17c37d8b518ecddb4794cc9311b95217cfd4e15dae35c1297",
+          "request_sha256": "2cda3f785521184eb818d20e4b7e9f89a667f8efcc0993b7551ae7812a3637d7",
+          "static_sha256": "87be1391e87eddd2208c0d7f1ddaac19b45a5d61cceb92afc334708e651e8d33",
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "output_tokens": 23,
+          "batch": 14
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1028,
+          "static_tokens": 999,
+          "prompt_sha256": "3000b8652bfbab4850da986c9f3f6561853294abddabe3f5625af541a815e6eb",
+          "request_sha256": "c7527049807032c7ca97974b124254d22213dfc9328faab66260bb0427225df6",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "output_tokens": 23,
+          "batch": 13
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg34",
+      "skill": "return_handling",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "get_order_items",
+            "create_return_request"
+          ],
+          "input_tokens": 1015,
+          "static_tokens": 942,
+          "prompt_sha256": "72a7fb521929a4227b72caceae60bf998901c11d86fc928dafa14f17877b552d",
+          "request_sha256": "c81e7a0eedf2a3bc126060dcd0dd1ee5ede1729605a12db778bf0aeecd66140a",
+          "static_sha256": "d560b95630aa31dd683bc824476b98f6e5822c4a3e8237c092513630da3258e8",
+          "raw": "<tool_call>\n{\"name\": \"create_return_request\", \"arguments\": {\"order_id\": \"ORD63260\", \"reason\": \"收到的衣服尺码不合适，没剪吊牌\"}}\n</tool_call>",
+          "output_tokens": 42,
+          "batch": 12
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "get_order_items",
+            "create_return_request"
+          ],
+          "input_tokens": 1069,
+          "static_tokens": 996,
+          "prompt_sha256": "24c8b36362e475241cdd878b53e11f5a8c50ea367471f7b2253d78be9d5edcb8",
+          "request_sha256": "b5d6c5b96f8b1cf6bdd8222c42081d0633905b98bedb0fc07e95c97e4e4e068d",
+          "static_sha256": "d4928b77dafad5d86e6d6e9934a07d52c0be950bacac1247f93e782fecf9f2e3",
+          "raw": "<tool_call>\n{\"name\": \"create_return_request\", \"arguments\": {\"order_id\": \"ORD63260\", \"reason\": \"收到的衣服尺码不合适，没剪吊牌\"}}\n</tool_call>",
+          "output_tokens": 42,
+          "batch": 14
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "get_order_items",
+            "create_return_request"
+          ],
+          "input_tokens": 1015,
+          "static_tokens": 942,
+          "prompt_sha256": "72a7fb521929a4227b72caceae60bf998901c11d86fc928dafa14f17877b552d",
+          "request_sha256": "c81e7a0eedf2a3bc126060dcd0dd1ee5ede1729605a12db778bf0aeecd66140a",
+          "static_sha256": "d560b95630aa31dd683bc824476b98f6e5822c4a3e8237c092513630da3258e8",
+          "raw": "<tool_call>\n{\"name\": \"create_return_request\", \"arguments\": {\"order_id\": \"ORD63260\", \"reason\": \"收到的衣服尺码不合适，没剪吊牌\"}}\n</tool_call>",
+          "output_tokens": 42,
+          "batch": 12
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg35",
+      "skill": "product_recommend",
+      "route_proxy": "agent",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1029,
+          "static_tokens": 999,
+          "prompt_sha256": "cb59c576994ca7f3d0b10c4d7c2c8f962f7f617937fff490400f564cc8c4bf60",
+          "request_sha256": "4cf2a06367275c68db1a8e055aa4c23434f2042ce7ca4c6fc4bfb279a5ad44d7",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"query\": \"毕业礼物\"}}\n</tool_call>",
+          "output_tokens": 21,
+          "batch": 13
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1082,
+          "static_tokens": 1052,
+          "prompt_sha256": "cc5acc07a775037ab1d7c83222b5bddea7fadcb9000a5e01a5c6b48081327fb5",
+          "request_sha256": "e25c0bce86e513c94462e4ee5f494b6500a376a880496c06c3cdfed5dcf630c5",
+          "static_sha256": "87be1391e87eddd2208c0d7f1ddaac19b45a5d61cceb92afc334708e651e8d33",
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"query\": \"毕业礼物\"}}\n</tool_call>",
+          "output_tokens": 21,
+          "batch": 15
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1029,
+          "static_tokens": 999,
+          "prompt_sha256": "cb59c576994ca7f3d0b10c4d7c2c8f962f7f617937fff490400f564cc8c4bf60",
+          "request_sha256": "4cf2a06367275c68db1a8e055aa4c23434f2042ce7ca4c6fc4bfb279a5ad44d7",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"query\": \"毕业礼物\"}}\n</tool_call>",
+          "output_tokens": 21,
+          "batch": 13
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg36",
+      "skill": "product_recommend",
+      "route_proxy": "agent",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1027,
+          "static_tokens": 999,
+          "prompt_sha256": "70b8482abbab5978bcfb023fb8ff61d2c0ca231373196b4f5f149e617a0d6850",
+          "request_sha256": "a4c660924b8986afc91ea6a8e44a20a18898fe661a2d57cf9ada118abbbf68be",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"耳机\", \"query\": \"降噪\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 13
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1080,
+          "static_tokens": 1052,
+          "prompt_sha256": "66685348d4b6d3312cdccc39c7e00a8dedc476fcdf25c7321484765afceaefa0",
+          "request_sha256": "a7b7f67632df94d1d1c247d7f641dba0e19b19a98397c8a1d2406b7c0ed1abd0",
+          "static_sha256": "87be1391e87eddd2208c0d7f1ddaac19b45a5d61cceb92afc334708e651e8d33",
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"耳机\", \"query\": \"降噪\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 14
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "check_inventory",
+            "get_product_detail",
+            "recommend_products",
+            "search_products"
+          ],
+          "input_tokens": 1027,
+          "static_tokens": 999,
+          "prompt_sha256": "70b8482abbab5978bcfb023fb8ff61d2c0ca231373196b4f5f149e617a0d6850",
+          "request_sha256": "a4c660924b8986afc91ea6a8e44a20a18898fe661a2d57cf9ada118abbbf68be",
+          "static_sha256": "ffce2cac8d76337d3b439b09c71c3bbdfd51c4426ec573bfd5296eda6c0317fe",
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"耳机\", \"query\": \"降噪\"}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 13
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg37",
+      "skill": "refund_status",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_refund_status"
+          ],
+          "input_tokens": 644,
+          "static_tokens": 570,
+          "prompt_sha256": "703bdbe9ebde92d23c94ce81b8db8767665d493cb640ad0c56b1d8bb51569bc4",
+          "request_sha256": "d3125250c4912de7850d2c949b1a7f2fcb68d78e16c944ccdee2f1b35ce94ab0",
+          "static_sha256": "3878b81eece9bd8cbaa8fd22244e9a6baca3f87b330f819755cde05c2a82bb1c",
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD18742\"}}\n</tool_call>",
+          "output_tokens": 28,
+          "batch": 3
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_refund_status"
+          ],
+          "input_tokens": 697,
+          "static_tokens": 623,
+          "prompt_sha256": "8a592d20cc12fb37e876a549bff36674146cf98cba635e9cf9bf372442668c48",
+          "request_sha256": "d4742d3047824c546a7e7cd0042d51a845df11ec3cad1eed16a896056adf6434",
+          "static_sha256": "d3ed96d254876a3800ddf9ba0ca016c9d64391c1389993c352f9f6f2f7c9e3ca",
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD18742\"}}\n</tool_call>",
+          "output_tokens": 28,
+          "batch": 5
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_refund_status"
+          ],
+          "input_tokens": 644,
+          "static_tokens": 570,
+          "prompt_sha256": "703bdbe9ebde92d23c94ce81b8db8767665d493cb640ad0c56b1d8bb51569bc4",
+          "request_sha256": "d3125250c4912de7850d2c949b1a7f2fcb68d78e16c944ccdee2f1b35ce94ab0",
+          "static_sha256": "3878b81eece9bd8cbaa8fd22244e9a6baca3f87b330f819755cde05c2a82bb1c",
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD18742\"}}\n</tool_call>",
+          "output_tokens": 28,
+          "batch": 3
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg38",
+      "skill": "refund_status",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_refund_status"
+          ],
+          "input_tokens": 639,
+          "static_tokens": 570,
+          "prompt_sha256": "56c9b7a8834d28fa921937ad9bb0d6c186683c8cb3e5ebe6162e145f3cbbd316",
+          "request_sha256": "e37b89918c808eedb878537010aa156cc7fea2d2e68e8f560fa6efec23e79b71",
+          "static_sha256": "3878b81eece9bd8cbaa8fd22244e9a6baca3f87b330f819755cde05c2a82bb1c",
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD64917\"}}\n</tool_call>",
+          "output_tokens": 28,
+          "batch": 3
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_refund_status"
+          ],
+          "input_tokens": 692,
+          "static_tokens": 623,
+          "prompt_sha256": "304a0da7d6523021476497379a0f753dfbd71950e514067600958687575210aa",
+          "request_sha256": "1f4c1fb04db6452e6f48080371e7613bf9f8e6bf1e91f7cf03e1f11b2e6dd10e",
+          "static_sha256": "d3ed96d254876a3800ddf9ba0ca016c9d64391c1389993c352f9f6f2f7c9e3ca",
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD64917\"}}\n</tool_call>",
+          "output_tokens": 28,
+          "batch": 4
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_refund_status"
+          ],
+          "input_tokens": 639,
+          "static_tokens": 570,
+          "prompt_sha256": "56c9b7a8834d28fa921937ad9bb0d6c186683c8cb3e5ebe6162e145f3cbbd316",
+          "request_sha256": "e37b89918c808eedb878537010aa156cc7fea2d2e68e8f560fa6efec23e79b71",
+          "static_sha256": "3878b81eece9bd8cbaa8fd22244e9a6baca3f87b330f819755cde05c2a82bb1c",
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD64917\"}}\n</tool_call>",
+          "output_tokens": 28,
+          "batch": 3
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg39",
+      "skill": "refund",
+      "route_proxy": "local_plan",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "get_refund_status",
+            "create_refund_request"
+          ],
+          "input_tokens": 1012,
+          "static_tokens": 937,
+          "prompt_sha256": "d6639261b5795702ecba249d5bbd985965c9fe566ea2e8c429dcc627e9a0c05c",
+          "request_sha256": "c0e0442c305097d4ef65477ffaa3d32450c2035994b0b3ff43bd20be5030f5ff",
+          "static_sha256": "eb66c00030b69aacc0c50bf23727bc12e034de575ccf550a389ea1278377a75f",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"重复下单是否支持退款\"}}\n</tool_call>",
+          "output_tokens": 25,
+          "batch": 12
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "get_refund_status",
+            "create_refund_request"
+          ],
+          "input_tokens": 1066,
+          "static_tokens": 991,
+          "prompt_sha256": "c41da3bc1832591667ceb0a2b26a65527b91b8026df3214f289ca18e215bee89",
+          "request_sha256": "93dfe8dff3d51bb7ecd13597b10cb1ced4f0a480e5197c589e4e209d442ef022",
+          "static_sha256": "b256926933c328bd804aa7c9c5203eda20ca535da864cb4454107535106575f2",
+          "raw": "<tool_call>\n{\"name\": \"create_refund_request\", \"arguments\": {\"order_id\": \"ORD52368\", \"reason\": \"重复下单\"}}\n</tool_call>",
+          "output_tokens": 35,
+          "batch": 14
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_order",
+            "get_refund_status",
+            "create_refund_request"
+          ],
+          "input_tokens": 1012,
+          "static_tokens": 937,
+          "prompt_sha256": "d6639261b5795702ecba249d5bbd985965c9fe566ea2e8c429dcc627e9a0c05c",
+          "request_sha256": "c0e0442c305097d4ef65477ffaa3d32450c2035994b0b3ff43bd20be5030f5ff",
+          "static_sha256": "eb66c00030b69aacc0c50bf23727bc12e034de575ccf550a389ea1278377a75f",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"重复下单是否支持退款\"}}\n</tool_call>",
+          "output_tokens": 25,
+          "batch": 12
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg40",
+      "skill": "none",
+      "route_proxy": "single",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_warranty"
+          ],
+          "input_tokens": 578,
+          "static_tokens": 551,
+          "prompt_sha256": "215f64167ce770f6f17223d7f0b8d4e83393f34c5fdcabef8e7a8bccb8a2c6e8",
+          "request_sha256": "b5b55a3a84def73b155418a061e73e93c3c89f7e5fb8757b270af33bdc025420",
+          "static_sha256": "a823eb64cc03142fab8a4607d3a8516e5d2639048d67b8fd5f16fe6c540301cd",
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "output_tokens": 24,
+          "batch": 2
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_warranty"
+          ],
+          "input_tokens": 632,
+          "static_tokens": 605,
+          "prompt_sha256": "96cb7fa8df65831608d0b272bce5f7b223845da74cb478dc219f12db514ed43a",
+          "request_sha256": "5bec6432126a7d252360b5d7349cc0cdf967435d08beb6669b27dabde73ef8bc",
+          "static_sha256": "d3479028893cfadc05d65e0151fd1087ebd7f33bc7f217772512f93118a7c503",
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "output_tokens": 24,
+          "batch": 3
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_warranty"
+          ],
+          "input_tokens": 578,
+          "static_tokens": 551,
+          "prompt_sha256": "215f64167ce770f6f17223d7f0b8d4e83393f34c5fdcabef8e7a8bccb8a2c6e8",
+          "request_sha256": "b5b55a3a84def73b155418a061e73e93c3c89f7e5fb8757b270af33bdc025420",
+          "static_sha256": "a823eb64cc03142fab8a4607d3a8516e5d2639048d67b8fd5f16fe6c540301cd",
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "output_tokens": 24,
+          "batch": 2
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg41",
+      "skill": "none",
+      "route_proxy": "single",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "get_coupon"
+          ],
+          "input_tokens": 604,
+          "static_tokens": 572,
+          "prompt_sha256": "ffc988f341bbf3a0d9429c5971db08392ed394cb11ca194f8920a4a796f3217f",
+          "request_sha256": "079bd74762e163c40c16ec848fe74c5303b42bc174d3bc868aa7f90c38d3283d",
+          "static_sha256": "b44eadfd5dd4409aad0de833c78eb4beeacb53a77cd105f89808bb04cf58cb1b",
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "output_tokens": 20,
+          "batch": 3
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "get_coupon"
+          ],
+          "input_tokens": 658,
+          "static_tokens": 626,
+          "prompt_sha256": "8265f3869b4df15bd5521f988e47d1eb49de2413a94ad887b4cf6f2c738f3635",
+          "request_sha256": "85ec28660b507ec2192bf059ce6a3953cbd0642902ae6420c3ad9ef570865942",
+          "static_sha256": "33938474e91989906ca173880c7ff8748ba55e873e8677e46ae26b55a8cb760c",
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "output_tokens": 20,
+          "batch": 3
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "get_coupon"
+          ],
+          "input_tokens": 604,
+          "static_tokens": 572,
+          "prompt_sha256": "ffc988f341bbf3a0d9429c5971db08392ed394cb11ca194f8920a4a796f3217f",
+          "request_sha256": "079bd74762e163c40c16ec848fe74c5303b42bc174d3bc868aa7f90c38d3283d",
+          "static_sha256": "b44eadfd5dd4409aad0de833c78eb4beeacb53a77cd105f89808bb04cf58cb1b",
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "output_tokens": 20,
+          "batch": 3
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg42",
+      "skill": "none",
+      "route_proxy": "single",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 542,
+          "static_tokens": 515,
+          "prompt_sha256": "83052d2d8ff945c134d9c24952858b243644e8b2e3c1896ec7dfe07ad01a3d19",
+          "request_sha256": "2d9c5dadab769277e689452d65e1ff1ec19b34a5606ccb23aeaf833d3010f3a6",
+          "static_sha256": "c63aaf5a2e4c3696a000f190713fa39e98e9102dc35f5b1f0cd5e9b35f0b988a",
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"query\"}}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 1
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 596,
+          "static_tokens": 569,
+          "prompt_sha256": "27e376c45969a0d8684604018e216ef05e411c9f0c2a73a45952f7fd394b913a",
+          "request_sha256": "323c3723f05b6a554f5c30c62f641d1ba1a322d8b27552463c7adae139c1b2a1",
+          "static_sha256": "a207143d7663fa9fd6ce5a3bae89507a01a25d3f3dc9d971e8c599da464879ea",
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"order_time\": \"下午\"}}}\n</tool_call>",
+          "output_tokens": 28,
+          "batch": 3
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "mcp_warehouse_cutoff"
+          ],
+          "input_tokens": 542,
+          "static_tokens": 515,
+          "prompt_sha256": "83052d2d8ff945c134d9c24952858b243644e8b2e3c1896ec7dfe07ad01a3d19",
+          "request_sha256": "2d9c5dadab769277e689452d65e1ff1ec19b34a5606ccb23aeaf833d3010f3a6",
+          "static_sha256": "c63aaf5a2e4c3696a000f190713fa39e98e9102dc35f5b1f0cd5e9b35f0b988a",
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"query\"}}}\n</tool_call>",
+          "output_tokens": 27,
+          "batch": 1
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg43",
+      "skill": "none",
+      "route_proxy": "single",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 539,
+          "static_tokens": 511,
+          "prompt_sha256": "0ca32e06f661d5e2e0937aa0c9a54980b47d761c78d891baa652ffd6656e0d94",
+          "request_sha256": "0940126af11109a6366c8d9e0511c70b110d0ebbd73c91a29fc2a8e344117bb5",
+          "static_sha256": "057e9e5b44636d9c0c28e60a7457715ea62855a3b497cd7790a129f0eeaf9c39",
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"customer_service_hours\": \"周末和工作日\"}}}\n</tool_call>",
+          "output_tokens": 31,
+          "batch": 1
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 593,
+          "static_tokens": 565,
+          "prompt_sha256": "221fa6fd4551d2759794e7c579d2014131782a302c4da928eaaec871927a9709",
+          "request_sha256": "981bc6947bf81290e464c76d8c280186b4beda6cb39e37297b35f4d838ba974b",
+          "static_sha256": "bf2f264012e36cbe3fb144ee0bc51f8979b4235858d83c0280b6f1f814e620d9",
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"customer_service_hours\": \"周末和工作日\"}}}\n</tool_call>",
+          "output_tokens": 31,
+          "batch": 2
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge",
+            "mcp_store_hours"
+          ],
+          "input_tokens": 539,
+          "static_tokens": 511,
+          "prompt_sha256": "0ca32e06f661d5e2e0937aa0c9a54980b47d761c78d891baa652ffd6656e0d94",
+          "request_sha256": "0940126af11109a6366c8d9e0511c70b110d0ebbd73c91a29fc2a8e344117bb5",
+          "static_sha256": "057e9e5b44636d9c0c28e60a7457715ea62855a3b497cd7790a129f0eeaf9c39",
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"customer_service_hours\": \"周末和工作日\"}}}\n</tool_call>",
+          "output_tokens": 31,
+          "batch": 1
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg44",
+      "skill": "none",
+      "route_proxy": "single",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 461,
+          "static_tokens": 434,
+          "prompt_sha256": "a5a62a43dd4b3bcc87597131b5273322c91df2457372ee3c9cea6d620102a134",
+          "request_sha256": "732f8eba14e75c5b97f8872234e71923af472450c847d4d102e2f3f05cbf8a71",
+          "static_sha256": "221518149512d23d3fdf80ef52c98dba66744e4410d6873c7f4be554b704b82b",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通电子发票已经开成了个人抬头，改成专票有什么要求？\"}}\n</tool_call>",
+          "output_tokens": 35,
+          "batch": 0
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 515,
+          "static_tokens": 488,
+          "prompt_sha256": "d20a4e416eebed4f3e5e3cd2078bed636c0c906c48a6c8f752003451f72cd0ae",
+          "request_sha256": "44a37dae427e832b32ca30f85e8a33044270fcb5f12b5b3951b4188efb289b12",
+          "static_sha256": "b9a8a75532b7d3e8afd343a5dfbac9dead3e9c01e94414eee16f12a8a6d44a59",
+          "raw": "STOP",
+          "output_tokens": 2,
+          "batch": 1
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 461,
+          "static_tokens": 434,
+          "prompt_sha256": "a5a62a43dd4b3bcc87597131b5273322c91df2457372ee3c9cea6d620102a134",
+          "request_sha256": "732f8eba14e75c5b97f8872234e71923af472450c847d4d102e2f3f05cbf8a71",
+          "static_sha256": "221518149512d23d3fdf80ef52c98dba66744e4410d6873c7f4be554b704b82b",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通电子发票已经开成了个人抬头，改成专票有什么要求？\"}}\n</tool_call>",
+          "output_tokens": 35,
+          "batch": 0
+        }
+      },
+      "same_as_prior": true
+    },
+    {
+      "id": "cg45",
+      "skill": "return_handling",
+      "route_proxy": "single",
+      "arms": {
+        "guided": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 513,
+          "static_tokens": 444,
+          "prompt_sha256": "0fbfc66f9836f8767b607551354b0e410daf4272627719381383e026453873de",
+          "request_sha256": "a930b7e674c8843082d233c9c435611a0fcc9cf1b108c7a1985b61cb62ab74bf",
+          "static_sha256": "4c0ed12ab4236995ee5001f5fba0ee254706bac08a2c25324dcaa4afd11d80b2",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通商品寄回去的邮费谁承担\"}}\n</tool_call>",
+          "output_tokens": 29,
+          "batch": 1
+        },
+        "prompt": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 567,
+          "static_tokens": 498,
+          "prompt_sha256": "6ace4a6549263296f814dfc25953f2f14741cbbaab80c2ef16be933ab707ffcc",
+          "request_sha256": "8c07a8dd2397897dd363c07be178899bdc1f5825473e192f6c15fd404a32b6cb",
+          "static_sha256": "6e08d416f3378797909dbf7b7ec5dd14c8961bba65b72a0632351dc250e8dc5b",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通商品寄回去的邮费谁承担\"}}\n</tool_call>",
+          "output_tokens": 29,
+          "batch": 2
+        },
+        "bounded": {
+          "offered": [
+            "search_knowledge"
+          ],
+          "input_tokens": 513,
+          "static_tokens": 444,
+          "prompt_sha256": "0fbfc66f9836f8767b607551354b0e410daf4272627719381383e026453873de",
+          "request_sha256": "a930b7e674c8843082d233c9c435611a0fcc9cf1b108c7a1985b61cb62ab74bf",
+          "static_sha256": "4c0ed12ab4236995ee5001f5fba0ee254706bac08a2c25324dcaa4afd11d80b2",
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"普通商品寄回去的邮费谁承担\"}}\n</tool_call>",
+          "output_tokens": 29,
+          "batch": 1
+        }
+      },
+      "same_as_prior": true
+    }
+  ]
+}

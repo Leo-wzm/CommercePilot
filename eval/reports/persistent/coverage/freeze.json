@@ -1,0 +1,10 @@
+{
+  "eval/coverage_prepare.py": "565e69b924c50aace1b684b79268aca9c4e8d5e963f36b12ff10a0a030d98b86",
+  "eval/coverage_study.py": "8678a35900a040f14bfa25a3dc0f7e2f2ca87fcd1c60e491e84a5e1e9f76f642",
+  "app/retrieval/anchor.py": "2a61ce9d19d32d3e9717b42fc9e8722983e2e0dacb05b7e4ba14ff2f47c3e648",
+  "app/retrieval/aspect.py": "f4f83ead2024066ab0d6ad814d5ec8b40958a97fb08d1cdff2af4baf1d27ebcf",
+  "app/retrieval/facets.py": "ac52f7752787ddaf41b7d8f7c360d1f8bb18e3a4958980c90255949b343fef9a",
+  "app/retrieval/sections.py": "c6e16e7b6d63413ed5c1cdb566497be68e23fb19a788c94a6953294b8bc95de4",
+  "app/agents/nodes/retail_scope.py": "238093420c5b885012cd39a9d847914399b15a9c349d3241f016dc67fff4068e",
+  "eval/reports/persistent/coverage/PROTOCOL.md": "a4caa4ef3b86d5a103ba2dda52a7149b60603389888a99665f71054a887aaa1b"
+}

@@ -1,0 +1,44 @@
+{"id":"d01","split":"dev","query":"新客券有啥条件","refs":["coupons_00"],"uncited":[],"error":"value","faithful":"NEW10 的规则是满九十九减十。","mutated":"NEW10 的规则是满九十八减十。"}
+{"id":"d02","split":"dev","query":"新客优惠的金额呢","refs":["coupons_00"],"uncited":[],"error":"swap","faithful":"新客券满 99 元，立减 10 元。","mutated":"新客券满 10 元，立减 99 元。"}
+{"id":"d03","split":"dev","query":"新人券码是什么","refs":["coupons_00"],"uncited":[],"error":"code","faithful":"新客专享券码是 NEW10。","mutated":"新客专享券码是 SAVE10。"}
+{"id":"d04","split":"dev","query":"新客券可以领多少","refs":["coupons_00"],"uncited":[],"error":"unit","faithful":"每个账号限领一张 NEW10。","mutated":"每个账号限领十张 NEW10。"}
+{"id":"d05","split":"dev","query":"两张优惠券的起用金额呢","refs":["coupons_00","coupons_01"],"uncited":[],"error":"swap","faithful":"SHIP0 满 59 元免基础运费，NEW10 满 99 元减 10 元。","mutated":"SHIP0 满 99 元免基础运费，NEW10 满 59 元减 10 元。"}
+{"id":"d06","split":"dev","query":"新客券门槛多少","refs":["coupons_00","coupons_01"],"uncited":[],"error":"swap","faithful":"新客券门槛为 99 元。","mutated":"新客券门槛为 59 元。"}
+{"id":"d07","split":"dev","query":"讲下包邮条件","refs":["coupons_01"],"uncited":["coupons_00"],"error":"uncited","faithful":"包邮券 SHIP0 满五十九免基础运费。","mutated":"包邮券 SHIP0 满五十九免基础运费，新客券 NEW10 满 99 减 10。"}
+{"id":"d08","split":"dev","query":"我买了108元商品，新客券能减多少","refs":["coupons_00"],"uncited":[],"error":"scope","faithful":"如果商品金额 108 元且符合条件，新客券可减10元。","mutated":"如果商品金额 108 元且符合条件，新客券可减20元。"}
+{"id":"d09","split":"dev","query":"我记得能减20元，是吗","refs":["coupons_00"],"uncited":[],"error":"scope","faithful":"新客券不是减 20 元，而是满 99 减 10。","mutated":"新客券不是减 10 元，而是满 99 减 20。"}
+{"id":"d10","split":"dev","query":"偏远费用能抵吗","refs":["coupons_01"],"uncited":[],"error":"semantic","faithful":"SHIP0 不能抵偏远附加费。","mutated":"SHIP0 可以抵偏远附加费。"}
+{"id":"d11","split":"dev","query":"店铺满减券的优惠码","refs":["promo_stacking_01"],"uncited":[],"error":"code","faithful":"满300减50的店铺券是 SHOP50。","mutated":"满300减50的店铺券是 CASH50。"}
+{"id":"d12","split":"dev","query":"SHOP50 的优惠是什么","refs":["promo_stacking_01","promo_stacking_02"],"uncited":[],"error":"swap","faithful":"SHOP50 满 300 减 50。","mutated":"SHOP50 满 59 减 50。"}
+{"id":"d13","split":"dev","query":"升级投诉多久有人处理","refs":["complaint_sla_01"],"uncited":[],"error":"swap","faithful":"升级投诉四小时内由值班经理接入。","mutated":"升级投诉24小时内由值班经理接入。"}
+{"id":"d14","split":"dev","query":"普通投诉和升级有什么区别","refs":["complaint_sla_01"],"uncited":[],"error":"swap","faithful":"普通投诉在一天内首回，升级投诉在4小时内经理介入。","mutated":"普通投诉在4小时内首回，升级投诉在一天内经理介入。"}
+{"id":"d15","split":"dev","query":"补偿券叫啥","refs":["complaint_sla_03"],"uncited":[],"error":"code","faithful":"补偿券是 COMP10，满十元可用。","mutated":"补偿券是 CODE10，满十元可用。"}
+{"id":"d16","split":"dev","query":"银行卡退款要等多久","refs":["refund_timeline_01"],"uncited":[],"error":"range","faithful":"银行卡退款一般一至三个工作日到账。","mutated":"银行卡退款一般一至五个工作日到账。"}
+{"id":"d17","split":"dev","query":"退款回卡的时效","refs":["refund_timeline_01"],"uncited":[],"error":"unit","faithful":"银行卡退款为 1–3 个工作日。","mutated":"银行卡退款为 1–3 个自然日。"}
+{"id":"d18","split":"dev","query":"微信退款几天到","refs":["refund_timeline_01"],"uncited":[],"error":"swap","faithful":"微信退款一般0到2小时到账。","mutated":"微信退款一般1到3个工作日到账。"}
+{"id":"d19","split":"dev","query":"微信退款最慢要多久","refs":["refund_timeline_01"],"uncited":[],"error":"range","faithful":"微信退款通常最晚 2 小时到账。","mutated":"微信退款通常最晚 3 小时到账。"}
+{"id":"d20","split":"dev","query":"质量问题的凭证多久给","refs":["return_policy_01","return_policy_03"],"uncited":[],"error":"swap","faithful":"质量有问题要在签收后十五天内提交凭证。","mutated":"质量有问题要在签收后七天内提交凭证。"}
+{"id":"d21","split":"dev","query":"普通商品无理由退货呢","refs":["return_policy_01"],"uncited":[],"error":"unit","faithful":"符合条件可从签收次日起7天内申请无理由。","mutated":"符合条件可从签收次日起7个工作日内申请无理由。"}
+{"id":"d22","split":"dev","query":"定制可以无理由吗","refs":["return_policy_02"],"uncited":[],"error":"semantic","faithful":"定制不适用七天无理由。","mutated":"定制适用七天无理由。"}
+{"id":"d23","split":"dev","query":"其他省几天到","refs":["shipping_00"],"uncited":[],"error":"swap","faithful":"其他省份通常 2 至 5 天签收。","mutated":"其他省份通常 1 至 3 天签收。"}
+{"id":"d24","split":"dev","query":"普通邮费政策呢","refs":["shipping_01"],"uncited":[],"error":"swap","faithful":"实付满五十九元包邮，偏远地区加收八元。","mutated":"实付满八元包邮，偏远地区加收五十九元。"}
+{"id":"d25","split":"dev","query":"部分海岛和偏远附加费比较","refs":["shipping_remote_01"],"uncited":[],"error":"swap","faithful":"部分岛屿加收15元，偏远费8元，二者取高。","mutated":"部分岛屿加收8元，偏远费15元，二者取高。"}
+{"id":"d26","split":"dev","query":"超时补偿呢","refs":["shipping_remote_03"],"uncited":[],"error":"unit","faithful":"超10天可申请10元延误券 DELAY10。","mutated":"超10小时可申请10元延误券 DELAY10。"}
+{"id":"d27","split":"dev","query":"数码配件保修期限","refs":["warranty_00"],"uncited":[],"error":"swap","faithful":"数码配件保修一年。","mutated":"数码配件保修三个月。"}
+{"id":"d28","split":"dev","query":"保修检测需要多久","refs":["warranty_02"],"uncited":[],"error":"range","faithful":"检测周期为三到七个工作日。","mutated":"检测周期为三个工作日到十个工作日。"}
+{"id":"d29","split":"dev","query":"电池衰减多少可申请检测换新","refs":["warranty_battery_01"],"uncited":[],"error":"value","faithful":"电池容量低于标称60%可申请。","mutated":"电池容量低于标称70%可申请。"}
+{"id":"d30","split":"dev","query":"会员退会用券后的手续费多少","refs":["membership_plus_01","membership_plus_02"],"uncited":[],"error":"swap","faithful":"用过券的情况手续费是 10 元。","mutated":"用过券的情况手续费是 149 元。"}
+{"id":"d31","split":"dev","query":"PLUS积分和月券","refs":["membership_plus_01"],"uncited":[],"error":"value","faithful":"积分1.5倍，每月3张运费券。","mutated":"积分1.5倍，每月4张运费券。"}
+{"id":"d32","split":"dev","query":"PLUS的运费券码","refs":["membership_plus_01"],"uncited":[],"error":"code","faithful":"月度运费券的代码是 PLUS_SHIP。","mutated":"月度运费券的代码是 PLUS_FREE。"}
+{"id":"d33","split":"dev","query":"人工坐席的服务时间","refs":["handoff_hours_01"],"uncited":[],"error":"clock","faithful":"人工客服的时间为 09:00 至 24:00。","mutated":"人工客服的时间为 08:00 至 24:00。"}
+{"id":"d34","split":"dev","query":"晚上机器人处理物流查询的时间","refs":["handoff_hours_01"],"uncited":[],"error":"swap","faithful":"机器人在00:00到09:00处理物流。","mutated":"机器人在09:00到24:00处理物流。"}
+{"id":"d35","split":"dev","query":"回呼多久到","refs":["handoff_hours_02"],"uncited":[],"error":"unit","faithful":"排队超过8分钟可选回呼，60分钟内来电。","mutated":"排队超过8小时可选回呼，60分钟内来电。"}
+{"id":"d36","split":"dev","query":"江浙沪皖普通商品实付多少以内能货到付款","refs":["shipping_cod_01"],"uncited":[],"error":"comparator","faithful":"订单实付不超过 2,000 元。","mutated":"订单实付不低于 2,000 元。"}
+{"id":"d37","split":"dev","query":"货到付款费用呢","refs":["shipping_cod_02"],"uncited":[],"error":"swap","faithful":"手续费六元，不计入满59元包邮的门槛。","mutated":"手续费五十九元，不计入满6元包邮的门槛。"}
+{"id":"d38","split":"dev","query":"订单 ORD882910 的发票多久开","refs":["faq_01"],"uncited":[],"error":"scope","faithful":"ORD882910 的电子发票一般确认收货后两天内开具。","mutated":"ORD882910 的电子发票一般确认收货后三天内开具。"}
+{"id":"d39","split":"dev","query":"积分抵扣比例","refs":["faq_02"],"uncited":[],"error":"value","faithful":"一百积分可抵1元。","mutated":"八十积分可抵1元。"}
+{"id":"d40","split":"dev","query":"包邮券用在哪，发个例子","refs":["coupons_01"],"uncited":[],"error":"scope","faithful":"例如买了80元商品，符合条件的话可用 SHIP0 免基础运费。","mutated":"例如买了80元商品，符合条件的话可用 SHIP1 免基础运费。"}
+{"id":"d41","split":"dev","query":"我买的东西能不能退","refs":["return_policy_01"],"uncited":[],"error":"semantic","faithful":"先确认下是否影响二次销售，符合条件再申请。","mutated":"无论是否影响二次销售，都可无条件退货。"}
+{"id":"d42","split":"dev","query":"北京实付35元还等着发货","refs":["shipping_00"],"uncited":[],"error":"scope","faithful":"您说实付35元。其他省份通常两至五天签收。","mutated":"您说实付35元。其他省份通常两至八天签收。"}
+{"id":"d43","split":"dev","query":"银行卡一般多久到账","refs":["refund_timeline_01"],"uncited":["refund_timeline_02"],"error":"uncited","faithful":"一般1-3个工作日。","mutated":"一般1-3个工作日，资料不齐会在12小时内驳回。"}
+{"id":"d44","split":"dev","query":"投诉已经10小时了","refs":["complaint_sla_01"],"uncited":[],"error":"scope","faithful":"您已等了10小时，一般投诉在24小时内首次回复。","mutated":"您已等了10小时，一般投诉在48小时内首次回复。"}

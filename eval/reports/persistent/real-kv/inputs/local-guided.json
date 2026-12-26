@@ -1,0 +1,1159 @@
+{
+  "rows": [
+    {
+      "id": "pc00",
+      "score": "required",
+      "skill": "none",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 451,
+          "eligible_prefix": 434,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"怎么查看发票抬头？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 456,
+          "eligible_prefix": 439,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"发票抬头如何查看\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc01",
+      "score": "exclude",
+      "skill": "none",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 452,
+          "eligible_prefix": 434,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"偏远地区如何计算运费\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 457,
+          "eligible_prefix": 439,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"偏远地区如何计算运费\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc02",
+      "score": "exclude",
+      "skill": "none",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 450,
+          "eligible_prefix": 434,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"活动规则有哪些？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 455,
+          "eligible_prefix": 439,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"活动规则有哪些？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc03",
+      "score": "exclude",
+      "skill": "none",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 452,
+          "eligible_prefix": 434,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"补开发票需要几天\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 457,
+          "eligible_prefix": 439,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"补开发票需要几天\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc04",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "get_order",
+        "track_shipment"
+      ],
+      "arguments": {
+        "order_id": "ORD10001"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 822,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 827,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc05",
+      "score": "exclude",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD10003"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 821,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 826,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc06",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "get_order",
+        "track_shipment"
+      ],
+      "arguments": {
+        "order_id": "ORD10001"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 841,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 846,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc07",
+      "score": "required",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD99999"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 818,
+          "eligible_prefix": 760,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD99999\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 823,
+          "eligible_prefix": 765,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD99999\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc08",
+      "score": "ambiguous",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "recommend_products",
+        "search_products"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 1018,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"电子\", \"query\": \"降噪耳机\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1022,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"电子\", \"query\": \"降噪耳机\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc09",
+      "score": "required",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "check_inventory"
+      ],
+      "arguments": {
+        "sku": "SKU-TEE"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 1019,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "names": [
+            "check_inventory"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1023,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"check_inventory\", \"arguments\": {\"sku\": \"SKU-TEE\"}}\n</tool_call>",
+          "names": [
+            "check_inventory"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc10",
+      "score": "required",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "get_product_detail"
+      ],
+      "arguments": {
+        "sku": "SKU-LOST"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 1018,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-LOST\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1022,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"get_product_detail\", \"arguments\": {\"sku\": \"SKU-LOST\"}}\n</tool_call>",
+          "names": [
+            "get_product_detail"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc11",
+      "score": "ambiguous",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "search_products",
+        "recommend_products"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 1014,
+          "eligible_prefix": 999,
+          "raw": "<tool_call>\n{\"name\": \"search_products\", \"arguments\": {\"query\": \"杯子\"}}\n</tool_call>",
+          "names": [
+            "search_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1018,
+          "eligible_prefix": 1003,
+          "raw": "<tool_call>\n{\"name\": \"search_products\", \"arguments\": {\"query\": \"杯子\"}}\n</tool_call>",
+          "names": [
+            "search_products"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc12",
+      "score": "required",
+      "skill": "refund_status",
+      "eligible_first": [
+        "get_refund_status"
+      ],
+      "arguments": {
+        "order_id": "ORD10003"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 630,
+          "eligible_prefix": 570,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 634,
+          "eligible_prefix": 574,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc13",
+      "score": "exclude",
+      "skill": "refund_status",
+      "eligible_first": [
+        "get_refund_status"
+      ],
+      "arguments": {
+        "order_id": "ORD10001"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 633,
+          "eligible_prefix": 570,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 637,
+          "eligible_prefix": 574,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc14",
+      "score": "exclude",
+      "skill": "refund_status",
+      "eligible_first": [
+        "get_refund_status"
+      ],
+      "arguments": {
+        "order_id": "ORD10002"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 633,
+          "eligible_prefix": 570,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD10002\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 637,
+          "eligible_prefix": 574,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD10002\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc15",
+      "score": "required",
+      "skill": "refund_status",
+      "eligible_first": [
+        "get_refund_status"
+      ],
+      "arguments": {
+        "order_id": "ORD10003"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 650,
+          "eligible_prefix": 570,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 654,
+          "eligible_prefix": 574,
+          "raw": "<tool_call>\n{\"name\": \"get_refund_status\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_refund_status"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc16",
+      "score": "exclude",
+      "skill": "refund",
+      "eligible_first": [
+        "get_order",
+        "get_refund_status",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD10003"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 791,
+          "eligible_prefix": 727,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"订单退款政策\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 796,
+          "eligible_prefix": 732,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退款是否可申请\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc17",
+      "score": "exclude",
+      "skill": "return_handling",
+      "eligible_first": [
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 498,
+          "eligible_prefix": 444,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退货政策有哪些？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 503,
+          "eligible_prefix": 449,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退货政策有哪些？\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc18",
+      "score": "exclude",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD10001"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 663,
+          "eligible_prefix": 600,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 668,
+          "eligible_prefix": 605,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc19",
+      "score": "ambiguous",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "get_order"
+      ],
+      "arguments": {
+        "order_id": "ORD10003"
+      },
+      "allow_stop": true,
+      "arms": {
+        "guided": {
+          "length": 660,
+          "eligible_prefix": 600,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 665,
+          "eligible_prefix": 605,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc20",
+      "score": "ambiguous",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "get_order",
+        "cancel_order"
+      ],
+      "arguments": {
+        "order_id": "ORD10003"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 806,
+          "eligible_prefix": 747,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 811,
+          "eligible_prefix": 752,
+          "raw": "<tool_call>\n{\"name\": \"cancel_order\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "cancel_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc21",
+      "score": "ambiguous",
+      "skill": "refund",
+      "eligible_first": [
+        "get_order",
+        "get_refund_status",
+        "create_refund_request"
+      ],
+      "arguments": {
+        "order_id": "ORD10003"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 999,
+          "eligible_prefix": 937,
+          "raw": "<tool_call>\n{\"name\": \"create_refund_request\", \"arguments\": {\"order_id\": \"ORD10003\", \"reason\": \"买错了\"}}\n</tool_call>",
+          "names": [
+            "create_refund_request"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1004,
+          "eligible_prefix": 942,
+          "raw": "<tool_call>\n{\"name\": \"create_refund_request\", \"arguments\": {\"order_id\": \"ORD10003\", \"reason\": \"买错了\"}}\n</tool_call>",
+          "names": [
+            "create_refund_request"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc22",
+      "score": "ambiguous",
+      "skill": "return_handling",
+      "eligible_first": [
+        "get_order",
+        "get_order_items",
+        "create_return_request"
+      ],
+      "arguments": {
+        "order_id": "ORD10002"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 1003,
+          "eligible_prefix": 942,
+          "raw": "<tool_call>\n{\"name\": \"create_return_request\", \"arguments\": {\"order_id\": \"ORD10002\", \"reason\": \"质量问题\"}}\n</tool_call>",
+          "names": [
+            "create_return_request"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1008,
+          "eligible_prefix": 947,
+          "raw": "<tool_call>\n{\"name\": \"create_return_request\", \"arguments\": {\"order_id\": \"ORD10002\", \"reason\": \"质量问题\"}}\n</tool_call>",
+          "names": [
+            "create_return_request"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc23",
+      "score": "ambiguous",
+      "skill": "order_cancellation",
+      "eligible_first": [
+        "get_order",
+        "cancel_order"
+      ],
+      "arguments": {
+        "order_id": "ORD10003"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 825,
+          "eligible_prefix": 747,
+          "raw": "<tool_call>\n{\"name\": \"get_order\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "get_order"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 830,
+          "eligible_prefix": 752,
+          "raw": "<tool_call>\n{\"name\": \"cancel_order\", \"arguments\": {\"order_id\": \"ORD10003\"}}\n</tool_call>",
+          "names": [
+            "cancel_order"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc24",
+      "score": "ambiguous",
+      "skill": "none",
+      "eligible_first": [
+        "mcp_store_hours",
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 527,
+          "eligible_prefix": 511,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": \"09:00-18:00\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 532,
+          "eligible_prefix": 516,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_hours\": \"09:00-18:00\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc25",
+      "score": "required",
+      "skill": "none",
+      "eligible_first": [
+        "mcp_warehouse_cutoff"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 532,
+          "eligible_prefix": 515,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"date\": \"2023-10-05\"}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 537,
+          "eligible_prefix": 520,
+          "raw": "<tool_call>\n{\"name\": \"mcp_warehouse_cutoff\", \"arguments\": {\"payload\": {\"action\": \"query_cutoff_time\"}}}\n</tool_call>",
+          "names": [
+            "mcp_warehouse_cutoff"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc26",
+      "score": "ambiguous",
+      "skill": "none",
+      "eligible_first": [
+        "get_coupon",
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 589,
+          "eligible_prefix": 572,
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "names": [
+            "get_coupon"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 594,
+          "eligible_prefix": 577,
+          "raw": "<tool_call>\n{\"name\": \"get_coupon\", \"arguments\": {\"user_id\": null}}\n</tool_call>",
+          "names": [
+            "get_coupon"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc27",
+      "score": "ambiguous",
+      "skill": "none",
+      "eligible_first": [
+        "get_warranty",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "sku": "SKU-HEADSET"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 573,
+          "eligible_prefix": 551,
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "get_warranty"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 578,
+          "eligible_prefix": 556,
+          "raw": "<tool_call>\n{\"name\": \"get_warranty\", \"arguments\": {\"sku\": \"SKU-HEADSET\"}}\n</tool_call>",
+          "names": [
+            "get_warranty"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc28",
+      "score": "ambiguous",
+      "skill": "none",
+      "eligible_first": [
+        "mcp_store_hours",
+        "mcp_warehouse_cutoff",
+        "search_knowledge"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 610,
+          "eligible_prefix": 592,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_id\": \"123456\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 615,
+          "eligible_prefix": 597,
+          "raw": "<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"store_id\": \"12345\"}}}\n</tool_call>",
+          "names": [
+            "mcp_store_hours"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc29",
+      "score": "ambiguous",
+      "skill": "product_recommend",
+      "eligible_first": [
+        "recommend_products",
+        "search_products"
+      ],
+      "arguments": {},
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 1135,
+          "eligible_prefix": 1116,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"电子\", \"query\": \"降噪耳机\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 1139,
+          "eligible_prefix": 1120,
+          "raw": "<tool_call>\n{\"name\": \"recommend_products\", \"arguments\": {\"category\": \"电子\", \"query\": \"降噪耳机\"}}\n</tool_call>",
+          "names": [
+            "recommend_products"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "pc30",
+      "score": "ambiguous",
+      "skill": "order_tracking",
+      "eligible_first": [
+        "track_shipment",
+        "get_order",
+        "mcp_store_hours",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD10001"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 900,
+          "eligible_prefix": 837,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>",
+          "names": [
+            "track_shipment"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 905,
+          "eligible_prefix": 842,
+          "raw": "<tool_call>\n{\"name\": \"track_shipment\", \"arguments\": {\"order_id\": \"ORD10001\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"mcp_store_hours\", \"arguments\": {\"payload\": {\"customer_service_hours\": \"8:00-20:00\", \"weekend_hours\": \"9:00-18:00\", \"night_refund_review\": \"Yes\"}}}\n</tool_call>",
+          "names": [],
+          "status": "multiple",
+          "ok": false
+        }
+      }
+    },
+    {
+      "id": "pc31",
+      "score": "ambiguous",
+      "skill": "return_handling",
+      "eligible_first": [
+        "get_order_items",
+        "get_order",
+        "search_knowledge"
+      ],
+      "arguments": {
+        "order_id": "ORD10002"
+      },
+      "allow_stop": false,
+      "arms": {
+        "guided": {
+          "length": 913,
+          "eligible_prefix": 850,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退货资格和保修范围\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        },
+        "guided_late": {
+          "length": 918,
+          "eligible_prefix": 855,
+          "raw": "<tool_call>\n{\"name\": \"search_knowledge\", \"arguments\": {\"query\": \"退货资格和保修范围\"}}\n</tool_call>",
+          "names": [
+            "search_knowledge"
+          ],
+          "status": "matched",
+          "ok": true
+        }
+      }
+    }
+  ],
+  "summary": {
+    "all": {
+      "guided": {
+        "ok": 32,
+        "n": 32,
+        "tokens": 23746
+      },
+      "guided_late": {
+        "ok": 31,
+        "n": 32,
+        "tokens": 23897
+      }
+    },
+    "required": {
+      "guided": {
+        "ok": 7,
+        "n": 7,
+        "tokens": 5118
+      },
+      "guided_late": {
+        "ok": 7,
+        "n": 7,
+        "tokens": 5149
+      }
+    },
+    "ambiguous": {
+      "guided": {
+        "ok": 16,
+        "n": 16,
+        "tokens": 13235
+      },
+      "guided_late": {
+        "ok": 15,
+        "n": 16,
+        "tokens": 13312
+      }
+    },
+    "original_negative_script": {
+      "guided": {
+        "ok": 9,
+        "n": 9,
+        "tokens": 5393
+      },
+      "guided_late": {
+        "ok": 9,
+        "n": 9,
+        "tokens": 5436
+      }
+    }
+  },
+  "logical": 64,
+  "inferences": 64,
+  "meta": {
+    "model": "Qwen3-1.7B",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "dtype": "float32",
+    "decode": "greedy,no_thinking",
+    "batch_size": 6,
+    "manifest": {
+      "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+      "configuration.json": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    },
+    "decode_wall_seconds": 603.51,
+    "max_new_tokens": 96
+  },
+  "source": "1dd054c2d0756e0ce830953df0695882b425510d8d831855d5d7dadd32684aae"
+}

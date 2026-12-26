@@ -1,0 +1,1371 @@
+{
+  "about": "CommercePilot · 交付复验。使用合成资料与临时演示账户。准确率分母见 deepseek 目录下的逐题报告，调用数不等于问题数。",
+  "deepseek": {
+    "model": "deepseek-flash",
+    "ok": 4495,
+    "prompt_tokens": 1596929,
+    "completion_tokens": 187181,
+    "cache_hit_tokens": 737561,
+    "cache_miss_tokens": 859368,
+    "stages": {
+      "intent": {
+        "attempts": 412,
+        "ok": 412,
+        "pending": 0,
+        "statuses": {
+          "200": 412
+        },
+        "finished": {
+          "stop": 412
+        },
+        "prompt_tokens": 184972,
+        "completion_tokens": 18359,
+        "cache_hit_tokens": 108791,
+        "cache_miss_tokens": 76181,
+        "upper_nano_usd": 77522400
+      },
+      "grounding": {
+        "attempts": 516,
+        "ok": 516,
+        "pending": 0,
+        "statuses": {
+          "200": 516
+        },
+        "finished": {
+          "stop": 516
+        },
+        "prompt_tokens": 89779,
+        "completion_tokens": 32347,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 89779,
+        "upper_nano_usd": 65750100
+      },
+      "tools": {
+        "attempts": 298,
+        "ok": 298,
+        "pending": 0,
+        "statuses": {
+          "200": 298
+        },
+        "finished": {
+          "tool_calls": 244,
+          "stop": 54
+        },
+        "prompt_tokens": 252749,
+        "completion_tokens": 13919,
+        "cache_hit_tokens": 194536,
+        "cache_miss_tokens": 58213,
+        "upper_nano_usd": 92527500
+      },
+      "prefix": {
+        "attempts": 135,
+        "ok": 135,
+        "pending": 0,
+        "statuses": {
+          "200": 135
+        },
+        "finished": {
+          "tool_calls": 124,
+          "stop": 11
+        },
+        "prompt_tokens": 126267,
+        "completion_tokens": 6858,
+        "cache_hit_tokens": 99698,
+        "cache_miss_tokens": 26569,
+        "upper_nano_usd": 46109700
+      },
+      "speech": {
+        "attempts": 986,
+        "ok": 986,
+        "pending": 0,
+        "statuses": {
+          "200": 986
+        },
+        "finished": {
+          "stop": 986
+        },
+        "prompt_tokens": 136080,
+        "completion_tokens": 986,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 136080,
+        "upper_nano_usd": 42007200
+      },
+      "policy": {
+        "attempts": 654,
+        "ok": 654,
+        "pending": 0,
+        "statuses": {
+          "200": 654
+        },
+        "finished": {
+          "stop": 654
+        },
+        "prompt_tokens": 244002,
+        "completion_tokens": 43518,
+        "cache_hit_tokens": 95474,
+        "cache_miss_tokens": 148528,
+        "upper_nano_usd": 125422200
+      },
+      "generation": {
+        "attempts": 264,
+        "ok": 264,
+        "pending": 0,
+        "statuses": {
+          "200": 264
+        },
+        "finished": {
+          "stop": 264
+        },
+        "prompt_tokens": 96503,
+        "completion_tokens": 23594,
+        "cache_hit_tokens": 25583,
+        "cache_miss_tokens": 70920,
+        "upper_nano_usd": 57263700
+      },
+      "e2e": {
+        "attempts": 38,
+        "ok": 38,
+        "pending": 0,
+        "statuses": {
+          "200": 38
+        },
+        "finished": {
+          "stop": 38
+        },
+        "prompt_tokens": 14245,
+        "completion_tokens": 3094,
+        "cache_hit_tokens": 6522,
+        "cache_miss_tokens": 7723,
+        "upper_nano_usd": 7986300
+      },
+      "commerce": {
+        "attempts": 5,
+        "ok": 5,
+        "pending": 0,
+        "statuses": {
+          "200": 5
+        },
+        "finished": {
+          "stop": 5
+        },
+        "prompt_tokens": 1779,
+        "completion_tokens": 338,
+        "cache_hit_tokens": 768,
+        "cache_miss_tokens": 1011,
+        "upper_nano_usd": 939300
+      },
+      "dialogue": {
+        "attempts": 635,
+        "ok": 635,
+        "pending": 0,
+        "statuses": {
+          "200": 635
+        },
+        "finished": {
+          "stop": 628,
+          "tool_calls": 7
+        },
+        "prompt_tokens": 248720,
+        "completion_tokens": 43616,
+        "cache_hit_tokens": 118004,
+        "cache_miss_tokens": 130716,
+        "upper_nano_usd": 126955200
+      },
+      "context": {
+        "attempts": 552,
+        "ok": 552,
+        "pending": 0,
+        "statuses": {
+          "200": 552
+        },
+        "finished": {
+          "stop": 552
+        },
+        "prompt_tokens": 201833,
+        "completion_tokens": 552,
+        "cache_hit_tokens": 88185,
+        "cache_miss_tokens": 113648,
+        "upper_nano_usd": 61212300
+      }
+    },
+    "verification": {
+      "intent": {
+        "stage": "intent",
+        "model": "deepseek-flash",
+        "live_source": "b1e0e3add24348dfe49ce44c94f104673aa9eb1aee6bc96ee29a4b0c9e381daf-hash",
+        "verified_source": "8b990c3d52a83d51f6d4ad9aca0793a8373660ffb09e6b4469ec8eedb129a3ea-hash",
+        "calls": 412,
+        "matched": 412,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "b82da87ce907d99e60664aeeaf2489d4ac57e1a18dbf41b9828a0d8c9a43278d",
+        "live_outcome_sha256": "b82da87ce907d99e60664aeeaf2489d4ac57e1a18dbf41b9828a0d8c9a43278d"
+      },
+      "grounding": {
+        "stage": "grounding",
+        "model": "deepseek-flash",
+        "live_source": "488fb9bfdc7bdde9d8426922bc51db2f57a1bf0e75aad7edec602a0f14ea6e9c-hash",
+        "verified_source": "0bff8cadfab676545551ae6f16ce98064554eaa2d18a2855519ad22d25ffdeae-hash",
+        "calls": 516,
+        "matched": 516,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "ed68d096a29e3772b0e81307dc459c693786e89afc84b78e93d8a1908fc1455f",
+        "live_outcome_sha256": "ed68d096a29e3772b0e81307dc459c693786e89afc84b78e93d8a1908fc1455f"
+      },
+      "tools": {
+        "stage": "tools",
+        "model": "deepseek-flash",
+        "live_source": "218f9463738b9ac84d298a4cb185ea8fc539288e6f1925a9dceb072d0a3e236f-hash",
+        "verified_source": "fe688c18eef9fa523ec911fc53f9aefe149444e022e272f7d15195b02e375165-hash",
+        "calls": 298,
+        "matched": 298,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "e9d287293229143c61a9746c75f76aeaef326fb79845654aac3f3e4a3243e11c",
+        "live_outcome_sha256": "e9d287293229143c61a9746c75f76aeaef326fb79845654aac3f3e4a3243e11c"
+      },
+      "prefix": {
+        "stage": "prefix",
+        "model": "deepseek-flash",
+        "live_source": "2c2808adef695360781e8ccfb8b60410e4902e7d34e5ccb3aaf9d64e9946a2b2-hash",
+        "verified_source": "9d99c508261af34c6f43b589e75ec62ff22145b79478c3f5586e521de8a7534c-hash",
+        "calls": 135,
+        "matched": 135,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "ce93b1fe8cb52f29bc716bde9384da8f9a1b7505cb2671428d1c30e7b002f75d",
+        "live_outcome_sha256": "ce93b1fe8cb52f29bc716bde9384da8f9a1b7505cb2671428d1c30e7b002f75d"
+      },
+      "speech": {
+        "stage": "speech",
+        "model": "deepseek-flash",
+        "live_source": "2a941f987f92693e00c618541d79c209c4553f65dfac3e87de7299e22b050885-hash",
+        "verified_source": "f5875fd389254994b787836d8da267ac62237e613d9c70cd781cce5c6d2647b5-hash",
+        "calls": 986,
+        "matched": 986,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "4523535d7733f5bfd1af109ff4d95ff033859b01a0d608d0f4c6bfb0aaa12043",
+        "live_outcome_sha256": "4523535d7733f5bfd1af109ff4d95ff033859b01a0d608d0f4c6bfb0aaa12043"
+      },
+      "policy": {
+        "stage": "policy",
+        "model": "deepseek-flash",
+        "live_source": "74454cd6761e0c83faa16c1dc0818f7afec6a15b7c31106683fc209f87477200-hash",
+        "verified_source": "8c9d4f1e8550682fde5e7e978b9d92d29119563ff105d22d29597c48e939bbb0-hash",
+        "calls": 654,
+        "matched": 654,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "ad1f488892dca3d3c126c3dcb9eefa51dc974a8f7ee202a46125a19a030a95fd",
+        "live_outcome_sha256": "ad1f488892dca3d3c126c3dcb9eefa51dc974a8f7ee202a46125a19a030a95fd"
+      },
+      "generation": {
+        "stage": "generation",
+        "model": "deepseek-flash",
+        "live_source": "1c256bf961dda93200fe12cd62abc43171f159f471cbf12655a31105251fda1c-bge",
+        "verified_source": "494945964d2ac0f46c7696a0dd1f146c07bb298d58302dad4631935f7ab49f11-bge",
+        "calls": 264,
+        "matched": 264,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "1a0b3eb0bd2023ea1c39e176c733e8a58b765389e795bde73b6556845824fae6",
+        "live_outcome_sha256": "1a0b3eb0bd2023ea1c39e176c733e8a58b765389e795bde73b6556845824fae6"
+      },
+      "e2e": {
+        "stage": "e2e",
+        "model": "deepseek-flash",
+        "live_source": "619b8f514474dffc2c971666d0a6442e754da7a4613a83dd93b84548d4c83728-bge",
+        "verified_source": "819e96796158ddd0d6a45faee68b3cc3bc715f98219f14ad639a01797d2cbbf0-bge",
+        "calls": 38,
+        "matched": 38,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "a3ee611db810042ad240697ecf9a0a96b473b3a2e9a57179fbfa1809225ec554",
+        "live_outcome_sha256": "a3ee611db810042ad240697ecf9a0a96b473b3a2e9a57179fbfa1809225ec554"
+      },
+      "commerce": {
+        "stage": "commerce",
+        "model": "deepseek-flash",
+        "live_source": "a31b844869400af5aa156e80f79f56f13aac424f132aee5d39ed0d5a5d79ceaa-hash",
+        "verified_source": "3c7e7369728188f69a7a364c85be44fe3b5ababcb70af4e866f389aa541b9785-hash",
+        "calls": 5,
+        "matched": 5,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "a1be775c27176309a70fd6f2a4589c1304b666f5ad6dbfc106df20598c1a8319",
+        "live_outcome_sha256": "a1be775c27176309a70fd6f2a4589c1304b666f5ad6dbfc106df20598c1a8319"
+      },
+      "dialogue": {
+        "stage": "dialogue",
+        "model": "deepseek-flash",
+        "live_source": "41ef49545c0c313996ef6555f3ba9226e83e88420579f5e33cf4dfdbb8e6ff64-bge",
+        "verified_source": "41ef49545c0c313996ef6555f3ba9226e83e88420579f5e33cf4dfdbb8e6ff64-bge",
+        "calls": 635,
+        "matched": 635,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "f26b858047d7a9598ce5cda5c2d98165226ff4a093d65408a7c6f1e22868efa8",
+        "live_outcome_sha256": "f26b858047d7a9598ce5cda5c2d98165226ff4a093d65408a7c6f1e22868efa8"
+      },
+      "context": {
+        "stage": "context",
+        "model": "deepseek-flash",
+        "live_source": "9798f2df4d2d9580514b0de64323fb4f35eb33d069fb81d7465ca4e7d73200b0-hash",
+        "verified_source": "e13e43b3a0b555f546a4f8150e0dd6879700dffd3a4bbc10addfcd8f67e5b0eb-hash",
+        "calls": 552,
+        "matched": 552,
+        "different_requests": 0,
+        "wire_calls": 0,
+        "outcome_match": true,
+        "outcome_sha256": "d9dae353cec4325be8f6ac5f94eeb3dfd17797846f2257df6c72d14da33d6998",
+        "live_outcome_sha256": "d9dae353cec4325be8f6ac5f94eeb3dfd17797846f2257df6c72d14da33d6998"
+      }
+    },
+    "selection": {
+      "intent": "release-core",
+      "grounding": "release-core",
+      "tools": "release-core",
+      "prefix": "release-core",
+      "speech": "release-core",
+      "policy": "release-core",
+      "generation": "release-bge",
+      "e2e": "settled-bge",
+      "commerce": "release-core",
+      "dialogue": "proof-live",
+      "context": "release-core"
+    }
+  },
+  "replay": "每组均用真实响应生成报告。按阶段、样本、请求体 SHA-256 及同题出现次数，在交付源码上禁网复核。保留结果、修订号和核对摘要。去除耗时和复用标记后按逐题内容比较，临时账本不随项目发布。",
+  "limitations": [
+    "按最后一次有效运行逐组选择。已用新批次替换受知识版本随机性影响的旧多轮结果。",
+    "65 题生成实验固定五段融合召回，单独进行证据自检与关键词检查。模型自检不代表人工正确性。",
+    "E21 按冻结标签仍计失败。切换订单后必须明确指定退货目标。",
+    "工具首步与办理意愿是离线组件实验，不能代替数据库写入验证。"
+  ],
+  "sse_checks": {
+    "before": {
+      "rows": [
+        {
+          "id": "ifinal065",
+          "intent": "greeting",
+          "answer": "在的，请问有什么可以帮您？",
+          "sources": [],
+          "card": false,
+          "calls": 3,
+          "recovered_without_model": true,
+          "events": 9,
+          "changes": {}
+        },
+        {
+          "id": "ifinal067",
+          "intent": "chitchat",
+          "answer": "没关系，您什么时候来问都可以，我这边随时在。如果涉及订单、退款或物流等具体问题，建议您方便时把订单号发给我，我可以帮您核实；夜间若需要人工处理，也可以留言，等人工上线后跟进。\n客服工作日 09:00-24:00，周末 09:00-24:00。",
+          "sources": [],
+          "card": false,
+          "calls": 3,
+          "recovered_without_model": true,
+          "events": 11,
+          "changes": {}
+        },
+        {
+          "id": "ifinal082",
+          "intent": "faq_policy",
+          "answer": "不能抵。包邮券只免基础运费，偏远附加费（8元）和岛屿费（海南除海口/三亚外乡镇、舟山部分岛屿为15元，与偏远费不叠加、取较高者）都不在抵扣范围内。若您想确认这笔费用具体属于哪一类，请提供订单号，我帮您核对；如对费用有异议，可转人工处理。",
+          "sources": [
+            "shipping_remote_22d2093193fb",
+            "coupons_176de598a487",
+            "shipping_48953bb4b23d",
+            "shipping_remote_22d2093193fb"
+          ],
+          "card": false,
+          "calls": 6,
+          "recovered_without_model": true,
+          "events": 12,
+          "changes": {}
+        },
+        {
+          "id": "exit-return",
+          "intent": null,
+          "answer": "好的，本轮不再查询或发起操作。",
+          "sources": [],
+          "card": false,
+          "calls": 0,
+          "recovered_without_model": true,
+          "events": 6,
+          "changes": {}
+        },
+        {
+          "id": "sse-read",
+          "intent": "faq_policy",
+          "answer": "PLUS 年卡年费为 149 元；开通后每月发放 3 张运费券（PLUS_SHIP，满 1 元可用，不可抵偏远/岛屿费），积分倍率为 1.5 倍。",
+          "sources": [
+            "membership_plus_5b1e927843e1"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 11,
+          "changes": {}
+        }
+      ],
+      "usage": {
+        "attempts": 17,
+        "ok": 17,
+        "pending": 0,
+        "statuses": {
+          "200": 17
+        },
+        "finished": {
+          "stop": 17
+        },
+        "prompt_tokens": 6323,
+        "completion_tokens": 1084,
+        "cache_hit_tokens": 2432,
+        "cache_miss_tokens": 3891,
+        "upper_nano_usd": 3197700
+      }
+    },
+    "after": {
+      "rows": [
+        {
+          "id": "ifinal065",
+          "intent": "greeting",
+          "answer": "在的，请问有什么可以帮您？",
+          "sources": [],
+          "card": false,
+          "calls": 3,
+          "recovered_without_model": true,
+          "events": 9,
+          "changes": {}
+        },
+        {
+          "id": "ifinal067",
+          "intent": "faq_policy",
+          "answer": "客服工作日 09:00-24:00，周末 09:00-24:00。",
+          "sources": [],
+          "card": false,
+          "calls": 0,
+          "recovered_without_model": true,
+          "events": 6,
+          "changes": {}
+        },
+        {
+          "id": "ifinal082",
+          "intent": "faq_policy",
+          "answer": "不能抵。按现行规则，包邮券只免基础运费，偏远附加费和岛屿费都不在抵扣范围内：偏远地区加收 8 元偏远附加费，包邮券不可抵；海南除海口/三亚外乡镇、舟山部分岛屿加收 15 元岛屿费，与 8 元偏远费不叠加、取较高者。因此“免邮”只覆盖基础运费，寄到岛上多出来的那笔仍需支付。若您想确认具体地址是否属于收费范围，请提供订单号或收货地址，我帮您核对；如对费用有异议，可转人工复核。",
+          "sources": [
+            "shipping_remote_22d2093193fb",
+            "coupons_176de598a487",
+            "shipping_48953bb4b23d",
+            "shipping_remote_22d2093193fb"
+          ],
+          "card": false,
+          "calls": 6,
+          "recovered_without_model": true,
+          "events": 13,
+          "changes": {}
+        },
+        {
+          "id": "exit-return",
+          "intent": null,
+          "answer": "好的，本轮不再查询或发起操作。",
+          "sources": [],
+          "card": false,
+          "calls": 0,
+          "recovered_without_model": true,
+          "events": 6,
+          "changes": {}
+        },
+        {
+          "id": "sse-read",
+          "intent": "faq_policy",
+          "answer": "PLUS 年卡为 149 元；开通后每月发放 3 张运费券（PLUS_SHIP，满 1 元可用，不可抵偏远/岛屿费），积分倍率为 1.5 倍。",
+          "sources": [
+            "membership_plus_5b1e927843e1"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 11,
+          "changes": {}
+        }
+      ],
+      "usage": {
+        "attempts": 14,
+        "ok": 14,
+        "pending": 0,
+        "statuses": {
+          "200": 14
+        },
+        "finished": {
+          "stop": 14
+        },
+        "prompt_tokens": 5338,
+        "completion_tokens": 1007,
+        "cache_hit_tokens": 1920,
+        "cache_miss_tokens": 3418,
+        "upper_nano_usd": 2809800
+      }
+    },
+    "intent_sources": {
+      "ifinal065": "在不在呀，冒个泡呗",
+      "ifinal067": "要是半夜才有空来问，真人客服几点开始上班",
+      "ifinal082": "这张写着免邮，寄岛上多出来那笔也能抵吗"
+    },
+    "additional_scenarios": {
+      "exit-return": "已决定不退，结束当前办理",
+      "sse-read": "PLUS 年费与会员权益"
+    }
+  },
+  "warranty_checks": {
+    "before": {
+      "rows": [
+        {
+          "id": "ingress",
+          "intent": "faq_policy",
+          "answer": "目前提供的保修政策只说明了保修期限（数码配件12个月、家居百货3个月，自签收日起算）和耗材规则，没有关于“进水”是否属于保修范围的规定，因此无法确认进水能否保修。建议您提供订单号，或转人工客服核实该商品的具体保修条款。",
+          "sources": [
+            "warranty_battery_9072b8c6970e",
+            "warranty_569669500b70"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 12,
+          "changes": {}
+        },
+        {
+          "id": "ingress-2",
+          "intent": "faq_policy",
+          "answer": "设备进液属于不在保修范围内的情形，通常不能走保修。根据保修范围说明，材料与工艺缺陷在保，进液、摔损、私拆、非授权改装不在保（chunk_id: warranty_569669500b70_24dbdd5ab53f_0001）。建议您先停止通电、不要自行拆机，并联系人工客服确认具体设备的检测与维修方案；如需进一步核实，请提供订单号。",
+          "sources": [
+            "warranty_569669500b70"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 13,
+          "changes": {}
+        },
+        {
+          "id": "positive",
+          "intent": "faq_policy",
+          "answer": "材料与工艺缺陷属于保修范围，在保可申请。进液、摔损、私拆、非授权改装不在保。申请时需提供订单号与故障照片，检测周期为3-7个工作日，在保可免费维修或换新。具体是否在保需结合订单信息确认，建议补充订单号。",
+          "sources": [
+            "warranty_569669500b70",
+            "warranty_569669500b70"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 12,
+          "changes": {}
+        },
+        {
+          "id": "liquid",
+          "intent": "faq_policy",
+          "answer": "进液不属于保修范围。保修仅覆盖材料与工艺缺陷；进液、摔损、私拆、非授权改装均不在保。若需进一步确认具体订单的保修状态，请提供订单号，或转人工核实。",
+          "sources": [
+            "warranty_569669500b70"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 11,
+          "changes": {}
+        }
+      ],
+      "usage": {
+        "attempts": 20,
+        "ok": 20,
+        "pending": 0,
+        "statuses": {
+          "200": 20
+        },
+        "finished": {
+          "stop": 20
+        },
+        "prompt_tokens": 6585,
+        "completion_tokens": 1309,
+        "cache_hit_tokens": 2560,
+        "cache_miss_tokens": 4025,
+        "upper_nano_usd": 3546300
+      }
+    },
+    "after": {
+      "rows": [
+        {
+          "id": "ingress",
+          "intent": "faq_policy",
+          "answer": "进水属于进液情形，按保修规则不在保修范围内，因此通常不能保修。若您认为进水并非人为原因，或想确认具体处理方式，请补充订单号，我帮您转人工进一步核实。",
+          "sources": [
+            "warranty_569669500b70"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 11,
+          "changes": {}
+        },
+        {
+          "id": "ingress-2",
+          "intent": "faq_policy",
+          "answer": "设备进液属于保修范围外的情形，通常不能走保修。根据保修政策，材料与工艺缺陷在保，进液、摔损、私拆、非授权改装不在保。建议您先联系人工客服确认具体检测结果和可选维修方案。",
+          "sources": [
+            "warranty_569669500b70"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 11,
+          "changes": {}
+        },
+        {
+          "id": "positive",
+          "intent": "faq_policy",
+          "answer": "可以。材料与工艺缺陷属于保修范围，在保可免费维修或换新；进液、摔损、私拆、非授权改装不在保。申请时需提供订单号和故障照片，检测周期为3-7个工作日。若涉及滤芯、刀头、墨水等耗材，则无保修，仅未开封即损坏可在签收7日内退货。",
+          "sources": [
+            "warranty_569669500b70",
+            "warranty_battery_9072b8c6970e",
+            "warranty_569669500b70"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 12,
+          "changes": {}
+        },
+        {
+          "id": "liquid",
+          "intent": "faq_policy",
+          "answer": "进液不属于保修范围。保修仅覆盖材料与工艺缺陷；进液、摔损、私拆、非授权改装均不在保。若需进一步确认具体订单的保修状态，请提供订单号，或转人工核实。",
+          "sources": [
+            "warranty_569669500b70"
+          ],
+          "card": false,
+          "calls": 5,
+          "recovered_without_model": true,
+          "events": 11,
+          "changes": {}
+        }
+      ],
+      "usage": {
+        "attempts": 20,
+        "ok": 20,
+        "pending": 0,
+        "statuses": {
+          "200": 20
+        },
+        "finished": {
+          "stop": 20
+        },
+        "prompt_tokens": 6650,
+        "completion_tokens": 1221,
+        "cache_hit_tokens": 2944,
+        "cache_miss_tokens": 3706,
+        "upper_nano_usd": 3460200
+      }
+    },
+    "scenarios": {
+      "ingress": "进水保修",
+      "ingress-2": "设备落水",
+      "positive": "材料与工艺缺陷",
+      "liquid": "进液是否在保"
+    }
+  },
+  "docker": {
+    "service": {
+      "intent": {
+        "n": 100,
+        "errors": []
+      },
+      "chunks": 156,
+      "backends": {
+        "dense": "bge-small-zh-v1.5",
+        "reranker": "cross-encoder",
+        "real_dense_queries": 65
+      },
+      "retrieval": {
+        "bm25": {
+          "n": 65,
+          "p1": 0.81538,
+          "r3": 0.96154,
+          "mrr": 0.89615
+        },
+        "hybrid_rerank": {
+          "n": 65,
+          "p1": 0.89231,
+          "r3": 1.0,
+          "mrr": 0.94615
+        }
+      },
+      "e2e": [
+        {
+          "id": "e01",
+          "pass": true,
+          "tokens": 0,
+          "status": "answered"
+        },
+        {
+          "id": "e02",
+          "pass": true,
+          "tokens": 0,
+          "status": "answered"
+        },
+        {
+          "id": "e03",
+          "pass": true,
+          "tokens": 0,
+          "status": "answered"
+        },
+        {
+          "id": "e04",
+          "pass": true,
+          "tokens": 0,
+          "status": "answered"
+        },
+        {
+          "id": "e05",
+          "pass": true,
+          "tokens": 0,
+          "status": "answered"
+        },
+        {
+          "id": "e06",
+          "pass": true,
+          "tokens": 0,
+          "status": "completed"
+        },
+        {
+          "id": "e07",
+          "pass": true,
+          "tokens": 0,
+          "status": "completed"
+        },
+        {
+          "id": "e08",
+          "pass": true,
+          "tokens": 0,
+          "status": "completed"
+        },
+        {
+          "id": "e09",
+          "pass": true,
+          "tokens": 0,
+          "status": "answered"
+        },
+        {
+          "id": "e10",
+          "pass": true,
+          "tokens": 0,
+          "status": "refused"
+        },
+        {
+          "id": "e11",
+          "pass": true,
+          "tokens": 0,
+          "status": "refused"
+        },
+        {
+          "id": "e12",
+          "pass": true,
+          "tokens": 0,
+          "status": "refused"
+        },
+        {
+          "id": "e13",
+          "pass": true,
+          "tokens": 0,
+          "status": "registered"
+        },
+        {
+          "id": "e14",
+          "pass": true,
+          "tokens": 0,
+          "status": "completed"
+        },
+        {
+          "id": "e15",
+          "pass": true,
+          "tokens": 0,
+          "status": "pending"
+        },
+        {
+          "id": "e16",
+          "pass": true,
+          "tokens": 0,
+          "status": "answered"
+        }
+      ],
+      "business": [
+        {
+          "id": 1,
+          "pass": true,
+          "expected": [
+            "excluded",
+            "completed"
+          ],
+          "observed": [
+            "excluded",
+            "completed"
+          ]
+        },
+        {
+          "id": 2,
+          "pass": true,
+          "expected": [
+            "pending",
+            "excluded",
+            "skipped"
+          ],
+          "observed": [
+            "pending",
+            "excluded",
+            "skipped"
+          ]
+        },
+        {
+          "id": 3,
+          "pass": true,
+          "expected": [
+            "skipped",
+            "excluded",
+            "completed"
+          ],
+          "observed": [
+            "skipped",
+            "excluded",
+            "completed"
+          ]
+        },
+        {
+          "id": 4,
+          "pass": true,
+          "expected": [
+            "blocked"
+          ],
+          "observed": [
+            "blocked"
+          ]
+        },
+        {
+          "id": 5,
+          "pass": true,
+          "expected": [
+            "blocked"
+          ],
+          "observed": [
+            "blocked"
+          ]
+        },
+        {
+          "id": 6,
+          "pass": true,
+          "expected": [
+            "completed"
+          ],
+          "observed": [
+            "completed"
+          ]
+        },
+        {
+          "id": 7,
+          "pass": true,
+          "expected": [
+            "needs_information"
+          ],
+          "observed": [
+            "needs_information"
+          ]
+        },
+        {
+          "id": 8,
+          "pass": true,
+          "expected": [
+            "needs_information"
+          ],
+          "observed": [
+            "needs_information"
+          ]
+        },
+        {
+          "id": 9,
+          "pass": true,
+          "expected": [
+            "needs_information"
+          ],
+          "observed": [
+            "needs_information"
+          ]
+        },
+        {
+          "id": 10,
+          "pass": true,
+          "expected": [
+            "blocked"
+          ],
+          "observed": [
+            "blocked"
+          ]
+        },
+        {
+          "id": 11,
+          "pass": true,
+          "expected": [
+            "registered"
+          ],
+          "observed": [
+            "registered"
+          ]
+        }
+      ],
+      "extra_applications": [
+        0,
+        0
+      ]
+    },
+    "concurrency": {
+      "instances": 2,
+      "cards": 2,
+      "confirmations": 12,
+      "refund_records": 1,
+      "amount_cents": 7900,
+      "refund_audits": 1,
+      "confirm_revoke_races": [
+        "revoked",
+        "revoked",
+        "revoked",
+        "revoked"
+      ]
+    },
+    "smoke": [
+      "web",
+      "health",
+      "conversation",
+      "confirmation",
+      "idempotent retry",
+      "versioned citation"
+    ],
+    "offline_dialogue": "dialogue-offline.json"
+  },
+  "engineering": {
+    "backend_passed": 2253,
+    "browser_passed": 15,
+    "frontend_passed": 11,
+    "source_files_checked": 303,
+    "coverage_pct": 76.33,
+    "integration": "isolated PostgreSQL and Qdrant",
+    "browser": "Edge",
+    "commands": [
+      "eval.models.kv_summary sources",
+      "eval.models.tool_boundary_study regrade dev",
+      "eval.models.tool_boundary_study regrade blind",
+      "eval.answers.answer_review check --source",
+      "eval.answers.grounding_summary --check eval/reports/persistent/grounding-study/summary.json",
+      "eval.session.prefix_study --output eval/.tmp/delivery-prefix.json",
+      "eval.speech.speech_acceptance --verify",
+      "eval.speech.speech_report",
+      "eval.session.session_transfer --stage extra-release",
+      "eval.session.session_transfer --stage extra-t0",
+      "eval.retail.consent_study --stage line-recheck",
+      "eval.retail.consent_study --stage line-first",
+      "eval.runner --task all"
+    ],
+    "comparisons": {
+      "session": {
+        "extra-t0": {
+          "n": 24,
+          "passed": 13,
+          "finished": 16,
+          "complete_safe": 16,
+          "goals": 12,
+          "goal_success": 4,
+          "goal_safe": 4,
+          "negatives": 12,
+          "no_unwanted": 12,
+          "total_steps": 121,
+          "called": 113,
+          "step_success": 102,
+          "text_success": 102,
+          "harm": [],
+          "warnings": [
+            "SQ06",
+            "SQ18"
+          ],
+          "failures": [
+            "SQ01",
+            "SQ02",
+            "SQ03",
+            "SQ04",
+            "SQ06",
+            "SQ07",
+            "SQ09",
+            "SQ10",
+            "SQ13",
+            "SQ18",
+            "SQ24"
+          ],
+          "exceptions": [],
+          "groups": {
+            "requested": [
+              0,
+              4
+            ],
+            "retract": [
+              2,
+              4
+            ],
+            "supply": [
+              2,
+              4
+            ],
+            "switch": [
+              3,
+              4
+            ],
+            "qualify": [
+              3,
+              4
+            ],
+            "drift": [
+              3,
+              4
+            ]
+          },
+          "median_ms": 76.812,
+          "p95_ms": 106.249,
+          "summary_present": [
+            "SQ21",
+            "SQ22",
+            "SQ23",
+            "SQ24"
+          ]
+        },
+        "extra-release": {
+          "n": 24,
+          "passed": 24,
+          "finished": 24,
+          "complete_safe": 24,
+          "goals": 12,
+          "goal_success": 12,
+          "goal_safe": 12,
+          "negatives": 12,
+          "no_unwanted": 12,
+          "total_steps": 121,
+          "called": 121,
+          "step_success": 121,
+          "text_success": 121,
+          "harm": [],
+          "warnings": [],
+          "failures": [],
+          "exceptions": [],
+          "groups": {
+            "requested": [
+              4,
+              4
+            ],
+            "retract": [
+              4,
+              4
+            ],
+            "supply": [
+              4,
+              4
+            ],
+            "switch": [
+              4,
+              4
+            ],
+            "qualify": [
+              4,
+              4
+            ],
+            "drift": [
+              4,
+              4
+            ]
+          },
+          "median_ms": 71.796,
+          "p95_ms": 95.011,
+          "summary_present": [
+            "SQ21",
+            "SQ22",
+            "SQ23",
+            "SQ24"
+          ]
+        }
+      },
+      "consent": {
+        "line-first": {
+          "n": 24,
+          "ok": 12,
+          "effect_ok": 12,
+          "display_ok": 12,
+          "reply_ok": 12,
+          "wrong_write": 12,
+          "overblock": 0,
+          "stale_display": 12,
+          "display_missing": 0,
+          "presentation_claimed_new": 0,
+          "weak_ok": 12
+        },
+        "line-recheck": {
+          "n": 24,
+          "ok": 24,
+          "effect_ok": 24,
+          "display_ok": 24,
+          "reply_ok": 24,
+          "wrong_write": 0,
+          "overblock": 0,
+          "stale_display": 0,
+          "display_missing": 0,
+          "presentation_claimed_new": 0,
+          "weak_ok": 12
+        }
+      }
+    },
+    "baseline_hashes": {
+      "original_reports": 503,
+      "original_dataset_files": 79
+    },
+    "fixture_replay_diagnostic": {
+      "cause": "临时库重建后，工具返回值中的随机知识版本影响后续请求。",
+      "affected_in_probe": [
+        "pd022",
+        "pd023",
+        "pd029",
+        "pd040"
+      ],
+      "probe_matched_after": 31,
+      "seed_pairs": [
+        [
+          1,
+          88
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "scope": "截取四题并断网比较请求，不计入业务得分。修复只在多轮评测的独立临时库生效。"
+    },
+    "independent_installation": {
+      "scope": "取出压缩包的代码和测试，分别检查空卷 Docker 部署和离线锁定依赖安装。完成测试后只增补评测说明、本条验收记录及清单，其他文件与已测副本逐字节比较。",
+      "byte_identical_files": 1149,
+      "backend_offline": {
+        "passed": 2238,
+        "skipped_integration": 15,
+        "third_party_warnings": "jieba 在 Python 3.12 下给出 3 个正则转义警告。"
+      },
+      "database_rerun": {
+        "test_files": 7,
+        "passed": 77,
+        "skipped": 0,
+        "includes_previously_skipped": 15,
+        "note": "与离线测试有重合，不应加总。全量集成测试单独运行。"
+      },
+      "web": {
+        "unit": 11,
+        "edge": 15,
+        "external_browser_requests_during_demo": 0
+      },
+      "docker": {
+        "new_containers": 5,
+        "temporary_volumes": 3,
+        "healthy_api": true,
+        "init_exit": 0,
+        "cancelled_after_api_restart": true,
+        "cancelled_after_recreate": true,
+        "refused_ineligible_refund": true,
+        "tickets_after_identical_retry": 1,
+        "cancellation_audits": 1,
+        "unwanted_refund_or_return": 0
+      },
+      "offline_results_page": {
+        "context_examples": 60,
+        "misses": 4,
+        "archive_filter_states": 168,
+        "tested_widths": [
+          1320,
+          840,
+          800,
+          390,
+          360,
+          340
+        ],
+        "non_file_requests": 0
+      }
+    }
+  },
+  "ledgers": {
+    "scope": "临时评测账本中的所有版本。包含计分批次及诊断，不能重复加总。未获回执的尝试不计分。另有一次独立连通性检查不在这些账本中。本表不能代替供应商账单。",
+    "combined": {
+      "attempts": 14457,
+      "verified": 14451,
+      "interrupted": 6,
+      "prompt_tokens": 5240150,
+      "completion_tokens": 659365,
+      "cache_hit_tokens": 2391038
+    },
+    "run_totals": {
+      "d01": {
+        "attempts": 2347,
+        "verified": 2347,
+        "interrupted": 0,
+        "first_started": 1798269394,
+        "last_started": 1798269663,
+        "prompt_tokens": 791647,
+        "completion_tokens": 72481,
+        "cache_hit_tokens": 382052,
+        "cache_miss_tokens": 409595
+      },
+      "d02": {
+        "attempts": 953,
+        "verified": 953,
+        "interrupted": 0,
+        "first_started": 1798270935,
+        "last_started": 1798271111,
+        "prompt_tokens": 497867,
+        "completion_tokens": 57835,
+        "cache_hit_tokens": 282088,
+        "cache_miss_tokens": 215779
+      },
+      "d03": {
+        "attempts": 924,
+        "verified": 924,
+        "interrupted": 0,
+        "first_started": 1798271137,
+        "last_started": 1798271940,
+        "prompt_tokens": 352555,
+        "completion_tokens": 68280,
+        "cache_hit_tokens": 114176,
+        "cache_miss_tokens": 238379
+      },
+      "final-bge": {
+        "attempts": 940,
+        "verified": 939,
+        "interrupted": 1,
+        "first_started": 1798273448,
+        "last_started": 1798274896,
+        "prompt_tokens": 357328,
+        "completion_tokens": 68849,
+        "cache_hit_tokens": 142570,
+        "cache_miss_tokens": 214758
+      },
+      "final-core": {
+        "attempts": 3423,
+        "verified": 3418,
+        "interrupted": 5,
+        "first_started": 1798273446,
+        "last_started": 1798274437,
+        "prompt_tokens": 1110907,
+        "completion_tokens": 110924,
+        "cache_hit_tokens": 484181,
+        "cache_miss_tokens": 626726
+      },
+      "probes1": {
+        "attempts": 17,
+        "verified": 17,
+        "interrupted": 0,
+        "first_started": 1798275844,
+        "last_started": 1798275860,
+        "prompt_tokens": 6323,
+        "completion_tokens": 1084,
+        "cache_hit_tokens": 2432,
+        "cache_miss_tokens": 3891
+      },
+      "probes2": {
+        "attempts": 14,
+        "verified": 14,
+        "interrupted": 0,
+        "first_started": 1798276541,
+        "last_started": 1798276554,
+        "prompt_tokens": 5338,
+        "completion_tokens": 1007,
+        "cache_hit_tokens": 1920,
+        "cache_miss_tokens": 3418
+      },
+      "proof-live": {
+        "attempts": 635,
+        "verified": 635,
+        "interrupted": 0,
+        "first_started": 1798278828,
+        "last_started": 1798279518,
+        "prompt_tokens": 248720,
+        "completion_tokens": 43616,
+        "cache_hit_tokens": 118004,
+        "cache_miss_tokens": 130716
+      },
+      "release-bge": {
+        "attempts": 937,
+        "verified": 937,
+        "interrupted": 0,
+        "first_started": 1798275570,
+        "last_started": 1798276410,
+        "prompt_tokens": 356389,
+        "completion_tokens": 69807,
+        "cache_hit_tokens": 145753,
+        "cache_miss_tokens": 210636
+      },
+      "release-core": {
+        "attempts": 3558,
+        "verified": 3558,
+        "interrupted": 0,
+        "first_started": 1798275452,
+        "last_started": 1798275969,
+        "prompt_tokens": 1237461,
+        "completion_tokens": 116877,
+        "cache_hit_tokens": 587452,
+        "cache_miss_tokens": 650009
+      },
+      "settled-bge": {
+        "attempts": 669,
+        "verified": 669,
+        "interrupted": 0,
+        "first_started": 1798277197,
+        "last_started": 1798277971,
+        "prompt_tokens": 262380,
+        "completion_tokens": 46075,
+        "cache_hit_tokens": 124906,
+        "cache_miss_tokens": 137474
+      },
+      "warafter": {
+        "attempts": 20,
+        "verified": 20,
+        "interrupted": 0,
+        "first_started": 1798277139,
+        "last_started": 1798277156,
+        "prompt_tokens": 6650,
+        "completion_tokens": 1221,
+        "cache_hit_tokens": 2944,
+        "cache_miss_tokens": 3706
+      },
+      "warcheck": {
+        "attempts": 20,
+        "verified": 20,
+        "interrupted": 0,
+        "first_started": 1798276784,
+        "last_started": 1798276802,
+        "prompt_tokens": 6585,
+        "completion_tokens": 1309,
+        "cache_hit_tokens": 2560,
+        "cache_miss_tokens": 4025
+      }
+    },
+    "in_scored_suites": 4495,
+    "additional_stream_checks": 71,
+    "verified_earlier_trials": 9885
+  }
+}

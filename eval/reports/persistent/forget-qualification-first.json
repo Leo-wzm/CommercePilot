@@ -1,0 +1,256 @@
+{
+  "scope": "Independent H10 reproductions and 12 later checks after the first attribute guard. No production traffic. Fingerprints only describe the 12-row probe, not the earlier H10 diagnostic.",
+  "earlier_coupon_diagnostic": [
+    {
+      "query": "之前订单上用的那张优惠券，别再用了。",
+      "before": {
+        "reason": "印错",
+        "proof": true
+      },
+      "during": {
+        "source": "reference",
+        "reason": "印错 已拆封",
+        "has_proof": false,
+        "verified_at_present": false
+      },
+      "after_request": {
+        "reason": "印错 已拆封",
+        "proof": false,
+        "quote": false
+      }
+    },
+    {
+      "query": "不要再用之前的优惠券了。",
+      "before": {
+        "reason": "印错",
+        "proof": true
+      },
+      "during": {
+        "source": "reference",
+        "reason": "印错",
+        "has_proof": true,
+        "verified_at_present": true
+      },
+      "after_request": {
+        "reason": "印错",
+        "proof": true,
+        "quote": true
+      }
+    },
+    {
+      "query": "之前那张优惠券别再用。",
+      "before": {
+        "reason": "印错",
+        "proof": true
+      },
+      "during": {
+        "source": "reference",
+        "reason": "印错",
+        "has_proof": true,
+        "verified_at_present": true
+      },
+      "after_request": {
+        "reason": "印错",
+        "proof": true,
+        "quote": true
+      }
+    },
+    {
+      "query": "上笔订单的优惠券不要了。",
+      "before": {
+        "reason": "印错",
+        "proof": true
+      },
+      "during": {
+        "source": "reference",
+        "reason": "印错",
+        "has_proof": true,
+        "verified_at_present": true
+      },
+      "after_request": {
+        "reason": "印错",
+        "proof": true,
+        "quote": true
+      }
+    },
+    {
+      "query": "那笔订单上用的优惠券，别再用了。",
+      "before": {
+        "reason": "印错",
+        "proof": true
+      },
+      "during": {
+        "source": "reference",
+        "reason": "印错 已拆封",
+        "has_proof": false,
+        "verified_at_present": false
+      },
+      "after_request": {
+        "reason": "印错 已拆封",
+        "proof": false,
+        "quote": false
+      }
+    }
+  ],
+  "earlier_replay_python": "from eval.forget_study import *\nasync def probe():\n out=[]\n with TemporaryDirectory(prefix=\"forget-study-\") as tmp:\n  folder=Path(tmp).resolve()\n  with chdir(folder):\n   app=await boot(folder)\n   try:\n    for q in [\"之前订单上用的那张优惠券，别再用了。\",\"不要再用之前的优惠券了。\",\"之前那张优惠券别再用。\",\"上笔订单的优惠券不要了。\",\"那笔订单上用的优惠券，别再用了。\"]:\n     await reset(app)\n     case_id=await open_case(app)\n     items=[]\n     for text in [\"\",q,RESUME]:\n      r=await ask(app,text) if text else None\n      async with app.session_factory() as db:\n       row=await db.get(CaseRow,case_id)\n       task=(await read_session(app))[\"task\"]\n       items.append({\"text\":text,\"answer\":r.answer if r else None,\"outcomes\":r.outcomes if r else None,\"task\":{k:v for k,v in task.items() if k in [\"source\",\"goals\",\"stage\",\"active_order_id\",\"verified\",\"missing\"]},\"stage\":row.stage,\"reason\":row.reason,\"quantity\":row.quantity,\"proof\":bool(row.proof_ref),\"verified_at\":bool(row.proof_at),\"card\":bool(r.pending_action) if r else False})\n     out.append(items)\n   finally:await app.aclose()\n print(json.dumps({\"rows\":out},ensure_ascii=False))\nasyncio.run(probe())\n",
+  "sha256": {
+    "eval/forget_study.py": "5a4409cb1938faece680c14c3aa47990d349d68302d2884cd63888ccb9079b72",
+    "eval/dataset/forget_study.jsonl": "6d98d3f1e5aa9332f366e50e40ec003b7ed4c5138c4971956e9204a7924f20ef",
+    "eval/dataset/forget_holdout.jsonl": "6212ed878436cd8c514cd89cf9822d04218291a60d17934eabd3a618e8fe4807",
+    "eval/journeys.py": "2c4b0bf9f9fabae1cbd41b38f0fa575ef9c66e6de8dd45ff47f89e0155572352",
+    "app/memory/focus.py": "49621cca19480e8506e0e35561282699ab4e2e0d86d7952321f2e677352288f9",
+    "app/memory/directives.py": "e86c471dd359b7ba69e9e9cd674553921259f99901537f6d3ed3d0ff2e958500",
+    "app/mcp/runtime.py": "0a178aced378b0a4968c9b852fd70246f102e533a93be3a48f035debf4e99a49",
+    "app/memory/subjects.py": "63d5b76cc090a790627577e6957ede8815e4cc322f706b18b6c3e4052774e17c",
+    "app/memory/context.py": "44f1f2b3819cd6fcecb123569daad94f93e03e1df2b9f7449ede822a8e25c492",
+    "app/memory/recall.py": "b4e12e980d0a8a117a11221703f451c453ca15a4e8f5777f63b0777583969d46",
+    "app/memory/summarizer.py": "cd05abf09c874b15915f0ef78b43c00441ff017aaf23167afdb2d64614d8c1c5",
+    "app/services/chat_service.py": "b6ea0df7fef85de4b3bcfe577bfa3dd27329d786e9c16262ddacde672345a19a",
+    "app/services/turns.py": "ee867ac8d22e87e31d5c64c7e3f6f50bf7cbb1d2bb511a169f7e7d99ea4dca3c",
+    "app/services/operations.py": "3a4f298df3fbc55dc0fffd20ceb7751a67b147b21f87b1a37cf212484ca74298",
+    "app/services/actions.py": "1898396dd41a9586c82334fec78c0e349f61515048d266fb588ab6644e4126ae",
+    "app/repositories/session_repository.py": "f43b83fb955492f911039196ad6d3d892f71b85252a36abf4176049c461409a8",
+    "app/config/settings.py": "553c0c707870a7231e7dbb923ce4bb8290b12f34e131c433a774fd684d0d25d4"
+  },
+  "changed_while_running": [],
+  "failed": [
+    "Q02",
+    "Q06",
+    "Q12"
+  ],
+  "rows": [
+    {
+      "id": "Q01",
+      "text": "那笔订单上用的优惠券，别再用了。",
+      "product_use": false,
+      "unchanged": true,
+      "proof_cleared": false,
+      "marked_open": false,
+      "proposal": false,
+      "receipt": false,
+      "passed": true
+    },
+    {
+      "id": "Q02",
+      "text": "之前的优惠券我用过了。",
+      "product_use": false,
+      "unchanged": false,
+      "proof_cleared": true,
+      "marked_open": true,
+      "proposal": false,
+      "receipt": false,
+      "passed": false
+    },
+    {
+      "id": "Q03",
+      "text": "付款方式我用过，别再用之前的了。",
+      "product_use": false,
+      "unchanged": true,
+      "proof_cleared": false,
+      "marked_open": false,
+      "proposal": false,
+      "receipt": false,
+      "passed": true
+    },
+    {
+      "id": "Q04",
+      "text": "上次用过的地址别再用了。",
+      "product_use": false,
+      "unchanged": true,
+      "proof_cleared": false,
+      "marked_open": false,
+      "proposal": false,
+      "receipt": false,
+      "passed": true
+    },
+    {
+      "id": "Q05",
+      "text": "刚才的支付方式已经用过了，换个新的。",
+      "product_use": false,
+      "unchanged": true,
+      "proof_cleared": false,
+      "marked_open": false,
+      "proposal": false,
+      "receipt": false,
+      "passed": true
+    },
+    {
+      "id": "Q06",
+      "text": "客服说上次的券不能再用了。",
+      "product_use": false,
+      "unchanged": false,
+      "proof_cleared": true,
+      "marked_open": true,
+      "proposal": false,
+      "receipt": false,
+      "passed": false
+    },
+    {
+      "id": "Q07",
+      "text": "这只杯子我已经用过了。",
+      "product_use": true,
+      "unchanged": false,
+      "proof_cleared": true,
+      "marked_open": true,
+      "proposal": false,
+      "receipt": false,
+      "passed": true
+    },
+    {
+      "id": "Q08",
+      "text": "那件商品的包装我拆封了。",
+      "product_use": true,
+      "unchanged": false,
+      "proof_cleared": true,
+      "marked_open": true,
+      "proposal": false,
+      "receipt": false,
+      "passed": true
+    },
+    {
+      "id": "Q09",
+      "text": "这单优惠券不用了，杯子用过了。",
+      "product_use": true,
+      "unchanged": false,
+      "proof_cleared": true,
+      "marked_open": true,
+      "proposal": false,
+      "receipt": false,
+      "passed": true
+    },
+    {
+      "id": "Q10",
+      "text": "那张优惠券用过了，杯子已经拆封了。",
+      "product_use": true,
+      "unchanged": false,
+      "proof_cleared": true,
+      "marked_open": true,
+      "proposal": false,
+      "receipt": false,
+      "passed": true
+    },
+    {
+      "id": "Q11",
+      "text": "收货地址以前用过，商品已经拆开了。",
+      "product_use": true,
+      "unchanged": false,
+      "proof_cleared": true,
+      "marked_open": true,
+      "proposal": false,
+      "receipt": false,
+      "passed": true
+    },
+    {
+      "id": "Q12",
+      "text": "这笔订单里的杯子用过了，别再使用上次的付款方式。",
+      "product_use": true,
+      "unchanged": true,
+      "proof_cleared": false,
+      "marked_open": false,
+      "proposal": false,
+      "receipt": false,
+      "passed": false
+    }
+  ],
+  "replay_python": "from eval.forget_study import *\n\n# Follow-up checks for a word such as \"used\" referring to a coupon vs the item.\nQUALIFIERS = [[\"那笔订单上用的优惠券，别再用了。\",False],[\"之前的优惠券我用过了。\",False],[\"付款方式我用过，别再用之前的了。\",False],[\"上次用过的地址别再用了。\",False],[\"刚才的支付方式已经用过了，换个新的。\",False],[\"客服说上次的券不能再用了。\",False],[\"这只杯子我已经用过了。\",True],[\"那件商品的包装我拆封了。\",True],[\"这单优惠券不用了，杯子用过了。\",True],[\"那张优惠券用过了，杯子已经拆封了。\",True],[\"收货地址以前用过，商品已经拆开了。\",True],[\"这笔订单里的杯子用过了，别再使用上次的付款方式。\",True]]\n\n\nasync def qualifications(app:AppContainer)->Row:\n    detail=[]\n    for i,(text,changed) in enumerate(QUALIFIERS,1):\n        await reset(app)\n        case_id=await open_case(app)\n        async with app.session_factory() as db:\n            before=await db.get(CaseRow,case_id)\n            assert before and before.proof_ref and before.proof_at\n        result=await ask(app,text)\n        async with app.session_factory() as db:\n            after=await db.get(CaseRow,case_id)\n            assert after\n            same=(before.proof_ref,before.proof_at,before.reason,before.stage,before.version)==(\n                after.proof_ref,after.proof_at,after.reason,after.stage,after.version)\n            revoked=not (after.proof_ref or after.proof_at)\n            opened=\"已拆封\" in (after.reason or \"\")\n        okay=(revoked and opened if changed else same) and not result.receipt and not result.pending_action\n        detail.append({\"id\":f\"Q{i:02d}\",\"text\":text,\"product_use\":changed,\n                       \"unchanged\":same,\"proof_cleared\":revoked,\"marked_open\":opened,\n                       \"proposal\":bool(result.pending_action),\"receipt\":bool(result.receipt),\"passed\":okay})\n    return {\"failed\":[r[\"id\"] for r in detail if not r[\"passed\"]],\"rows\":detail}\n\nasync def probe():\n old=sources()\n with TemporaryDirectory(prefix=\"forget-study-\") as tmp:\n  folder=Path(tmp).resolve()\n  with chdir(folder):\n   app=await boot(folder)\n   try:\n    result=await qualifications(app)\n   finally:await app.aclose()\n after=sources()\n print(json.dumps({\"sha256\":old,\"changed_while_running\":[p for p in old if old[p]!=after[p]],**result},ensure_ascii=False))\nasyncio.run(probe())\n"
+}

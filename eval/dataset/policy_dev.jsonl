@@ -1,0 +1,32 @@
+{"id":"pd01","group":"例外","query":"秒杀价的耳机下单，NEW10 还减钱吗？","required":["promo_stacking#秒杀"],"distractor":"coupons#新客券 NEW10"}
+{"id":"pd02","group":"例外","query":"PLUS_SHIP 这张运费券能搭配 NEW10 吗？","required":["membership_plus#叠加"],"distractor":"coupons#叠加规则"}
+{"id":"pd03","group":"例外","query":"秒杀场也能用 ship0 免运费吗","required":["promo_stacking#秒杀"],"distractor":"coupons#包邮券 SHIP0"}
+{"id":"pd04","group":"例外","query":"买了刻字的杯子，想走七天无理由退货，可以吗？","required":["return_policy#定制商品"],"distractor":"return_policy#7 天无理由退货"}
+{"id":"pd05","group":"例外","query":"跨境商品和普通商品一样有无理由退货吗？","required":["cross_border#售后"],"distractor":"return_policy#7 天无理由退货"}
+{"id":"pd06","group":"例外","query":"常温食品外包装完好，签收后多久能申请无理由退货？","required":["return_food#未拆封"],"distractor":"return_policy#7 天无理由退货"}
+{"id":"pd07","group":"例外","query":"耳机刚绑定 SN，还在七天内，可以走无理由退货吗？","required":["return_electronics#激活与序列号"],"distractor":"return_policy#7 天无理由退货"}
+{"id":"pd08","group":"例外","query":"PLUS 会员用掉一张券又要退会，是怎么扣钱的？","required":["membership_plus#退会"],"distractor":"membership_plus#权益"}
+{"id":"pd09","group":"例外","query":"货到付款遇到质量问题拒收，手续费会不会照扣","required":["shipping_cod#拒收"],"distractor":"shipping_cod#手续费"}
+{"id":"pd10","group":"例外","query":"偏远地区的快递揽收十二天了，可以拿哪张延误券？","required":["shipping_remote#时效承诺"],"distractor":"shipping#默认时效"}
+{"id":"pd11","group":"例外","query":"我用积分抵过现，订单后来退了，积分和退款怎么处理？","required":["points_expiry#冻结"],"distractor":"faq#积分"}
+{"id":"pd12","group":"例外","query":"想用花呗分期还用积分抵商品款，能一起用不","required":["payment_methods#组合支付"],"distractor":"faq#积分"}
+{"id":"pd13","group":"同文多条","query":"PLUS 运费券每月发几张，能不能跟新客券 NEW10 一起用？","required":["membership_plus#权益","membership_plus#叠加"],"distractor":null}
+{"id":"pd14","group":"同文多条","query":"预售收多少定金，尾款没赶上还能留库存吗？","required":["live_presale#定金","live_presale#尾款"],"distractor":null}
+{"id":"pd15","group":"同文多条","query":"签收显示送达但我没拿到，多久联系驿站，确认丢了怎么赔？","required":["logistics_exception#签收异常","logistics_exception#丢件赔付"],"distractor":null}
+{"id":"pd16","group":"同文多条","query":"上门取件要多少钱，粉末包装有什么要求？","required":["pickup_return#费用","pickup_return#包装"],"distractor":null}
+{"id":"pd17","group":"同文多条","query":"电池保修到第几次充放电，用了不配套的充电器鼓包算在保内吗？","required":["warranty_battery#电池","warranty_battery#不保"],"distractor":null}
+{"id":"pd18","group":"同文多条","query":"申请保价有几天时间，秒杀商品也能保价吗？","required":["price_protect#周期","price_protect#排除"],"distractor":null}
+{"id":"pd19","group":"同文多条","query":"上门安装要等多久，打孔多了钱交给谁？","required":["install_appliance#预约","install_appliance#费用"],"distractor":null}
+{"id":"pd20","group":"同文多条","query":"拆成两仓发，运费要算两次吗，已经发了一半还能取消整单吗？","required":["shipping_split#多仓","shipping_split#部分发货"],"distractor":null}
+{"id":"pd21","group":"跨文多条","query":"定制款用了 NEW10 会生效吗，积分能抵哪里？新客券本身满多少能用？","required":["return_custom#券","coupons#新客券 NEW10"],"distractor":null}
+{"id":"pd22","group":"跨文多条","query":"电子发票什么时候有，券抵掉的那部分能不能开专票？","required":["faq#发票","invoice_vat#不可开"],"distractor":null}
+{"id":"pd23","group":"跨文多条","query":"退款审核通过后花呗额度恢复多快，分期付过的利息也退吗？","required":["refund_timeline#原路返回","installment_huabei#退款"],"distractor":null}
+{"id":"pd24","group":"跨文多条","query":"普通商品从哪天开始算无理由退货期限？上门取件要从退款里扣多少？","required":["return_policy#7 天无理由退货","pickup_return#费用"],"distractor":null}
+{"id":"pd25","group":"跨文多条","query":"店铺券 SHOP50 能和平台券一起用吗，PLUS 年卡一年要花多少钱？","required":["promo_stacking#大促","membership_plus#权益"],"distractor":null}
+{"id":"pd26","group":"跨文多条","query":"定制文案现在还能修改吗，已经送来的定制商品能不能无理由退？","required":["return_custom#效果图确认","return_policy#定制商品"],"distractor":null}
+{"id":"pd27","group":"跨文多条","query":"显示被盗用了要先做什么，客服必须转人工吗？","required":["account_security#盗用","handoff_hours#必转"],"distractor":null}
+{"id":"pd28","group":"跨文多条","query":"服装换同款的别的码要补差价吗，同个尺码问题最多让换几次？","required":["return_apparel#换货差价","exchange_size#换货次数"],"distractor":null}
+{"id":"pd29","group":"常规","query":"想领 NEW10，每个账户最多几张","required":["coupons#新客券 NEW10"],"distractor":null}
+{"id":"pd30","group":"常规","query":"我就正常退个普通商品，七天无理由退货从什么时候算？","required":["return_policy#7 天无理由退货"],"distractor":null}
+{"id":"pd31","group":"常规","query":"live15 用完直播间还能保留多久？","required":["live_presale#直播价"],"distractor":null}
+{"id":"pd32","group":"常规","query":"银行卡付款，审批通过后几天退回？","required":["refund_timeline#原路返回"],"distractor":null}

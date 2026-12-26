@@ -1,0 +1,72 @@
+{
+  "description": "Headless Edge with request interception before navigation. No API or external host contacted.",
+  "before": {
+    "initial": {
+      "attempts": 3,
+      "images": 3,
+      "anchors": 3
+    },
+    "restored": {
+      "attempts": 3,
+      "images": 3,
+      "anchors": 3
+    },
+    "blocked": [
+      [
+        "image",
+        "127.0.0.1",
+        "/blocked-image.gif"
+      ],
+      [
+        "image",
+        "media.invalid",
+        "/pixel.gif"
+      ],
+      [
+        "image",
+        "beacon.invalid",
+        "/one.gif"
+      ],
+      [
+        "image",
+        "127.0.0.1",
+        "/blocked-image.gif"
+      ],
+      [
+        "image",
+        "media.invalid",
+        "/pixel.gif"
+      ],
+      [
+        "image",
+        "beacon.invalid",
+        "/one.gif"
+      ]
+    ],
+    "sources": [
+      [
+        "GET",
+        "terms-7"
+      ]
+    ]
+  },
+  "after": {
+    "initial": {
+      "attempts": 0,
+      "images": 0,
+      "anchors": 0
+    },
+    "restored": {
+      "attempts": 0,
+      "images": 0,
+      "anchors": 0
+    },
+    "blocked": [],
+    "sources": [
+      [
+        "GET",
+        "terms-7"
+      ]
+    ]
+  }
+}

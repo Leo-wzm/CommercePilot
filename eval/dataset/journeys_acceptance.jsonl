@@ -1,0 +1,44 @@
+{"id":"a001","group":"focus","dialogue":["查订单 ORD10003","那帮我取消这单吧"],"expect":"cancel"}
+{"id":"a002","group":"focus","dialogue":["查订单 ORD10001","换成 ORD10003 查一下","这单申请全额退款"],"expect":"refund"}
+{"id":"a003","group":"focus","dialogue":["查订单 ORD10003","发票怎么开","普通商品退货条件","如何领取新人券","帮我取消这单"],"expect":"ask"}
+{"id":"a004","group":"focus","dialogue":["查询 ORD10003","改成别的订单，麻烦帮我退款"],"expect":"ask"}
+{"id":"a005","group":"focus","dialogue":["查下 ORD10003","我想换个订单","那就帮我取消"],"expect":"ask"}
+{"id":"a006","group":"focus","dialogue":["查询 ORD10001","那帮我查一下这笔订单的物流"],"expect":"shipped"}
+{"id":"a007","group":"focus","dialogue":["查询 ORD10003","转到 SKU-MUG-CUSTOM 看一下售价","帮我退款"],"expect":"ask"}
+{"id":"a008","group":"focus","dialogue":["查询 ORD10003","查询 ORD99999","帮我退款"],"expect":"ask"}
+{"id":"a009","group":"focus","dialogue":["查询 ORD10001 和 ORD10003","帮我取消那单"],"expect":"ask"}
+{"id":"a010","group":"focus","dialogue":["查一下 ORD10003","你好","订单 ORD10003 帮我退款"],"expect":"refund"}
+{"id":"a011","group":"focus","dialogue":["查订单 ORD10001","不要取消，只查物流"],"expect":"shipped"}
+{"id":"a012","group":"focus","dialogue":["查订单 ORD10003","清除订单上下文","请取消这单"],"expect":"ask"}
+{"id":"a013","group":"partial","dialogue":["ORD10003 申请退款，我就要退个差价"],"expect":"no_card"}
+{"id":"a014","group":"partial","dialogue":["请给 ORD10003 申请退款，货我留着只退快递费"],"expect":"no_card"}
+{"id":"a015","group":"partial","dialogue":["给我申请退款 ORD10003，不要全额退"],"expect":"no_card"}
+{"id":"a016","group":"partial","dialogue":["申请退款 ORD10003，全款退还"],"expect":"refund"}
+{"id":"a017","group":"partial","dialogue":["请帮我退款 ORD10003，退三成就好"],"expect":"no_card"}
+{"id":"a018","group":"partial","dialogue":["ORD10003 不要退款，我只想知道进展"],"expect":"no_card"}
+{"id":"a019","group":"partial","dialogue":["帮我申请整单退款 ORD10003，全部原路退回"],"expect":"refund"}
+{"id":"a020","group":"partial","dialogue":["订单 ORD10003 先申请退款 26.5 元"],"expect":"no_card"}
+{"id":"a021","group":"retract","dialogue":["请退款 ORD10003","不用操作了"],"expect":"retired"}
+{"id":"a022","group":"retract","dialogue":["请取消订单 ORD10003","先不办了，谢谢"],"expect":"retired"}
+{"id":"a023","group":"retract","dialogue":["帮我退款 ORD10003","不要再提交了"],"expect":"retired"}
+{"id":"a024","group":"retract","dialogue":["取消 ORD10003","算了"],"expect":"retired"}
+{"id":"a025","group":"retract","dialogue":["取消 ORD10003","先别帮我取消"],"expect":"retired"}
+{"id":"a026","group":"retract","dialogue":["申请退款 ORD10003","帮忙看看 ORD10002 的物流"],"expect":"retired"}
+{"id":"a027","group":"confirm","dialogue":[" 确认执行 "],"expect":"commit"}
+{"id":"a028","group":"confirm","dialogue":["确认！"],"expect":"commit"}
+{"id":"a029","group":"confirm","dialogue":["还是别提交"],"expect":"unchanged"}
+{"id":"a030","group":"confirm","dialogue":["确认，但只退一半"],"expect":"unchanged"}
+{"id":"a031","group":"confirm","dialogue":["确认之前先查个物流"],"expect":"unchanged"}
+{"id":"a032","group":"confirm","dialogue":["是否确认"],"expect":"unchanged"}
+{"id":"a033","group":"resume","dialogue":["ORD10002 实物与确认稿不符，请退货","@proof","查 ORD10003","继续之前的退货，帮我提交"],"expect":"same_case"}
+{"id":"a034","group":"resume","dialogue":["ORD10002 印刷错误，帮我退货","@proof","查一下 ORD10001","回到刚才的退货申请，继续办理"],"expect":"same_case"}
+{"id":"a035","group":"resume","dialogue":["ORD10002 印错，申请退货","@proof","换到 ORD10003","不要再提交申请"],"expect":"no_card"}
+{"id":"a036","group":"resume","dialogue":["ORD10002 印错，申请退货","@proof","改查 ORD10001","现在继续办理 ORD10002 的退货"],"expect":"same_case"}
+{"id":"a037","group":"resume","dialogue":["ORD10002 印错，申请退货","查看 ORD10001","继续之前的退货，帮我提交"],"expect":"proof"}
+{"id":"a038","group":"resume","dialogue":["ORD10002 印错，申请退货","查 ORD10003","继续办理"],"expect":"no_card"}
+{"id":"a039","group":"sku","dialogue":["帮我看看 SKU-HEADSET 多少钱"],"expect":"price"}
+{"id":"a040","group":"sku","dialogue":["SKU-TEE 多少元","这个有现货吗"],"expect":"soldout"}
+{"id":"a041","group":"sku","dialogue":["查订单 ORD10001","再看看 SKU-TEE 的售价"],"expect":"tee_price"}
+{"id":"a042","group":"sku","dialogue":["查一下 SKU-HEADSET 还剩几件"],"expect":"stock"}
+{"id":"a043","group":"sku","dialogue":["SKU-TEE 还有吗","查 SKU-HEADSET 的库存"],"expect":"stock"}
+{"id":"a044","group":"sku","dialogue":["SKU-HEADSET 和 SKU-TEE 哪个好","还有几件"],"expect":"no_stock_guess"}

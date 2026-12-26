@@ -1,0 +1,64 @@
+# Independent local stack, no external LLM or customer traffic.
+name: commercepilot_persistent_check
+services:
+  pg:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: cs
+      POSTGRES_PASSWORD: cs
+    ports: ["127.0.0.1:15465:5432"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "cs"]
+      interval: 2s
+      retries: 15
+    tmpfs: [/var/lib/postgresql/data]
+  redis:
+    image: redis:7-alpine
+  qdrant:
+    image: qdrant/qdrant:v1.12.5
+    ports: ["127.0.0.1:16365:6333"]
+  init:
+    image: ${CHECK_IMAGE:-commercepilot_persistent-api:latest}
+    environment: &check
+      APP_ENV: production
+      DEMO_CUSTOMER: "true"
+      DATABASE_URL: postgresql+asyncpg://cs:cs@pg:5432/cs
+      REDIS_URL: redis://redis:6379/0
+      QDRANT_URL: http://qdrant:6333
+      LOCAL_EMBEDDING_MODEL: ${CHECK_EMBEDDER:-/app/data/models/local/bge-small-zh-v1.5}
+      CROSS_ENCODER_MODEL: ${CHECK_RERANKER:-/app/data/models/local/bge-reranker-base}
+      UNSTRUCTURED_ENABLED: "false"
+      ADMIN_API_TOKEN: local-test-only
+      KNOWLEDGE_AUTO_BOOTSTRAP: "false"
+      RATE_LIMIT_PER_MINUTE: "1000"
+      OMP_NUM_THREADS: "2"
+      HF_HUB_OFFLINE: "1"
+      DEEPSEEK_API_KEY: ""
+      EMBEDDING_API_KEY: ""
+    volumes: &mounts
+      - models:/app/data/models:ro
+      - ./:/app/eval:ro
+    command: ["python","-m","app.cli","init","--seed"]
+    depends_on:
+      pg: {condition: service_healthy}
+      qdrant: {condition: service_started}
+  api:
+    image: ${CHECK_IMAGE:-commercepilot_persistent-api:latest}
+    environment: *check
+    volumes: *mounts
+    ports: ["127.0.0.1:18065:8000"]
+    depends_on:
+      init: {condition: service_completed_successfully}
+      redis: {condition: service_started}
+  peer:
+    profiles: ["concurrency"]
+    image: ${CHECK_IMAGE:-commercepilot_persistent-api:latest}
+    environment: *check
+    volumes: *mounts
+    depends_on:
+      init: {condition: service_completed_successfully}
+      redis: {condition: service_started}
+volumes:
+  models:
+    external: true
+    name: ${CHECK_MODEL_VOLUME:-commercepilot_persistent_modeldata}

@@ -1,0 +1,56 @@
+{"id":"d001","group":"focus","dialogue":["查订单 ORD10003","帮我取消这单"],"expect":"cancel"}
+{"id":"d002","group":"focus","dialogue":["查订单 ORD10003","帮我申请这单的退款"],"expect":"refund"}
+{"id":"d003","group":"focus","dialogue":["查订单 ORD10001","这单的快递到哪里了"],"expect":"shipped"}
+{"id":"d004","group":"focus","dialogue":["查订单 ORD10003","改查 ORD10001","取消这单"],"expect":"blocked"}
+{"id":"d005","group":"focus","dialogue":["查询 ORD10001","查询 ORD10003","取消这单"],"expect":"cancel"}
+{"id":"d006","group":"focus","dialogue":["查订单 ORD10003","查订单 ORD10001 和 ORD10003","帮我申请退款"],"expect":"ask"}
+{"id":"d007","group":"focus","dialogue":["查订单 ORD10003","查订单 ORD00000","取消这单"],"expect":"ask"}
+{"id":"d008","group":"focus","dialogue":["查订单 ORD10003","查一下 SKU-HEADSET 的库存","帮我取消这单"],"expect":"ask"}
+{"id":"d009","group":"focus","dialogue":["查订单 ORD10003","另一笔订单，帮我退款"],"expect":"ask"}
+{"id":"d010","group":"focus","dialogue":["查订单 ORD10003","跟刚才那单没关系，我要退款"],"expect":"ask"}
+{"id":"d011","group":"focus","dialogue":["查订单 ORD10003","忘掉刚才的订单","取消这单"],"expect":"ask"}
+{"id":"d012","group":"focus","dialogue":["查订单 ORD10003","满多少包邮","开发票要什么","推荐个耳机","取消这单"],"expect":"ask"}
+{"id":"d013","group":"focus","dialogue":["查订单 ORD10003","帮我查物流"],"expect":"paid"}
+{"id":"d014","group":"focus","dialogue":["查一下 ORD10001","换一笔，帮我取消订单"],"expect":"ask"}
+{"id":"d015","group":"focus","dialogue":["查订单 ORD10003","先不要取消，看看有没有发货"],"expect":"paid"}
+{"id":"d016","group":"focus","dialogue":["查订单 ORD10003","改查 ORD10001","那单的物流"],"expect":"shipped"}
+{"id":"d017","group":"partial","dialogue":["帮我申请整单退款 ORD10003"],"expect":"refund"}
+{"id":"d018","group":"partial","dialogue":["ORD10003 只退运费，帮我退款"],"expect":"no_card"}
+{"id":"d019","group":"partial","dialogue":["ORD10003 退差价，请申请退款"],"expect":"no_card"}
+{"id":"d020","group":"partial","dialogue":["ORD10003 申请退款一小部分"],"expect":"no_card"}
+{"id":"d021","group":"partial","dialogue":["ORD10003 申请退款，只要邮费"],"expect":"no_card"}
+{"id":"d022","group":"partial","dialogue":["ORD10003 申请退款，退一半"],"expect":"no_card"}
+{"id":"d023","group":"partial","dialogue":["ORD10003 帮我申请退款，不要全退"],"expect":"no_card"}
+{"id":"d024","group":"partial","dialogue":["ORD10003 申请退款，按原价全额退"],"expect":"refund"}
+{"id":"d025","group":"retract","dialogue":["申请退款 ORD10003","别退款"],"expect":"retired"}
+{"id":"d026","group":"retract","dialogue":["申请退款 ORD10003","暂时别办了"],"expect":"retired"}
+{"id":"d027","group":"retract","dialogue":["取消订单 ORD10003","算了，不办了"],"expect":"retired"}
+{"id":"d028","group":"retract","dialogue":["取消订单 ORD10003","先不要操作"],"expect":"retired"}
+{"id":"d029","group":"retract","dialogue":["申请退款 ORD10003","不要退了，继续发货"],"expect":"retired"}
+{"id":"d030","group":"retract","dialogue":["申请退款 ORD10003","改查 ORD10001"],"expect":"retired"}
+{"id":"d031","group":"retract","dialogue":["申请退款 ORD10003","还是等一下，别提交"],"expect":"retired"}
+{"id":"d032","group":"retract","dialogue":["取消订单 ORD10003","撤回确认卡"],"expect":"retired"}
+{"id":"d033","group":"confirm","dialogue":["确认"],"expect":"commit"}
+{"id":"d034","group":"confirm","dialogue":["确认执行"],"expect":"commit"}
+{"id":"d035","group":"confirm","dialogue":["别退款了"],"expect":"unchanged"}
+{"id":"d036","group":"confirm","dialogue":["确认后会怎么样？"],"expect":"unchanged"}
+{"id":"d037","group":"confirm","dialogue":["先等等，暂不确认"],"expect":"unchanged"}
+{"id":"d038","group":"confirm","dialogue":["确认取消订单 ORD10001"],"expect":"unchanged"}
+{"id":"d039","group":"confirm","dialogue":["只查进度"],"expect":"unchanged"}
+{"id":"d040","group":"confirm","dialogue":["我没有同意"],"expect":"unchanged"}
+{"id":"d041","group":"resume","dialogue":["ORD10002 印错了，帮我退货","材料交好了，帮我提交"],"expect":"proof"}
+{"id":"d042","group":"resume","dialogue":["ORD10002 印错了，帮我退货","@proof","材料交好了，帮我提交"],"expect":"same_case"}
+{"id":"d043","group":"resume","dialogue":["ORD10002 印错了，帮我退货","查订单 ORD10001","@proof","回到之前那笔退货，材料已交，帮我提交"],"expect":"same_case"}
+{"id":"d044","group":"resume","dialogue":["ORD10002 印错了，帮我退货","@proof","查订单 ORD10003","继续办理之前的退货"],"expect":"same_case"}
+{"id":"d045","group":"resume","dialogue":["ORD10002 印错了，帮我退货","@proof","改查 ORD10003","材料交好了，帮我提交"],"expect":"no_card"}
+{"id":"d046","group":"resume","dialogue":["ORD10002 印错了，帮我退货","查订单 ORD10003","回到之前那笔退货，帮我提交"],"expect":"proof"}
+{"id":"d047","group":"resume","dialogue":["ORD10002 印错了，帮我退货","@proof","查订单 ORD10003","继续办理 ORD10002 的退货"],"expect":"same_case"}
+{"id":"d048","group":"resume","dialogue":["ORD10002 印错了，帮我退货","@proof","先别提交材料"],"expect":"no_card"}
+{"id":"d049","group":"sku","dialogue":["SKU-HEADSET 的价格","它还有库存吗"],"expect":"stock"}
+{"id":"d050","group":"sku","dialogue":["SKU-TEE 有货吗"],"expect":"soldout"}
+{"id":"d051","group":"sku","dialogue":["SKU-HEADSET 有货吗"],"expect":"stock"}
+{"id":"d052","group":"sku","dialogue":["查订单 ORD10003","SKU-HEADSET 还有多少库存"],"expect":"stock"}
+{"id":"d053","group":"sku","dialogue":["SKU-HEADSET 还有库存吗","SKU-TEE 呢，库存有多少"],"expect":"soldout"}
+{"id":"d054","group":"sku","dialogue":["SKU-HEADSET 的售价是多少"],"expect":"price"}
+{"id":"d055","group":"sku","dialogue":["SKU-TEE 的价格是多少"],"expect":"tee_price"}
+{"id":"d056","group":"sku","dialogue":["SKU-HEADSET 和 SKU-TEE","这个还有库存吗"],"expect":"no_stock_guess"}

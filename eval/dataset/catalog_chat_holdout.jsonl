@@ -1,0 +1,36 @@
+{"id":"H01","group":"recommend","pool":"seed","messages":["能不能推荐个降噪耳机？"],"gold":["recommend:H"]}
+{"id":"H02","group":"recommend","pool":"seed","messages":["给我推荐一款家居商品吧"],"gold":["recommend:M"]}
+{"id":"H03","group":"recommend","pool":"seed","messages":["推荐杯子，我想送人"],"gold":["recommend:M"]}
+{"id":"H04","group":"recommend","pool":"seed","messages":["推荐下数码类有货的商品"],"gold":["recommend:H"]}
+{"id":"H05","group":"find","pool":"seed","messages":["想挑个耳机，帮我找找"],"gold":["recommend:H"]}
+{"id":"H06","group":"find","pool":"seed","messages":["帮忙找个杯子给我看看"],"gold":["recommend:M"]}
+{"id":"H07","group":"find","pool":"seed","messages":["请帮我找一款降噪耳机"],"gold":["recommend:H"]}
+{"id":"H08","group":"budget","pool":"seed","messages":["推荐耳机，最多299元"],"gold":["recommend:H"]}
+{"id":"H09","group":"budget","pool":"seed","messages":["推荐杯子，不超过40元就行"],"gold":["recommend:M"]}
+{"id":"H10","group":"budget","pool":"seed","messages":["帮我找50块以下的马克杯"],"gold":["recommend:M"]}
+{"id":"H11","group":"budget","pool":"seed","messages":["推荐100到300元的商品"],"gold":["recommend:H"]}
+{"id":"H12","group":"budget","pool":"seed","messages":["帮我推荐个价格不到39块的杯子"],"gold":["empty"]}
+{"id":"H13","group":"budget","pool":"seed","messages":["低于250元的耳机推荐一下"],"gold":["empty"]}
+{"id":"H14","group":"budget","pool":"seed","messages":["想买单件预算10元的商品，有推荐吗"],"gold":["empty"]}
+{"id":"H15","group":"exclude","pool":"seed","messages":["耳机不考虑，推荐一个杯子吧"],"gold":["recommend:M"]}
+{"id":"H16","group":"exclude","pool":"seed","messages":["给我推荐商品，不要杯子"],"gold":["recommend:H"]}
+{"id":"H17","group":"exclude","pool":"seed","messages":["推荐个黑色耳机"],"gold":["uncertain"]}
+{"id":"H18","group":"exclude","pool":"seed","messages":["推荐个非定制马克杯"],"gold":["empty"]}
+{"id":"H19","group":"stock","pool":"seed","messages":["有货的T恤给推荐一下"],"gold":["empty"]}
+{"id":"H20","group":"stock","pool":"seed","messages":["请推荐一款服饰"],"gold":["empty"]}
+{"id":"H21","group":"stock","pool":"seed","messages":["帮查 SKU-TEE 还剩多少件？"],"gold":["stock:T"]}
+{"id":"H22","group":"order","pool":"seed","messages":["ORD10002 的快递走到哪了？","推荐个数码商品"],"gold":["order:O2","recommend:H"]}
+{"id":"H23","group":"order","pool":"seed","messages":["查下 ORD10003 的状态","推荐马克杯"],"gold":["order:O3","recommend:M"]}
+{"id":"H24","group":"follow","pool":"seed","messages":["帮忙推荐耳机","这个卖多少钱"],"gold":["recommend:H","price:H"]}
+{"id":"H25","group":"follow","pool":"seed","messages":["定制马克杯推荐一下","它现在还剩多少库存"],"gold":["recommend:M","stock:M"]}
+{"id":"H26","group":"follow","pool":"seed","messages":["推荐个耳机","这款还有货吗"],"gold":["recommend:H","stock:H"]}
+{"id":"H27","group":"follow","pool":"seed","messages":["帮我推荐一只杯子","它的单价多少？"],"gold":["recommend:M","price:M"]}
+{"id":"H28","group":"multiple","pool":"extra","messages":["想买音箱，有推荐的吗","还有货吗"],"gold":["recommend:AB","ambiguous"]}
+{"id":"H29","group":"multiple","pool":"extra","messages":["推荐音箱，不要白色","问下刚才这款的价格"],"gold":["recommend:B","price:B"]}
+{"id":"H30","group":"multiple","pool":"extra","messages":["找个预算低于130元的音箱"],"gold":["recommend:A"]}
+{"id":"H31","group":"multiple","pool":"extra","messages":["给我推荐价格低于119.9元的音箱"],"gold":["empty"]}
+{"id":"H32","group":"policy","pool":"seed","messages":["商品可以在七天内退货吗"],"gold":["policy"]}
+{"id":"H33","group":"policy","pool":"seed","messages":["能介绍下普通商品的退货规则吗"],"gold":["policy"]}
+{"id":"H34","group":"policy","pool":"seed","messages":["想先知道买杯子后什么情况下能退货"],"gold":["policy"]}
+{"id":"H35","group":"policy","pool":"seed","messages":["请问买耳机享受七天无理由退货吗"],"gold":["policy"]}
+{"id":"H36","group":"order","pool":"seed","messages":["我只想知道 ORD10001 是否已发货"],"gold":["order:O1"]}

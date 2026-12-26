@@ -10,7 +10,7 @@ from __future__ import annotations
 import re
 
 from app.core.enums import IntentLabel
-from app.core.task import ORDER, goals_for
+from app.core.task import goals_for, orders_in
 
 _GREETING_ONLY = re.compile(
     r"^(你好|您好|hi|hello|早上好|哈喽|哈喽客服)(，在吗|在吗)?[!！。.~]*$",
@@ -117,7 +117,7 @@ def high_precision_intent(query: str) -> IntentLabel | None:
         return IntentLabel.PRODUCT_CONSULT
     if "降噪耳机是" in text or "T恤是" in text or "定制杯可以" in text or "这款耳机" in text:
         return IntentLabel.PRODUCT_CONSULT
-    if any(token in text for token in _ORDER) or ORDER.search(text):
+    if any(token in text for token in _ORDER) or orders_in(text):
         if any(token in text for token in ("物流", "快递", "运单", "轨迹")):
             return IntentLabel.LOGISTICS
         return IntentLabel.ORDER_INQUIRY
@@ -131,3 +131,62 @@ def apply_intent_overlay(query: str, label: IntentLabel) -> tuple[IntentLabel, s
     if forced is None or forced == label:
         return label, None
     return forced, f"overlay:{forced.value}"
+
+
+# A domain keyword alone is poor evidence against a well-formed model answer.
+# In particular, an order number identifies the object, not the requested action.
+_POLICY_CUE = re.compile(
+    "发票|花呗|客服工作时间|积分怎么用|签收后怎么验货|拆封了还能退吗|预售什么时候发货|保修多久|运费谁出"
+)
+_TRANSACTION = re.compile("投诉|退款|退货|换货|取消|撤单|拒收|赔偿|人工|真人|转接|优惠券")
+_RELATED = {
+    IntentLabel.CHITCHAT,
+    IntentLabel.GREETING,
+    IntentLabel.FAQ_POLICY,
+    IntentLabel.COUPON,
+    IntentLabel.PRODUCT_CONSULT,
+}
+
+
+def selective_intent(query: str, label: IntentLabel) -> tuple[IntentLabel, str | None]:
+    """Resolve narrow, explicit conflicts. This does not authorize an action."""
+    override = high_precision_intent(query)
+    if not override or override == label:
+        return label, None
+    text = query.strip()
+    forced = override in {IntentLabel.OUT_OF_SCOPE, IntentLabel.HUMAN_HANDOFF, IntentLabel.GREETING}
+    if label == IntentLabel.OUT_OF_SCOPE:
+        return label, None
+    elif label == IntentLabel.HUMAN_HANDOFF:
+        forced = override == IntentLabel.OUT_OF_SCOPE
+    elif override == IntentLabel.CHITCHAT:
+        forced = label in {IntentLabel.GREETING, IntentLabel.FAQ_POLICY}
+    elif override == IntentLabel.ORDER_INQUIRY:
+        forced = (
+            label in {IntentLabel.LOGISTICS, IntentLabel.PRODUCT_CONSULT, IntentLabel.FAQ_POLICY}
+            and not _TRANSACTION.search(text)
+            and bool(re.search("送到了吗|有没有发货|订单状态|支付成功|订单现在", text))
+        )
+    elif override == IntentLabel.FAQ_POLICY:
+        forced = bool(
+            _POLICY_CUE.search(text)
+            and label in (_RELATED | {IntentLabel.RETURN_EXCHANGE})
+            and not orders_in(text)
+            and not _TRANSACTION.search(text)
+        )
+    elif override == IntentLabel.COMPLAINT:
+        forced = label in {IntentLabel.LOGISTICS, IntentLabel.ORDER_INQUIRY, IntentLabel.FAQ_POLICY}
+    elif override == IntentLabel.COUPON:
+        forced = label in _RELATED and bool(
+            re.search(r"(?<![A-Z0-9])NEW10(?![A-Z0-9])|优惠券|新客券|包邮券", text, re.I)
+        )
+    elif label == IntentLabel.FAQ_POLICY:
+        forced = (
+            override == IntentLabel.REFUND
+            and bool(re.search("退款进度|什么时候到账|退给我|申请退款", text))
+            or override == IntentLabel.RETURN_EXCHANGE
+            and bool(re.search("还能退吗|退货地址", text))
+        )
+    if forced:
+        return override, f"explicit:{override.value}"
+    return label, None

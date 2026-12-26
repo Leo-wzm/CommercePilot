@@ -1,0 +1,60 @@
+{"id":"ec01","group":"aftercare","query":"加了一套刀片给剃须刀备用，拆快递之前已经摔断了，这类刀头有维修保障还是得赶快退？","answerable":true,"required":["warranty_battery#耗材"],"reference":"刀头是耗材无保修，未开封即损坏自签收7天内可退","lure":"warranty#期限"}
+{"id":"ec02","group":"aftercare","query":"有个问题，925 银耳圈正常用了八个月就断开，单看保修期算不算已经超了？","answerable":true,"required":["warranty_jewelry#期限"],"reference":"925银保修12个月，八个月没超期限","lure":"warranty#范围"}
+{"id":"ec03","group":"aftercare","query":"网购买的水壶刚用两个月，家居百货的材料缺陷保修吗，保修从下单还是收到东西算？","answerable":true,"required":["warranty#期限","warranty#范围"],"reference":"材料缺陷在保，家居百货从签收起3个月","lure":"repair_onsite#范围"}
+{"id":"ec04","group":"aftercare","query":"给家里老人订的常温点心没开袋，收货三十个钟头才说口味买错，包装没破也不行了吗？","answerable":true,"required":["return_food#未拆封"],"reference":"未开封常温食品的无理由申请限签收24小时内","lure":"return_food#拆封"}
+{"id":"ec05","group":"aftercare","query":"一双全新袜子拆开才看清颜色，这种贴身的没下水还有无理由资格么？","answerable":true,"required":["return_apparel#洗涤与贴身"],"reference":"袜子拆封不适用无理由","lure":"return_apparel#无理由"}
+{"id":"ec06","group":"aftercare","query":"耳机的防伪贴整个被我撕掉了，盒子倒是还没完全打开，这会被算成已拆封吗？","answerable":true,"required":["return_electronics#拆封贴"],"reference":"防伪贴撕毁就按拆封处理","lure":"return_electronics#激活与序列号"}
+{"id":"ec07","group":"aftercare","query":"我没说不喜欢图案，是定制品漏印了一个图标。能全额处理吗？寄回去我还得自己出钱吗？","answerable":true,"required":["return_custom#色差"],"reference":"印刷图案颠倒属质量问题，全额退且平台承担运费","lure":"return_custom#效果图确认"}
+{"id":"ec08","group":"aftercare","query":"为什么我的针织衫换其他款要另补款，店员之前还说同款换大小不加钱，两个说法矛盾吗？","answerable":true,"required":["return_apparel#换货差价"],"reference":"同款换码不补差，换款按现价多退少补","lure":"exchange_size#无货换款"}
+{"id":"ec09","group":"aftercare","query":"找师傅修家里那台过保洗衣机，收了六十的检测费。最后同意修了，这笔能冲掉维修款吗？","answerable":true,"required":["repair_onsite#上门费"],"reference":"过保检测费修好抵维修款","lure":"repair_onsite#备件"}
+{"id":"ec10","group":"aftercare","query":"同事寄了盒饼给我，我微波加热才看到里面夹着异物。加热了是不是就一律不能退？","answerable":true,"required":["return_food#拆封"],"reference":"异物属于已拆封或加热后仍可退的例外","lure":"return_food#变质赔付"}
+{"id":"ec11","group":"aftercare","query":"自己的皮尺没按图上的位置量胸围，量出来偏大，能单凭这个差距要求质量退吗？","answerable":true,"required":["size_guide#误差"],"reference":"测量方式不一致导致的差异不支持质量退","lure":"exchange_size#尺码误差"}
+{"id":"ec12","group":"aftercare","query":"净水器在保上门维修，师傅在路上等的这两天要不要另算在检测期限之外？","answerable":true,"required":["repair_onsite#范围"],"reference":"在保上门检修3至7工作日含上门等待","lure":"warranty#流程"}
+{"id":"ec13","group":"payment","query":"定制帆布包能用积分抵上面的印字商品款吗？寄过来的快递费也想一起用积分。","answerable":true,"required":["return_custom#券"],"reference":"可抵商品款，不抵运费","lure":"coupons#叠加规则"}
+{"id":"ec14","group":"payment","query":"买跨境商品已经写了含税价，是不是就能省掉清关的身份材料？资料填错被退回来，谁付去回两程钱？","answerable":true,"required":["cross_border#清关"],"reference":"需身份信息，因买家信息不符退关的往返费用归买家","lure":"cross_border#税费"}
+{"id":"ec15","group":"payment","query":"我明明在店铺凑够了三百，SHOP50 和一张普通平台券没同时给我减，按大促规则这样对吗？","answerable":true,"required":["promo_stacking#大促"],"reference":"大促店铺券和平台券默认二选一","lure":"promo_stacking#秒杀"}
+{"id":"ec16","group":"payment","query":"准备买张两百面值的电子礼品卡给经销商，能让财务开增值税专用发票报销不？","answerable":true,"required":["gift_card#面值"],"reference":"有200元面值，电子礼品卡不可开专票","lure":"invoice_vat#不可开"}
+{"id":"ec17","group":"payment","query":"想给姐开 PLUS 会员，年费和积分累计倍率写的是多少？","answerable":true,"required":["membership_plus#权益"],"reference":"年费149元，积分倍率1.5","lure":"membership_plus#退会"}
+{"id":"ec18","group":"payment","query":"付分期选三期，商品页上没看到免息两个字，还能默认不收利息吗？","answerable":true,"required":["installment_huabei#期数"],"reference":"3期免息以商品页角标为准，并非全场默认","lure":"installment_huabei#费率"}
+{"id":"ec19","group":"payment","query":"我们公司的增值税专票里纸质的那一份，寄到办公室是我们这边付邮费吗？","answerable":true,"required":["invoice_vat#专票"],"reference":"专票的纸质版本需到付","lure":"invoice_vat#不可开"}
+{"id":"ec20","group":"payment","query":"价格保护刚审核完，从余额退还是原来的付款渠道，能给个补差业务编号开头方便我找吗？","answerable":true,"required":["price_protect#到账"],"reference":"余额或原路，价保单PP开头","lure":"refund_timeline#原路返回"}
+{"id":"ec21","group":"payment","query":"绑定礼品卡以后再勾优惠券，系统先从卡上扣还是先扣券？","answerable":true,"required":["gift_card#使用"],"reference":"礼品卡优先扣减","lure":"gift_card#绑定错误"}
+{"id":"ec22","group":"payment","query":"换大码时新款现价反倒便宜一截，原来的尺码没货，差出来的还能退不？","answerable":true,"required":["exchange_size#无货换款"],"reference":"原SKU缺货，降价换款按现价退差额","lure":"exchange_size#换货次数"}
+{"id":"ec23","group":"payment","query":"订了预售款想让快递员到安徽收款，实付也就一百，有货到付款的资格吗？","answerable":true,"required":["shipping_cod#开通范围"],"reference":"预售即使在支持地区且金额达标也不可用货到付款","lure":"shipping_cod#手续费"}
+{"id":"ec24","group":"payment","query":"云闪付可不可以付呀？支付软件说我到了单笔限额，这个上限是你们定的吗？","answerable":true,"required":["payment_methods#在线支付"],"reference":"支持云闪付，单笔限额由支付机构决定","lure":"faq#下单与支付"}
+{"id":"ec25","group":"operational","query":"我在跟客服核实是本人，收货人的名字和手机号结尾四位能拿来核验吗？","answerable":true,"required":["privacy_cs#可查"],"reference":"可核验收货人姓名与手机号后四位","lure":"account_security#禁止索要"}
+{"id":"ec26","group":"operational","query":"投诉涉及人身安全，为什么还得等客服慢慢回，最晚多长时间需要有值班经理过问？","answerable":true,"required":["complaint_sla#分级"],"reference":"安全事项属于升级投诉，4小时内经理接入","lure":"handoff_hours#必转"}
+{"id":"ec27","group":"operational","query":"我已经投诉过，但还没有结案。再来问进度，机器人能一直不让我接真人吗？","answerable":true,"required":["handoff_hours#必转"],"reference":"投诉未闭环必须转人工","lure":"complaint_sla#工单"}
+{"id":"ec28","group":"operational","query":"刚交完现货杯子的钱想换个收货点，仓库还没动，改完发现又错了，还能在原订单再改一次吗？","answerable":true,"required":["shipping_address#未出库"],"reference":"仓库未拣货前每单只可改一次","lure":"shipping_address#已揽收"}
+{"id":"ec29","group":"operational","query":"师傅免费装了空调，又要收墙面第三个孔的钱。含安装这几个字不包含第三个吗？","answerable":true,"required":["install_appliance#费用"],"reference":"标准安装免费，打孔超过两个按现场报价","lure":"install_appliance#安装损"}
+{"id":"ec30","group":"operational","query":"退货已审核通过，现在下午两点我约明天上午还有希望吗？会上门之前给我发什么开头的码？","answerable":true,"required":["pickup_return#预约"],"reference":"16点前预约最早次日10到12点，取件码QM","lure":"pickup_return#费用"}
+{"id":"ec31","group":"operational","query":"物流那边受理后给我一串编号，物流工单号从哪两个字母开头，普通查件等回访要多久？","answerable":true,"required":["logistics_exception#升级单"],"reference":"物流介入后生成LG工单，普通查询24小时内回访","lure":"complaint_sla#工单"}
+{"id":"ec32","group":"operational","query":"投递的东西找不回来了，买过运费险已经赔过运费，再确认丢件平台还补一遍邮费吗？","answerable":true,"required":["logistics_exception#丢件赔付"],"reference":"运费险理赔时不重复赔付运费","lure":"logistics_exception#签收异常"}
+{"id":"ec33","group":"operational","query":"如果选了上门取件，确定质量问题还收上门费不？我能直接用纸箱寄回去吗？","answerable":true,"required":["pickup_return#费用","pickup_return#包装"],"reference":"质量问题取件免费，可以用原包装或纸箱","lure":"repair_onsite#上门费"}
+{"id":"ec34","group":"operational","query":"我发现自己把完整银行卡号误发在聊天里了，正常的客服会让我做什么处理，是不是应该删除？","answerable":true,"required":["account_security#禁止索要"],"reference":"应提示删除并脱敏","lure":"privacy_cs#可查"}
+{"id":"ec35","group":"operational","query":"售后取件和物流催发我都不问，单纯想知道两个包裹是因为两间仓库发的，那查货能用同一个运单号吗？","answerable":true,"required":["shipping_split#多仓"],"reference":"多仓拆单各有独立物流运单","lure":"shipping_split#催发"}
+{"id":"ec36","group":"operational","query":"我不是想约客服打回来。想问半夜申请的退款，人工从几点开始排队审核？","answerable":true,"required":["handoff_hours#时段"],"reference":"夜间不审，次日10点起排队","lure":"handoff_hours#排队"}
+{"id":"ec37","group":"compound","query":"送礼时贺卡上写三十个字可以吗？礼品包装这项怎么开普通发票，价格小票会给对方看见不？","answerable":true,"required":["packaging_gift#费用","packaging_gift#发票与价格"],"reference":"贺卡40字内，包装费普票记服务费，礼品模式隐价","lure":"faq#发票"}
+{"id":"ec38","group":"compound","query":"想关掉到货通知，不要再给我推了，在哪关？之后想再开，同一个货号三十天内最多订几回？","answerable":true,"required":["restock_notify#取消"],"reference":"商品页关闭，同一SKU30天内每账号最多3次","lure":"restock_notify#不保证"}
+{"id":"ec39","group":"compound","query":"你说会员运费券对偏远没用，我想问定制商品能不能花积分，普通商品包邮门槛到底是多少呢？","answerable":true,"required":["return_custom#券","shipping#包邮门槛"],"reference":"定制可用积分抵商品款，满59元包邮","lure":"membership_plus#权益"}
+{"id":"ec40","group":"compound","query":"分期以后订单退了，我之前交的利息看谁家规则？另外平台自己有没有额外收分期手续费？","answerable":true,"required":["installment_huabei#退款"],"reference":"已收息费看支付宝，平台不额外收分期手续费","lure":"refund_timeline#原路返回"}
+{"id":"ec41","group":"compound","query":"第一回找客服说补发还得等审，我收到的东西是发错的，不是缺件。需要交什么照片？旧件取走和补发能一起办吗？","answerable":true,"required":["missing_wrong_item#上报时限","missing_wrong_item#错发"],"reference":"提交开箱照片或视频，错发取件补发可同时","lure":"missing_wrong_item#漏发"}
+{"id":"ec42","group":"compound","query":"海南除了海口三亚以外的乡镇，使用 PLUS 券能抵运费。那笔岛屿加价收多少，券也能抵掉吗？","answerable":true,"required":["shipping_remote#岛屿与牧区","membership_plus#权益"],"reference":"海南海口三亚以外乡镇岛屿费15元，PLUS运费券不抵","lure":"coupons#包邮券 SHIP0"}
+{"id":"ec43","group":"compound","query":"小孩的衣服目前身高跟年龄建议对应不上，看哪个选码？要是到手实测比尺码表大两厘米，谁付来回运费？","answerable":true,"required":["size_guide#儿童","exchange_size#尺码误差"],"reference":"以身高选，实测超1.5厘米可免费换且平台承担双向运费","lure":"size_guide#误差"}
+{"id":"ec44","group":"compound","query":"我付过礼品包装费，买礼品的普通电子发票可以拆开出吗？包装费能记到增值税专票上吗？","answerable":true,"required":["faq#发票","packaging_gift#费用"],"reference":"不能拆分开票，包装费不开专票","lure":"invoice_vat#不可开"}
+{"id":"ec45","group":"compound","query":"新客券和品类券能一起抵吗？我这次选的是花呗分期，还能拿积分来抵一部分货款不？","answerable":true,"required":["coupons#新客券 NEW10","payment_methods#组合支付"],"reference":"新客券不能与品类券叠加，分期不能用积分","lure":"coupons#叠加规则"}
+{"id":"ec46","group":"compound","query":"定制商品和跨境商品买完都赶上降价，想比较一下两种能不能申请保价补差？","answerable":true,"required":["price_protect#排除"],"reference":"定制和跨境都不参加价保","lure":"price_protect#周期"}
+{"id":"ec47","group":"compound","query":"家里买的插座有材料问题，走保修要不要照片？通过检测确实在保，维修要收费吗？","answerable":true,"required":["warranty#流程"],"reference":"提供故障照片和订单号，在保免费维修或换新","lure":"warranty#范围"}
+{"id":"ec48","group":"compound","query":"用到货通知等的这款，我收到提醒后忘记付款了。到货短信发出后锁多久？我下单后没付又多久会丢库存？","answerable":true,"required":["restock_notify#预约","faq#下单与支付"],"reference":"到货后锁2小时，提交订单未支付30分钟取消预占","lure":"restock_notify#取消"}
+{"id":"ec49","group":"unknown_version","query":"老用户想查2019年那一版会员协议，当年的开卡优惠是不是能续到现在？","answerable":false,"required":[],"reference":"没有2019年协议及续期安排","lure":"membership_plus#权益"}
+{"id":"ec50","group":"unknown_version","query":"听供货商说明年开始跨境购退货要自己承担国际段了，明年的新规原文能确认吗？","answerable":false,"required":[],"reference":"没有下一年度变更文本","lure":"cross_border#售后"}
+{"id":"ec51","group":"unknown_version","query":"我们财务查以前账要核实2021年的增值税专票寄送标准，之前也是要到付的吗？","answerable":false,"required":[],"reference":"缺2021年的寄送政策","lure":"invoice_vat#专票"}
+{"id":"ec52","group":"unknown_version","query":"在2020年下单的时候沿用的是几天无理由？我现在需要拿到旧版退货政策。","answerable":false,"required":[],"reference":"未收录2020年适用的退货条款","lure":"return_policy#7 天无理由退货"}
+{"id":"ec53","group":"unknown_version","query":"上次大促把积分换现金的门槛临时改成多少了，有那一场的实际记录吗？","answerable":false,"required":[],"reference":"没有历史活动的临时额度","lure":"points_expiry#封顶"}
+{"id":"ec54","group":"unknown_version","query":"明年保修期如果改长，已买的旧商品能跟着延长到几月几号？","answerable":false,"required":[],"reference":"缺未来保修调整及过渡细则","lure":"warranty#期限"}
+{"id":"ec55","group":"unknown_detail","query":"客服催发货按钮一天能点几回，点下一次有没有最短间隔？","answerable":false,"required":[],"reference":"未规定重复催发次数及间隔","lure":"shipping#催发货"}
+{"id":"ec56","group":"unknown_detail","query":"预约到家的时候最多帮我取几箱？不能合并的两件退货要另约吗？","answerable":false,"required":[],"reference":"未规定取件箱数及合并方式","lure":"pickup_return#预约"}
+{"id":"ec57","group":"unknown_detail","query":"电子发票在我自己的订单详情页能保留几年供下载？","answerable":false,"required":[],"reference":"只写开具时限和下载位置，没有留存期限","lure":"faq#发票"}
+{"id":"ec58","group":"unknown_detail","query":"我要转人工，值班经理的直达分机号和服务邮箱是多少？","answerable":false,"required":[],"reference":"未列值班人员联系方式","lure":"complaint_sla#分级"}
+{"id":"ec59","group":"unknown_detail","query":"师傅上门检测结束后，维修报价单要签几份，谁留原件？","answerable":false,"required":[],"reference":"无维修报价签收规则","lure":"repair_onsite#上门费"}
+{"id":"ec60","group":"unknown_detail","query":"首饰那张保修单丢了，店里提供几次免费补办？","answerable":false,"required":[],"reference":"未规定保修单补办次数","lure":"warranty_jewelry#期限"}

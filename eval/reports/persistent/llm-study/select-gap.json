@@ -1,0 +1,26 @@
+{
+  "model": {
+    "model": "Qwen3-1.7B",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "dtype": "float32",
+    "decode": "greedy,no_thinking",
+    "batch_size": 6,
+    "manifest": {
+      "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+      "configuration.json": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    },
+    "decode_wall_seconds": 325.71,
+    "max_new_tokens": 36
+  },
+  "sources": {
+    "gap-input.jsonl": "6cf8aa2a80cd1c7387a52e0a5f6328ebafc12694fd7735eb4fd8225574866fd9"
+  },
+  "output": "10e9e32b997a76dbced468aadb2941f0e3388e5324477ac36784353d84eb0c93",
+  "elapsed": 344.03,
+  "n": 120,
+  "valid": 120
+}

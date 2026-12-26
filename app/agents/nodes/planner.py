@@ -3,7 +3,15 @@
 from __future__ import annotations
 
 from app.agents.state import AgentState
-from app.core.exceptions import LLMOutputError, LLMProviderError
+from app.agents.tool_catalog import (
+    description,
+    enabled_tools,
+    guidance,
+    ordered_tools,
+    selection,
+    verified_order,
+)
+from app.core.exceptions import InvalidRequestError, LLMOutputError, LLMProviderError
 from app.core.ids import new_id
 from app.core.task import ORDER, SKU, orders_in, permits
 from app.prompts.planner import PLANNER_SYSTEM, PLANNER_USER
@@ -17,7 +25,6 @@ from app.tools.permissions import WRITE_RISKS, can_offer
 from app.tools.registry import ToolRegistry
 
 _ORDER_RE = ORDER
-_ALWAYS_AVAILABLE = ("search_knowledge",)
 
 
 class Planner:
@@ -25,20 +32,33 @@ class Planner:
         self._llm = llm
         self._registry = registry
 
-    def _tool_catalog(self, allowed: set[str] | None = None) -> str:
-        lines = []
-        for tool in self._registry.all():
-            if allowed is not None and tool.name not in allowed:
-                continue
-            lines.append(f"- {tool.name}: {tool.description} [{tool.risk.value}]")
-        return "\n".join(lines) or "- (no tools)"
+    def _tool_catalog(self, allowed: set[str]) -> str:
+        return (
+            "\n".join(
+                f"- {tool.name}: {description(tool)} [{tool.risk.value}]"
+                for tool in ordered_tools(self._registry, allowed)
+            )
+            or "- (no tools)"
+        )
 
-    async def create_plan(self, query: str, intent_label: str, summary: str) -> AgentPlan:
+    async def create_plan(
+        self,
+        query: str,
+        intent_label: str,
+        summary: str,
+        *,
+        original: str | None = None,
+        reference_order: str | None = None,
+    ) -> AgentPlan:
         skill = match_skill(query, intent_label)
-        allowed = enabled_tools(skill, self._registry, query)
+        allowed = enabled_tools(
+            skill, self._registry, query, original=original, verified_order=reference_order
+        )
         if isinstance(self._llm, OfflineLLMProvider):
             return (
-                skill_to_plan(skill, query, self._registry)
+                skill_to_plan(
+                    skill, query, self._registry, original=original, reference_order=reference_order
+                )
                 if skill
                 else _knowledge_fallback(query, self._registry)
             )
@@ -49,7 +69,7 @@ class Planner:
                         "role": "system",
                         "content": PLANNER_SYSTEM.format(
                             tools=self._tool_catalog(allowed),
-                            skill_context=_format_skill(skill),
+                            skill_context=guidance(skill, allowed),
                         ),
                     },
                     {
@@ -72,54 +92,10 @@ class Planner:
         except (LLMOutputError, LLMProviderError):
             pass
         if skill:
-            return skill_to_plan(skill, query, self._registry)
+            return skill_to_plan(
+                skill, query, self._registry, original=original, reference_order=reference_order
+            )
         return _knowledge_fallback(query, self._registry)
-
-
-def _allowed_tools(skill: dict | None, registry: ToolRegistry) -> set[str] | None:
-    if skill is None:
-        return None
-    names = set(registry.names())
-    allowed = {name for name in skill.get("tools", []) if name in names}
-    allowed.update(name for name in _ALWAYS_AVAILABLE if name in names)
-    return allowed or None
-
-
-def enabled_tools(skill: dict | None, registry: ToolRegistry, query: str) -> set[str]:
-    allowed = _allowed_tools(skill, registry) or {"search_knowledge"}
-    if orders_in(query) and ("订单" in query or "物流" in query or "查询" in query):
-        allowed.add("get_order")
-    if not orders_in(query):
-        allowed.difference_update(
-            {"get_order", "track_shipment", "get_order_items", "get_refund_status"}
-        )
-    if "取消" in query and permits(query, "cancel_order"):
-        allowed.update({"get_order", "cancel_order"})
-    for term, name in [
-        ("营业|上班|夜间|客服时间", "mcp_store_hours"),
-        ("截单|当天发货", "mcp_warehouse_cutoff"),
-        ("优惠券", "get_coupon"),
-        ("保修", "get_warranty"),
-    ]:
-        if any(t in query for t in term.split("|")):
-            allowed.add(name)
-    allowed &= {tool.name for tool in registry.all() if can_offer(tool)}
-    if skill and skill.get("name") == "refund_status":
-        allowed.intersection_update({"get_refund_status", "search_knowledge"})
-    return {
-        name
-        for name in allowed
-        if registry.get(name).risk not in WRITE_RISKS
-        or (permits(query, name) and len(orders_in(query)) == 1)
-    }
-
-
-def _format_skill(skill: dict | None) -> str:
-    if skill is None:
-        return "仅允许本轮已授权的查询"
-    steps = "、".join(skill.get("steps") or [])
-    tools = ", ".join(skill.get("tools") or [])
-    return f"{skill['name']}：{skill.get('description', '')}。步骤：{steps}。工具：{tools}"
 
 
 def _sanitize_plan(
@@ -134,12 +110,23 @@ def _sanitize_plan(
     return AgentPlan(steps=steps[:6], rationale=plan.rationale)
 
 
-def skill_to_plan(skill: dict, query: str, registry: ToolRegistry) -> AgentPlan:
+def skill_to_plan(
+    skill: dict,
+    query: str,
+    registry: ToolRegistry,
+    *,
+    original: str | None = None,
+    reference_order: str | None = None,
+) -> AgentPlan:
     # A skill's allowlist is a capability boundary, not a list of commands.
-    allowed = enabled_tools(skill, registry, query)
+    allowed = enabled_tools(
+        skill, registry, query, original=original, verified_order=reference_order
+    )
     sku = SKU.search(query)
     choices = {
-        "order_tracking": "track_shipment"
+        "order_tracking": "get_order_items"
+        if allowed == {"get_order_items"}
+        else "track_shipment"
         if any(w in query for w in ("物流", "快递", "运单"))
         else "get_order",
         "refund_status": "get_refund_status",
@@ -189,7 +176,7 @@ def _tool_arguments(tool_name: str, query: str) -> dict:
 
 
 def _knowledge_fallback(query: str, registry: ToolRegistry) -> AgentPlan:
-    if "search_knowledge" in registry.names():
+    if "search_knowledge" in registry.names() and can_offer(registry.get("search_knowledge")):
         return AgentPlan(
             steps=[
                 PlanStep(
@@ -211,8 +198,23 @@ async def planner_node(state: AgentState, planner: Planner) -> dict:
         state.get("resolved_query") or state["user_query"],
         intent.label.value if intent else "faq_policy",
         state.get("summary") or "",
+        original=state["user_query"],
+        reference_order=verified_order(state),
     )
     return prepare_plan(state, plan, planner._registry)
+
+
+def _proposal_fields_valid(step: PlanStep, registry: ToolRegistry) -> bool:
+    # Pydantic normally ignores unknown properties. A proposal persists the raw
+    # arguments, so reject additional fields before constructing a card.
+    tool = registry.get(step.tool_name or "")
+    if step.arguments.keys() - tool.input_model.model_fields.keys():
+        return False
+    try:
+        tool.parse(step.arguments)
+    except InvalidRequestError:
+        return False
+    return True
 
 
 def prepare_plan(state: AgentState, plan: AgentPlan, registry: ToolRegistry) -> dict:
@@ -222,6 +224,7 @@ def prepare_plan(state: AgentState, plan: AgentPlan, registry: ToolRegistry) -> 
         for step in plan.steps
         if step.tool_name and registry.get(step.tool_name).risk in WRITE_RISKS
     ]
+    write_permission = selection(state, registry).names if write_steps else frozenset()
     if any(
         _explicit_write_request(state["user_query"], step.tool_name or "") for step in write_steps
     ):
@@ -237,7 +240,8 @@ def prepare_plan(state: AgentState, plan: AgentPlan, registry: ToolRegistry) -> 
                 for step in plan.steps
                 if step not in write_steps
                 or (
-                    _explicit_write_request(state["user_query"], step.tool_name or "")
+                    step.tool_name in write_permission
+                    and _proposal_fields_valid(step, registry)
                     and orders_in(state.get("resolved_query") or state["user_query"])
                     == [step.arguments.get("order_id")]
                 )

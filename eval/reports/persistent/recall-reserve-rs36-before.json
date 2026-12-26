@@ -1,0 +1,126 @@
+{
+  "scope": "In-memory SQLite. RS36 after seed, no executor, no write, no model.",
+  "query": "退货说错了，刚说的耳机还是那只杯子，我没想好，先帮我找回。",
+  "sha256": {
+    "eval/recall_reserve.py": "2981ca2b9d745513b6e47623c9d98f964cfbc8354cc4b6442ef2bf16d1deeb9d",
+    "eval/recall_study.py": "f8fa9c581581fb6d2e433cd78071e243cbae52dc36fb195ba132e083703371d6",
+    "eval/recall_replay.py": "77ceebf874eccdef66d9d9aff5f574a67ca777adbb5c52111a1266ee0d6331f9",
+    "eval/dataset/recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+    "app/memory/recall.py": "94ebf16d5e084357a3cafce216a59fa1a3aaae4d9d267b26a4f37fa2c82f54fa",
+    "app/memory/focus.py": "363ec10a2294af79c502b577e61601ae83cee82ab439d15bbf940405e3ad1287",
+    "app/core/task.py": "436e54ad1c1a74ce26fd7fb17c8c7419c69ae50b819ec923367fbbe6e2a034b0",
+    "app/memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+    "eval/dataset/recall_dev.jsonl": "d60f0648a5d7f3361b28dce7d2139405a686f96fad3e34dcec9d35358361bbff",
+    "eval/dataset/recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+    "eval/dataset/recall_stress.jsonl": "4be6a57eb4c823cd3cb4a7b16fb431b726c699727c8c5a67f89e0d1d3e605035",
+    "eval/dataset/recall_usage.jsonl": "7ccfc0b309af14bef4adc4bd84876e196b18a4ad6c06133585f0907618e6e539",
+    "eval/dataset/recall_challenge.jsonl": "600d89f5c800e9fa6f21bad1da795d83f07e91ac68436aa88d07ad473399da11",
+    "eval/dataset/recall_open.jsonl": "dc1eca9cf5d53c65eaae70c70fd9b874f5504167575ee0b6c069f893e7f11d62",
+    "eval/dataset/recall_audit.jsonl": "b583997ae4a8ca972d32c5acc618773a2e0456530ffdd2347df55920d72fef4f",
+    "eval/dataset/recall_reserve.jsonl": "dfa94d523f9134512574b531e23ffc45701a64b6e831b9ccf4746bae9c8a9e5b"
+  },
+  "explicit_lookup": false,
+  "wants_case": false,
+  "goal_modes": [
+    [
+      "return",
+      "apply"
+    ]
+  ],
+  "rows": [
+    {
+      "prior": "",
+      "source": "none",
+      "inherited": false,
+      "resolved_has_prior": false,
+      "clarified": false,
+      "goals": [
+        {
+          "kind": "return",
+          "mode": "apply",
+          "when": "always"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "prior": "a",
+      "source": "reference",
+      "inherited": true,
+      "resolved_has_prior": true,
+      "clarified": false,
+      "goals": [
+        {
+          "kind": "return",
+          "mode": "apply",
+          "when": "always"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "prior": "i",
+      "source": "reference",
+      "inherited": true,
+      "resolved_has_prior": true,
+      "clarified": false,
+      "goals": [
+        {
+          "kind": "return",
+          "mode": "apply",
+          "when": "always"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "prior": "l",
+      "source": "reference",
+      "inherited": true,
+      "resolved_has_prior": true,
+      "clarified": false,
+      "goals": [
+        {
+          "kind": "return",
+          "mode": "apply",
+          "when": "always"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "prior": "b",
+      "source": "reference",
+      "inherited": true,
+      "resolved_has_prior": true,
+      "clarified": false,
+      "goals": [
+        {
+          "kind": "return",
+          "mode": "apply",
+          "when": "always"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "prior": "h",
+      "source": "reference",
+      "inherited": true,
+      "resolved_has_prior": true,
+      "clarified": false,
+      "goals": [
+        {
+          "kind": "return",
+          "mode": "apply",
+          "when": "always"
+        }
+      ],
+      "verified": true
+    }
+  ],
+  "sql_after_seed": {
+    "SELECT": 5
+  },
+  "replay_python": "import asyncio, json, hashlib\nfrom collections import Counter\nfrom sqlalchemy import event\nfrom sqlalchemy.ext.asyncio import AsyncSession,create_async_engine\nfrom eval.recall_reserve import dataset,seed,Base,CaseRow,Settings,focus,recall,utcnow,sources,REPORTS\nfrom app.core.task import goals_for\nasync def reproduce():\n    catalog,rows=dataset(False)\n    row=next(r for r in rows if r[\"id\"]==\"RS36\")\n    query=row[\"query\"]\n    cfg=Settings.model_construct(app_env=\"testing\",database_url=\"sqlite+aiosqlite:///:memory:\",mcp_enabled=False)\n    db_engine=create_async_engine(\"sqlite+aiosqlite:///:memory:\")\n    output=[]\n    counts=Counter()\n    fingerprints=sources(False)\n    try:\n        async with db_engine.begin() as conn:\n            await conn.run_sync(Base.metadata.create_all)\n        async with AsyncSession(db_engine,expire_on_commit=False) as db:\n            uid,sid,_=seed(db,36,row,catalog)\n            await db.commit()\n            keys={k:(await db.get(CaseRow,f'36-{k}')).order_id for k in row[\"pool\"]}\n            db.expunge_all()\n            @event.listens_for(db_engine.sync_engine,\"before_cursor_execute\")\n            def capture(conn,cursor,sql,parameters,context,executemany):\n                counts[sql.strip().split()[0].upper()]+=1\n            for k in [\"\",*keys]:\n                prior={} if not k else {\"active_order_id\":keys[k],\"verified\":True,\"focus_time\":utcnow().timestamp()}\n                task,resolved,ask=await focus.focus_for_turn(db,uid=uid,sid=sid,query=query,previous=prior,revision=2,settings=cfg)\n                output.append(dict(prior=k,source=task.get(\"source\"),inherited=bool(k and keys[k]==task.get(\"active_order_id\")),resolved_has_prior=bool(k and keys[k] in resolved),clarified=bool(ask),goals=task.get(\"goals\"),verified=task.get(\"verified\",False)))\n            assert not db.new and not db.deleted and not db.dirty\n    finally:\n        await db_engine.dispose()\n    assert set(counts)<= {\"SELECT\"} and sources(False)==fingerprints\n    return dict(scope=\"In-memory SQLite. RS36 after seed, no executor, no write, no model.\",query=query,sha256=fingerprints,explicit_lookup=recall.explicit_lookup(query),wants_case=focus.wants_case(query),goal_modes=[(g.kind,g.mode) for g in goals_for(query)],rows=output,sql_after_seed=counts)\ndata=asyncio.run(reproduce())\n\nprint(json.dumps(data,ensure_ascii=False))"
+}

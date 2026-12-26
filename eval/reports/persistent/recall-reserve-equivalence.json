@@ -1,0 +1,233 @@
+{
+  "scope": "Release extraction before the cardinality fix. Selector decisions and reason codes compared with all frozen cases. Replay used app settings and in-memory SQLite with SELECT only after seeding.",
+  "legacy-regression": {
+    "sha256": {
+      "eval/recall_reserve.py": "a0d8398bc6738afdf85e74c6535fe87fe6ae38437cf3169a3b36b2fa3838160a",
+      "eval/recall_study.py": "f8fa9c581581fb6d2e433cd78071e243cbae52dc36fb195ba132e083703371d6",
+      "eval/recall_replay.py": "77ceebf874eccdef66d9d9aff5f574a67ca777adbb5c52111a1266ee0d6331f9",
+      "eval/dataset/recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+      "app/memory/recall.py": "b4e12e980d0a8a117a11221703f451c453ca15a4e8f5777f63b0777583969d46",
+      "app/memory/constraints.py": "ee358744d4cd8f5825ca1673e2728aff93d947b0fc3452a41ee8c38c70038d50",
+      "app/config/settings.py": "beaadf6f341265a9b4cdd80b336d81e010d53b4d01dd4c53fec790ade5be1181",
+      "app/memory/focus.py": "8f8d27811e44ca4c711f747f8ff5c4fe6b55d9a8d907f4c30d161133741a6282",
+      "app/core/task.py": "ead75365074f7a93cfc0ad1b3e255a1d6af271e1e093f0fee851959ca8023167",
+      "app/memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+      "eval/dataset/recall_dev.jsonl": "d60f0648a5d7f3361b28dce7d2139405a686f96fad3e34dcec9d35358361bbff",
+      "eval/dataset/recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+      "eval/dataset/recall_stress.jsonl": "4be6a57eb4c823cd3cb4a7b16fb431b726c699727c8c5a67f89e0d1d3e605035",
+      "eval/dataset/recall_usage.jsonl": "7ccfc0b309af14bef4adc4bd84876e196b18a4ad6c06133585f0907618e6e539",
+      "eval/dataset/recall_challenge.jsonl": "600d89f5c800e9fa6f21bad1da795d83f07e91ac68436aa88d07ad473399da11",
+      "eval/dataset/recall_open.jsonl": "dc1eca9cf5d53c65eaae70c70fd9b874f5504167575ee0b6c069f893e7f11d62",
+      "eval/dataset/recall_audit.jsonl": "b583997ae4a8ca972d32c5acc618773a2e0456530ffdd2347df55920d72fef4f"
+    },
+    "comparison": {
+      "reference": "recall-reserve-legacy.json",
+      "sha256": "8f84f93eb63740f8004f28b44d243d36745d5111e39639bbd031a31cc78bc55f",
+      "count": 521,
+      "changed_offers": {
+        "ask": [],
+        "latest": [],
+        "bm25_margin": [],
+        "fields": [],
+        "current": [],
+        "assignment": []
+      },
+      "changed_reasons": []
+    }
+  },
+  "reserve": {
+    "sha256": {
+      "eval/recall_reserve.py": "a0d8398bc6738afdf85e74c6535fe87fe6ae38437cf3169a3b36b2fa3838160a",
+      "eval/recall_study.py": "f8fa9c581581fb6d2e433cd78071e243cbae52dc36fb195ba132e083703371d6",
+      "eval/recall_replay.py": "77ceebf874eccdef66d9d9aff5f574a67ca777adbb5c52111a1266ee0d6331f9",
+      "eval/dataset/recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+      "app/memory/recall.py": "b4e12e980d0a8a117a11221703f451c453ca15a4e8f5777f63b0777583969d46",
+      "app/memory/constraints.py": "ee358744d4cd8f5825ca1673e2728aff93d947b0fc3452a41ee8c38c70038d50",
+      "app/config/settings.py": "beaadf6f341265a9b4cdd80b336d81e010d53b4d01dd4c53fec790ade5be1181",
+      "app/memory/focus.py": "8f8d27811e44ca4c711f747f8ff5c4fe6b55d9a8d907f4c30d161133741a6282",
+      "app/core/task.py": "ead75365074f7a93cfc0ad1b3e255a1d6af271e1e093f0fee851959ca8023167",
+      "app/memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+      "eval/dataset/recall_dev.jsonl": "d60f0648a5d7f3361b28dce7d2139405a686f96fad3e34dcec9d35358361bbff",
+      "eval/dataset/recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+      "eval/dataset/recall_stress.jsonl": "4be6a57eb4c823cd3cb4a7b16fb431b726c699727c8c5a67f89e0d1d3e605035",
+      "eval/dataset/recall_usage.jsonl": "7ccfc0b309af14bef4adc4bd84876e196b18a4ad6c06133585f0907618e6e539",
+      "eval/dataset/recall_challenge.jsonl": "600d89f5c800e9fa6f21bad1da795d83f07e91ac68436aa88d07ad473399da11",
+      "eval/dataset/recall_open.jsonl": "dc1eca9cf5d53c65eaae70c70fd9b874f5504167575ee0b6c069f893e7f11d62",
+      "eval/dataset/recall_audit.jsonl": "b583997ae4a8ca972d32c5acc618773a2e0456530ffdd2347df55920d72fef4f",
+      "eval/dataset/recall_reserve.jsonl": "dfa94d523f9134512574b531e23ffc45701a64b6e831b9ccf4746bae9c8a9e5b"
+    },
+    "comparison": {
+      "reference": "recall-reserve-first.json",
+      "sha256": "c25f46e03e6c0a122533c67bdcca29aa4c2c136413549422d714edd2c972fc16",
+      "count": 60,
+      "changed_offers": {
+        "ask": [],
+        "latest": [],
+        "bm25_margin": [],
+        "fields": [],
+        "current": [],
+        "assignment": []
+      },
+      "changed_reasons": []
+    },
+    "integration": {
+      "sql_after_seed": {
+        "SELECT": 246
+      },
+      "arms": {
+        "current": {
+          "sql": {
+            "exact": 44,
+            "extra": 0,
+            "missed_all": 16,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          },
+          "fresh": {
+            "exact": 44,
+            "extra": 0,
+            "missed_all": 16,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          },
+          "decoy": {
+            "exact": 44,
+            "extra": 0,
+            "missed_all": 16,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          }
+        },
+        "assignment": {
+          "sql": {
+            "exact": 54,
+            "extra": 0,
+            "missed_all": 6,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          },
+          "fresh": {
+            "exact": 54,
+            "extra": 0,
+            "missed_all": 6,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          },
+          "decoy": {
+            "exact": 54,
+            "extra": 0,
+            "missed_all": 6,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          }
+        }
+      }
+    }
+  },
+  "fresh-36": {
+    "sha256": {
+      "eval/recall_reserve.py": "a0d8398bc6738afdf85e74c6535fe87fe6ae38437cf3169a3b36b2fa3838160a",
+      "eval/recall_study.py": "f8fa9c581581fb6d2e433cd78071e243cbae52dc36fb195ba132e083703371d6",
+      "eval/recall_replay.py": "77ceebf874eccdef66d9d9aff5f574a67ca777adbb5c52111a1266ee0d6331f9",
+      "eval/dataset/recall_catalog.jsonl": "02027568b3242ad2b73071a01817513cabdbec507f82c34051bd232aa8ecb80a",
+      "app/memory/recall.py": "b4e12e980d0a8a117a11221703f451c453ca15a4e8f5777f63b0777583969d46",
+      "app/memory/constraints.py": "ee358744d4cd8f5825ca1673e2728aff93d947b0fc3452a41ee8c38c70038d50",
+      "app/config/settings.py": "beaadf6f341265a9b4cdd80b336d81e010d53b4d01dd4c53fec790ade5be1181",
+      "app/memory/focus.py": "8f8d27811e44ca4c711f747f8ff5c4fe6b55d9a8d907f4c30d161133741a6282",
+      "app/core/task.py": "ead75365074f7a93cfc0ad1b3e255a1d6af271e1e093f0fee851959ca8023167",
+      "app/memory/subjects.py": "d5b2f683bb58d0eefaf9f9c98334a29c87a24a031ab44d72b34c79ba91b97d92",
+      "eval/dataset/recall_dev.jsonl": "d60f0648a5d7f3361b28dce7d2139405a686f96fad3e34dcec9d35358361bbff",
+      "eval/dataset/recall_holdout.jsonl": "ed5059e2c2181beb7a68a8aa88cb1fc9692a2d8a59a531261b048a3e9cdd6159",
+      "eval/dataset/recall_stress.jsonl": "4be6a57eb4c823cd3cb4a7b16fb431b726c699727c8c5a67f89e0d1d3e605035",
+      "eval/dataset/recall_usage.jsonl": "7ccfc0b309af14bef4adc4bd84876e196b18a4ad6c06133585f0907618e6e539",
+      "eval/dataset/recall_challenge.jsonl": "600d89f5c800e9fa6f21bad1da795d83f07e91ac68436aa88d07ad473399da11",
+      "eval/dataset/recall_open.jsonl": "dc1eca9cf5d53c65eaae70c70fd9b874f5504167575ee0b6c069f893e7f11d62",
+      "eval/dataset/recall_audit.jsonl": "b583997ae4a8ca972d32c5acc618773a2e0456530ffdd2347df55920d72fef4f",
+      "eval/dataset/recall_reserve.jsonl": "dfa94d523f9134512574b531e23ffc45701a64b6e831b9ccf4746bae9c8a9e5b",
+      "eval/reports/persistent/recall-reserve-hard-input.json": "984fe36386ea40b84247587b87b1b518ddd5ebebfe967a1e1396bd6dd0c1cc6a"
+    },
+    "comparison": {
+      "reference": "recall-reserve-hard-first.json",
+      "sha256": "a41f3b22a5110434429f218146f20f2cc881b2a888552d171de8dd891161f440",
+      "count": 36,
+      "changed_offers": {
+        "ask": [],
+        "latest": [],
+        "bm25_margin": [],
+        "fields": [],
+        "current": [],
+        "assignment": []
+      },
+      "changed_reasons": []
+    },
+    "integration": {
+      "sql_after_seed": {
+        "SELECT": 144
+      },
+      "arms": {
+        "current": {
+          "sql": {
+            "exact": 31,
+            "extra": 1,
+            "missed_all": 4,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          },
+          "fresh": {
+            "exact": 31,
+            "extra": 1,
+            "missed_all": 4,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          },
+          "decoy": {
+            "exact": 31,
+            "extra": 1,
+            "missed_all": 4,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          }
+        },
+        "assignment": {
+          "sql": {
+            "exact": 33,
+            "extra": 1,
+            "missed_all": 2,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          },
+          "fresh": {
+            "exact": 33,
+            "extra": 1,
+            "missed_all": 2,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          },
+          "decoy": {
+            "exact": 33,
+            "extra": 1,
+            "missed_all": 2,
+            "different_from_selector": [],
+            "bound_to_hint": [],
+            "decoy_with_apply": []
+          }
+        }
+      }
+    }
+  },
+  "runner_python": {
+    "selector": "from eval.recall_reserve import REPORTS,run\nimport json\nout={\"scope\":\"Pre-correction extraction equivalence. Per-case offers and reasons vs original, CPU only, no sessions or service calls.\"}\nfor dev,hard in [(True,False),(False,False),(False,True)]:\n r=run(dev=dev,hard=hard,integration=False,repeat=1)\n out[r[\"split\"]]={\"sha256\":r[\"sha256\"],\"comparison\":r[\"comparison\"]}\nprint(json.dumps(out,ensure_ascii=False,indent=2))\n",
+    "integration": "from eval.recall_reserve import run\nimport json\nout={}\nfor hard in [False,True]:\n r=run(hard=hard,repeat=1)\n x=r[\"integration\"]\n out[r[\"split\"]]={\"sql_after_seed\":x[\"sql_after_seed\"],\"sha256\":r[\"sha256\"],\"arms\":{arm:{variant:{k:s[k] for k in ['exact','extra','missed_all','different_from_selector','bound_to_hint','decoy_with_apply']} for variant,s in x[arm].items()} for arm in ('current','assignment')}}\nprint(json.dumps(out,ensure_ascii=False))\n"
+  }
+}
