@@ -1411,7 +1411,7 @@
     },
     "eval/knowledge/fallback_study.py": {
       "mode": "lf",
-      "sha256": "8c6426beec2eb26f894dfe8d8cc9647bc07daf150bd0e8556e8a030b1ee50bda"
+      "sha256": "fff7b48ce1f2c61d8b3588b4ffce94f5d4e5e05ffd13e47b04962f5caf723ad5"
     },
     "eval/knowledge/header_study.py": {
       "mode": "lf",
@@ -3491,7 +3491,7 @@
     },
     "eval/reports/persistent/signoff/cleanup.json": {
       "mode": "raw",
-      "sha256": "656fa5213e66f9657ce28b71e1a9bfbab9de987d892a3a79e7f7ad6d856390e8"
+      "sha256": "3ee19bd720f15e1011b921fb12fa6532d4edb80c2fe5c9ac33547df5861b626c"
     },
     "eval/reports/persistent/signoff/dialogue-offline.json": {
       "mode": "raw",

@@ -136,7 +136,9 @@ def summarize(rows: list[Row]) -> Row:
                     and not q["arms"][tag]["first"]
                 ],
                 **study.paired(subset, "current", tag),
-                "mean_ms": round(sum(timings) / len(timings), 3) if any(timings) else None,
+                # Built-in float summation varies across Python versions at
+                # half-microsecond boundaries. Keep frozen latency reports stable.
+                "mean_ms": round(math.fsum(timings) / len(timings), 3) if any(timings) else None,
                 "p95_ms": timings[math.ceil(0.95 * len(timings)) - 1] if any(timings) else None,
             }
         return out
